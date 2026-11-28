@@ -3,6 +3,52 @@
  "date": "2026-11-28",
  "items": [
   {
+   "id": "7abd8e3dc4465e09",
+   "title": "Claire Foy Hops on the Curved Heels Trend En Route to a Press Event for New Film “Ink”",
+   "url": "https://wwd.com/footwear-news/shoe-trends/claire-foy-curved-heels-london-ink-press-event-1239468156",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-28T20:55:39+00:00",
+   "summary": "The actress walked through London’s Fleet Street wrapped in a large trench coat wearing a pair of curved heels.",
+   "topics": [],
+   "retrieved_at": "2026-11-28T21:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-28T21:07:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f45d8aa224c8afb8",
+   "title": "Jessica Chastain Sports Cute and Casual Winter Outfit Complete with Combat Boots in New York CIty",
+   "url": "https://wwd.com/footwear-news/shoe-trends/jessica-chastain-winter-outfit-combat-boots-new-york-city-1239468148",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-28T20:39:06+00:00",
+   "summary": "The actress posed with Santa Claus as Macy’s famous Herald Square in a dark green coat and studded combat boots.",
+   "topics": [],
+   "retrieved_at": "2026-11-28T21:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-28T21:07:16+00:00"
+    }
+   ]
+  },
+  {
    "id": "4df1971ff8bf3c22",
    "title": "Macy’s Is Selling a $60 Hermès Gift Set That Includes Four Luxury ‘Objets’ Inside the Iconic Orange Box",
    "url": "https://wwd.com/shop/shop-beauty/macys-hermes-perfume-fragrance-gift-set-collection-2026-buy-1239298354",
@@ -3915,9 +3961,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2455,
-   "runs": 18,
-   "items_run": 170
+   "elapsed_ms": 3097,
+   "runs": 19,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -3925,9 +3971,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3424,
-   "runs": 18,
-   "items_run": 255
+   "elapsed_ms": 2777,
+   "runs": 19,
+   "items_run": 270
   },
   {
    "id": "footwearnews",
@@ -3935,9 +3981,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2243,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2756,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -3945,9 +3991,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1426,
-   "runs": 18,
-   "items_run": 160
+   "elapsed_ms": 1432,
+   "runs": 19,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -3955,9 +4001,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7109,
-   "runs": 18,
-   "items_run": 170
+   "elapsed_ms": 7044,
+   "runs": 19,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -3965,9 +4011,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1080,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1087,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -3975,9 +4021,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 3436,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1155,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "retaildive",
@@ -3985,9 +4031,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1359,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -3995,13 +4041,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1727,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1046,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 133,
+  "items": 135,
   "by_topic": {
    "tooling": 25,
    "retail": 16,
@@ -4011,7 +4057,7 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 86,
+   "news": 88,
    "paper": 25,
    "repo": 22
   },
@@ -4019,6 +4065,6 @@
   "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-28T20:07:10+00:00",
+ "updated_at": "2026-11-28T21:07:16+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
