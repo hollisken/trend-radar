@@ -3,6 +3,64 @@
  "date": "2026-11-28",
  "items": [
   {
+   "id": "10786b2d17b1d021",
+   "title": "Amazon Drops Surprise Birkin Black Friday Sale, With Hermès Bags for Up to 25% Off",
+   "url": "https://wwd.com/shop/shop-fashion/amazon-hermes-birkin-black-friday-sale-2026-bag-discounts-1239468145",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-28T22:04:00+00:00",
+   "summary": "The authentic Birkin and Kelly bags are part of Amazon's Luxury Stores collection of gently-owned designer pieces.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-28T22:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-28T22:07:15+00:00"
+    }
+   ],
+   "title_zh": "亚马逊推出惊喜爱马仕铂金包黑色星期五促销，折扣高达25%"
+  },
+  {
+   "id": "c737e70f8e10007b",
+   "title": "424 Is Doing Some Pretty Exceptional Things With Leather",
+   "url": "https://hypebeast.com/2026/11/424-fall-winter-2026-artigianale-leather-collection",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-28T21:09:51+00:00",
+   "summary": "Summary 424’s Fall/Winter 2026 “ARTIGIANALE” collection explores leather craftsmanship through denim, corduroy, and paper-effect treatments.Fur-lined outerwear and heavily treated leather reinterpret familiar menswear staples through experimental material combinations.The…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-11-28T22:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-28T22:07:15+00:00"
+    }
+   ],
+   "title_zh": "424正在皮革领域做出非凡之举"
+  },
+  {
    "id": "7abd8e3dc4465e09",
    "title": "Claire Foy Hops on the Curved Heels Trend En Route to a Press Event for New Film “Ink”",
    "url": "https://wwd.com/footwear-news/shoe-trends/claire-foy-curved-heels-london-ink-press-event-1239468156",
@@ -3961,9 +4019,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3097,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 2388,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -3971,9 +4029,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2777,
-   "runs": 19,
-   "items_run": 270
+   "elapsed_ms": 3506,
+   "runs": 20,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -3981,9 +4039,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2756,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2106,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -3991,9 +4049,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1432,
-   "runs": 19,
-   "items_run": 170
+   "elapsed_ms": 1420,
+   "runs": 20,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -4001,9 +4059,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7044,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 6931,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -4011,9 +4069,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1087,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1059,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -4021,9 +4079,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1155,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1157,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "retaildive",
@@ -4031,9 +4089,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1359,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1056,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -4041,23 +4099,23 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 3115,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 135,
+  "items": 137,
   "by_topic": {
    "tooling": 25,
+   "fashion": 16,
    "retail": 16,
-   "fashion": 14,
    "ai-video": 12,
    "research": 12,
    "beauty": 7
   },
   "by_kind": {
-   "news": 88,
+   "news": 90,
    "paper": 25,
    "repo": 22
   },
@@ -4065,6 +4123,6 @@
   "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-28T21:07:16+00:00",
+ "updated_at": "2026-11-28T22:07:15+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
