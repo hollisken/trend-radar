@@ -1521,6 +1521,39 @@
    ]
   },
   {
+   "id": "a4af23f176d5d6de",
+   "title": "tryiton-now/tryiton-live",
+   "url": "https://github.com/tryiton-now/tryiton-live",
+   "publisher": "tryiton-now",
+   "kind": "repo",
+   "published_at": "2026-11-26T15:13:43+00:00",
+   "summary": "Browser SDK for TryItOn live (real-time webcam) virtual try-on",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-11-28T23:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-11-28T23:07:18+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "TypeScript",
+    "topics": []
+   }
+  },
+  {
    "id": "77b3da588c664f7d",
    "title": "Puma Taps Adidas Alum Will Newton to Run New Emerging Markets Region",
    "url": "https://wwd.com/footwear-news/shoe-industry-news/puma-emerging-markets-will-newton-managing-director-1239466893",
@@ -4019,9 +4052,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2388,
-   "runs": 20,
-   "items_run": 190
+   "elapsed_ms": 2461,
+   "runs": 21,
+   "items_run": 200
   },
   {
    "id": "arxiv_video",
@@ -4029,9 +4062,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3506,
-   "runs": 20,
-   "items_run": 285
+   "elapsed_ms": 3436,
+   "runs": 21,
+   "items_run": 300
   },
   {
    "id": "footwearnews",
@@ -4039,9 +4072,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2106,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2185,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -4049,9 +4082,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1420,
-   "runs": 20,
-   "items_run": 180
+   "elapsed_ms": 1472,
+   "runs": 21,
+   "items_run": 190
   },
   {
    "id": "github_video",
@@ -4059,9 +4092,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6931,
-   "runs": 20,
-   "items_run": 190
+   "elapsed_ms": 6932,
+   "runs": 21,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -4069,9 +4102,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1090,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -4079,9 +4112,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1157,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1166,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "retaildive",
@@ -4089,9 +4122,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1077,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -4099,15 +4132,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3115,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1050,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 137,
+  "items": 138,
   "by_topic": {
-   "tooling": 25,
+   "tooling": 26,
    "fashion": 16,
    "retail": 16,
    "ai-video": 12,
@@ -4117,12 +4150,12 @@
   "by_kind": {
    "news": 90,
    "paper": 25,
-   "repo": 22
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-28T22:07:15+00:00",
+ "updated_at": "2026-11-28T23:07:18+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
