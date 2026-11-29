@@ -3,6 +3,29 @@
  "date": "2026-11-29",
  "items": [
   {
+   "id": "8cfd2e1850e27a6d",
+   "title": "The Nike Mind 001 \"Electric Green\" Hides Its Loudest Color Underfoot",
+   "url": "https://hypebeast.com/2026/11/nike-mind-001-electric-green-hq4307-702-official-images",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-29T02:30:59+00:00",
+   "summary": "Name: Nike Mind 001 \"Electric Green\"Colorway: Lemon Twist/Electric Green-Metallic PlatinumSKU: HQ4307-702MSRP: $90 USDRelease Date: Holiday 2026Nike is gearing up to release the Nike Mind 001 in a new \"Electric Green\" colorway, according to official images that recently…",
+   "topics": [],
+   "retrieved_at": "2026-11-29T03:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T03:07:13+00:00"
+    }
+   ]
+  },
+  {
    "id": "10786b2d17b1d021",
    "title": "Amazon Drops Surprise Birkin Black Friday Sale, With Hermès Bags for Up to 25% Off",
    "url": "https://wwd.com/shop/shop-fashion/amazon-hermes-birkin-black-friday-sale-2026-bag-discounts-1239468145",
@@ -3443,9 +3466,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2145,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2479,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3453,9 +3476,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3754,
-   "runs": 3,
-   "items_run": 45
+   "elapsed_ms": 3414,
+   "runs": 4,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3463,9 +3486,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2250,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2190,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3473,9 +3496,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1440,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1462,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3483,9 +3506,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7114,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 7029,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3493,9 +3516,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1089,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3503,9 +3526,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1151,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1161,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "retaildive",
@@ -3513,9 +3536,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1067,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3523,13 +3546,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1051,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 115,
+  "items": 116,
   "by_topic": {
    "tooling": 23,
    "retail": 14,
@@ -3539,14 +3562,14 @@
    "beauty": 6
   },
   "by_kind": {
-   "news": 70,
+   "news": 71,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 115,
+  "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-29T02:07:04+00:00",
+ "updated_at": "2026-11-29T03:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
