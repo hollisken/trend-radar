@@ -3,6 +3,39 @@
  "date": "2026-11-29",
  "items": [
   {
+   "id": "3ec3e025ae87e05b",
+   "title": "Timberland x Aimé Leon Dore Remaster the 6-Inch Boot in Twill-Embossed C.F. Stead Leather",
+   "url": "https://hypebeast.com/2026/11/timberland-aime-leon-dore-fall-winter-fw-2026-collaboration-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-29T08:00:39+00:00",
+   "summary": "Summary Timberland and Aimé Leon Dore return for the fifth installment of their partnership with a reworked take on the 6-Inch Waterproof BootThe upper uses premium waterproof C.F. Stead leather embossed with a twill-inspired texture and a custom Aimé Leon Dore logoA Canvas…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-11-29T09:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T09:07:14+00:00"
+    }
+   ],
+   "title_zh": "Timberland x Aimé Leon Dore 以 C.F. Stead 皮革斜纹压花重塑 6 英寸靴款"
+  },
+  {
    "id": "91fefc7404202e29",
    "title": "LE LABO Introduces a Hand Cream Featuring the Tokyo-Exclusive Scent GAIAC 10",
    "url": "https://hypebeast.com/2026/11/le-labo-gaiac-10-perfuming-hand-cream-tokyo-limited-info",
@@ -3634,9 +3667,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2082,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2419,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -3645,8 +3678,8 @@
    "items": 15,
    "error": "",
    "elapsed_ms": 3499,
-   "runs": 8,
-   "items_run": 90
+   "runs": 9,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -3654,9 +3687,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2113,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2173,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -3664,9 +3697,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1583,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1446,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -3674,9 +3707,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6502,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 6993,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -3684,9 +3717,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1097,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -3694,9 +3727,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1099,
-   "runs": 8,
-   "items_run": 140
+   "elapsed_ms": 1170,
+   "runs": 9,
+   "items_run": 160
   },
   {
    "id": "retaildive",
@@ -3704,9 +3737,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1104,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1062,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -3714,31 +3747,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1048,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 122,
+  "items": 123,
   "by_topic": {
    "tooling": 24,
+   "fashion": 14,
    "retail": 14,
-   "fashion": 13,
    "ai-video": 12,
    "research": 12,
    "beauty": 6,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 77,
+   "news": 78,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-29T08:07:11+00:00",
+ "updated_at": "2026-11-29T09:07:14+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
