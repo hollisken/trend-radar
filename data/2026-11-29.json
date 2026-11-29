@@ -56,7 +56,8 @@
      "engine": "",
      "retrieved_at": "2026-11-29T05:07:12+00:00"
     }
-   ]
+   ],
+   "title_zh": "V.A. x WILD THINGS 推出三款都市黑色军事风经典单品"
   },
   {
    "id": "4a30bbaf3dc4ce82",
@@ -3559,19 +3560,19 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 16495,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2130,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17094,
-   "runs": 6,
-   "items_run": 60
+   "error": "",
+   "elapsed_ms": 3463,
+   "runs": 7,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3579,9 +3580,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2152,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2145,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -3589,9 +3590,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1658,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1444,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -3599,9 +3600,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6736,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 7039,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -3609,18 +3610,18 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1091,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1083,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
    "kind": "rss",
-   "status": "ok",
+   "status": "error",
    "items": 20,
-   "error": "",
-   "elapsed_ms": 1187,
-   "runs": 6,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 16058,
+   "runs": 7,
    "items_run": 120
   },
   {
@@ -3629,9 +3630,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1066,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -3639,9 +3640,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1049,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
@@ -3660,9 +3661,9 @@
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 98,
+  "duplicates_in_run": 95,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-29T05:07:12+00:00",
+ "updated_at": "2026-11-29T06:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
