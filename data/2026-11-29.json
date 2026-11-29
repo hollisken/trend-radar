@@ -3,6 +3,29 @@
  "date": "2026-11-29",
  "items": [
   {
+   "id": "426a6e6183936f92",
+   "title": "Get in the PlayPlace, Shinji — McDonald's China x 'Neon Genesis Evangelion' Figures Are Here",
+   "url": "https://hypebeast.com/2026/11/mcdonalds-china-neon-genesis-evangelion-toy-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-29T10:00:11+00:00",
+   "summary": "Summary McDonald's China and 'Evangelion' are releasing three transforming figures modeled on a chicken bucket, a fries carton and a Coca-Cola cupEach piece folds out into an articulated EVA unit with its own signature accessory and a miniature Angel to fightThemed combos add…",
+   "topics": [],
+   "retrieved_at": "2026-11-29T11:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T11:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "b438b2724b8039b2",
    "title": "The Real-Life Version of Jason's 'GTA VI' House Is Up for Sale",
    "url": "https://hypebeast.com/2026/11/jason-duvall-house-grand-theft-auto-gta-vi-for-sale-in-real-life",
@@ -3690,9 +3713,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2366,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2777,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -3700,9 +3723,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3211,
-   "runs": 10,
-   "items_run": 120
+   "elapsed_ms": 3352,
+   "runs": 11,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -3710,9 +3733,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2259,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2210,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
@@ -3720,9 +3743,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1478,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1443,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -3730,9 +3753,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6957,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 6968,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -3740,9 +3763,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1089,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1059,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -3750,9 +3773,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1131,
-   "runs": 10,
-   "items_run": 180
+   "elapsed_ms": 1148,
+   "runs": 11,
+   "items_run": 200
   },
   {
    "id": "retaildive",
@@ -3760,9 +3783,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1066,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -3770,13 +3793,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1046,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 124,
+  "items": 125,
   "by_topic": {
    "tooling": 24,
    "fashion": 14,
@@ -3787,7 +3810,7 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 79,
+   "news": 80,
    "paper": 25,
    "repo": 20
   },
@@ -3795,6 +3818,6 @@
   "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-29T10:07:05+00:00",
+ "updated_at": "2026-11-29T11:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
