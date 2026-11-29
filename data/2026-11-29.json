@@ -3,6 +3,80 @@
  "date": "2026-11-29",
  "items": [
   {
+   "id": "91fefc7404202e29",
+   "title": "LE LABO Introduces a Hand Cream Featuring the Tokyo-Exclusive Scent GAIAC 10",
+   "url": "https://hypebeast.com/2026/11/le-labo-gaiac-10-perfuming-hand-cream-tokyo-limited-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-29T07:30:24+00:00",
+   "summary": "Fragrance brand Le Labo is launching a hand cream that allows you to enjoy the scent of its Tokyo-exclusive fragrance, GAIAC 10.GAIAC 10 is a woody musk fragrance that features guaiac wood as its centerpiece, layered with four different musk notes. The addition of subtle cedar…",
+   "topics": [],
+   "retrieved_at": "2026-11-29T08:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T08:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "321b042de75c3d87",
+   "title": "The Nike Dunk Low \"Christmas\" Wraps Up in Glossy Pine Green Patent",
+   "url": "https://hypebeast.com/2026/11/nike-dunk-low-christmas-2026-jf8010-302-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-29T07:00:01+00:00",
+   "summary": "Name: Nike Dunk Low \"Christmas\"Colorway: Pine Green/White-Varsity RedSKU: JF8010-302MSRP: $115 USDRelease Date: December 4, 2026Where to Buy: NikeThe Nike Dunk Low \"Christmas\" gives the classic silhouette a holiday makeover in Pine Green/White-Varsity Red, with patent leather…",
+   "topics": [],
+   "retrieved_at": "2026-11-29T08:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T08:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5b6f2b084fd1bd7d",
+   "title": "Aesop Refills Keep the Amber Bottle Going With 66% Less Plastic",
+   "url": "https://hypebeast.com/2026/11/aesop-refills-announcement-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-29T06:00:31+00:00",
+   "summary": "Summary Aesop is introducing Refills, a single-material pouch made with 66% less plastic than its 500mL amber bottleGeranium Leaf, Antithesis Intense and Eleos body cleansers lead the launch, and two Aromatique hand washes are due later in the yearThe campaign film sets five…",
+   "topics": [
+    {
+     "name": "sustainability",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-11-29T08:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T08:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "c42eac9cb46cd1cd",
    "title": "Everything Coming To HBO Max in December 2026",
    "url": "https://hypebeast.com/2026/11/new-hbo-max-films-tv-shows-shows-december-2026-harry-potter",
@@ -3560,9 +3634,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2130,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2082,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "arxiv_video",
@@ -3570,9 +3644,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3463,
-   "runs": 7,
-   "items_run": 75
+   "elapsed_ms": 3499,
+   "runs": 8,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -3580,9 +3654,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2145,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2113,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -3590,9 +3664,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1444,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1583,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -3600,9 +3674,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7039,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 6502,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -3610,19 +3684,19 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1083,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1058,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
    "kind": "rss",
-   "status": "error",
+   "status": "ok",
    "items": 20,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 16058,
-   "runs": 7,
-   "items_run": 120
+   "error": "",
+   "elapsed_ms": 1099,
+   "runs": 8,
+   "items_run": 140
   },
   {
    "id": "retaildive",
@@ -3630,9 +3704,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1066,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1104,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -3641,29 +3715,30 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1049,
-   "runs": 7,
-   "items_run": 70
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 119,
+  "items": 122,
   "by_topic": {
    "tooling": 24,
    "retail": 14,
    "fashion": 13,
    "ai-video": 12,
    "research": 12,
-   "beauty": 6
+   "beauty": 6,
+   "sustainability": 1
   },
   "by_kind": {
-   "news": 74,
+   "news": 77,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 95,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-29T06:07:06+00:00",
+ "updated_at": "2026-11-29T08:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
