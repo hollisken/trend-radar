@@ -3,6 +3,62 @@
  "date": "2026-11-29",
  "items": [
   {
+   "id": "c42eac9cb46cd1cd",
+   "title": "Everything Coming To HBO Max in December 2026",
+   "url": "https://hypebeast.com/2026/11/new-hbo-max-films-tv-shows-shows-december-2026-harry-potter",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-29T04:30:32+00:00",
+   "summary": "HBO Max's December 2026 lineup builds toward one date, as Harry Potter and the Philosopher's Stone, the first television series in the franchise, debuts on Christmas Day. Before then, the streamer has returning HBO Originals, a run of new films from A24, Magnolia Pictures and…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-11-29T05:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T05:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "25f745a1b28a7635",
+   "title": "V.A. x WILD THINGS Update Three Military-Inspired Classics in Urban Black",
+   "url": "https://hypebeast.com/2026/11/v-a-x-wild-things-collaboration-black-eddition-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-29T04:09:46+00:00",
+   "summary": "V.A., the Tokyo Harajuku-based concept store directed by Hiroshi Fujiwara, has launched a collaborative collection with American outdoor brand WILD THINGS. The release features a uniquely processed Black Edition based on three of WILD THINGS' signature silhouettes: the HAPPY…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-11-29T05:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T05:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "4a30bbaf3dc4ce82",
    "title": "The COMME des GARÇONS x Marimekko Capsule Cuts Four Finnish Prints Into Everyday Bags",
    "url": "https://hypebeast.com/2026/11/comme-des-garcons-marimekko-tote-bag-collaboration-collection-release-info",
@@ -3503,9 +3559,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2103,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 16495,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -3513,8 +3569,8 @@
    "status": "error",
    "items": 15,
    "error": "transport_TimeoutError",
-   "elapsed_ms": 18483,
-   "runs": 5,
+   "elapsed_ms": 17094,
+   "runs": 6,
    "items_run": 60
   },
   {
@@ -3523,9 +3579,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2158,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2152,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3533,9 +3589,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1432,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1658,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3543,9 +3599,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7037,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 6736,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3553,9 +3609,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1096,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1091,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3563,9 +3619,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1154,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1187,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "retaildive",
@@ -3573,9 +3629,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1082,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1068,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3583,30 +3639,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1052,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 117,
+  "items": 119,
   "by_topic": {
-   "tooling": 23,
+   "tooling": 24,
    "retail": 14,
+   "fashion": 13,
    "ai-video": 12,
-   "fashion": 12,
    "research": 12,
    "beauty": 6
   },
   "by_kind": {
-   "news": 72,
+   "news": 74,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 99,
+  "duplicates_in_run": 98,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-29T04:07:05+00:00",
+ "updated_at": "2026-11-29T05:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
