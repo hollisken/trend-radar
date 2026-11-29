@@ -3,6 +3,58 @@
  "date": "2026-11-29",
  "items": [
   {
+   "id": "37b78d14a0b043a0",
+   "title": "From the Archive: Gold Transcends Holiday as Fashion Staple",
+   "url": "https://wwd.com/fashion-news/fashion-features/archive-gold-is-more-than-a-holiday-favorite-1239461073",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-29T18:57:51+00:00",
+   "summary": "Gold is known for its holiday charm, but its relevance in fashion extends far beyond festive celebrations.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-11-29T19:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T19:07:05+00:00"
+    }
+   ],
+   "title_zh": "档案回顾：黄金超越节日成为时尚必备单品"
+  },
+  {
+   "id": "de0b627850b592cc",
+   "title": "Keke Palmer Cuddles Son Leo in White Coat & Sequin Old Hollywood Gown During Macy’s Thanksgiving Day Parade 2026",
+   "url": "https://wwd.com/pop-culture/celebrity-news/keke-palmer-son-leo-macys-thanksgiving-day-parade-2026-1239468567",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-29T18:09:42+00:00",
+   "summary": "The duo made the parade a family affair.",
+   "topics": [],
+   "retrieved_at": "2026-11-29T19:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T19:07:05+00:00"
+    }
+   ]
+  },
+  {
    "id": "7b2ba42f11593913",
    "title": "Raye Sings Alongside Sisters Amma & Absolutely in Slouchy Burgundy Boots at Macy’s Thanksgiving Day Parade 2026",
    "url": "https://wwd.com/footwear-news/shoe-trends/raye-slouchy-burgundy-boots-macys-thanksgiving-day-parade-1239468549",
@@ -3815,9 +3867,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2117,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2463,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -3825,9 +3877,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3467,
-   "runs": 16,
-   "items_run": 210
+   "elapsed_ms": 3557,
+   "runs": 17,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -3835,9 +3887,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2189,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2331,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -3845,9 +3897,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1431,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1450,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -3855,9 +3907,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6992,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 6978,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -3865,9 +3917,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1079,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1088,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -3875,9 +3927,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1177,
-   "runs": 16,
-   "items_run": 300
+   "elapsed_ms": 1141,
+   "runs": 17,
+   "items_run": 320
   },
   {
    "id": "retaildive",
@@ -3886,8 +3938,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1059,
-   "runs": 16,
-   "items_run": 160
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -3895,16 +3947,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1046,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 129,
+  "items": 131,
   "by_topic": {
    "tooling": 25,
-   "fashion": 14,
+   "fashion": 15,
    "retail": 14,
    "ai-video": 12,
    "research": 12,
@@ -3912,14 +3964,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 83,
+   "news": 85,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-29T18:07:08+00:00",
+ "updated_at": "2026-11-29T19:07:05+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
