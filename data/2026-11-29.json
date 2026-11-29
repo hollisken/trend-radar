@@ -2888,6 +2888,45 @@
    ]
   },
   {
+   "id": "3898be2ba432d6bb",
+   "title": "cosimo-curri/pulse-virtual-clothing-shop",
+   "url": "https://github.com/cosimo-curri/pulse-virtual-clothing-shop",
+   "publisher": "cosimo-curri",
+   "kind": "repo",
+   "published_at": "2026-11-24T16:57:21+00:00",
+   "summary": "Virtual clothing shop ecosystem combining Unity-based 3D try-on, mobile garment digitization, real-time catalog management, body measurement estimation and an AI-powered virtual assistant.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-11-29T20:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-11-29T20:07:05+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "C#",
+    "topics": [
+     "3d-modeling",
+     "android",
+     "body-segmentation",
+     "computer-graphics",
+     "computer-vision"
+    ]
+   }
+  },
+  {
    "id": "5ea55f476477f612",
    "title": "Dollar Tree predicts holiday shoppers will ‘buy closer to need’",
    "url": "https://www.retaildive.com/news/dollar-tree-q3-holiday-shoppers-buy-closer-to-need/875619",
@@ -3867,9 +3906,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2463,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2114,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -3877,9 +3916,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3557,
-   "runs": 17,
-   "items_run": 225
+   "elapsed_ms": 3460,
+   "runs": 18,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -3887,9 +3926,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2331,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2189,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -3897,9 +3936,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1450,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1424,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -3907,9 +3946,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6978,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 7040,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -3917,9 +3956,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1088,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1057,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -3927,9 +3966,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1141,
-   "runs": 17,
-   "items_run": 320
+   "elapsed_ms": 1153,
+   "runs": 18,
+   "items_run": 340
   },
   {
    "id": "retaildive",
@@ -3937,9 +3976,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1076,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -3947,15 +3986,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1462,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 131,
+  "items": 132,
   "by_topic": {
-   "tooling": 25,
+   "tooling": 26,
    "fashion": 15,
    "retail": 14,
    "ai-video": 12,
@@ -3966,12 +4005,12 @@
   "by_kind": {
    "news": 85,
    "paper": 25,
-   "repo": 21
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-29T19:07:05+00:00",
+ "updated_at": "2026-11-29T20:07:05+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
