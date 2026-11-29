@@ -3,6 +3,43 @@
  "date": "2026-11-29",
  "items": [
   {
+   "id": "4a30bbaf3dc4ce82",
+   "title": "The COMME des GARÇONS x Marimekko Capsule Cuts Four Finnish Prints Into Everyday Bags",
+   "url": "https://hypebeast.com/2026/11/comme-des-garcons-marimekko-tote-bag-collaboration-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-29T03:30:37+00:00",
+   "summary": "Summary COMME des GARÇONS picked four textiles from Marimekko's print archive for a new capsule of bagsThe range covers two silhouettes, a tote and a shopper, and each comes in Large and MediumPrints range from a fruit pattern with an onion slipped in to a floral wreath motif…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    },
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-11-29T04:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T04:07:05+00:00"
+    }
+   ],
+   "title_zh": "COMME des GARÇONS x Marimekko 胶囊系列将四款芬兰印花融入日常包袋"
+  },
+  {
    "id": "8cfd2e1850e27a6d",
    "title": "The Nike Mind 001 \"Electric Green\" Hides Its Loudest Color Underfoot",
    "url": "https://hypebeast.com/2026/11/nike-mind-001-electric-green-hq4307-702-official-images",
@@ -3466,18 +3503,18 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2479,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2103,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3414,
-   "runs": 4,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 18483,
+   "runs": 5,
    "items_run": 60
   },
   {
@@ -3486,9 +3523,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2190,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2158,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3496,9 +3533,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1462,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1432,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3506,9 +3543,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7029,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 7037,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3516,9 +3553,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1089,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1096,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3526,9 +3563,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1161,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1154,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "retaildive",
@@ -3536,9 +3573,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1067,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1082,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3546,30 +3583,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1058,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 116,
+  "items": 117,
   "by_topic": {
    "tooling": 23,
    "retail": 14,
    "ai-video": 12,
+   "fashion": 12,
    "research": 12,
-   "fashion": 11,
    "beauty": 6
   },
   "by_kind": {
-   "news": 71,
+   "news": 72,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 99,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-29T03:07:13+00:00",
+ "updated_at": "2026-11-29T04:07:05+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
