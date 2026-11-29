@@ -3,6 +3,64 @@
  "date": "2026-11-29",
  "items": [
   {
+   "id": "dca97276a551507b",
+   "title": "Sabrina Elba Wears Subtly Glamorous Schiaparelli Gown to the Fashion Trust Arabia Awards",
+   "url": "https://wwd.com/pop-culture/celebrity-news/sabrina-elba-schiaparelli-gown-fashion-trust-arabia-awards-1239468711",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-29T21:37:42+00:00",
+   "summary": "The long-sleeve, floor-length gown featured bunching and pleating to create sleek, structural movement.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-29T22:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T22:07:05+00:00"
+    }
+   ],
+   "title_zh": "萨布丽娜·埃尔巴身着低调华丽的夏帕瑞丽礼服出席阿拉伯时尚信托奖"
+  },
+  {
+   "id": "18cd31c8b6c27bf2",
+   "title": "Venus Williams Sports Regal White Poncho While Hosting the 2026 Fashion Trust Arabia Awards",
+   "url": "https://wwd.com/pop-culture/celebrity-news/venus-williams-white-poncho-fashion-trust-arabia-awards-1239468699",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-29T21:25:58+00:00",
+   "summary": "The tennis star appeared in a knit white poncho from Stéphane Rolland's Haute Couture Fall/Winter '26/'27 collection.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-11-29T22:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T22:07:05+00:00"
+    }
+   ],
+   "title_zh": "维纳斯·威廉姆斯身披庄严白色披肩主持2026年阿拉伯时尚信托奖"
+  },
+  {
    "id": "37b78d14a0b043a0",
    "title": "From the Archive: Gold Transcends Holiday as Fashion Staple",
    "url": "https://wwd.com/fashion-news/fashion-features/archive-gold-is-more-than-a-holiday-favorite-1239461073",
@@ -3906,9 +3964,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2669,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2231,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "arxiv_video",
@@ -3916,9 +3974,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3234,
-   "runs": 19,
-   "items_run": 255
+   "elapsed_ms": 3684,
+   "runs": 20,
+   "items_run": 270
   },
   {
    "id": "footwearnews",
@@ -3926,9 +3984,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2129,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2202,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -3936,9 +3994,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1475,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1522,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -3946,9 +4004,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6951,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 6883,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -3956,9 +4014,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1091,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1070,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -3966,9 +4024,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1166,
-   "runs": 19,
-   "items_run": 360
+   "elapsed_ms": 1159,
+   "runs": 20,
+   "items_run": 380
   },
   {
    "id": "retaildive",
@@ -3976,9 +4034,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1065,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1083,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -3986,16 +4044,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1045,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2656,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 132,
+  "items": 134,
   "by_topic": {
    "tooling": 26,
-   "fashion": 15,
+   "fashion": 17,
    "retail": 14,
    "ai-video": 12,
    "research": 12,
@@ -4003,14 +4061,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 85,
+   "news": 87,
    "paper": 25,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 115,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-29T21:07:13+00:00",
+ "updated_at": "2026-11-29T22:07:05+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
