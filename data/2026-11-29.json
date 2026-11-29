@@ -3,6 +3,29 @@
  "date": "2026-11-29",
  "items": [
   {
+   "id": "b438b2724b8039b2",
+   "title": "The Real-Life Version of Jason's 'GTA VI' House Is Up for Sale",
+   "url": "https://hypebeast.com/2026/11/jason-duvall-house-grand-theft-auto-gta-vi-for-sale-in-real-life",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-29T09:00:28+00:00",
+   "summary": "Summary A Key Largo, Florida home believed to have inspired Jason's house in 'GTA VI' has been listed for saleLike the in-game home, the property sits on stilts, is painted blue and has a boat in the yard with direct water accessThe real-world version adds a second bedroom…",
+   "topics": [],
+   "retrieved_at": "2026-11-29T10:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T10:07:05+00:00"
+    }
+   ]
+  },
+  {
    "id": "3ec3e025ae87e05b",
    "title": "Timberland x Aimé Leon Dore Remaster the 6-Inch Boot in Twill-Embossed C.F. Stead Leather",
    "url": "https://hypebeast.com/2026/11/timberland-aime-leon-dore-fall-winter-fw-2026-collaboration-collection-release-info",
@@ -3667,9 +3690,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2419,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2366,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -3677,9 +3700,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3499,
-   "runs": 9,
-   "items_run": 105
+   "elapsed_ms": 3211,
+   "runs": 10,
+   "items_run": 120
   },
   {
    "id": "footwearnews",
@@ -3687,9 +3710,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2173,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2259,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
@@ -3697,9 +3720,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1446,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1478,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -3707,9 +3730,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6993,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 6957,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -3717,9 +3740,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1097,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1089,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -3727,9 +3750,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1170,
-   "runs": 9,
-   "items_run": 160
+   "elapsed_ms": 1131,
+   "runs": 10,
+   "items_run": 180
   },
   {
    "id": "retaildive",
@@ -3737,9 +3760,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1056,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -3747,13 +3770,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1054,
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 123,
+  "items": 124,
   "by_topic": {
    "tooling": 24,
    "fashion": 14,
@@ -3764,7 +3787,7 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 78,
+   "news": 79,
    "paper": 25,
    "repo": 20
   },
@@ -3772,6 +3795,6 @@
   "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-29T09:07:14+00:00",
+ "updated_at": "2026-11-29T10:07:05+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
