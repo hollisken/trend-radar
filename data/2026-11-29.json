@@ -3,6 +3,29 @@
  "date": "2026-11-29",
  "items": [
   {
+   "id": "7b2ba42f11593913",
+   "title": "Raye Sings Alongside Sisters Amma & Absolutely in Slouchy Burgundy Boots at Macy’s Thanksgiving Day Parade 2026",
+   "url": "https://wwd.com/footwear-news/shoe-trends/raye-slouchy-burgundy-boots-macys-thanksgiving-day-parade-1239468549",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-29T17:16:41+00:00",
+   "summary": "Raye's Ralph Lauren look was paired with her fall-ready footwear.",
+   "topics": [],
+   "retrieved_at": "2026-11-29T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T18:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "8af835a27740cfcc",
    "title": "Mariah Carey Channels Old St. Nick in Three Festive Gucci Looks for Her Christmas Tour in Birmingham",
    "url": "https://wwd.com/pop-culture/celebrity-news/mariah-carey-festive-gucci-gown-christmas-tour-1239468515",
@@ -3792,9 +3815,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2428,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2117,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -3802,9 +3825,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3459,
-   "runs": 15,
-   "items_run": 195
+   "elapsed_ms": 3467,
+   "runs": 16,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -3812,9 +3835,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2172,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2189,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -3822,9 +3845,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1440,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1431,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -3832,9 +3855,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7097,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 6992,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -3842,9 +3865,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1067,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1079,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -3852,9 +3875,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 5956,
-   "runs": 15,
-   "items_run": 280
+   "elapsed_ms": 1177,
+   "runs": 16,
+   "items_run": 300
   },
   {
    "id": "retaildive",
@@ -3862,9 +3885,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1081,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1059,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -3872,13 +3895,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1047,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 128,
+  "items": 129,
   "by_topic": {
    "tooling": 25,
    "fashion": 14,
@@ -3889,14 +3912,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 82,
+   "news": 83,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-29T17:07:09+00:00",
+ "updated_at": "2026-11-29T18:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
