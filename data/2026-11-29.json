@@ -3,6 +3,85 @@
  "date": "2026-11-29",
  "items": [
   {
+   "id": "8af835a27740cfcc",
+   "title": "Mariah Carey Channels Old St. Nick in Three Festive Gucci Looks for Her Christmas Tour in Birmingham",
+   "url": "https://wwd.com/pop-culture/celebrity-news/mariah-carey-festive-gucci-gown-christmas-tour-1239468515",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-29T16:43:14+00:00",
+   "summary": "Carey worked alongside a few stylists and the Italian designer brand to bring her tour ensembles to life.",
+   "topics": [],
+   "retrieved_at": "2026-11-29T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T17:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5969cf4a152dce3e",
+   "title": "miloneetank/Virtual-Try-on",
+   "url": "https://github.com/miloneetank/Virtual-Try-on",
+   "publisher": "miloneetank",
+   "kind": "repo",
+   "published_at": "2026-11-29T16:17:26+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-11-29T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-11-29T17:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": null,
+    "topics": []
+   }
+  },
+  {
+   "id": "fa196e05abc25b85",
+   "title": "Emma Corrin Plays Mannequin in Ornate Schiaparelli Jacket & Matching Mules at ‘Pride & Prejudice’ Immersive Experience",
+   "url": "https://wwd.com/pop-culture/celebrity-news/emma-corrin-schiaparelli-jacket-pride-prejudice-experience-1239468486",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-29T15:51:31+00:00",
+   "summary": "The actress' look was taken straight off the brand's spring 2027 runway.",
+   "topics": [],
+   "retrieved_at": "2026-11-29T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-29T17:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "426a6e6183936f92",
    "title": "Get in the PlayPlace, Shinji — McDonald's China x 'Neon Genesis Evangelion' Figures Are Here",
    "url": "https://hypebeast.com/2026/11/mcdonalds-china-neon-genesis-evangelion-toy-collaboration-release-info",
@@ -3713,9 +3792,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2413,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2428,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "arxiv_video",
@@ -3723,9 +3802,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3492,
-   "runs": 14,
-   "items_run": 180
+   "elapsed_ms": 3459,
+   "runs": 15,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -3733,9 +3812,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2144,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2172,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -3743,9 +3822,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1553,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1440,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -3753,9 +3832,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6928,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 7097,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -3763,9 +3842,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1084,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1067,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -3773,9 +3852,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1151,
-   "runs": 14,
-   "items_run": 260
+   "elapsed_ms": 5956,
+   "runs": 15,
+   "items_run": 280
   },
   {
    "id": "retaildive",
@@ -3783,9 +3862,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1081,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -3793,15 +3872,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1057,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 125,
+  "items": 128,
   "by_topic": {
-   "tooling": 24,
+   "tooling": 25,
    "fashion": 14,
    "retail": 14,
    "ai-video": 12,
@@ -3810,14 +3889,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 80,
+   "news": 82,
    "paper": 25,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 115,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-29T15:07:10+00:00",
+ "updated_at": "2026-11-29T17:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
