@@ -16,7 +16,7 @@ from pathlib import Path
 
 from . import collect as collect_mod
 from . import config as config_mod
-from . import dedup, digest as digest_mod, site as site_mod
+from . import dedup, digest as digest_mod, site as site_mod, verify as verify_mod
 
 DEFAULT_DATA = Path("data")
 DEFAULT_DIGEST = Path("digest")
@@ -142,6 +142,30 @@ def cmd_site(args) -> int:
     return 0
 
 
+def cmd_verify(args) -> int:
+    """Read article bodies locally and record how strong each day's evidence is."""
+    report = verify_mod.build_report(args.date, Path(args.data_dir),
+                                     args.endpoint, args.model)
+    path = verify_mod.write_report(report, Path(args.out_dir))
+    published = None
+    view = verify_mod.publishable_view(report)
+    if args.publish_view:
+        published = Path(args.publish_view)
+        _write(published, json.dumps(view, ensure_ascii=False, indent=1) + "\n")
+    # Attach the verdicts to the day file so the digest can show them. The view
+    # is text-free by construction, so no article body reaches data/ or the site.
+    day_file = Path(args.data_dir) / f"{args.date}.json"
+    payload = _read_json(day_file)
+    if payload is not None:
+        payload["verification"] = {"generated_at": view["generated_at"],
+                                   "summary": view["summary"],
+                                   "events": view["events"]}
+        _write(day_file, json.dumps(payload, ensure_ascii=False, indent=1) + "\n")
+    print(json.dumps({"report": str(path), "view": str(published) if published else None,
+                      "summary": report["summary"]}, ensure_ascii=False))
+    return 0
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="radar", description=__doc__)
     sub = parser.add_subparsers(dest="command", required=True)
@@ -166,6 +190,16 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--digest-dir", dest="digest_dir", default=str(DEFAULT_DIGEST))
     p.add_argument("--readme", default=str(DEFAULT_README))
     p.set_defaults(func=cmd_digest)
+
+    p = sub.add_parser("verify", help="check the day's events against article bodies")
+    p.add_argument("--date", required=True)
+    p.add_argument("--data-dir", dest="data_dir", default=str(DEFAULT_DATA))
+    p.add_argument("--out-dir", dest="out_dir", default="data-verify")
+    p.add_argument("--endpoint", help="local chat-completions URL (loopback only)")
+    p.add_argument("--model", help="local model id for the judge")
+    p.add_argument("--publish-view", dest="publish_view",
+                   help="write the text-free verdict view here")
+    p.set_defaults(func=cmd_verify)
 
     p = sub.add_parser("site", help="build the static index page")
     p.add_argument("--data-dir", dest="data_dir", default=str(DEFAULT_DATA))

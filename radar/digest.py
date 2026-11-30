@@ -117,9 +117,11 @@ def build_digest(date: str, current: dict, previous: dict | None = None) -> str:
     lines = [f"# Trend Radar — {date}", ""]
     highlights = _highlights(items, date)
     groups = subject_leads(digest_items(items, date))
+    evidence = current.get("verification")
     lines += ["## Highlights", ""]
     lines += _topic_sections(highlights, items, date, "en")
     lines += _corroboration_section(groups, "en")
+    lines += _evidence_section(evidence, "en")
     lines += ["", "## Coverage", "",
               f"- Items published on {date} (UTC): {len(digest_items(items, date))}"
               f" of {stats.get('items', 0)} collected today",
@@ -140,6 +142,7 @@ def build_digest(date: str, current: dict, previous: dict | None = None) -> str:
     lines += ["", "---", "", f"# 趋势雷达 — {date}", "", "## 今日要点", ""]
     lines += _topic_sections(highlights, items, date, "zh")
     lines += _corroboration_section(groups, "zh")
+    lines += _evidence_section(evidence, "zh")
     lines += ["", "## 覆盖情况", "",
               f"- 当日（UTC）发布：{len(digest_items(items, date))} 条，当天共采集 {stats.get('items', 0)} 条",
               f"- 正常来源：{len(ok)}/{len(sources)}；异常："
@@ -188,6 +191,44 @@ def _corroboration_section(leads: list[dict], language: str) -> list[str]:
             if language == "zh" else
             "These are leads: several outlets mentioned the same subject. It does **not** mean the "
             "articles describe one event, and it is not fact-checking. Open the sources to judge.")
+    lines += ["", note, ""]
+    return lines
+
+
+EVIDENCE = {
+    "corroborated": ("已核实同一事件", "corroborated"),
+    "conflicting": ("报道互相矛盾", "conflicting"),
+    "unconfirmed": ("未确认同一事件", "unconfirmed"),
+    "unreadable": ("正文无法读取", "unreadable"),
+}
+
+
+def _evidence_section(evidence: dict | None, language: str) -> list[str]:
+    """Verdicts from the local body check. Counts and status only, never text."""
+    if not evidence or not evidence.get("events"):
+        return []
+    title = "事件核验" if language == "zh" else "Event verification"
+    lines = ["", f"### {title}", ""]
+    for event in evidence["events"]:
+        label = EVIDENCE.get(event["evidence_strength"], (event["evidence_strength"], ""))[0 if language == "zh" else 1]
+        if language == "zh":
+            head = (f"**{event['subject']}** — {event['publisher_count']} 家媒体报道，"
+                    f"{event['readable_articles']} 篇正文可读 · {label}")
+        else:
+            head = (f"**{event['subject']}** — {event['publisher_count']} outlets, "
+                    f"{event['readable_articles']} bodies readable · {label}")
+        lines.append(f"- {head}")
+        for source in event.get("sources", []):
+            state = ("正文可读" if source["readable"] else
+                     {"blocked": "拒绝访问", "robots_disallowed": "站点不允许抓取",
+                      "no_readable_text": "无可读正文"}.get(source["note"], source["note"]))
+            if language != "zh":
+                state = ("readable" if source["readable"] else source["note"])
+            lines.append(f"  - {source['publisher']}: [{source['title']}]({source['url']})（{state}）")
+    note = ("核验在本机读取原文正文后由模型判断，正文**不公开**；结论只说明报道之间是否吻合，"
+            "不判定新闻本身为真。" if language == "zh" else
+            "Bodies were read locally by a model for this check and are **not published**; "
+            "the verdict says whether the reports agree, not whether the story is true.")
     lines += ["", note, ""]
     return lines
 

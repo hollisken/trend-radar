@@ -73,6 +73,29 @@ python3 -m unittest discover -s tests -v
 python3 -m pytest -q        # if pytest is available
 ```
 
+## Event verification / 事件核验
+
+Once a day, the day's most-covered subjects are checked against **article
+bodies** read locally: are these reports about the same occurrence, and do they
+disagree on a checkable fact? The digest shows only the verdict — how many
+outlets, how many bodies were readable, and whether they agree, conflict, or
+could not be confirmed.
+
+Bodies never leave this machine. They are fetched only after the host's
+robots.txt allows the path and its crawl-delay is waited out, are stored in a
+gitignored `data-verify/`, and are never published: the publishable view is
+built to carry counts and booleans only, so a model's free-text reasoning cannot
+smuggle article sentences onto the page.
+
+A "corroborated" verdict means independent reports agree. It is still not a
+claim that the story is *true* — only that the sources are consistent.
+
+每天自动挑出当天被最多媒体覆盖的主体，在本机读取原文正文，判断这些报道是否
+讲同一件事、是否在可核查的事实上互相矛盾。页面只发布结论（几家媒体、几篇正文
+可读、结论是吻合/矛盾/未确认），**正文永不公开**。抓取前先读 robots.txt 并遵守
+crawl-delay，正文存放在不入库的 `data-verify/`。「已核实」只代表报道之间一致，
+不代表新闻本身为真。
+
 ## Multi-outlet leads / 多源线索
 
 Each digest lists subjects — brands, companies, works — that several publishers
@@ -112,9 +135,6 @@ strongest claim the data can honestly support without article bodies.
 <!-- BEGIN LATEST -->
 | Date / 日期 | Items / 条目 | Top topics / 主要主题 | Sources / 来源 | Digest / 日报 |
 |---|---|---|---|---|
-| 2026-11-30 | 129 | Tooling 23, Research 18, Fashion 16 | 9/9 | [EN · 中文](digest/2026-11-30.md) |
-| 2026-11-29 | 137 | Tooling 26, Fashion 17, Retail 15 | 9/9 | [EN · 中文](digest/2026-11-29.md) |
-| 2026-11-28 | 138 | Tooling 26, Fashion 16, Retail 16 | 9/9 | [EN · 中文](digest/2026-11-28.md) |
 | 2026-11-27 | 169 | Tooling 30, Fashion 20, Retail 20 | 9/9 | [EN · 中文](digest/2026-11-27.md) |
 | 2026-11-26 | 171 | Tooling 32, AI video 23, Research 21 | 9/9 | [EN · 中文](digest/2026-11-26.md) |
 | 2026-11-25 | 163 | Tooling 25, Retail 15, Fashion 14 | 9/9 | [EN · 中文](digest/2026-11-25.md) |

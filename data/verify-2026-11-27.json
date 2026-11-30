@@ -1,0 +1,111 @@
+{
+ "date": "2026-11-27",
+ "generated_at": "2026-11-30T04:09:28+00:00",
+ "events": [
+  {
+   "subject": "nike",
+   "publishers": [
+    "Footwear News",
+    "Hypebeast"
+   ],
+   "publisher_count": 2,
+   "readable_articles": 2,
+   "evidence_strength": "unconfirmed",
+   "same_event_confirmations": 0,
+   "sources": [
+    {
+     "publisher": "Footwear News",
+     "url": "https://wwd.com/footwear-news/shoe-industry-news/nike-first-ever-running-store-on-shanghais-xinle-road-1239467274",
+     "title": "Nike Opens First-ever Running Store on Shanghai’s Xinle Road",
+     "readable": true,
+     "note": "ok"
+    },
+    {
+     "publisher": "Hypebeast",
+     "url": "https://hypebeast.com/2026/11/cactus-plant-flea-market-cpfm-nike-flea-1-barley-iu5238-700-official-images",
+     "title": "Official Images of the Cactus Plant Flea Market x Nike Flea 1 \"Barley\"",
+     "readable": true,
+     "note": "ok"
+    }
+   ],
+   "checks": [
+    {
+     "against": "Hypebeast",
+     "same_event": false,
+     "contradiction": false,
+     "confidence": 1.0
+    }
+   ]
+  },
+  {
+   "subject": "disney",
+   "publishers": [
+    "Hypebeast",
+    "WWD"
+   ],
+   "publisher_count": 2,
+   "readable_articles": 2,
+   "evidence_strength": "unconfirmed",
+   "same_event_confirmations": 0,
+   "sources": [
+    {
+     "publisher": "Hypebeast",
+     "url": "https://hypebeast.com/2026/11/madhappy-x-disney-aw26-collaboration-collection-release-info",
+     "title": "Madhappy x Disney Launches a New Collection Inspired by Vintage Archives",
+     "readable": true,
+     "note": "ok"
+    },
+    {
+     "publisher": "WWD",
+     "url": "https://wwd.com/shop/shop-home/watch-holiday-ever-after-disney-world-wish-come-true-online-1239467704",
+     "title": "Where to Watch ‘Holiday Ever After: A Disney World Wish Come True’ Streaming Online Free",
+     "readable": true,
+     "note": "ok"
+    }
+   ],
+   "checks": [
+    {
+     "against": "WWD",
+     "same_event": false,
+     "contradiction": false,
+     "confidence": 1.0
+    }
+   ]
+  },
+  {
+   "subject": "salomon",
+   "publishers": [
+    "Hypebeast",
+    "WWD"
+   ],
+   "publisher_count": 2,
+   "readable_articles": 1,
+   "evidence_strength": "unconfirmed",
+   "same_event_confirmations": 0,
+   "sources": [
+    {
+     "publisher": "Hypebeast",
+     "url": "https://hypebeast.com/2026/11/salomon-2026-autumn-winter-holiday-xt-6-relese-info",
+     "title": "Salomon Launches Fall/Winter 2026 Holiday Capsule Featuring All-Weather Models",
+     "readable": false,
+     "note": "no_readable_text"
+    },
+    {
+     "publisher": "WWD",
+     "url": "https://wwd.com/shop/shop-shoes/salomon-black-friday-sale-gore-tex-sneakers-buy-deals-2026-1239467702",
+     "title": "Salomon’s Secret Black Friday Sale Includes the Sneakers That Defined Street Style This Year (Even Gore-Tex Models)",
+     "readable": true,
+     "note": "ok"
+    }
+   ],
+   "checks": []
+  }
+ ],
+ "summary": {
+  "events": 3,
+  "corroborated": 0,
+  "conflicting": 0,
+  "unconfirmed": 3,
+  "unreadable": 0
+ }
+}

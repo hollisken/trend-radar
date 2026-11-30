@@ -7,3 +7,5 @@ site/*.new
 run-*.json
 /docs/grid-plan.md
 grid/p0/out/
+# local article bodies used for review only; never committed
+data-verify/
