@@ -3,6 +3,363 @@
  "date": "2026-11-30",
  "items": [
   {
+   "id": "35f569a070f9f357",
+   "title": "What Will US Shoppers Give Up to Afford Holiday Shopping?",
+   "url": "https://wwd.com/sourcing-journal/industry-news/consumer-collective-report-us-shoppers-holiday-1239466418",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T13:00:00+00:00",
+   "summary": "A new report shows what U.S. consumers plan to spend this season–and what they’re cutting to get there.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T13:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T13:07:20+00:00"
+    }
+   ],
+   "title_zh": "美国消费者为负担假日购物将做出哪些牺牲？"
+  },
+  {
+   "id": "9563334aaed842e7",
+   "title": "Every Item From Palace's Holiday 2026 Collection",
+   "url": "https://hypebeast.com/2026/11/palace-skateboards-holiday-2026-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T12:30:04+00:00",
+   "summary": "Summary Palace Skateboards is gearing up for winter with a holiday drop of insulated outerwear, fleece and printed shirtingA Mural graphic connects the collection, appearing on both a button-up shirt and a New Era capA Palace Teddy Bear brings a soft, giftable extra to the…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-11-30T13:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T13:07:20+00:00"
+    }
+   ],
+   "title_zh": "Palace 2026假日系列单品全览"
+  },
+  {
+   "id": "bb6062800c3371ca",
+   "title": "Dior Taps Sabrina Carpenter as Global Ambassador for Jonathan Anderson's Collections",
+   "url": "https://hypebeast.com/2026/11/dior-taps-sabrina-carpenter-as-global-ambassador-jonathan-anderson-collections",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T12:26:36+00:00",
+   "summary": "Summary Dior has officially appointed Grammy and Emmy award-winning singer and actress Sabrina Carpenter as a new global ambassador for Jonathan Anderson's collectionsCarpenter has previously showcased her affinity for the French house at major events including this year's Met…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-11-30T13:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T13:07:20+00:00"
+    }
+   ],
+   "title_zh": "Dior任命Sabrina Carpenter为Jonathan Anderson系列全球大使"
+  },
+  {
+   "id": "8232ecf10d54e439",
+   "title": "Climax Books Founder Isabella Burley Shares Her Top Books Just in Time for the Holidays",
+   "url": "https://wwd.com/eye/lifestyle/climax-book-isabella-burley-books-gift-1239419734",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T12:01:00+00:00",
+   "summary": "What better gift to give (or receive) than a book?",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T13:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T13:07:20+00:00"
+    }
+   ],
+   "title_zh": "Climax Books创始人伊莎贝拉·伯利分享她的精选好书，恰逢假日季"
+  },
+  {
+   "id": "ccac8b41198bfe97",
+   "title": "Hollywood Trainer Jason Walsh on What It Really Takes to Get in Shape",
+   "url": "https://wwd.com/beauty-industry-news/wellness/jason-walsh-trainer-matt-damon-jessica-biel-pedro-pascal-fitness-tips-1239411775",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T12:00:00+00:00",
+   "summary": "His clients include Matt Damon, Jessica Biel, Pedro Pascal, Brie Larson, Sebastian Stan, and more.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T13:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T13:07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "54e1ec2730b29d19",
+   "title": "Kiodo Brings Avant-Garde Fashion to Rome’s Piazza del Fico",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/kiodo-boutique-rome-emerging-fashion-designers-1239417564",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T11:00:00+00:00",
+   "summary": "Claudia Ranieri’s new boutique pairs a curated mix of emerging and niche designers, banking on an in-person shopping experience.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-11-30T13:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T13:07:20+00:00"
+    }
+   ],
+   "title_zh": "Kiodo将前卫时尚带入罗马Piazza del Fico"
+  },
+  {
+   "id": "35d56f5f804718a1",
+   "title": "Dior Names Sabrina Carpenter as Global Ambassador",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/dior-sabrina-carpenter-global-ambassador-1239469019",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T10:54:17+00:00",
+   "summary": "The singer has worn Dior for major events including this year's Met Gala.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T13:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T13:07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9bad7102282b946c",
+   "title": "Adobe MAX Miami Unveils New Innovations Built to Keep Creatives in Control",
+   "url": "https://hypebeast.com/2026/11/adobe-max-2026-miami-update-announcement",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T10:51:24+00:00",
+   "summary": "In recent years, Adobe has leveraged AI to amplify creative possibilities. With its generative AI tools and the Firefly creative studio helping to level up design, editing, and digital media, it now introduces agentic workflows to streamline the process. Announced earlier this…",
+   "topics": [],
+   "retrieved_at": "2026-11-30T13:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T13:07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "82df8e9be69564fe",
+   "title": "Fashion Council Germany is Plotting a Paris Fashion Week Showcase",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/fashion-council-germany-paris-fashion-week-showroom-1239467532",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T10:35:54+00:00",
+   "summary": "It's inviting fashion, jewelry and accessories labels to vie for subsidized space in a dedicated showroom from March 5-8.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-11-30T13:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T13:07:20+00:00"
+    }
+   ],
+   "title_zh": "德国时尚理事会计划亮相巴黎时装周"
+  },
+  {
+   "id": "272309a069994919",
+   "title": "Official Images of the Nike Book 2 \"Christmas\" Place Devin Booker on the Naughty List",
+   "url": "https://hypebeast.com/2026/11/nike-book-2-christmas-io7943-600-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T10:27:24+00:00",
+   "summary": "Summary Nike Basketball has unveiled official images of the Nike Book 2 \"Christmas,\" placing Devin Booker on the \"Naughty\" side of its 2026 holiday collectionThe silhouette features a glossy, translucent zippered shroud in a blurred mix of Black and Bright Crimson over a…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-11-30T13:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T13:07:20+00:00"
+    }
+   ],
+   "title_zh": "Nike Book 2 “Christmas”官方图片：Devin Booker被列入“淘气名单”"
+  },
+  {
+   "id": "bcde6aa286c581e4",
+   "title": "Caitlin Clark Joins Nike Basketball's \"Nice\" List With the Nike Caitlin 1 \"Christmas\"",
+   "url": "https://hypebeast.com/2026/11/nike-caitlin-1-christmas-ja4289-300-official-look-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T10:16:23+00:00",
+   "summary": "Summary Nike Basketball is dividing its 2026 holiday collection into red \"Naughty\" and green \"Nice\" rosters, placing Caitlin Clark on the green side alongside LeBron James, Kevin Durant, and Ja MorantMarking Clark's first Christmas release with her signature shoe, the Caitlin 1…",
+   "topics": [],
+   "retrieved_at": "2026-11-30T13:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T13:07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a90b03f921f08bd6",
+   "title": "Inside Ralph Lauren's First-Ever Standalone Home Store in Milan",
+   "url": "https://hypebeast.com/2026/11/ralph-lauren-first-ever-standalone-home-store-milan-italy-opening-inside-look",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T10:16:08+00:00",
+   "summary": "Summary Ralph Lauren has unveiled its first standalone Home store in the world on Milan's Via SpigaSpanning over 6,500 square feet across two levels, the space features Italian-made furniture, fine porcelain, and bespoke design studiosThe opening advances the brand's partnership…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    },
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T13:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T13:07:20+00:00"
+    }
+   ],
+   "title_zh": "探访Ralph Lauren在米兰的首家独立家居店"
+  },
+  {
+   "id": "e81dea2e6f7a791e",
+   "title": "Heavy Metal Meets British Heritage in the New Dr. Martens x Slipknot Collection",
+   "url": "https://hypebeast.com/2026/11/dr-martens-x-slipknot-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T10:04:34+00:00",
+   "summary": "Summary Dr. Martens and Slipknot present a nine-piece footwear and accessories capsule.Four silhouettes feature custom hardware, debossed graphics, and signature red welt stitching.Priced from $16 to $250 USD, the collection is available now. Dr. Martens and Slipknot have…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-11-30T13:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T13:07:20+00:00"
+    }
+   ],
+   "title_zh": "重金属邂逅英伦传承：全新Dr. Martens x Slipknot联名系列"
+  },
+  {
    "id": "ac0f97fa0536bc48",
    "title": "Cross border done right: The payment infrastructure behind global retail growth",
    "url": "https://www.retaildive.com/spons/cross-border-done-right-the-payment-infrastructure-behind-global-retail-gr/875756",
@@ -207,6 +564,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-11-30T10:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2b651ae7d4afe8fc",
+   "title": "Puig to Lean Into DTC, Asia to Grow Parfums de Marly and Initio Parfums",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/puig-parfums-marly-initio-strategy-acquisition-1239468843",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T09:27:28+00:00",
+   "summary": "The Spanish fashion and fragrance firm hosted a call Monday to elaborate on its 1.2 billion-euro acquisition of fast-growing Artessence, parent of Parfums de Marly and Initio Parfums Privés.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T13:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T13:07:20+00:00"
     }
    ]
   },
@@ -5407,21 +5787,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2115,
-   "runs": 10,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17105,
+   "runs": 11,
    "items_run": 80
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3462,
-   "runs": 10,
+   "error": "http_429",
+   "elapsed_ms": 2220,
+   "runs": 11,
    "items_run": 120
   },
   {
@@ -5430,9 +5810,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2192,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2184,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
@@ -5440,9 +5820,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1508,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1553,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -5450,9 +5830,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7007,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 6532,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -5460,9 +5840,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1061,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -5470,9 +5850,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1225,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1085,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "retaildive",
@@ -5480,9 +5860,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1109,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1056,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -5490,31 +5870,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1052,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 177,
+  "items": 191,
   "by_topic": {
-   "tooling": 26,
+   "fashion": 28,
+   "tooling": 27,
+   "retail": 25,
    "ai-video": 24,
    "research": 24,
-   "fashion": 23,
-   "retail": 22,
    "beauty": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 105,
+   "news": 119,
    "paper": 49,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 102,
+  "duplicates_in_run": 75,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-30T10:07:05+00:00",
+ "updated_at": "2026-11-30T13:07:20+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
