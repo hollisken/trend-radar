@@ -3,6 +3,114 @@
  "date": "2026-11-30",
  "items": [
   {
+   "id": "2a3f58c46e3bf144",
+   "title": "A Public Reckoning Unfolds in Netflix's Official Trailer for 'The Murder of JonBenét Ramsey'",
+   "url": "https://hypebeast.com/2026/11/netflix-official-trailer-melissa-mccarthy-clive-owen-murder-of-jonbenet-ramsey-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T02:13:54+00:00",
+   "summary": "Summary Netflix has unveiled the first full trailer for its upcoming limited series 'The Murder of JonBenét Ramsey'Melissa McCarthy and Clive Owen lead the ensemble cast as the parents thrust into the spotlight following their daughter's 1996 deathOriginally developed at…",
+   "topics": [],
+   "retrieved_at": "2026-11-30T03:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T03:07:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d2e97353b66a96d3",
+   "title": "WWE Hall of Famer Rey Mysterio Sets June 2027 Retirement Match in Mexico City",
+   "url": "https://hypebeast.com/2026/11/wwe-hall-of-famer-rey-mysterio-announces-retirement-sets-june-2027-final-match-mexico-city",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T02:09:43+00:00",
+   "summary": "Summary WWE Hall of Famer Rey Mysterio has officially announced his upcoming retirement from professional wrestlingThe legendary masked superstar revealed that his final match will take place on June 12, 2027, at Banorte Stadium in Mexico CityWhile an opponent has not yet been…",
+   "topics": [],
+   "retrieved_at": "2026-11-30T03:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T03:07:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f492b7f9d01fa956",
+   "title": "SOSHIOTSUKI and PROLETA RE ART Debut Exclusive In-Store Capsule at Kith West Hollywood",
+   "url": "https://hypebeast.com/2026/11/soshiotsuki-proleta-re-art-debut-exclusive-in-store-capsule-kith-west-hollywood",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T01:28:08+00:00",
+   "summary": "Summary SOSHIOTSUKI and PROLETA RE ART have teamed up to present a special collaborative collection of jackets and pantsThe limited-edition apparel showcase is hosted exclusively in-store at Kith West Hollywood from November 27 through November 29Visitors can preview the pieces…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    },
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T03:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T03:07:16+00:00"
+    }
+   ],
+   "title_zh": "SOSHIOTSUKI 与 PROLETA RE ART 在 Kith 西好莱坞门店独家首发胶囊系列"
+  },
+  {
+   "id": "0d1c514d916b80a1",
+   "title": "New Arrivals From HBX: Mastermind Japan",
+   "url": "https://hypebeast.com/2026/11/new-arrivals-from-hbx-mastermind-japan-3",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T01:27:41+00:00",
+   "summary": "Brand Information: Created by designer Masaaki Honma in 1997, Mastermind Japan is undeniably the ultimate luxury streetwear brand. Rooted in seasonless luxury streetwear with high-profile collaborations, the label stays true to its goal of making clothes that are superior in…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T03:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T03:07:16+00:00"
+    }
+   ],
+   "title_zh": "HBX 新品上架：Mastermind Japan"
+  },
+  {
    "id": "32a8649c61870029",
    "title": "Sufficient Levels of Transactions, Traffic Keep Retailers on Track for Holiday",
    "url": "https://wwd.com/business-news/retail/black-friday-weekend-transactions-traffic-holiday-1239468163",
@@ -1178,6 +1286,154 @@
    ]
   },
   {
+   "id": "ae2b4af73db91eec",
+   "title": "EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data",
+   "url": "http://arxiv.org/abs/2611.35934v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-26T11:23:00+00:00",
+   "summary": "General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly. Egocentric human videos offer a scalable alternative, but converting them into robot demonstrations remains challenging due to the observation gap between…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T03:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T03:07:16+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hongwei Fan",
+     "Xinyu Wang",
+     "Chenbo Xin"
+    ]
+   }
+  },
+  {
+   "id": "c054f79b19169f38",
+   "title": "MaLiang: Painting Playable Game Worlds from Numbers",
+   "url": "http://arxiv.org/abs/2611.35782v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-26T08:57:22+00:00",
+   "summary": "Recent playable video generation systems use a simulator to update the game state and a video model to render it. These systems typically condition the video model on proxy footage, such as low-poly or color-coded frames, that must first be rendered in a game engine. We present…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-11-30T03:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T03:07:16+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhiyang Deng",
+     "Shushan Xu",
+     "Yeying Jin"
+    ]
+   }
+  },
+  {
+   "id": "00808c006839a740",
+   "title": "FiatLux: Video Relighting with Lightgrams and Reciprocal Illumination Learning",
+   "url": "http://arxiv.org/abs/2611.35735v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-26T08:17:33+00:00",
+   "summary": "Video relighting enables creators to reshape the mood and visual emphasis of captured footage. However, existing methods lack real-time visual feedback, limit editing flexibility, and struggle with precise spatiotemporal control, while scarce real-world pairs hinder realistic…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T03:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T03:07:16+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhiyang Guo",
+     "Yanni Zhang",
+     "Hanlei Guo"
+    ]
+   }
+  },
+  {
+   "id": "5dab27a92652a353",
+   "title": "HARU: Selective Image Protection Against Text-Guided Image-to-Video Generation",
+   "url": "http://arxiv.org/abs/2611.35731v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-26T08:15:37+00:00",
+   "summary": "Recent advances in image-to-video generation have enabled increasingly realistic and expressive videos, but malicious users can exploit these models to create harmful videos from personal images without consent. Some defenses aim to prevent such misuse by modifying model weights…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T03:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T03:07:16+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Haruki Yajima",
+     "Ching-Chun Chang",
+     "Futa Waseda"
+    ]
+   }
+  },
+  {
    "id": "e5d6afdb597f9ac1",
    "title": "Kling-Keye/VibeVideoAgent",
    "url": "https://github.com/Kling-Keye/VibeVideoAgent",
@@ -1247,6 +1503,76 @@
     "stars": 0,
     "language": null,
     "topics": []
+   }
+  },
+  {
+   "id": "b878e6325363135b",
+   "title": "IndoorMem: Floorplan as Spatial Scaffold for Consistent Indoor Video Worlds",
+   "url": "http://arxiv.org/abs/2611.35610v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-26T06:20:54+00:00",
+   "summary": "Generating immersive indoor worlds from a single image has become feasible with recent video generation models. However, maintaining scene consistency during long-horizon exploration remains challenging, especially when revisiting previously observed rooms from different…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T03:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T03:07:16+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jia Li",
+     "Yihang Chen",
+     "Han Yan"
+    ]
+   }
+  },
+  {
+   "id": "228df7552eea9880",
+   "title": "SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice",
+   "url": "http://arxiv.org/abs/2611.35609v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-26T06:19:28+00:00",
+   "summary": "World action models (WAMs) typically condition actions on appearance-dominated RGB features, conflating what the action reads with what the world model predicts. We ask whether action needs appearance. Inspired by the what and where pathways of primate vision, we hypothesize…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T03:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T03:07:16+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yu Liu",
+     "Jialiang Zhang",
+     "Haitao Lin"
+    ]
    }
   },
   {
@@ -1332,6 +1658,45 @@
      "retrieved_at": "2026-11-30T00:07:05+00:00"
     }
    ]
+  },
+  {
+   "id": "4e9d0208fae9594f",
+   "title": "ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion",
+   "url": "http://arxiv.org/abs/2611.35314v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-25T23:23:32+00:00",
+   "summary": "In long-video generation, streaming video diffusion models spend up to 58% of denoising time attending to a key-value (KV) cache of past frames at every step. Keeping both the cache and the attention computation in 4-bit precision would save substantial memory and time, yet…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T03:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T03:07:16+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yingwei Song",
+     "Tony Zhu",
+     "Kelly Peng"
+    ]
+   }
   },
   {
    "id": "8b0bf9be8ac56fd6",
@@ -3473,22 +3838,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17116,
-   "runs": 2,
-   "items_run": 10
+   "error": "",
+   "elapsed_ms": 2370,
+   "runs": 3,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17148,
-   "runs": 2,
-   "items_run": 15
+   "error": "",
+   "elapsed_ms": 3220,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3496,9 +3861,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2370,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2168,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3506,9 +3871,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1418,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1091,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3516,9 +3881,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7043,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 7002,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3526,9 +3891,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1086,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3536,9 +3901,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1154,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1085,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "retaildive",
@@ -3546,9 +3911,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1067,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1060,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3556,31 +3921,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1049,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 115,
+  "items": 126,
   "by_topic": {
    "tooling": 23,
-   "fashion": 15,
-   "ai-video": 12,
-   "research": 12,
-   "retail": 12,
+   "research": 17,
+   "fashion": 16,
+   "ai-video": 14,
+   "retail": 13,
    "beauty": 6,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 70,
-   "paper": 25,
+   "news": 74,
+   "paper": 32,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 90,
+  "duplicates_in_run": 104,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-30T01:07:12+00:00",
+ "updated_at": "2026-11-30T03:07:16+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
