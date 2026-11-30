@@ -3,6 +3,87 @@
  "date": "2026-11-30",
  "items": [
   {
+   "id": "7a573a21bc2081ff",
+   "title": "Fitness and Design Meet at New Bootiful Studio Space",
+   "url": "https://wwd.com/eye/lifestyle/bootiful-studio-lagree-fitness-design-milan-opening-1239408621",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T07:00:00+00:00",
+   "summary": "Italy’s first certified Lagree Fitness studio continues to grow in Milan, expanding to Corso Italia with a new project in collaboration with Studio Musa.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c3932400676a5c53",
+   "title": "L.L.Bean to Shutter Its Japanese Branch and Directly Managed Stores in February 2027",
+   "url": "https://hypebeast.com/2026/11/l-l-bean-shutter-japanese-branch-directly-managed-store-february-2027",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T06:37:24+00:00",
+   "summary": "Summary American outdoor label L.L.Bean has announced plans to cease operations at its Japanese branch in February 2027The closure will gradually end the brand's directly managed stores, official online shop, and major local e-commerce channelsDespite the retail exit, select…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "title_zh": "L.L.Bean将于2027年2月关闭其日本分公司及直营门店"
+  },
+  {
+   "id": "76d872956a919be2",
+   "title": "A.P.C. and Gregory Go Full Monochrome for Second \"Urban Hiking\" Collaboration",
+   "url": "https://hypebeast.com/2026/11/apc-gregory-urban-hiking-collab-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T06:05:10+00:00",
+   "summary": "Summary The Japan-exclusive capsule blends black nylon with tonal black denim.A new 6L Pony Bag joins the Day Pack and Fine Day.It drops December 11 at A.P.C. and December 18 at Gregory from $117 USD. Jean Touitou's A.P.C. and Gregory have reunited for a second collaborative bag…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "title_zh": "A.P.C.与Gregory推出第二次“城市徒步”联名系列，主打全单色设计"
+  },
+  {
    "id": "d2cfcc877f99b429",
    "title": "SOREL Introduces the MAD YAMA, a New Winter Boot Featuring Bold Rivets and Eye-Catching Sheep Boa",
    "url": "https://hypebeast.com/2026/11/sorel-new-winter-boots-mad-yama-release-info",
@@ -1116,6 +1197,41 @@
    }
   },
   {
+   "id": "a24aa39c24e53d7f",
+   "title": "Mundo: Towards Customizable World Models",
+   "url": "http://arxiv.org/abs/2611.37932v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-27T18:56:17+00:00",
+   "summary": "World models simulate how environments evolve under actions and physical conditions. Existing video models capture rich appearance and motion priors, but implicit scene states limit direct control over the objects and physical properties that determine an interaction. We present…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yihang Luo",
+     "Zunnan Xu",
+     "Shangchen Zhou"
+    ]
+   }
+  },
+  {
    "id": "0c29057eab1debca",
    "title": "G-SHOCK’s GMC-2500 and GAC-2500 Turns a Beetle’s Exoskeleton Into Armor for the Wrist",
    "url": "https://hypebeast.com/2026/11/casio-g-shock-gmc-2500-yosuke-nagayama-interview",
@@ -1208,6 +1324,84 @@
    ]
   },
   {
+   "id": "dbb83a5c051dedfb",
+   "title": "SANA-Video 2.5: Scaling Hybrid Linear Attention for Efficient Audio-Video Generation",
+   "url": "http://arxiv.org/abs/2611.37711v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-27T16:31:37+00:00",
+   "summary": "We introduce SANA-Video 2.5, a 16B model that generates 5-15 s 768p videos with synchronised sound in seconds on a single GPU. Linear attention keeps a fixed-size state at any length, suiting long-horizon generation. SANA-Video 2.5 scales the hybrid linear-attention backbone of…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Junsong Chen",
+     "Shuchen Xue",
+     "Yitong Li"
+    ]
+   }
+  },
+  {
+   "id": "febc11039e6cdd5a",
+   "title": "Conformal Cache: Reliable Proxy-Discrepancy Caching for Fast Generative Inference",
+   "url": "http://arxiv.org/abs/2611.37574v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-27T14:59:59+00:00",
+   "summary": "While diffusion and flow-based generative models have achieved impressive performance in high-fidelity image and video synthesis, this capability comes at the cost of substantial inference overhead during iterative sampling. Cache-based acceleration alleviates this cost by…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Wenxiao Wu",
+     "Yukang Feng",
+     "Yachen Gao"
+    ]
+   }
+  },
+  {
    "id": "211459695ac8604b",
    "title": "New Arrivals From HBX: Hellstar",
    "url": "https://hypebeast.com/2026/11/new-arrivals-from-hbx-hellstar-4",
@@ -1231,6 +1425,80 @@
    ]
   },
   {
+   "id": "903c3df4fbb602e5",
+   "title": "Collaborative Forcing: eRank-Guided Burst Scheduling for Autoregressive Video Generation",
+   "url": "http://arxiv.org/abs/2611.37541v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-27T14:38:11+00:00",
+   "summary": "Collaborative Forcing is a training-free framework that coordinates a smaller Draft and a larger Target for autoregressive video generation. RankPulse detects relative drops in the effective rank of Draft features and schedules later Target bursts within a fixed budget…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zirui Lang",
+     "Xijun Wang",
+     "Wenbiao Zhao"
+    ]
+   }
+  },
+  {
+   "id": "7931a2ed2d193c0d",
+   "title": "Particle Forcing: Guiding Spatio-Temporal Layouts, Learning Physics-Aware Generation",
+   "url": "http://arxiv.org/abs/2611.37479v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-27T13:57:11+00:00",
+   "summary": "Generating physically coherent videos from a first frame, a scene description, and an action instruction requires coordinating subject motion with scene geometry and visibility over time. Existing methods commonly use image-plane motion, trajectories, geometry, or rendered…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Liang Dong",
+     "Haowen Xu",
+     "Tieyue Yin"
+    ]
+   }
+  },
+  {
    "id": "cbe2eed85e024da8",
    "title": "The Best Nike Sneakers Releasing in December",
    "url": "https://wwd.com/footwear-news/sneaker-news/nike-sneaker-release-date-calendar-december-2026-1239464370",
@@ -1252,6 +1520,45 @@
      "retrieved_at": "2026-11-30T00:07:05+00:00"
     }
    ]
+  },
+  {
+   "id": "7cf80bc787ff6cae",
+   "title": "Social Interaction Video Generation Needs a Social Plan",
+   "url": "http://arxiv.org/abs/2611.37376v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-27T12:44:25+00:00",
+   "summary": "We address text-driven social interaction video generation, where a caption names only the action and social norms decide the rest, such as who responds and when, where each person looks, and how each person feels. Although video generation has advanced significantly in the past…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hamza Tahboub",
+     "Hanhui Wang",
+     "Huaizu Jiang"
+    ]
+   }
   },
   {
    "id": "587a0d90431fee8d",
@@ -1284,6 +1591,45 @@
     "stars": 44,
     "language": "Python",
     "topics": []
+   }
+  },
+  {
+   "id": "fce19b9b942ce89a",
+   "title": "Scene-Graph Steering for Video Diffusion Models",
+   "url": "http://arxiv.org/abs/2611.37241v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-27T10:52:59+00:00",
+   "summary": "Text-to-video diffusion models can generate remarkable videos, but still struggle when prompts involve multiple relations between objects, often missing or misplacing some of them. Existing approaches tackle this problem using box-based guidance to enforce the desired relations…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Leonardo Stoppani",
+     "Donald Shenaj",
+     "Davide Bacciu"
+    ]
    }
   },
   {
@@ -1353,6 +1699,232 @@
    }
   },
   {
+   "id": "cac9d47d4fbec7ca",
+   "title": "FantasyEvo: Self-Evolving Harnesses for Physically Faithful Video Generation",
+   "url": "http://arxiv.org/abs/2611.37090v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-27T08:48:29+00:00",
+   "summary": "Video diffusion models (VDMs) generate visually convincing footage but routinely violate physical laws. Pairing them with reasoning agents that rewrite the prompt seems a natural fix, but existing physics-aware agents gain little: across three VDMs and two benchmarks, the best…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Mingju Gao",
+     "Zhaoxu Sun",
+     "Fan Jiang"
+    ]
+   }
+  },
+  {
+   "id": "847c0b73274fdd61",
+   "title": "FANE: Function-Aligned Neural Engine for Rule-Consistent Video Game Simulation",
+   "url": "http://arxiv.org/abs/2611.37049v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-27T08:10:23+00:00",
+   "summary": "Current video generation models can produce high-quality, game-style videos from text prompts. Game world models build on this by injecting action control into video backbones, turning generative models into interactive game simulators. While such works move toward playable…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Ziyuan Zhao",
+     "Yuxuan Wu",
+     "Gus Xia"
+    ]
+   }
+  },
+  {
+   "id": "ba1f9f93ca7ff04f",
+   "title": "Continuo: Ledger-Based Planning and Request-Space Evaluation for Ultra-Long-Form Video Generation",
+   "url": "http://arxiv.org/abs/2611.37030v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-27T07:53:38+00:00",
+   "summary": "Current video generation methods mostly extend one continuous video to a few minutes or plan stories of a few dozen shots. This leaves a gap in ultra-long-form video generation, where a feature film spans about a thousand shots over two hours and what one scene establishes must…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Ritwik Reddy Munagala",
+     "Sai Krishna Mendu",
+     "Mahesh KMB"
+    ]
+   }
+  },
+  {
+   "id": "914e551fb5b28bf7",
+   "title": "SAGA: A Surgical Agentic Generation Architecture for Perception-in-the-Loop Controllable Video Generation",
+   "url": "http://arxiv.org/abs/2611.37029v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-27T07:44:17+00:00",
+   "summary": "Recent advances in video generation provide new opportunities for surgical video synthesis, yet controllable surgical video generation remains challenging due to the stochastic nature of generative models and the strict requirements on instrument manipulation and surgical…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Qirui Zhong",
+     "Juncheng Wang",
+     "Shujun Wang"
+    ]
+   }
+  },
+  {
+   "id": "77b8cde23d8d00e3",
+   "title": "Revisit with Evidence: Agentic Video Generation with Spatial Memory",
+   "url": "http://arxiv.org/abs/2611.37026v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-27T07:35:37+00:00",
+   "summary": "Camera-controlled video generation should preserve scenes across revisits despite incomplete historical evidence. We introduce Revisit-with-Evidence, an agentic framework that learns to coordinate visual Memory and Geometry tools around a frozen video backbone. An…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Qirui Zhong",
+     "Juncheng Wang",
+     "Shujun Wang"
+    ]
+   }
+  },
+  {
+   "id": "c941b8d62920fa20",
+   "title": "World-R0: A Unified Representation for World Modeling",
+   "url": "http://arxiv.org/abs/2611.37003v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-27T07:07:20+00:00",
+   "summary": "World models support video generation, action generation, and 3D scene generation, but these tasks often rely on different visual representations. Existing methods adapt foundation representations separately for each task, hindering a unified, reusable interface and potentially…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yifeng Shi",
+     "Mingwei Xing",
+     "Xinliang Wang"
+    ]
+   }
+  },
+  {
    "id": "365b06612debb169",
    "title": "Nike Opens First Running Store on Shanghai’s Xinle Road",
    "url": "https://wwd.com/footwear-news/shoe-industry-news/nike-first-ever-running-store-on-shanghais-xinle-road-1239467274",
@@ -1379,6 +1951,80 @@
      "retrieved_at": "2026-11-30T00:07:05+00:00"
     }
    ]
+  },
+  {
+   "id": "4c7a8f63ddfbefd4",
+   "title": "CodingVBench: Rethinking Video Quality Evaluation Beyond Generative Models",
+   "url": "http://arxiv.org/abs/2611.36927v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-27T05:39:35+00:00",
+   "summary": "Video generation benchmarks such as VBench assess visual quality and prompt adherence using metrics validated against human judgments on pixel-generated clips. Coding agents now answer the same prompts through executable scene programs. Yet action scores can reverse visible…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yuxia Zhu",
+     "Junhan Zhu",
+     "Shiying Zhang"
+    ]
+   }
+  },
+  {
+   "id": "d3ae4669b805cee3",
+   "title": "Aligning Physical Reasoning and Video Generation via Coupled Reinforcement Learning",
+   "url": "http://arxiv.org/abs/2611.36916v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-27T05:25:36+00:00",
+   "summary": "Image-to-video models can produce visually realistic videos, which, yet, often violate the physical constraints of motion and interactions. This is harmful for the downstream embodied prediction and planning. Recent remedies focus on reasoning-based prompt refinement or…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yanzhe Hu",
+     "Xiang Li",
+     "Yuzheng Zhang"
+    ]
+   }
   },
   {
    "id": "1e8d2c8db836313d",
@@ -4148,9 +4794,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2129,
-   "runs": 6,
-   "items_run": 40
+   "elapsed_ms": 2492,
+   "runs": 7,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
@@ -4158,9 +4804,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3458,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 4067,
+   "runs": 7,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -4168,9 +4814,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2190,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2182,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -4178,9 +4824,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1482,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1452,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -4188,9 +4834,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6952,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 7126,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -4198,9 +4844,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1065,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -4208,9 +4854,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1121,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1141,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "retaildive",
@@ -4218,9 +4864,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1053,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -4228,31 +4874,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1048,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 136,
+  "items": 154,
   "by_topic": {
+   "ai-video": 24,
+   "research": 24,
    "tooling": 24,
-   "research": 18,
+   "retail": 18,
    "fashion": 17,
-   "retail": 16,
-   "ai-video": 15,
    "beauty": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 81,
-   "paper": 34,
+   "news": 84,
+   "paper": 49,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 97,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-30T06:07:12+00:00",
+ "updated_at": "2026-11-30T07:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
