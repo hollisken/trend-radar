@@ -3,6 +3,35 @@
  "date": "2026-11-30",
  "items": [
   {
+   "id": "d2cfcc877f99b429",
+   "title": "SOREL Introduces the MAD YAMA, a New Winter Boot Featuring Bold Rivets and Eye-Catching Sheep Boa",
+   "url": "https://hypebeast.com/2026/11/sorel-new-winter-boots-mad-yama-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T05:40:13+00:00",
+   "summary": "Canadian outdoor brand SOREL is launching its new winter boot, the MAD YAMA. Combining premium leather with bold rivets and voluminous sheep boa, this pair fuses the brand's established cold-weather performance with a luxurious design.The upper features waterproof full-grain…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T06:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T06:07:12+00:00"
+    }
+   ],
+   "title_zh": "SOREL 推出全新冬季靴款 MAD YAMA，饰以醒目铆钉与吸睛羊羔毛"
+  },
+  {
    "id": "9efb093c6beeee97",
    "title": "Kim Kardashian’s Skims Brand Brings Back Julia Collier",
    "url": "https://wwd.com/business-news/retail/skims-kim-kardashian-julia-collier-1239466124",
@@ -4116,22 +4145,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17118,
-   "runs": 5,
-   "items_run": 30
+   "error": "",
+   "elapsed_ms": 2129,
+   "runs": 6,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17074,
-   "runs": 5,
-   "items_run": 45
+   "error": "",
+   "elapsed_ms": 3458,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -4139,9 +4168,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2191,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2190,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -4149,9 +4178,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1489,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1482,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -4159,9 +4188,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7416,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 6952,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -4169,9 +4198,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1484,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1068,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -4180,8 +4209,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1121,
-   "runs": 5,
-   "items_run": 100
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "retaildive",
@@ -4189,9 +4218,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1062,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -4199,31 +4228,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1051,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 135,
+  "items": 136,
   "by_topic": {
    "tooling": 24,
    "research": 18,
    "fashion": 17,
+   "retail": 16,
    "ai-video": 15,
-   "retail": 15,
    "beauty": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 80,
+   "news": 81,
    "paper": 34,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 84,
+  "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-30T05:07:15+00:00",
+ "updated_at": "2026-11-30T06:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
