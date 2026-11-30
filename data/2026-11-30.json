@@ -3,6 +3,303 @@
  "date": "2026-11-30",
  "items": [
   {
+   "id": "62ce4018188a44c5",
+   "title": "Netflix Gives Anime Its Own Front Door With the Global \"Home of Anime\" Hub",
+   "url": "https://hypebeast.com/2026/11/netflix-home-of-anime-hub-global-launch-news-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T22:00:11+00:00",
+   "summary": "Summary Netflix launches its dedicated \"Home of Anime\" hub globally starting December 1, 2026.The immersive space features personalized recommendations and region-specific curated rows.A new Monthly Anime Global Top 10 debuts, led by Cyberpunk: Edgerunners 2 . Netflix is giving…",
+   "topics": [],
+   "retrieved_at": "2026-11-30T22:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T22:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cfda17968b8b9ab9",
+   "title": "Consumers Hunted for Value: These Shoe Brands Gave Them Ramped Up Black Friday Promos",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/nike-new-balance-adidas-black-friday-promotions-lifestyle-1239469344",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-11-30T21:57:48+00:00",
+   "summary": "Nike, New Balance, Asics and Adidas were among the footwear labels increasing their Black Friday promotions this year.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T22:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T22:07:05+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T22:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c83c4ddb09d35258",
+   "title": "Thomas Glaser Joining Levi’s Board, Bringing In More Supply Chain Expertise",
+   "url": "https://wwd.com/business-news/human-resources/thomas-glaser-joins-levis-board-supply-chain-expertise-1239470736",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T21:57:42+00:00",
+   "summary": "Glaser comes with a long résumé sporting stops at Tapestry, VF Corp. and PVH.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T22:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T22:07:05+00:00"
+    }
+   ],
+   "title_zh": "托马斯·格拉瑟加入李维斯董事会，带来更多供应链专业知识"
+  },
+  {
+   "id": "2470e25e88279126",
+   "title": "Julia Fox Blends Victorian and Ballet Inspiration With Unique Side-Lace Boots at 2026 Fashion Awards",
+   "url": "https://wwd.com/footwear-news/shoe-trends/julia-fox-lace-up-boots-british-fashion-awards-shoes-1239470450",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T21:47:16+00:00",
+   "summary": "Fox attended the event in London wearing unique lace-up satin boots with her Annie's Ibiza look.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T22:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T22:07:05+00:00"
+    }
+   ],
+   "title_zh": "朱莉娅·福克斯在2026年时尚大奖上以维多利亚风格与芭蕾灵感搭配独特侧系带靴亮相"
+  },
+  {
+   "id": "af06923657f21ecf",
+   "title": "Vessel Delays Left 3 Million TEUs Out of Reach in October",
+   "url": "https://wwd.com/sourcing-journal/logistics/schedule-reliability-instability-container-shipping-vessel-delays-1239470723",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T21:46:58+00:00",
+   "summary": "Global schedule reliability declined to 46.6 percent during the month, according to Sea-Intelligence, to its lowest level since September 2022.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T22:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T22:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "36d7bbe8ff8097b3",
+   "title": "Shein May Have Sold Chinese Cotton as American, FTC Says",
+   "url": "https://wwd.com/sourcing-journal/sustainability/shein-ftc-settlement-cotton-xinjiang-forced-labor-1239470676",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T21:38:48+00:00",
+   "summary": "The FTC says the Chinese-founded e-tail giant couldn't trace some of its cotton, and a leading Xinjiang researcher wants U.S. Customs to take a closer look.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T22:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T22:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4350b45df0bc9113",
+   "title": "Which Retail Stocks Are On Investing Wish Lists This Holiday?",
+   "url": "https://wwd.com/business-news/financial/holiday-retail-stocks-investors-analyst-picks-1239470524",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T21:31:33+00:00",
+   "summary": "Amazon, Reformation and The RealReal are among the most highly recommended stocks in fashion and retail.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-11-30T22:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T22:07:05+00:00"
+    }
+   ],
+   "title_zh": "哪些零售股票位列本假日季的投资愿望清单？"
+  },
+  {
+   "id": "52539e944feb5c36",
+   "title": "Taylor Swift May Have Boosted Ugg’s Demand, But Are Its Core Franchises Losing Steam? Analysts Weigh In",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/taylor-swift-ugg-wall-street-mixed-sentiment-core-classics-1239469574",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-11-30T21:25:10+00:00",
+   "summary": "Wall Street has mixed sentiment on Ugg following the brand's Black Friday performance.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T22:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T22:07:05+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T22:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8abcfb806ca861b4",
+   "title": "In Hot Water With the European Commission, Temu Promises to Make Key Changes",
+   "url": "https://wwd.com/sourcing-journal/industry-news/european-commission-temu-chinese-ultra-fast-fashion-1239470443",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T21:24:31+00:00",
+   "summary": "Among Temu’s commitments is a promise to have more reliable consumer reviews on its website.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T22:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T22:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "03405cfbf4aac242",
+   "title": "Nili Lotan Revisits Vera Neumann Prints for Limited-Edition Scarf Collection",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/nili-lotan-vera-neumann-holiday-scarf-collaboration-1239470350",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T21:23:54+00:00",
+   "summary": "Nili Lotan's limited-edition silk scarves reimagine Vera Neumann's enduring prints for holiday.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T22:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T22:07:05+00:00"
+    }
+   ],
+   "title_zh": "Nili Lotan 重新演绎 Vera Neumann 印花，推出限量版丝巾系列"
+  },
+  {
+   "id": "95f8401bde5037d9",
+   "title": "Chanel’s Matthieu Blazy Scoops Designer of the Year at Fashion Awards in London",
+   "url": "https://wwd.com/eye/parties/chanel-matthieu-blazy-fashion-awards-london-designer-winner-1239469862",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T21:18:33+00:00",
+   "summary": "Chanel’s Matthieu Blazy scooped Designer of the Year at the 2026 Fashion Awards in London, with Louise Trotter and Simone Rocha also winning top accolades during the event at Royal Albert Hall.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-11-30T22:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T22:07:05+00:00"
+    }
+   ],
+   "title_zh": "香奈儿设计师马修·布拉齐在伦敦时尚大奖上荣获年度设计师奖"
+  },
+  {
    "id": "2983e3e08eaf5622",
    "title": "Did Nara Smith Just Debut a Pixie Cut for Winter?",
    "url": "https://wwd.com/pop-culture/celebrity-news/nara-smith-pixie-cut-winter-2026-fashion-awards-1239470462",
@@ -6992,9 +7289,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2558,
-   "runs": 18,
-   "items_run": 150
+   "elapsed_ms": 2235,
+   "runs": 19,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -7002,9 +7299,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3399,
-   "runs": 18,
-   "items_run": 225
+   "elapsed_ms": 3822,
+   "runs": 19,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -7012,9 +7309,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2194,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2697,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -7022,9 +7319,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1608,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1693,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_video",
@@ -7032,9 +7329,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7176,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 6808,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -7042,9 +7339,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1100,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1070,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -7052,9 +7349,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1172,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1148,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "retaildive",
@@ -7062,9 +7359,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1081,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -7072,16 +7369,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2725,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 235,
+  "items": 246,
   "by_topic": {
-   "fashion": 37,
-   "retail": 32,
+   "fashion": 40,
+   "retail": 34,
    "tooling": 29,
    "ai-video": 24,
    "research": 24,
@@ -7089,14 +7386,14 @@
    "sustainability": 2
   },
   "by_kind": {
-   "news": 161,
+   "news": 172,
    "paper": 49,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 102,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-30T21:07:13+00:00",
+ "updated_at": "2026-11-30T22:07:05+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
