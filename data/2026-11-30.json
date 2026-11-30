@@ -3,6 +3,138 @@
  "date": "2026-11-30",
  "items": [
   {
+   "id": "9efb093c6beeee97",
+   "title": "Kim Kardashian’s Skims Brand Brings Back Julia Collier",
+   "url": "https://wwd.com/business-news/retail/skims-kim-kardashian-julia-collier-1239466124",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T05:01:00+00:00",
+   "summary": "Collier rejoins Skims in a role similar to her prior post at J.Crew.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T05:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T05:07:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a7482eddddda86d0",
+   "title": "‘There is still a little bit more risk aversion’: How beauty M&A is shaping up for 2027",
+   "url": "https://www.glossy.co/beauty/there-is-still-a-little-bit-more-risk-aversion-how-beauty-ma-is-shaping-up-for-2027",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-11-30T05:00:00+00:00",
+   "summary": "In an environment still adjusting to disruptors like Amazon and TikTok Shop, smaller, more cautious deals have outweighed splashy acquisitions.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T05:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T05:07:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "520c97783e1bf602",
+   "title": "Inside E.l.f.’s 5-days-a-week Twitch strategy",
+   "url": "https://www.glossy.co/beauty/elf-twitch-livestreaming-strategy",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-11-30T05:00:00+00:00",
+   "summary": "At TwitchCon, 733 people applied makeup at once while viewers voted on the look in chat. The event grew out of five years of E.l.f. programming on Twitch, where the brand now goes live five days a week.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T05:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T05:07:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8622c393504e6b40",
+   "title": "David Koma Parts Ways With Blumarine After Two Years at the Helm",
+   "url": "https://hypebeast.com/2026/11/david-exits-blumarine-creative-director-after-two-years-announcement",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T04:19:08+00:00",
+   "summary": "Summary Creative director David Koma is officially departing Italian fashion house Blumarine after a two-year tenureParent company Exelite confirmed the exit was a mutual decision as the luxury industry navigates a prolonged sales slumpKoma will now redirect his focus to his…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T05:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T05:07:15+00:00"
+    }
+   ],
+   "title_zh": "David Koma 执掌 Blumarine 两年后离任"
+  },
+  {
+   "id": "f5367904af9369be",
+   "title": "JICHOI Reinterprets ASICS SportStyle's HYPERSYNC — Introducing a New Laceless Closure System",
+   "url": "https://hypebeast.com/2026/11/jichoi-asics-sportstyle-hypersync",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T04:07:18+00:00",
+   "summary": "Seoul-based unisex brand JICHOI has unveiled a new collaboration with ASICS SportStyle: the JICHOI x ASICS HYPERSYNC. Built on the HYPERSYNC silhouette, which draws inspiration from wrestling details and track-and-field archives, this new iteration incorporates the utilitarian…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T05:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T05:07:15+00:00"
+    }
+   ],
+   "title_zh": "JICHOI 重新诠释 ASICS SportStyle 的 HYPERSYNC——推出全新无鞋带闭合系统"
+  },
+  {
    "id": "c2b45391c18d31c7",
    "title": "Rockstar Games' 'Grand Theft Auto 6' Generates an Estimated $4.7 Billion USD in First Week",
    "url": "https://hypebeast.com/2026/11/rockstar-games-grand-theft-auto-6-generates-estimated-4-7-billion-usd-in-first-week",
@@ -743,6 +875,45 @@
      "retrieved_at": "2026-11-30T00:07:05+00:00"
     }
    ]
+  },
+  {
+   "id": "7ee93fb7acae5590",
+   "title": "local-uncensored-ai/darknode-local-uncensored-ai",
+   "url": "https://github.com/local-uncensored-ai/darknode-local-uncensored-ai",
+   "publisher": "local-uncensored-ai",
+   "kind": "repo",
+   "published_at": "2026-11-28T15:04:33+00:00",
+   "summary": "🧠 Free local AI agent for PC. Uncensored text, image & video generation (NSFW/18+ allowed). Based on Llama-3-8B. 100% offline, zero cloud. Windows & Linux.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-11-30T05:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T05:07:15+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 8,
+    "language": "HTML",
+    "topics": [
+     "ai-agent",
+     "ai-coding",
+     "ai-engineering",
+     "ai-model",
+     "ai-tools"
+    ]
+   }
   },
   {
    "id": "babbc1bb016322dd",
@@ -3945,21 +4116,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2455,
-   "runs": 4,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17118,
+   "runs": 5,
    "items_run": 30
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3569,
-   "runs": 4,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17074,
+   "runs": 5,
    "items_run": 45
   },
   {
@@ -3968,9 +4139,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2228,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2191,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3978,9 +4149,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1468,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1489,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3988,9 +4159,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7007,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 7416,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3998,9 +4169,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1484,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -4008,9 +4179,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1141,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1121,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "retaildive",
@@ -4018,9 +4189,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1078,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1057,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -4028,31 +4199,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1050,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 129,
+  "items": 135,
   "by_topic": {
-   "tooling": 23,
+   "tooling": 24,
    "research": 18,
-   "fashion": 16,
+   "fashion": 17,
    "ai-video": 15,
-   "retail": 14,
-   "beauty": 6,
+   "retail": 15,
+   "beauty": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 75,
+   "news": 80,
    "paper": 34,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 84,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-30T04:07:06+00:00",
+ "updated_at": "2026-11-30T05:07:15+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
