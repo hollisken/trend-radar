@@ -3,6 +3,229 @@
  "date": "2026-11-30",
  "items": [
   {
+   "id": "6051ed1fe4c2767b",
+   "title": "How Jaden Smith Created the FNAA Men’s Collection of the Year at Christian Louboutin",
+   "url": "https://wwd.com/footwear-news/shoe-features/jaden-smith-mens-collection-of-the-year-fnaas-2026-1239417215",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-11-30T17:01:00+00:00",
+   "summary": "The men’s creative director is helping modernize Christian Louboutin for a new generation.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T17:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T17:07:05+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T17:07:05+00:00"
+    }
+   ],
+   "title_zh": "贾登·史密斯如何在克里斯提·鲁布托打造年度男装系列"
+  },
+  {
+   "id": "1e84408d70a99a69",
+   "title": "At Louis Vuitton, Damien Bertrand Will Succeed Pietro Beccari as CEO",
+   "url": "https://wwd.com/business-news/human-resources/louis-vuitton-ceo-change-damien-bertrand-1239469017",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T16:45:00+00:00",
+   "summary": "Beccari is to remain chairman of the luxury megabrand and focus primarily on his role as chairman and CEO of LVMH Fashion Group. Bertrand has been deputy CEO since June 2025.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-11-30T17:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T17:07:05+00:00"
+    }
+   ],
+   "title_zh": "路易威登：达米安·贝特朗将接替彼得罗·贝卡里出任首席执行官"
+  },
+  {
+   "id": "6d535cf83931e507",
+   "title": "Timberland’s Waterproof 6-Inch Boot Just Got a New Limited-Edition Embossed Leather Update",
+   "url": "https://wwd.com/footwear-news/sneaker-news/aime-leon-dore-timberland-premium-6-inch-waterproof-boot-1239469600",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-11-30T16:43:55+00:00",
+   "summary": "A new collaboration with Aimé Leon Dore texturizes the boot's waterproof leather.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T17:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T17:07:05+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T17:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "92f2bd67a51d7895",
+   "title": "Anthropologie scrambles to meet a new fashion moment",
+   "url": "https://www.retaildive.com/news/anthroplogie-scrambles-fashion-urban-outfitters-q3-earnings/875757",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-11-30T16:30:00+00:00",
+   "summary": "The retailer is contending with the fact that consumers are moving faster than most apparel brands right now, according to The Consumer Collective.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-11-30T17:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T17:07:05+00:00"
+    }
+   ],
+   "title_zh": "Anthropologie 全力应对新的时尚潮流"
+  },
+  {
+   "id": "f967e0f5fde55112",
+   "title": "As shoppers cut spending, they’re holding onto beauty",
+   "url": "https://www.retaildive.com/news/beauty-retail-growth-shoppers-discretionary-spending/875501",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-11-30T16:29:00+00:00",
+   "summary": "More than a third of respondents said beauty was one of their top three categories to protect as spending power diminishes, according to Kearney.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T17:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T17:07:05+00:00"
+    }
+   ],
+   "title_zh": "尽管消费者削减开支，但仍坚持购买美妆产品"
+  },
+  {
+   "id": "379e7fc8290a92e9",
+   "title": "CBP’s Traceability Push Tests Textile Supply Chains",
+   "url": "https://wwd.com/sourcing-journal/trade/cbp-textile-supply-chain-traceability-origin-verification-1239466440",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T16:09:34+00:00",
+   "summary": "U.S. Customs and Border Protection is weighing additional supply chain disclosures, including using technologies to verify the origin of raw materials.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    },
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T17:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T17:07:05+00:00"
+    }
+   ],
+   "title_zh": "美国海关与边境保护局的可追溯性举措考验纺织供应链"
+  },
+  {
+   "id": "caffbe1bb9d253b3",
+   "title": "Stars Show Up in Doha for Fashion Trust Arabia",
+   "url": "https://wwd.com/fashion-news/fashion-features/fashion-shows-up-in-doha-for-fashion-trust-arabia-2026-1239468854",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T16:07:43+00:00",
+   "summary": "With conflict raging in the region, stars including Christian Louboutin, Dries Van Noten, Pierpaolo PIccioli, Giambatista Valli, Salma Hayek Pinault, Venus Williams, John Legend, David Beckham and Novak Djokovic rallied around the eighth edition of the prize for Arab design…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T17:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T17:07:05+00:00"
+    }
+   ],
+   "title_zh": "明星齐聚多哈出席阿拉伯时尚信托活动"
+  },
+  {
    "id": "b4e47aa656cbb469",
    "title": "Record $13B Black Friday Sales Surge Alongside a Spike in AI-Driven Holiday Scams",
    "url": "https://wwd.com/sourcing-journal/industry-news/black-friday-sales-surge-alongside-holiday-scams-1239468696",
@@ -51,6 +274,36 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-11-30T16:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d6bd051315317c94",
+   "title": "After 40 Years, Stuart Weitzman Is Embracing Its New Era",
+   "url": "https://wwd.com/footwear-news/shoe-features/stuart-weitzman-milestone-executive-interview-future-growth-1239469442",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-11-30T15:54:03+00:00",
+   "summary": "Forty years after Stuart Weitzman sold his first pair of shoes, the brand’s new owners are laying the foundation for a comeback.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T17:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T17:07:05+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T17:07:05+00:00"
     }
    ]
   },
@@ -6175,9 +6428,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2427,
-   "runs": 13,
-   "items_run": 100
+   "elapsed_ms": 2211,
+   "runs": 14,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -6185,9 +6438,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3471,
-   "runs": 13,
-   "items_run": 150
+   "elapsed_ms": 3501,
+   "runs": 14,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -6195,9 +6448,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2206,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2676,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -6205,9 +6458,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1552,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1583,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -6215,9 +6468,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7167,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 6961,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -6225,9 +6478,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1083,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -6235,9 +6488,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1160,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1181,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "retaildive",
@@ -6245,9 +6498,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1119,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1114,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -6255,31 +6508,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2777,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 206,
+  "items": 214,
   "by_topic": {
-   "fashion": 31,
+   "fashion": 35,
+   "retail": 28,
    "tooling": 28,
-   "retail": 27,
    "ai-video": 24,
    "research": 24,
-   "beauty": 7,
+   "beauty": 8,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 133,
+   "news": 141,
    "paper": 49,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 102,
+  "duplicates_in_run": 104,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-30T16:07:06+00:00",
+ "updated_at": "2026-11-30T17:07:05+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
