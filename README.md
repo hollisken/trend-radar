@@ -73,6 +73,22 @@ python3 -m unittest discover -s tests -v
 python3 -m pytest -q        # if pytest is available
 ```
 
+## Multi-outlet leads / 多源线索
+
+Each digest lists subjects — brands, companies, works — that several publishers
+mentioned on the same day, with every article about them. It is a **lead list,
+not fact-checking**: it does not claim the articles describe one event, and it
+does not verify the claims. The reader opens the sources and judges.
+
+This is deliberately weaker than it could look. Deciding "these two headlines
+are the same event" from titles alone was attempted and abandoned: it merged two
+different designers' Pre-Fall collections into one story and joined every Black
+Friday sale roundup into a single fake event. Grouping by a shared *name* is the
+strongest claim the data can honestly support without article bodies.
+
+日报会列出当天被多家媒体提到的**主体**（品牌、公司、作品）及全部相关文章。
+这是线索，**不是事实核验**：不声称文章讲同一件事，也不判定内容真伪。
+
 ## Design notes / 设计说明
 
 - **Politeness**: per-host minimum interval, bounded response size, descriptive

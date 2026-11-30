@@ -3,6 +3,8 @@ from __future__ import annotations
 
 import re
 
+from .corroborate import subject_leads
+
 TOPIC_EN = {
     "fashion": "Fashion", "retail": "Retail", "beauty": "Beauty",
     "ai-video": "AI video", "research": "Research", "tooling": "Tooling",
@@ -114,8 +116,10 @@ def build_digest(date: str, current: dict, previous: dict | None = None) -> str:
 
     lines = [f"# Trend Radar — {date}", ""]
     highlights = _highlights(items, date)
+    groups = subject_leads(digest_items(items, date))
     lines += ["## Highlights", ""]
     lines += _topic_sections(highlights, items, date, "en")
+    lines += _corroboration_section(groups, "en")
     lines += ["", "## Coverage", "",
               f"- Items published on {date} (UTC): {len(digest_items(items, date))}"
               f" of {stats.get('items', 0)} collected today",
@@ -135,6 +139,7 @@ def build_digest(date: str, current: dict, previous: dict | None = None) -> str:
             lines.append("- New sources reporting today: " + ", ".join(new_sources))
     lines += ["", "---", "", f"# 趋势雷达 — {date}", "", "## 今日要点", ""]
     lines += _topic_sections(highlights, items, date, "zh")
+    lines += _corroboration_section(groups, "zh")
     lines += ["", "## 覆盖情况", "",
               f"- 当日（UTC）发布：{len(digest_items(items, date))} 条，当天共采集 {stats.get('items', 0)} 条",
               f"- 正常来源：{len(ok)}/{len(sources)}；异常："
@@ -149,6 +154,42 @@ def build_digest(date: str, current: dict, previous: dict | None = None) -> str:
               "", "要点只收录当日（UTC）新发布的条目；某一主题当天没有新内容时会如实标明，不用旧条目充数。", "",
               "数据仅含标题、链接、日期与发布方摘要，不含正文或图片；详见 POLICY.md。", ""]
     return "\n".join(lines)
+
+
+def _corroboration_section(leads: list[dict], language: str) -> list[str]:
+    """Subjects that several outlets covered, labelled as leads, not as proof.
+
+    This deliberately does not claim the articles describe one event. Deciding
+    that from headlines alone is unreliable, so the page shows the grouping and
+    lets a reader open the articles and judge.
+    """
+    title = "多源线索" if language == "zh" else "Multi-outlet leads"
+    lines = ["", f"### {title}", ""]
+    if not leads:
+        note = ("当天没有被两家以上媒体同时报道的主体" if language == "zh"
+                else "No subject was covered by two or more outlets today")
+        lines += [f"- {note}。", ""]
+        return lines
+    for lead in leads:
+        if language == "zh":
+            head = f"**{lead['subject']}** — {lead['publisher_count']} 家媒体、{lead['article_count']} 篇报道"
+        else:
+            head = (f"**{lead['subject']}** — {lead['publisher_count']} outlets, "
+                    f"{lead['article_count']} articles")
+        lines.append(f"- {head}")
+        for member in lead["items"]:
+            text = member.get("title", "")
+            if language == "zh" and (member.get("title_zh") or "").strip():
+                text = f"{member['title_zh']}（{text}）"
+            lines.append(f"  - {member.get('publisher') or '?'}: "
+                         f"[{text}]({member.get('url', '')})")
+    note = ("以上只是同一主体被多家媒体提及的线索，**不表示这些文章讲的是同一件事，也不构成事实核验**；"
+            "需要点开原文自行判断。"
+            if language == "zh" else
+            "These are leads: several outlets mentioned the same subject. It does **not** mean the "
+            "articles describe one event, and it is not fact-checking. Open the sources to judge.")
+    lines += ["", note, ""]
+    return lines
 
 
 def _topic_sections(highlights: list[tuple[str, dict]], items: list[dict], date: str,

@@ -6,6 +6,7 @@ import json
 import re
 from pathlib import Path
 
+from .corroborate import subject_leads
 from .digest import TOPIC_EN, TOPIC_ZH, _highlights, digest_items, provenance
 
 STYLE = """
@@ -66,6 +67,11 @@ def build(data_dir: Path, days: int = 7) -> str:
             parts.append("</ul>")
         else:
             parts.append('<p class="meta">No items published this day / 当日无新发布条目。</p>')
+        leads = subject_leads(digest_items(payload.get("items", []), raw_date))
+        if leads:
+            parts.append('<p class="meta"><strong>多源线索 / Multi-outlet leads</strong>：'
+                         + " · ".join(f"{html.escape(lead['subject'])} ({lead['publisher_count']} 家)"
+                                      for lead in leads[:6]) + '</p>')
         parts.append(f'<p class="meta"><a href="digest/{date}.html">Digest · 日报</a></p>')
     parts.append("</body></html>")
     return "\n".join(parts) + "\n"
