@@ -3,6 +3,118 @@
  "date": "2026-11-30",
  "items": [
   {
+   "id": "a2e06a23ebe1c141",
+   "title": "Design Miami 2026: Top Exhibitors Explore Craft, Storytelling and Material Innovation",
+   "url": "https://wwd.com/home-design/interior-design/design-miami-2026-exhibits-installations-highlights-1239456554",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T20:06:11+00:00",
+   "summary": "With the global conflict dampening travel across the globe, the upcoming Design Miami will offer a reprieve, effervescing with world-class names exploring fresh narratives.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T20:07:04+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T20:07:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0cd314f07ac7f979",
+   "title": "Dimoregallery Unveiled New Installation Set Up in Milan",
+   "url": "https://wwd.com/home-design/interior-design/dimoregallery-milan-installation-art-design-ceramics-1239469399",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T20:02:58+00:00",
+   "summary": "The selection counts pieces from silverware, collectible design, art, ceramics and design publications.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T20:07:04+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T20:07:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "be44410e53fd78f7",
+   "title": "Dwyane Wade, Austin Reaves and Other NBA Stars Help Kicks Crew Raise $15 Million in New Investment",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/dwyane-wade-austin-reaves-kicks-crew-investment-1239470385",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-11-30T19:43:07+00:00",
+   "summary": "The Series Pre-B round was led by Kickstart Ventures, with participation from Gobi Partners and Pacific Century Group.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T20:07:04+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T20:07:04+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T20:07:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c292754e6608f5a0",
+   "title": "Puma Test Drives New Motorsport Concept Store in Shanghai",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/puma-motorsport-concept-store-shanghai-china-details-1239470221",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-11-30T19:30:04+00:00",
+   "summary": "The permanent shop is located at No. 197 Maoming North Road in the city’s historic Shikumen district.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T20:07:04+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T20:07:04+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T20:07:04+00:00"
+    }
+   ],
+   "title_zh": "Puma在上海试运营全新赛车概念店"
+  },
+  {
    "id": "05d433e0a55fe139",
    "title": "How Can Made in Italy Zero In on Its Lifestyle Brand Potential?",
    "url": "https://wwd.com/business-news/business-features/made-in-italy-fashion-lifestyle-appeal-1239470136",
@@ -6726,9 +6838,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2668,
-   "runs": 16,
-   "items_run": 130
+   "elapsed_ms": 2194,
+   "runs": 17,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -6736,9 +6848,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2989,
-   "runs": 16,
-   "items_run": 195
+   "elapsed_ms": 3798,
+   "runs": 17,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -6746,9 +6858,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2868,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2204,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -6756,9 +6868,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1604,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1670,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -6766,9 +6878,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6875,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 6872,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -6776,9 +6888,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1067,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1083,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -6786,9 +6898,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1174,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1169,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "retaildive",
@@ -6796,9 +6908,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1072,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -6806,16 +6918,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2858,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 3025,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 225,
+  "items": 229,
   "by_topic": {
    "fashion": 36,
-   "retail": 31,
+   "retail": 32,
    "tooling": 29,
    "ai-video": 24,
    "research": 24,
@@ -6823,7 +6935,7 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 151,
+   "news": 155,
    "paper": 49,
    "repo": 25
   },
@@ -6831,6 +6943,6 @@
   "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-30T19:07:05+00:00",
+ "updated_at": "2026-11-30T20:07:04+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
