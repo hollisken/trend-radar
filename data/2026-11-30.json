@@ -3,6 +3,339 @@
  "date": "2026-11-30",
  "items": [
   {
+   "id": "b4e47aa656cbb469",
+   "title": "Record $13B Black Friday Sales Surge Alongside a Spike in AI-Driven Holiday Scams",
+   "url": "https://wwd.com/sourcing-journal/industry-news/black-friday-sales-surge-alongside-holiday-scams-1239468696",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T16:00:00+00:00",
+   "summary": "Shoppers chasing steep discounts into Cyber Week face rising phishing, lookalike storefronts and third-party payment risks as fraudsters escalate and defenders turn to AI.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-11-30T16:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T16:07:06+00:00"
+    }
+   ],
+   "title_zh": "黑色星期五销售额创纪录达130亿美元，同时AI驱动的节日诈骗激增"
+  },
+  {
+   "id": "89ce35d6db92a535",
+   "title": "Organic, Imperfect Design Is Taking Over Interiors",
+   "url": "https://wwd.com/home-design/home-decor/nature-inspired-interior-design-trends-2027-1239415890",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T16:00:00+00:00",
+   "summary": "From tableware to furnishings, subtle nuances of natural form are having a moment.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T16:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T16:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "85e5a63c113f654a",
+   "title": "Chewy jumps on stop-motion animation trend lighting up holiday ads",
+   "url": "https://www.retaildive.com/news/chewy-jumps-on-stop-motion-animation-trend-lighting-up-holiday-ads/875767",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-11-30T15:45:00+00:00",
+   "summary": "The pet supply company is the latest brand to turn to the art form as a counterpoint to AI-generated creative.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T16:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T16:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e76ab8c65997e9b3",
+   "title": "Global Denim’s 2027 Strategy: Nearshoring, Fast Response and Tactile Innovation",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/global-denim-nearshoring-and-navigating-2027-1239469055",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T15:36:28+00:00",
+   "summary": "The creative director explains how the mill is balancing agile Western Hemisphere production with heritage-inspired, ultra-soft fabrics amid ongoing market volatility.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T16:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T16:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b0da1e3b5cf83e86",
+   "title": "Marion Cotillard Gives Chanel’s Black and White a Fairy-Tale Twist in Marrakech",
+   "url": "https://wwd.com/pop-culture/celebrity-news/marion-cotillard-chanel-couture-marrakech-film-fest-closing-1239469213",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T15:27:14+00:00",
+   "summary": "The actress and jury president wore a one-shoulder gown with featherlike embellishments from Matthieu Blazy’s fall 2026 couture collection.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-11-30T16:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T16:07:06+00:00"
+    }
+   ],
+   "title_zh": "玛丽昂·歌迪亚在马拉喀什为香奈儿黑白风格注入童话色彩"
+  },
+  {
+   "id": "b4dc81cef8f907cb",
+   "title": "Gstaad Guy’s Jewelry Line Poubel Makes a Move on Monaco",
+   "url": "https://wwd.com/accessories-news/jewelry/gstaad-guy-poubel-jewelry-charms-monaco-retail-expansion-1239467692",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T15:10:02+00:00",
+   "summary": "The charm-centric label has partnered with the principality’s Société des Bains de Mer for three retail spots, while its founder said he feels a responsibility to making tech wearables less bland.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T16:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T16:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "528ae966bc76441a",
+   "title": "Consumer sentiment surges following midterm elections: Conference Board",
+   "url": "https://www.retaildive.com/news/consumer-sentiment-surges-midterm-elections-conference-board-inflation-trump-economy-fed/875725",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-11-30T15:06:00+00:00",
+   "summary": "“There’s optimism in the air heading into the holiday season,” Navy Federal Credit Union Chief Economist Heather Long said.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T16:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T16:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c8a5e63e12d84385",
+   "title": "Beni Bets on Visual Discovery Over Chatbot Shopping for Fashion",
+   "url": "https://wwd.com/sourcing-journal/industry-news/beni-bets-on-visual-discovery-over-chatbot-shopping-1239465747",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T15:00:00+00:00",
+   "summary": "Over time, Beni will translate those visual patterns into actual style insights.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T16:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T16:07:06+00:00"
+    }
+   ],
+   "title_zh": "Beni押注视觉发现而非聊天机器人购物以推动时尚发展"
+  },
+  {
+   "id": "5e5a18fb9f99a505",
+   "title": "EXCLUSIVE: Callum Turner Fronts Johnnie Walker Blue Label’s Holiday Campaign",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/callum-turner-johnnie-walker-blue-label-holiday-campaign-1239465998",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T15:00:00+00:00",
+   "summary": "The British actor appears in the Scotch brand's latest campaign for the festive season.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T16:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T16:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5925da0a0b04ff93",
+   "title": "Op-Ed: Why Thread-Level Traceability is the Missing Link in Textile EPR Compliance",
+   "url": "https://wwd.com/sourcing-journal/industry-news/op-ed-why-thread-level-traceability-is-the-missing-link-in-textile-epr-compliance-ecm-circular-corp-1239428713",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T15:00:00+00:00",
+   "summary": "For decades, the apparel industry has operated on an out-of-sight, out-of-mind model once a garment leaves the retail floor. The era of unverified disposal is rapidly coming to an end.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-11-30T16:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T16:07:06+00:00"
+    }
+   ],
+   "title_zh": "评论：为何线程级可追溯性是纺织品EPR合规中缺失的关键环节"
+  },
+  {
+   "id": "d84bfd8aa8d3136d",
+   "title": "Jellycat Takes Over Former Prada Caffè Space at Harrods With Brunch Experience",
+   "url": "https://wwd.com/eye/lifestyle/jellycat-harrods-brunch-experience-exclusive-plush-toys-1239469026",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T14:41:47+00:00",
+   "summary": "The two-floor restaurant pairs menu-inspired plush toys with interactive performances, photo opportunities and some Harrods-exclusive merchandise.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T16:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T16:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "31d8fbe2cf7d190d",
+   "title": "Steller-Chen/VideoRSI-code",
+   "url": "https://github.com/Steller-Chen/VideoRSI-code",
+   "publisher": "Steller-Chen",
+   "kind": "repo",
+   "published_at": "2026-11-30T14:34:30+00:00",
+   "summary": "Code for VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-11-30T16:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-11-30T16:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 21,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
+   "id": "b521ea602d2907ab",
+   "title": "Rag & Bone Unveils Regent Street Holiday Pop-Up Ahead of 2027 Flagship",
+   "url": "https://wwd.com/business-news/retail/rag-bone-regent-street-holiday-pop-up-2027-flagship-1239469128",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T14:21:26+00:00",
+   "summary": "The London expansion is part of a broader European push under brand president Valentina Lucaj.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T16:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T16:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "d36bf368e2002fd2",
    "title": "ILO Funding Crisis Raises Concerns for Asian Supply Chains",
    "url": "https://wwd.com/sourcing-journal/industry-news/ilo-funding-crisis-raises-concerns-asian-supply-chains-1239468815",
@@ -5842,9 +6175,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 15503,
-   "runs": 12,
-   "items_run": 90
+   "elapsed_ms": 2427,
+   "runs": 13,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -5852,9 +6185,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 13618,
-   "runs": 12,
-   "items_run": 135
+   "elapsed_ms": 3471,
+   "runs": 13,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -5862,9 +6195,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2651,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2206,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_tryon",
@@ -5872,9 +6205,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1632,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1552,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -5882,9 +6215,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6902,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 7167,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -5892,9 +6225,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1069,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "hypebeast",
@@ -5902,9 +6235,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1255,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1160,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "retaildive",
@@ -5912,9 +6245,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1067,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1119,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "wwd",
@@ -5922,31 +6255,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2664,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1057,
+   "runs": 13,
+   "items_run": 130
   }
  ],
  "stats": {
-  "items": 193,
+  "items": 206,
   "by_topic": {
-   "fashion": 28,
-   "tooling": 27,
-   "retail": 26,
+   "fashion": 31,
+   "tooling": 28,
+   "retail": 27,
    "ai-video": 24,
    "research": 24,
    "beauty": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 121,
+   "news": 133,
    "paper": 49,
-   "repo": 23
+   "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 102,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-30T14:07:08+00:00",
+ "updated_at": "2026-11-30T16:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
