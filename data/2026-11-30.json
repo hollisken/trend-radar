@@ -3,6 +3,160 @@
  "date": "2026-11-30",
  "items": [
   {
+   "id": "2983e3e08eaf5622",
+   "title": "Did Nara Smith Just Debut a Pixie Cut for Winter?",
+   "url": "https://wwd.com/pop-culture/celebrity-news/nara-smith-pixie-cut-winter-2026-fashion-awards-1239470462",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T21:03:01+00:00",
+   "summary": "The 25-year-old model and influencer sported a close-cropped look on the red carpet at the Fashion Awards on Monday.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T21:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T21:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "149adaa43910512f",
+   "title": "Siam Piwat Unveils IconPhuket, a New Southern Landmark Opening in 2029",
+   "url": "https://wwd.com/business-news/real-estate/siam-piwat-iconphuket-southern-landmark-2029-1239469909",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T21:00:18+00:00",
+   "summary": "Scheduled to open in 2029, the project is poised to become a key attraction in Southern Thailand and a platform connecting local potential to the global stage.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T21:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T21:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d306bda6c76ee3da",
+   "title": "Pamela Anderson Gives Old Hollywood Glamour a Punk Twist in Custom Vivienne Westwood at the Fashion Awards",
+   "url": "https://wwd.com/pop-culture/celebrity-news/pamela-anderson-vivienne-westwood-dress-fashion-awards-1239470383",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T20:55:32+00:00",
+   "summary": "The actress paired her champagne silk satin and black tulle corseted gown with diamond chandelier earrings for Monday's ceremony in London.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T21:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T21:07:13+00:00"
+    }
+   ],
+   "title_zh": "帕梅拉·安德森在时尚大奖上身穿定制薇薇安·韦斯特伍德礼服，为老好莱坞魅力注入朋克元素"
+  },
+  {
+   "id": "624409c7f8fa6461",
+   "title": "EverDye Joins Denim Deal’s Circular Mission",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/everdye-joins-denim-deals-circular-mission-sustainable-dye-1239470059",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T20:46:38+00:00",
+   "summary": "Denim Deal is expanding its reach across the supply chain.",
+   "topics": [
+    {
+     "name": "sustainability",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T21:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T21:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8b638d5488d85a8b",
+   "title": "The 10 Beauty Brands That Won Black Friday on TikTok Shop",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/tiktok-shop-sale-holiday-2026-beauty-medicube-top-brands-1239469943",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T20:38:13+00:00",
+   "summary": "Beauty sales on the platform exceeded $438 million from Nov. 11 to Nov. 27, growing more than 70 percent versus the year prior.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-11-30T21:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T21:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7cf4cb92c14f3773",
+   "title": "Lily-Rose Depp Leans Into Sheer Lingerie Styling With Chanel",
+   "url": "https://wwd.com/pop-culture/celebrity-news/lily-rose-depp-sheer-chanel-werwulf-london-photo-call-1239470205",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T20:08:12+00:00",
+   "summary": "The actress attended Monday's photo call in London for her forthcoming film \"Werwulf.\"",
+   "topics": [],
+   "retrieved_at": "2026-11-30T21:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T21:07:13+00:00"
+    }
+   ]
+  },
+  {
    "id": "a2e06a23ebe1c141",
    "title": "Design Miami 2026: Top Exhibitors Explore Craft, Storytelling and Material Innovation",
    "url": "https://wwd.com/home-design/interior-design/design-miami-2026-exhibits-installations-highlights-1239456554",
@@ -6838,9 +6992,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2194,
-   "runs": 17,
-   "items_run": 140
+   "elapsed_ms": 2558,
+   "runs": 18,
+   "items_run": 150
   },
   {
    "id": "arxiv_video",
@@ -6848,9 +7002,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3798,
-   "runs": 17,
-   "items_run": 210
+   "elapsed_ms": 3399,
+   "runs": 18,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -6858,9 +7012,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2204,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2194,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -6868,9 +7022,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1670,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1608,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -6878,9 +7032,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6872,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 7176,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -6888,9 +7042,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1083,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1100,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -6898,9 +7052,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1169,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1172,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "retaildive",
@@ -6908,9 +7062,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1069,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -6918,31 +7072,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3025,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1058,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 229,
+  "items": 235,
   "by_topic": {
-   "fashion": 36,
+   "fashion": 37,
    "retail": 32,
    "tooling": 29,
    "ai-video": 24,
    "research": 24,
-   "beauty": 8,
-   "sustainability": 1
+   "beauty": 9,
+   "sustainability": 2
   },
   "by_kind": {
-   "news": 155,
+   "news": 161,
    "paper": 49,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-30T20:07:04+00:00",
+ "updated_at": "2026-11-30T21:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
