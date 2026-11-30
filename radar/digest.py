@@ -1,6 +1,8 @@
 """Daily bilingual digest and README table generation."""
 from __future__ import annotations
 
+import re
+
 TOPIC_EN = {
     "fashion": "Fashion", "retail": "Retail", "beauty": "Beauty",
     "ai-video": "AI video", "research": "Research", "tooling": "Tooling",
@@ -14,25 +16,58 @@ TOPIC_ZH = {
 HIGHLIGHT_TOPICS = ("fashion", "ai-video", "retail", "research", "tooling")
 README_BEGIN = "<!-- BEGIN LATEST -->"
 README_END = "<!-- END LATEST -->"
+# "owner/repo" style names carry no translatable sentence and stay verbatim.
+IDENTIFIER = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._/+()\-\s]*$")
 
 
-def _highlights(items: list[dict], per_topic: int = 2, limit: int = 8) -> list[tuple[str, dict]]:
+def is_identifier(title: str) -> bool:
+    return "/" in title and " " not in title and bool(IDENTIFIER.match(title))
+
+
+def published_day(item: dict) -> str:
+    """UTC calendar day an item was published, or '' when the source gave no date."""
+    return (item.get("published_at") or "")[:10]
+
+
+def digest_items(items: list[dict], date: str) -> list[dict]:
+    """Items that belong to a digest day: published that UTC day, or first seen
+    that day when the publisher gave no date.
+
+    A digest day must not re-feature yesterday's articles just because the
+    collector saw them again today, so collection time alone never qualifies.
+    """
+    picked = []
+    for item in items:
+        day = published_day(item)
+        if day == date or (not day and (item.get("retrieved_at") or "")[:10] == date):
+            picked.append(item)
+    return picked
+
+
+def _highlights(items: list[dict], date: str | None = None,
+                per_topic: int | None = None, limit: int | None = None) -> list[tuple[str, dict]]:
+    """Every qualifying item per topic, newest first; no fixed two-per-topic cap.
+
+    `date` restricts to items published that day. Without a cap a topic with
+    twelve new papers lists all twelve; one with nothing new lists nothing.
+    """
+    pool = digest_items(items, date) if date else items
     picked: list[tuple[str, dict]] = []
     used: set[str] = set()
     for topic in HIGHLIGHT_TOPICS:
         count = 0
-        for item in items:
+        for item in sorted(pool, key=lambda row: row.get("published_at") or "", reverse=True):
             names = [entry["name"] for entry in item.get("topics", [])]
             if topic not in names or item["id"] in used:
                 continue
             picked.append((topic, item))
             used.add(item["id"])
             count += 1
-            if count >= per_topic:
+            if per_topic and count >= per_topic:
                 break
-        if len(picked) >= limit:
+        if limit and len(picked) >= limit:
             break
-    return picked[:limit]
+    return picked[:limit] if limit else picked
 
 
 def provenance(item: dict) -> str:
@@ -54,6 +89,8 @@ def _bullet(entry: tuple[str, dict], language: str) -> str:
     title_zh = (item.get("title_zh") or "").strip()
     if language == "zh" and title_zh:
         title = f"[{title_zh}]({item['url']})（原文：{item['title']}）"
+    elif language == "zh" and is_identifier(item["title"]):
+        title = f"[{item['title']}]({item['url']})（专有名称，保留原文）"
     elif language == "zh":
         title = f"[{item['title']}]({item['url']})（中文译名待补）"
     else:
@@ -76,17 +113,18 @@ def build_digest(date: str, current: dict, previous: dict | None = None) -> str:
     topics = stats.get("by_topic", {})
 
     lines = [f"# Trend Radar — {date}", ""]
+    highlights = _highlights(items, date)
     lines += ["## Highlights", ""]
-    highlights = _highlights(items)
-    lines += [_bullet(entry, "en") for entry in highlights] or ["- No items matched the highlight topics."]
+    lines += _topic_sections(highlights, items, date, "en")
     lines += ["", "## Coverage", "",
-              f"- Items: {stats.get('items', 0)} (vs previous day: {delta or 'n/a'})",
+              f"- Items published on {date} (UTC): {len(digest_items(items, date))}"
+              f" of {stats.get('items', 0)} collected today",
               f"- Sources ok: {len(ok)}/{len(sources)}; failing: "
               + (", ".join(f"{row['id']} ({row['error']})" for row in failed) or "none"),
               f"- Re-sightings merged in the latest pass: {stats.get('duplicates_in_run', 0)}; "
               f"shared headlines kept: {stats.get('title_duplicates', 0)}",
-              "- Topics: " + ", ".join(f"{TOPIC_EN.get(name, name)} {count}"
-                                       for name, count in topics.items())]
+              "- Topics collected: " + ", ".join(f"{TOPIC_EN.get(name, name)} {count}"
+                                                 for name, count in topics.items())]
     updated = (current.get("updated_at") or "")[:16].replace("T", " ")
     if updated:
         lines.append(f"- Data updated: {updated} UTC")
@@ -96,20 +134,42 @@ def build_digest(date: str, current: dict, previous: dict | None = None) -> str:
         if new_sources:
             lines.append("- New sources reporting today: " + ", ".join(new_sources))
     lines += ["", "---", "", f"# 趋势雷达 — {date}", "", "## 今日要点", ""]
-    lines += [_bullet(entry, "zh") for entry in highlights] or ["- 今日没有命中要点主题的条目。"]
+    lines += _topic_sections(highlights, items, date, "zh")
     lines += ["", "## 覆盖情况", "",
-              f"- 条目：{stats.get('items', 0)} 条（较前一日 {delta or '无对比'}）",
+              f"- 当日（UTC）发布：{len(digest_items(items, date))} 条，当天共采集 {stats.get('items', 0)} 条",
               f"- 正常来源：{len(ok)}/{len(sources)}；异常："
               + ("、".join(f"{row['id']}（{row['error']}）" for row in failed) or "无"),
               f"- 最近一轮合并的重复收录：{stats.get('duplicates_in_run', 0)} 条；标题相同但链接不同："
               f"{stats.get('title_duplicates', 0)} 条",
-              "- 主题分布：" + "，".join(f"{TOPIC_ZH.get(name, name)} {count}"
-                                        for name, count in topics.items())]
+              "- 采集主题分布：" + "，".join(f"{TOPIC_ZH.get(name, name)} {count}"
+                                            for name, count in topics.items())]
     if updated:
         lines.append(f"- 数据更新时间：{updated} UTC")
     lines += [
-              "", "数据仅含标题、链接、日期与发布方摘要，不含正文或图片；详见 POLICY.md。", ""]
+              "", "要点只收录当日（UTC）新发布的条目；某一主题当天没有新内容时会如实标明，不用旧条目充数。", "",
+              "数据仅含标题、链接、日期与发布方摘要，不含正文或图片；详见 POLICY.md。", ""]
     return "\n".join(lines)
+
+
+def _topic_sections(highlights: list[tuple[str, dict]], items: list[dict], date: str,
+                    language: str) -> list[str]:
+    """One section per highlight topic; a topic with nothing new says so."""
+    labels = TOPIC_ZH if language == "zh" else TOPIC_EN
+    by_topic: dict[str, list[dict]] = {topic: [] for topic in HIGHLIGHT_TOPICS}
+    for topic, item in highlights:
+        by_topic[topic].append(item)
+    lines: list[str] = []
+    for topic, rows in by_topic.items():
+        header = f"### {labels.get(topic, topic)}"
+        if not rows:
+            note = (f"{date} 当天没有新发布的条目" if language == "zh"
+                    else f"No items published on {date}")
+            lines += [header, "", f"- {note}", ""]
+            continue
+        lines += [header, ""]
+        lines += [_bullet((topic, item), language) for item in rows]
+        lines.append("")
+    return lines
 
 
 def readme_block(rows: list[dict]) -> str:

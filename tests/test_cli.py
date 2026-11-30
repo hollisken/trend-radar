@@ -104,9 +104,27 @@ class CliFlowTest(unittest.TestCase):
         html_text = self.site_path.read_text(encoding="utf-8")
         self.assertIn(DATE, html_text)
         self.assertIn("Trend Radar", html_text)
-        self.assertIn('rel="noopener nofollow"', html_text)
         self.assertIn(f'href="topic/fashion.html#day-{DATE}"', html_text)
-        self.assertIn("· RSS · local", html_text)
+        # the fixture feed is dated the day before, so the index lists nothing as new
+        self.assertIn("0 published this day", html_text)
+        self.assertIn("当日无新发布条目", html_text)
+        # an item published on the digest day is listed, with its Chinese title
+        data_path = self.data / f"{DATE}.json"
+        payload = json.loads(data_path.read_text())
+        payload["items"].append({"id": "today", "title": "Today's runway story",
+                                 "url": "https://example.com/today", "publisher": "Example",
+                                 "kind": "news", "published_at": f"{DATE}T09:00:00+00:00",
+                                 "title_zh": "今日秀场报道", "topics": [{"name": "fashion", "score": 0.9}],
+                                 "collector": "local", "via": "RSS", "sightings": [{"source_id": "feed"}]})
+        data_path.write_text(json.dumps(payload))
+        self.assertEqual(cli.main(["site", "--data-dir", str(self.data),
+                                   "--out", str(self.site_path)]), 0)
+        html_text = self.site_path.read_text(encoding="utf-8")
+        self.assertIn("1 published this day", html_text)
+        self.assertIn('rel="noopener nofollow"', html_text)
+        self.assertIn("今日秀场报道", html_text)
+        self.assertIn("Today&#x27;s runway story", html_text)
+        self.assertIn("· Example · RSS · local", html_text)
         topic_page = self.site_path.parent / "topic" / "fashion.html"
         self.assertTrue(topic_page.exists())
         topic_text = topic_page.read_text(encoding="utf-8")

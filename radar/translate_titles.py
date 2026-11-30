@@ -12,11 +12,15 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 from .cli import _write
-from .digest import _highlights
+from .digest import _highlights, is_identifier
 from .normalize import clean_text
 
 HAN = re.compile(r"[㐀-鿿]")
 MAX_TITLES = 8
+# A repository path or product identifier carries no translatable sentence
+# (owner/repo, hyphenated slugs). Inventing a Chinese name for it would be
+# fabrication, so it is skipped on purpose. The rule lives in digest.is_identifier.
+UNTRANSLATABLE = "\0keep"          # sentinel kept only for this run, never written to data
 PROMPT = (
     "Translate each headline into faithful, natural Simplified Chinese. "
     "Preserve facts, numbers, negation, brand names and technical identifiers. "
@@ -78,9 +82,17 @@ def fill_titles(data_dir: Path, dates: list[str], translate) -> tuple[int, int]:
             if item.get("title_zh"):
                 cache[item["title"]] = item["title_zh"]
         if path.stem in days:
-            targets.append((path, payload, [item for _, item in _highlights(payload["items"])]))
-    needed = list(dict.fromkeys(item["title"] for _, _, items in targets for item in items
-                                if item["title"] not in cache))
+            targets.append((path, payload,
+                            [item for _, item in _highlights(payload["items"], path.stem)]))
+    needed = []
+    for title in dict.fromkeys(item["title"] for _, _, items in targets for item in items):
+        if title in cache:
+            continue
+        # "owner/repo" style names have no words to translate; keep them verbatim
+        if is_identifier(title):
+            cache[title] = UNTRANSLATABLE
+        else:
+            needed.append(title)
     for offset in range(0, len(needed), MAX_TITLES):
         try:
             cache.update(translate(needed[offset:offset + MAX_TITLES]))
@@ -93,8 +105,11 @@ def fill_titles(data_dir: Path, dates: list[str], translate) -> tuple[int, int]:
         for item in items:
             if item.get("title_zh"):
                 continue
-            if title_zh := cache.get(item["title"]):
-                item["title_zh"] = title_zh
+            cached = cache.get(item["title"])
+            if cached == UNTRANSLATABLE:
+                continue           # an identifier stays as-is on purpose; nothing is pending
+            if cached:
+                item["title_zh"] = cached
                 added += 1
             else:
                 pending += 1

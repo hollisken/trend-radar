@@ -6,7 +6,7 @@ import json
 import re
 from pathlib import Path
 
-from .digest import TOPIC_EN, TOPIC_ZH, _highlights, provenance
+from .digest import TOPIC_EN, TOPIC_ZH, _highlights, digest_items, provenance
 
 STYLE = """
 body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:52rem;margin:2rem auto;
@@ -39,25 +39,33 @@ def build(data_dir: Path, days: int = 7) -> str:
     if not rows:
         parts.append("<p>No data yet.</p>")
     for payload in rows:
-        date = html.escape(payload.get("date", ""))
+        raw_date = payload.get("date", "")
+        date = html.escape(raw_date)
         stats = payload.get("stats", {})
         topics = " · ".join(
             f'<a href="topic/{name}.html#day-{date}">{TOPIC_EN.get(name, name)} / '
             f'{TOPIC_ZH.get(name, name)} {count}</a>'
             for name, count in stats.get("by_topic", {}).items())
+        published = len(digest_items(payload.get("items", []), raw_date))
         parts.append(f"<h2>{date}</h2>")
-        parts.append(f'<p class="meta">{stats.get("items", 0)} items · {topics or "no topics"}</p>')
-        highlights = _highlights(payload.get("items", []), per_topic=1, limit=5)
+        parts.append(f'<p class="meta">{published} published this day / 当日发布 · '
+                     f'{stats.get("items", 0)} collected · {topics or "no topics"}</p>')
+        highlights = _highlights(payload.get("items", []), raw_date, per_topic=1, limit=5)
         if highlights:
             parts.append("<ul>")
             for topic, item in highlights:
                 label = html.escape(TOPIC_EN.get(topic, topic))
                 title = html.escape(item.get("title", ""))
+                title_zh = html.escape((item.get("title_zh") or "").strip())
+                if title_zh:
+                    title = f"{title_zh} <span class=\"meta\">({title})</span>"
                 url = html.escape(item.get("url", ""))
                 source = html.escape(provenance(item))
                 parts.append(f'<li><strong>{label}</strong> — <a href="{url}" rel="noopener nofollow" '
                              f'target="_blank">{title}</a> <span class="meta">· {source}</span></li>')
             parts.append("</ul>")
+        else:
+            parts.append('<p class="meta">No items published this day / 当日无新发布条目。</p>')
         parts.append(f'<p class="meta"><a href="digest/{date}.html">Digest · 日报</a></p>')
     parts.append("</body></html>")
     return "\n".join(parts) + "\n"
