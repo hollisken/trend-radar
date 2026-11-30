@@ -3,6 +3,105 @@
  "date": "2026-11-30",
  "items": [
   {
+   "id": "05d433e0a55fe139",
+   "title": "How Can Made in Italy Zero In on Its Lifestyle Brand Potential?",
+   "url": "https://wwd.com/business-news/business-features/made-in-italy-fashion-lifestyle-appeal-1239470136",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T19:07:09+00:00",
+   "summary": "The second iteration of a study led by McKinsey & Company and Camera Nazionale della Moda Italiana provides insights into the strengths and challenges of the country’s fashion.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T19:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T19:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3405c9d1333b1853",
+   "title": "Beyond the Factory Gate: How Brandix Made Community Part of Its Business",
+   "url": "https://wwd.com/sourcing-journal/industry-news/brandix-community-investment-impact-strategy-1239405345",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T18:50:17+00:00",
+   "summary": "For nearly two decades, Brandix has worked on a simple principle: Investing in a factory means investing in the community around it.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T19:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T19:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d5cbbd5344d61f8d",
+   "title": "IATA: US Tariffs Will Pressure Air Cargo, Trade Growth",
+   "url": "https://wwd.com/sourcing-journal/logistics/iata-us-tariffs-air-cargo-freight-demand-trade-growth-asia-north-america-1239470098",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T18:41:03+00:00",
+   "summary": "Air cargo demand between Asia and North America rose 13.5 percent year over year in October, marking six months of double-digit gains in a nine-month span.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T19:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T19:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a10e294354a02a58",
+   "title": "Caitlin Clark’s Nike Christmas Sneakers Pay Homage to One of Kobe Bryant’s Most Popular Shoes",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-caitlin-1-christmas-release-date-ja4289-300-1239470157",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-11-30T18:40:37+00:00",
+   "summary": "The WNBA star made the \"nice\" list for Nike's upcoming holiday collection.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T19:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T19:07:05+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T19:07:05+00:00"
+    }
+   ]
+  },
+  {
    "id": "04012036d83dec5c",
    "title": "As Petsense shutters some stores, Pet Supplies Plus takes over",
    "url": "https://www.retaildive.com/news/as-petsense-shutters-some-stores-pet-supplies-plus-takes-over/875879",
@@ -6627,9 +6726,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2462,
-   "runs": 15,
-   "items_run": 120
+   "elapsed_ms": 2668,
+   "runs": 16,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
@@ -6637,9 +6736,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3638,
-   "runs": 15,
-   "items_run": 180
+   "elapsed_ms": 2989,
+   "runs": 16,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -6647,9 +6746,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2701,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2868,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -6657,9 +6756,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1917,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1604,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -6667,9 +6766,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6657,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 6875,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -6677,9 +6776,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1096,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1067,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -6687,9 +6786,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1208,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1174,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "retaildive",
@@ -6697,9 +6796,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1064,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -6707,13 +6806,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1080,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2858,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 221,
+  "items": 225,
   "by_topic": {
    "fashion": 36,
    "retail": 31,
@@ -6724,14 +6823,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 147,
+   "news": 151,
    "paper": 49,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 106,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-30T18:07:05+00:00",
+ "updated_at": "2026-11-30T19:07:05+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
