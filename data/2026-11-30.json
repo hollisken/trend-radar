@@ -3,6 +3,169 @@
  "date": "2026-11-30",
  "items": [
   {
+   "id": "c084d53b249dbf85",
+   "title": "Adidas’ Evo SL 2 Makes the Wildly Popular Running Shoe More Approachable Without Sacrificing Speed",
+   "url": "https://wwd.com/footwear-news/sneaker-news/adidas-evo-sl-2-release-date-1239464948",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-11-30T09:00:00+00:00",
+   "summary": "Several changes targeting stability come to the super trainer's sequel.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T09:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T09:07:13+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T09:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f99374d096ba5227",
+   "title": "The adidas Stan Smith Goes All-Black for Its Next Raf Simons Collaboration",
+   "url": "https://hypebeast.com/2026/11/raf-simons-adidas-stan-smith-core-black-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T08:51:38+00:00",
+   "summary": "Name: Raf Simons x adidas Stan Smith “Core Black”Colorway: Core BlackSKU: TBCMSRP: TBCRelease Date: 2027Raf Simons and adidas are set to expand their footwear partnership with a new take on the Stan Smith in “Core Black.” Reimagining one of adidas’ most iconic shoes, the…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-11-30T09:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T09:07:13+00:00"
+    }
+   ],
+   "title_zh": "adidas Stan Smith 携手 Raf Simons 推出全新全黑配色"
+  },
+  {
+   "id": "4157f95d6df0cb76",
+   "title": "Nike Air Force 1 Low \"Cream Hairy Suede\" Goes Fuzzy From Toe to Midsole",
+   "url": "https://hypebeast.com/2026/11/nike-air-force-1-low-cream-hairy-suede-jf0682-200-official-images",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T08:49:36+00:00",
+   "summary": "Name: Nike Air Force 1 Low “Cream Hairy Suede”Colorway: Cream II/Dark Smoke Grey-TawnySKU: JF0682-200MSRP: TBCRelease Date: Holiday 2026The Nike Air Force 1 Low \"Cream Hairy Suede\" gives the classic court silhouette a fuzzy winter coat. The upcoming pair uses one shaggy material…",
+   "topics": [],
+   "retrieved_at": "2026-11-30T09:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T09:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1d2083299b55c056",
+   "title": "Audemars Piguet Restores a 1925 Jing'an Garden House for AP House Shanghai",
+   "url": "https://hypebeast.com/2026/11/audemars-piguet-ap-house-shanghai-opening-announcement-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T08:49:19+00:00",
+   "summary": "Summary Audemars Piguet's new AP House Shanghai occupies Jue Lu, a three-story garden residence in the city's Jing'an district built in 1925Every new display, partition and piece of furniture is freestanding and removable, so the building's historic fabric stays intactMore than…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-11-30T09:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T09:07:13+00:00"
+    }
+   ],
+   "title_zh": "爱彼修复 1925 年静安别墅，打造上海 AP House"
+  },
+  {
+   "id": "5ca2f021227db495",
+   "title": "Atelier Wen’s Ancestra “BǎIshí” Is Built From “A Hundred Stones”",
+   "url": "https://hypebeast.com/2026/11/atelier-wen-ancestra-baishi-timeforart-2026-phillips-new-york-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T08:12:42+00:00",
+   "summary": "Summary Atelier Wen creates Ancestra \"Băishí,\" a one-of-one watch for TimeForArt 2026.A hardstone marquetry dial by Atelier Olivier Vaucher recreates a disco ball.Proceeds from its December 5, 2026, Phillips sale will benefit the Swiss Institute. Atelier Wen has unveiled the…",
+   "topics": [],
+   "retrieved_at": "2026-11-30T09:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T09:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f49a73b169776157",
+   "title": "Hackney Label FNL Bridges Terrace Culture and Technical Tailoring for FW26",
+   "url": "https://hypebeast.com/2026/11/fnl-fall-winter-2026-collection-lookbook-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-11-30T08:09:56+00:00",
+   "summary": "FNL, the London football-rooted sportswear label, has unveiled \"Routines & Rituals,\" its Fall/Winter 2027 collection. It's the brand's second release and its first designed for life off the pitch. Brothers Matthew and Chris Dent founded the Hackney label with a clear goal…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-11-30T09:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T09:07:13+00:00"
+    }
+   ],
+   "title_zh": "Hackney Label FNL 为 FW26 系列融合露台文化与精湛剪裁"
+  },
+  {
    "id": "b59f89ffc020d08a",
    "title": "mastermind WORLD Dresses Dickies’ FW26 Workwear in Skull-Woven Jacquard Camo",
    "url": "https://hypebeast.com/2026/11/mastermind-world-dickies-fw26-collab-release-info",
@@ -4921,9 +5084,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2100,
-   "runs": 8,
-   "items_run": 60
+   "elapsed_ms": 2464,
+   "runs": 9,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -4931,9 +5094,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3479,
-   "runs": 8,
-   "items_run": 90
+   "elapsed_ms": 3447,
+   "runs": 9,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -4941,9 +5104,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2205,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2185,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -4951,9 +5114,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1569,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1433,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -4961,9 +5124,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 8569,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 7086,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -4971,9 +5134,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1070,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -4981,9 +5144,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1144,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1153,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "retaildive",
@@ -4991,9 +5154,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1051,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -5001,31 +5164,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1047,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 159,
+  "items": 165,
   "by_topic": {
    "ai-video": 24,
    "research": 24,
    "tooling": 24,
-   "fashion": 19,
-   "retail": 18,
+   "fashion": 20,
+   "retail": 20,
    "beauty": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 89,
+   "news": 95,
    "paper": 49,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-30T08:07:05+00:00",
+ "updated_at": "2026-11-30T09:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
