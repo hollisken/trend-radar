@@ -3,6 +3,58 @@
  "date": "2026-11-30",
  "items": [
   {
+   "id": "d36bf368e2002fd2",
+   "title": "ILO Funding Crisis Raises Concerns for Asian Supply Chains",
+   "url": "https://wwd.com/sourcing-journal/industry-news/ilo-funding-crisis-raises-concerns-asian-supply-chains-1239468815",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T14:00:00+00:00",
+   "summary": "Asian supply chains have grown increasingly concerned as the International Labour Organization's financial and headcount cuts escalate.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-11-30T14:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T14:07:08+00:00"
+    }
+   ],
+   "title_zh": "国际劳工组织资金危机引发对亚洲供应链的担忧"
+  },
+  {
+   "id": "cc4ffaf24ed1a8d3",
+   "title": "Agolde Builds on Alvin Ailey Partnership as Flyweight Denim Offering Grows",
+   "url": "https://wwd.com/fashion-news/denim/agolde-builds-alvin-ailey-partnership-flyweight-denim-grows-1239468265",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T14:00:00+00:00",
+   "summary": "The Los Angeles-based label is expanding its lightweight denim collection on Giving Tuesday, with plans to bring the fabrication into menswear for spring 2027.",
+   "topics": [],
+   "retrieved_at": "2026-11-30T14:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-11-30T14:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "35f569a070f9f357",
    "title": "What Will US Shoppers Give Up to Afford Holiday Shopping?",
    "url": "https://wwd.com/sourcing-journal/industry-news/consumer-collective-report-us-shoppers-holiday-1239466418",
@@ -5787,22 +5839,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17105,
-   "runs": 11,
-   "items_run": 80
+   "error": "",
+   "elapsed_ms": 15503,
+   "runs": 12,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 2220,
-   "runs": 11,
-   "items_run": 120
+   "error": "",
+   "elapsed_ms": 13618,
+   "runs": 12,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -5810,9 +5862,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2184,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2651,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -5820,9 +5872,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1553,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1632,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -5830,9 +5882,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6532,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 6902,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -5840,9 +5892,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1061,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1075,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -5850,9 +5902,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1255,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "retaildive",
@@ -5860,9 +5912,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1067,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -5870,31 +5922,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2664,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 191,
+  "items": 193,
   "by_topic": {
    "fashion": 28,
    "tooling": 27,
-   "retail": 25,
+   "retail": 26,
    "ai-video": 24,
    "research": 24,
    "beauty": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 119,
+   "news": 121,
    "paper": 49,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 75,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-11-30T13:07:20+00:00",
+ "updated_at": "2026-11-30T14:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
