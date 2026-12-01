@@ -3,6 +3,280 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "f994b680c07016b2",
+   "title": "Valentino CEO Riccardo Bellini on Brand Evolution, Vision, Strategies",
+   "url": "https://wwd.com/business-news/business-features/valentino-ceo-riccardo-bellini-strategies-1239467486",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T05:01:00+00:00",
+   "summary": "In his first interview since taking the reins of the couture house in September 2025, the executive maps out the steps taken, the growth prospects and trust in Alessandro Michele's trajectory.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e6bc6a041c6f6e21",
+   "title": "EXCLUSIVE: Arket Launches Lab-Grown Diamond Jewelry, Adding a ‘Precious’ Touch to Everyday Dressing",
+   "url": "https://wwd.com/accessories-news/jewelry/arket-launches-lab-grown-diamond-jewelry-precious-touch-1239466774",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T05:01:00+00:00",
+   "summary": "The three-piece collection will be available exclusively on arket.com from Thursday, with prices ranging from 99 euros to 129 euros.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c0b89f804aa95b0a",
+   "title": "A Gift Guide Curated by Industry Tastemakers",
+   "url": "https://wwd.com/fashion-news/fashion-features/gift-guide-tastemakers-2026-1239400630",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T05:01:00+00:00",
+   "summary": "From Sarah Andelman, Peter Marino, Aline Asmar d’Amman to Sabyasachi Mukherjee, WWD asked the leading voices across fashion, beauty, design and food about their favorite gifts to give during the holidays.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7a0176250f467eef",
+   "title": "Stan Jewell, New CEO of Fruit of the Loom, Outlines Strategic Vision to Strengthen Brands",
+   "url": "https://wwd.com/business-news/business-features/stan-jewell-new-ceo-fruit-of-the-loom-outlines-strategic-vision-1239463379",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T05:01:00+00:00",
+   "summary": "As Fruit of the Loom celebrates its 175th anniversary, Jewell is focusing on brand reinvestment, digital innovation, supply chain efficiency, and long-term sustainable growth for brands such as Fruit of the Loom, Russell, Vanity Fair and Spalding.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5e1c28b2cc7dd9ac",
+   "title": "Michelle Ochs Departs as Creative Director of Hervé Léger",
+   "url": "https://wwd.com/fashion-news/designer-luxury/michelle-ochs-departs-creative-director-herve-leger-1239463082",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T05:01:00+00:00",
+   "summary": "She had been in the role since 2023.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5c47b9da1365e572",
+   "title": "Anthropologie Expands Styling and Shopping Services, Builds DoorDash Partnership for Holiday",
+   "url": "https://wwd.com/business-news/retail/anthropologie-expands-styling-shopping-services-builds-doordash-partnership-f-holiday-shopping-1239465713",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T05:01:00+00:00",
+   "summary": "The 220-unit retailer offers omnichannel clienteling, virtual styling, interactive home design tools and same-day delivery through DoorDash.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "title_zh": "Anthropologie 扩展造型与购物服务，携手 DoorDash 打造节日合作"
+  },
+  {
+   "id": "405b26f90080e9d9",
+   "title": "EXCLUSIVE: Ex Nihilo Unveils The Irreverents Extrait de Parfum at Harrods Ahead of a Busy Year of Openings, Launches",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/ex-nihilo-irreverents-extrait-harrods-exclusive-openings-1239469160",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T05:01:00+00:00",
+   "summary": "Ex Nihilo is launching the fragrance exclusively at Harrods as it prepares to cut the ribbon on a second U.S. flagship and reopen its mega-store at the Dubai Mall in 2027, following investment from L Catterton.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "22c9e412f4b8d5e6",
+   "title": "Beauty Brands and Influencers Want More From Each Other. Is Product Co-creation the Future?",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/beauty-influencer-marketing-brand-collaborations-1239464949",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T05:01:00+00:00",
+   "summary": "As launches proliferate and social media reach becomes more fickle, long-term collaborations are becoming increasingly valuable for brands and influencers alike.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a2453072d7abb373",
+   "title": "What’s Fueling Dermocosmetics’ Boom?",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/what-is-fueling-dermocosmetics-boom-1239464347",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T05:00:00+00:00",
+   "summary": "There is a confluence of factors, including the rise of aesthetic procedures, accessible price points and scientifically proven efficacy.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9558ea77055f3113",
+   "title": "Beauty Briefing: With consumer feedback reigning supreme, safety rating app Yuka introduces customer reviews",
+   "url": "https://www.glossy.co/beauty/beauty-briefing-with-consumer-feedback-reigning-supreme-safety-rating-app-yuka-introduces-customer-reviews",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-01T05:00:00+00:00",
+   "summary": "This week, I checked in on beauty and food app Yuka’s latest feature, which puts the ratings in consumers' hands. Additionally, European Union antitrust regulators fine Givaudan and other major fragrance developers, Puig adds another major niche fragrance brand to its portfolio…",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4c75922a89a0e5fc",
+   "title": "Medical Aesthetics Booms: Galderma’s ZO Skin Health Acquisition Signals Strategic Surge in Science-Backed Skin Care",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/medical-aesthetics-boom-galderma-zo-acquisitions-1239464031",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T05:00:00+00:00",
+   "summary": "With Galderma’s $1.5 billion acquisition of ZO Skin Health, increased interest from strategics and private equity, and the rise of GLP-1s and peptides, the medical aesthetics and professional skin care space is primed for significant expansion.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ]
+  },
+  {
    "id": "7003e99eb6bc326a",
    "title": "From Console to Course: Min Woo Lee and lululemon Bring “Chef Woozy” to Life in a New Gaming-Inspired Capsule",
    "url": "https://hypebeast.com/2026/11/lululemon-min-woo-lee-let-him-cook-capsule-interview-release-info",
@@ -1503,6 +1777,80 @@
    ]
   },
   {
+   "id": "43abcf5aac98e291",
+   "title": "VMEdit: Zero-Shot Video Motion Editing via Proxy-to-Real Transfer",
+   "url": "http://arxiv.org/abs/2611.40463v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T05:19:07+00:00",
+   "summary": "Instruction-based video motion editing provides an intuitive way to apply precise, language-guided modifications to human actions in a video while preserving the original appearance, scene, and unaffected motion. However, this task remains challenging due to the scarcity of…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Ziyang Song",
+     "Ran Zhang",
+     "Jinxu Xiang"
+    ]
+   }
+  },
+  {
+   "id": "30de652548f9e3d8",
+   "title": "StateStream: Agentic World-State Reasoning and Control for Interactive Long Video Generation",
+   "url": "http://arxiv.org/abs/2611.40451v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T05:04:34+00:00",
+   "summary": "Generating interactive long videos requires tracking an evolving world and reasoning about the consequences of user interactions, two essential capabilities for world modeling. Recent work emphasizes visual consistency over extended durations, yet state-aware interactivity also…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Junwei Zhou",
+     "Yuyao Zhang",
+     "Yu-Wing Tai"
+    ]
+   }
+  },
+  {
    "id": "a7482eddddda86d0",
    "title": "‘There is still a little bit more risk aversion’: How beauty M&A is shaping up for 2027",
    "url": "https://www.glossy.co/beauty/there-is-still-a-little-bit-more-risk-aversion-how-beauty-ma-is-shaping-up-for-2027",
@@ -1554,6 +1902,193 @@
    ]
   },
   {
+   "id": "c9a019e7750b19a7",
+   "title": "ThinkerBell: Understanding Before Generation for Track-Conditioned Video Motion Editing",
+   "url": "http://arxiv.org/abs/2611.40295v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T02:36:33+00:00",
+   "summary": "Video motion editing aims to change object or camera motion in a source video while preserving its content. Sparse point trajectories are a convenient way to specify the target motion, yet existing methods treat them only as geometric constraints and leave the generator to infer…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Minjung Shin",
+     "Sooyeon Go",
+     "Dongseok Shim"
+    ]
+   }
+  },
+  {
+   "id": "98bb841dc6b38502",
+   "title": "Memento: Long-Horizon Reasoning in Video Generation by Writing States into Pixels",
+   "url": "http://arxiv.org/abs/2611.40215v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T00:52:46+00:00",
+   "summary": "Video generation models can solve reasoning problems in pixels, but their success collapses as the reasoning horizon - the number of dependent steps a problem takes - grows. A single generation denoises all frames jointly, so no intermediate result is fixed before the steps that…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Minghao Tian",
+     "Yifei Wang",
+     "Feng Wang"
+    ]
+   }
+  },
+  {
+   "id": "b3ed6f3967c44fd0",
+   "title": "Pegas: Perceptually Guided Heuristics for Accelerating Diffusion-based Video Streaming",
+   "url": "http://arxiv.org/abs/2611.40169v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-29T23:52:31+00:00",
+   "summary": "Autoregressive video diffusion models enable streaming video generation but face substantial computational and memory costs that limit their efficiency and output resolution. Existing approaches commonly allocate resources uniformly across the visual field, overlooking the…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Henry Kam",
+     "Bingxuan Li",
+     "Colin Groth"
+    ]
+   }
+  },
+  {
+   "id": "7b4a605b158a6d9b",
+   "title": "TSD: Few-Step Video Diffusion with Temporal Subspace Distillation",
+   "url": "http://arxiv.org/abs/2611.39940v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-29T18:13:55+00:00",
+   "summary": "Reliable video generation is central to interactive applications and digital content creation. Although distribution matching distillation (DMD) enables few-step video generation, balancing visual fidelity with coherent motion remains challenging during prolonged training, and…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Ziyi Yang",
+     "Yi-Hua Huang",
+     "Chirui Chang"
+    ]
+   }
+  },
+  {
+   "id": "d33d9866873999ae",
+   "title": "From Actions to Reactions: Learning Instrument-Conditioned Tissue Geometry for Surgical World Modeling",
+   "url": "http://arxiv.org/abs/2611.39936v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-29T18:09:25+00:00",
+   "summary": "Surgical world models predict future surgical observations from visual history and instrument actions, supporting surgical simulation and robot learning. However, existing approaches often prioritize instrument motion and visual fidelity, leaving the resulting tissue reactions…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Haoran Shi",
+     "Zhixin Wu",
+     "Chenxi Zheng"
+    ]
+   }
+  },
+  {
    "id": "5969cf4a152dce3e",
    "title": "miloneetank/Virtual-Try-on",
    "url": "https://github.com/miloneetank/Virtual-Try-on",
@@ -1587,6 +2122,157 @@
    }
   },
   {
+   "id": "687d986039237c01",
+   "title": "SCENARIO: Physically Controllable Video Generation with Physical Scene Guidance",
+   "url": "http://arxiv.org/abs/2611.39719v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-29T14:42:46+00:00",
+   "summary": "Physically controllable video generation requires precise control over the motion and physical interactions of objects. Most existing methods are conditioned on motion and geometry and constrain only where objects move. Even though other methods add physical parameters for more…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Conghan Yue",
+     "Yuanjie Chen",
+     "Songlin Fan"
+    ]
+   }
+  },
+  {
+   "id": "061c8ab6f6492fd9",
+   "title": "CineCoder: Training Visual Coding Agents via Agentic RL for Consistent Multi-Shot Video Generation",
+   "url": "http://arxiv.org/abs/2611.39699v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-29T14:23:23+00:00",
+   "summary": "Recent advances in video diffusion models and LLM-driven coding agents have enabled promising progress in automated video generation. However, generating coherent multi-shot narrative videos remains challenging: end-to-end diffusion models struggle to preserve object states…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zexuan Yan",
+     "Yue Ma",
+     "Linfeng Zhang"
+    ]
+   }
+  },
+  {
+   "id": "5c151e64774498d2",
+   "title": "MIRA: Multi-dimensional Reward Alignment for Hand-Object Interaction Video Generation",
+   "url": "http://arxiv.org/abs/2611.39679v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-29T13:53:10+00:00",
+   "summary": "Hand-object interaction (HOI) video generation requires visual quality, 3D spatial consistency, and physically plausible motion. Existing methods often rely on additional interaction conditions that are difficult to obtain at inference time, while RL-based approaches lack…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhenhao Zhang",
+     "Dengpeng Wu",
+     "Lingwei Dang"
+    ]
+   }
+  },
+  {
+   "id": "6f26821247de8c47",
+   "title": "Improving and Inspecting Cross-View Consistency in Design-Print Virtual Try-On with a General-Purpose Image Generation API",
+   "url": "http://arxiv.org/abs/2611.39650v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-29T13:09:51+00:00",
+   "summary": "Given a print design and a photograph of a person, a general-purpose image generation API can render try-on images of a specified garment, angle and environment without training. Views generated independently, however, show different garments (length, neckline, cuffs, print…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xinxiao Li",
+     "Eisei Nakahara"
+    ]
+   }
+  },
+  {
    "id": "daefa9c247629a1b",
    "title": "GLAMOUR-UJJAL/GLAMOUR-VIRTUAL-TRY-ON",
    "url": "https://github.com/GLAMOUR-UJJAL/GLAMOUR-VIRTUAL-TRY-ON",
@@ -1617,6 +2303,196 @@
     "stars": 1,
     "language": "HTML",
     "topics": []
+   }
+  },
+  {
+   "id": "a55570dd72e84d83",
+   "title": "RigRecast: Large-Baseline Re-observation of Dynamic Driving Scenes",
+   "url": "http://arxiv.org/abs/2611.39573v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-29T11:44:57+00:00",
+   "summary": "Re-observing a recorded drive requires vehicles and pedestrians to retain their shape, motion, and spatial relationships under new cameras. Large viewpoint changes expose incomplete actor surfaces and distorted background geometry that weaken the renders used to guide video…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yizhao Han",
+     "Xuan Yang",
+     "Kai Liu"
+    ]
+   }
+  },
+  {
+   "id": "f7a2b578e8498386",
+   "title": "Count Once, Carry Through: A Training-Free Framework for Numerically Aligned Text-to-Video Generation",
+   "url": "http://arxiv.org/abs/2611.39442v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-29T08:10:10+00:00",
+   "summary": "Text-to-video diffusion models often struggle to generate the specified number of objects and maintain that count throughout a video. A key challenge is that count estimates are less reliable early in denoising, whereas the global layout is already difficult to revise in later…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "tooling",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "HaoYuan Ma",
+     "Haoxiang Zhao",
+     "Tianqin Zhu"
+    ]
+   }
+  },
+  {
+   "id": "326145f6e8482208",
+   "title": "UEC-Bench: Benchmarking Unspecified Entity Consistency in Multi-Shot Video Generation",
+   "url": "http://arxiv.org/abs/2611.39393v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-29T06:29:47+00:00",
+   "summary": "Generating coherent multi-shot videos requires more than following textual instructions: visual content must remain consistent across the whole sequence, even when it is not explicitly specified in the prompts. Yet, existing evaluations largely focus on prompt-specified content…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jinyuan Hu",
+     "Yifan Shen",
+     "Yichang Jian"
+    ]
+   }
+  },
+  {
+   "id": "9f51b9e2b9ee33f2",
+   "title": "LLM Is a Good Conditioner: End-to-End Sign Language Video Generation with VQ-Diffusion",
+   "url": "http://arxiv.org/abs/2611.39377v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-29T06:10:34+00:00",
+   "summary": "Sign Language Video Generation (SLVG) aims to generate realistic and motion-accurate sign language videos from spoken text. Most existing studies heavily rely on intermediate representations (e.g., poses or 3D meshes), and adopt a two-stage generation paradigm, where the text is…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xiao Liu",
+     "Shiwei Gan"
+    ]
+   }
+  },
+  {
+   "id": "e95173bd87e44186",
+   "title": "PanoTrek: Generating Explorable 3D Worlds via Camera-Controlled Panoramic Video",
+   "url": "http://arxiv.org/abs/2611.39370v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-29T06:03:15+00:00",
+   "summary": "Creating high-fidelity, explorable 3D worlds from a single panorama offers a promising route to immersive content creation. However, a panorama captures the scene from one position, while reconstruction requires detailed, camera-aligned, geometrically consistent views of…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T05:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jiafu He",
+     "Chunyu Song",
+     "Dingxi Yang"
+    ]
    }
   },
   {
@@ -3882,9 +4758,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2169,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2538,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -3892,9 +4768,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3480,
-   "runs": 5,
-   "items_run": 75
+   "elapsed_ms": 3334,
+   "runs": 6,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -3902,9 +4778,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2209,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2187,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3912,9 +4788,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1493,
-   "runs": 5,
-   "items_run": 40
+   "elapsed_ms": 1494,
+   "runs": 6,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3922,9 +4798,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6977,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 7352,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3932,9 +4808,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1064,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3942,9 +4818,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1150,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1151,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "retaildive",
@@ -3952,9 +4828,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1059,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3962,30 +4838,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1060,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 128,
+  "items": 155,
   "by_topic": {
+   "research": 25,
+   "ai-video": 22,
    "tooling": 21,
-   "research": 19,
    "fashion": 18,
-   "retail": 14,
-   "ai-video": 12,
-   "beauty": 7
+   "retail": 15,
+   "beauty": 10
   },
   "by_kind": {
-   "news": 75,
-   "paper": 33,
+   "news": 86,
+   "paper": 49,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 88,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-01T04:07:04+00:00",
+ "updated_at": "2026-12-01T05:07:17+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
