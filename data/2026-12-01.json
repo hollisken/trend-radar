@@ -3,6 +3,440 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "0f0a2e856655b3ed",
+   "title": "Swimwear brand Summersalt shuts down",
+   "url": "https://www.retaildive.com/news/dtc-swimwear-brand-summersalt-shuts-down/875998",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-01T17:03:00+00:00",
+   "summary": "The DTC brand, which suspended operations following a dispute with a private credit investor, warned some customers may not receive outstanding orders.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "54aac4474b8e91f2",
+   "title": "CeraVe’s ‘Dune’ campaign has generated 3.5 billion impressions. But can Hollywood sell moisturizer?",
+   "url": "https://www.glossy.co/beauty/cerave-dune-part-three-marketing-campaign-results",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-01T17:00:00+00:00",
+   "summary": "CeraVe's first film partnership has generated nearly 3.5 billion earned media impressions and over 7 million organic social views in two weeks. The brand is betting that entertainment-led marketing can recruit new skin-care customers.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "29038fa261fe7fde",
+   "title": "After Kate Middleton’s Earthshot Moment, SurpRice Founder Talks What Comes Next",
+   "url": "https://wwd.com/sustainability/materials/surprice-outlook-kate-middleton-support-founder-r-sri-ram-1239469191",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T16:57:42+00:00",
+   "summary": "R. Sri Ram sees the Princess of Wales’s one-off DeMellier bag as an introduction to a broader business built around materials innovation and British-Indian collaboration.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8d40dd189f8d75d1",
+   "title": "Virginia Burlina Named Creative Director of Alexander McQueen, Succeeding Seán McGirr",
+   "url": "https://wwd.com/fashion-news/fashion-features/virginia-burlina-creative-director-alexander-mcqueen-kering-1239473130",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T16:47:47+00:00",
+   "summary": "Burlina, most recently head of design for men's and women's collections at Maison Margiela in Paris, will join the London-based fashion house on Wednesday.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ],
+   "title_zh": "Virginia Burlina 被任命为 Alexander McQueen 创意总监，接替 Seán McGirr"
+  },
+  {
+   "id": "2367eaee2e768290",
+   "title": "Target to Pay $13.5 Million to New York for Plastic Bag Violations",
+   "url": "https://wwd.com/business-news/retail/target-13-5-million-new-york-plastic-bag-violations-letitia-james-1239472968",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T16:41:14+00:00",
+   "summary": "The money will be used to enhance environmental efforts in the state.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b7bea839ee7d6384",
+   "title": "Authentic Brands Group acquires O’Neill IP",
+   "url": "https://www.retaildive.com/news/authentic-brands-group-acquires-oneill-ip/875957",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-01T16:37:00+00:00",
+   "summary": "La Jolla Group will continue licensing the O’Neill brand for core apparel categories in the U.S. through 2027, while Ethos Brands will become the licensee in 2028.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6d3832227e91de5b",
+   "title": "Ferragamo Introduces the F-80 Manufacture and Entrelacé Timepieces",
+   "url": "https://hypebeast.com/2026/11/ferragamo-introduces-the-f-80-manufacture-and-entrelace-timepieces",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T16:05:55+00:00",
+   "summary": "Ferragamo Introduces the F-80 Manufacture and Entrelacé TimepiecesA limited-edition regulator watch and a jewelry-inspired bracelet piece lead the house’s latest Swiss Made watch offerings. Ferragamo’s latest timepieces come as a pair with very different ideas about form. The…",
+   "topics": [],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "395f2928b82abbe4",
+   "title": "Inside Salvador Dalí’s Life in Fashion",
+   "url": "https://wwd.com/eye/people/salvador-dali-fashion-design-and-collaborations-1239425393",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T16:00:00+00:00",
+   "summary": "The Gala-Salvador Dalí Foundation is celebrating the Surrealist artist’s prolific output as a designer.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ],
+   "title_zh": "萨尔瓦多·达利时尚生活内幕"
+  },
+  {
+   "id": "ba73471ea6eae01a",
+   "title": "Skims hires familiar face for first marketing chief as brand scales globally",
+   "url": "https://www.retaildive.com/news/skims-hires-first-chief-marketing-officer-j-crew-vet-julia-collier/875980",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-01T15:58:00+00:00",
+   "summary": "Most recently chief marketing officer at J. Crew, Julia Collier previously served as senior vice president of marketing for the Kim Kardashian-founded brand.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "52cc2de6a5d24d7f",
+   "title": "The Top Sneaker Boots That Will Get You Through Winter",
+   "url": "https://wwd.com/footwear-news/sneaker-news/best-sneaker-boots-winter-2026-1239470406",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-01T15:49:59+00:00",
+   "summary": "Why settle for just one when you can get a shoe that will do both?",
+   "topics": [],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6667f11363461e7e",
+   "title": "Lily James Shines in Metallic Miu Miu Slingbacks and Crystal-Embellished Dress at 2026 Fashion Awards",
+   "url": "https://wwd.com/footwear-news/shoe-trends/lily-james-metallic-miu-miu-slingbacks-2026-fashion-awards-1239472499",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T15:46:05+00:00",
+   "summary": "James was outfitted in Miu Miu from head to toe for the London event.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ],
+   "title_zh": "莉莉·詹姆斯身着 Miu Miu 金属色露跟高跟鞋和水晶装饰礼服亮相 2026 年时尚大奖"
+  },
+  {
+   "id": "c04bf9f9271f9602",
+   "title": "Pamela Anderson Stepped Up Her Old Hollywood Aesthetic at the 2026 Fashion Awards",
+   "url": "https://wwd.com/pop-culture/celebrity-news/pamela-anderson-marilyn-monroe-hair-2026-fashion-awards-1239472510",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T15:44:16+00:00",
+   "summary": "The 59-year-old multihyphenate sported a fluffy Marilyn Monroe-esque bob on Monday night.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ],
+   "title_zh": "帕梅拉·安德森在 2026 年时尚大奖上升级其老好莱坞美学风格"
+  },
+  {
+   "id": "f7c3bd67dc00d8cf",
+   "title": "Animal-Inspired Elements Took on a New Shape at the 2026 Fashion Awards",
+   "url": "https://wwd.com/pop-culture/celebrity-news/animal-inspired-style-fashion-awards-2026-london-lily-james-1239472477",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T15:41:47+00:00",
+   "summary": "Lily James and Anna Sawai led the charge for runway designs featuring feathery style, furry pieces and more.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ],
+   "title_zh": "动物灵感元素在 2026 年时尚大奖上呈现新形态"
+  },
+  {
+   "id": "db4e6c16aa7c8b96",
+   "title": "EXCLUSIVE: David Farrugia’s Million-Dollar Bet on Uniform Object",
+   "url": "https://wwd.com/accessories-news/jewelry/david-farrugias-million-dollar-uniform-object-flagship-soho-1239472159",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T15:39:29+00:00",
+   "summary": "Coming off more than 50 percent annual growth, the independent New York fine jewelry house is bringing its founder’s vision to brick-and-mortar retail with a SoHo flagship.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b5dfdc7e5cc9a74a",
+   "title": "Suited Style Was Trending on the Gotham Awards 2026 Red Carpet",
+   "url": "https://wwd.com/pop-culture/celebrity-news/gotham-awards-2026-suits-trend-1239472382",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T15:29:11+00:00",
+   "summary": "See how Cara Delevingne and Esmé Creed-Miles, among others, fashioned the trend.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "47f9c1285ac0829d",
+   "title": "Are employees retailers’ best brand ambassadors?",
+   "url": "https://www.retaildive.com/news/retail-employees-brand-ambassadors-gap-davids-bridal/875535",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-01T15:13:00+00:00",
+   "summary": "Companies like Gap Inc. are leveraging their own staff to connect with customers on social media.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ],
+   "title_zh": "员工是零售商最佳的品牌大使吗？"
+  },
+  {
+   "id": "21c108f5ed279ec9",
+   "title": "Baltic's Stepgraph Pebble Lets You Match Your Caseback to Your Dial",
+   "url": "https://hypebeast.com/2026/12/baltic-stepgraph-pebble-watch-collection-labradorite-lapis-lazuli-red-tiger-eye-bloodstone-dials-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T15:00:41+00:00",
+   "summary": "Summary Baltic unveiled the 37mm Stepgraph Pebble chronograph collection in four natural stones.Assembled in Paris, it houses a hand-wound Sellita SW510-M caliber.Available to order today via the brand with optional stone casebacks. French independent watchmaker Baltic has…",
+   "topics": [],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "dd8946d11337df40",
    "title": "Tommy Hilfiger and Other Founders on What Makes Ronnie Fieg So Successful",
    "url": "https://wwd.com/footwear-news/shoe-features/ronnie-fieg-founders-award-fnaas-2026-opinion-1239466509",
@@ -58,7 +492,8 @@
      "engine": "",
      "retrieved_at": "2026-12-01T15:07:08+00:00"
     }
-   ]
+   ],
+   "title_zh": "BATEXPO 延期：工资战争如何重创孟加拉国发展势头"
   },
   {
    "id": "081bb39e911c4fe3",
@@ -92,6 +527,30 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-01T15:07:08+00:00"
+    }
+   ],
+   "title_zh": "Hed Mayner 解构版 Reebok NPC Boot 和 Insignia 运动鞋终于上市"
+  },
+  {
+   "id": "ed36ec430921a645",
+   "title": "New Arrivals From HBX: Cav Empt",
+   "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-cav-empt-2",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T14:53:20+00:00",
+   "summary": "Brand Information: Founded in Tokyo in 2011 by Sk8thing, Toby Feltwell, and Hishiyama Yutaka, Cav Empt (C.E.) blends Japanese streetwear with influences from science fiction, skateboarding, and underground music. Named after the Latin phrase “caveat emptor,” meaning “buyer…",
+   "topics": [],
+   "retrieved_at": "2026-12-01T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T17:07:08+00:00"
     }
    ]
   },
@@ -128,7 +587,8 @@
      "engine": "",
      "retrieved_at": "2026-12-01T15:07:08+00:00"
     }
-   ]
+   ],
+   "title_zh": "Ronnie Fieg 携 Kith 品牌 15 周年横幅出席 FNAA 首届创始人奖"
   },
   {
    "id": "d001fe35d9098276",
@@ -6494,9 +6954,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2674,
-   "runs": 14,
-   "items_run": 120
+   "elapsed_ms": 2447,
+   "runs": 15,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
@@ -6504,9 +6964,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3276,
-   "runs": 14,
-   "items_run": 180
+   "elapsed_ms": 3842,
+   "runs": 15,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -6514,9 +6974,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2294,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2227,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -6524,9 +6984,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1616,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 1702,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -6534,9 +6994,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7122,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 7352,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -6544,9 +7004,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1077,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1065,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -6554,9 +7014,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1148,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1201,
+   "runs": 15,
+   "items_run": 299
   },
   {
    "id": "retaildive",
@@ -6564,9 +7024,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1079,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -6574,30 +7034,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2783,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2720,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 213,
+  "items": 231,
   "by_topic": {
+   "fashion": 36,
    "research": 34,
-   "fashion": 31,
    "ai-video": 28,
    "tooling": 24,
-   "retail": 19,
+   "retail": 20,
    "beauty": 12
   },
   "by_kind": {
-   "news": 127,
+   "news": 145,
    "paper": 64,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 104,
+  "duplicates_in_run": 95,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-01T15:07:08+00:00",
+ "updated_at": "2026-12-01T17:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
