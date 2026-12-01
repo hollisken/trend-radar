@@ -3,6 +3,58 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "1a1e08785d7e8072",
+   "title": "Walmart Will Add $48B in Sales This Year: How CEO John Furner Will Keep That Momentum Up",
+   "url": "https://wwd.com/business-news/financial/john-furner-walmart-growth-ai-retail-innovation-1239474366",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T22:32:07+00:00",
+   "summary": "The still-new CEO is still introducing himself to Wall Street and on Tuesday was connecting with investors through a Morgan Stanley conference.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T23:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T23:07:08+00:00"
+    }
+   ],
+   "title_zh": "沃尔玛今年将增加480亿美元销售额：首席执行官约翰·弗纳如何保持这一势头"
+  },
+  {
+   "id": "15e450b25885e115",
+   "title": "Michael Caine’s Harry Palmer Redefined Spy Style",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/michael-caines-harry-palmer-redefined-spy-style-archive-1239474388",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T22:20:47+00:00",
+   "summary": "Michael Caine’s turn as Harry Palmer in the 1965 film “The Ipcress File” helped redefine a cool, understated British spy style.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T23:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T23:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "79b07f8a5947fe02",
    "title": "Fendi Presents Via by Gustav Craft at Design Miami 2026",
    "url": "https://wwd.com/eye/lifestyle/fendi-via-by-gustav-craft-design-miami-2026-1239474428",
@@ -7863,9 +7915,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2187,
-   "runs": 20,
-   "items_run": 180
+   "elapsed_ms": 2166,
+   "runs": 21,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -7873,8 +7925,8 @@
    "status": "error",
    "items": 15,
    "error": "http_403",
-   "elapsed_ms": 3628,
-   "runs": 20,
+   "elapsed_ms": 3661,
+   "runs": 21,
    "items_run": 255
   },
   {
@@ -7883,9 +7935,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2184,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2227,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -7893,9 +7945,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1600,
-   "runs": 20,
-   "items_run": 190
+   "elapsed_ms": 1720,
+   "runs": 21,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -7903,9 +7955,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6964,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 7064,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "glossy",
@@ -7913,9 +7965,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1069,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -7923,9 +7975,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1280,
-   "runs": 20,
-   "items_run": 389
+   "elapsed_ms": 4018,
+   "runs": 21,
+   "items_run": 407
   },
   {
    "id": "retaildive",
@@ -7933,9 +7985,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1082,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -7943,30 +7995,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1055,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 265,
+  "items": 267,
   "by_topic": {
    "fashion": 44,
    "research": 34,
    "ai-video": 28,
-   "retail": 24,
+   "retail": 25,
    "tooling": 24,
    "beauty": 13
   },
   "by_kind": {
-   "news": 179,
+   "news": 181,
    "paper": 64,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 91,
+  "duplicates_in_run": 95,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-01T22:07:08+00:00",
+ "updated_at": "2026-12-01T23:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
