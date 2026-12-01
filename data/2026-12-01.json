@@ -3,6 +3,171 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "1ed16b86f31f5d02",
+   "title": "Law Firm That Vanquished IEEPA Tariffs Could Be Gearing Up to Fight Trump’s Latest Proposed Duties",
+   "url": "https://wwd.com/sourcing-journal/industry-news/liberty-justice-center-lawsuit-section-301-excess-capacity-ieepa-court-international-trade-1239474109",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T20:00:23+00:00",
+   "summary": "The Liberty Justice Center, a non-profit public-interest law firm, is mulling a lawsuit against the federal government over the tariffs related to industrial excess capacity that were proposed last week.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T20:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T20:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0279720fe3529c0a",
+   "title": "Zendaya Kicks Off ‘Dune: Part Three’ Press Tour in Gray Monochrome Look With Sharp Miss Z Pumps",
+   "url": "https://wwd.com/footwear-news/shoe-trends/zendaya-dune-part-three-press-tour-gray-louboutin-pumps-1239473115",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T19:57:48+00:00",
+   "summary": "She wore the shoes with an Issey Miyake look from the spring 2027 collection.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T20:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T20:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5ef9d5e9b47b6023",
+   "title": "Hunter Schafer’s Latest ‘Blade Runner 2099’ Look Returned to Future Noir With Another Subtle Nod to the Original Film",
+   "url": "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-junya-watanabe-coat-blade-runner-2099-1239473953",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T19:56:12+00:00",
+   "summary": "The actress wore a design from Junya Watanabe's fall 2026 ready-to-wear collection.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T20:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T20:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "400750d926d7ef56",
+   "title": "Primark Makes Progress on Circular Fashion Goals",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/primark-makes-progress-on-circular-fashion-goals-report-1239473128",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T19:22:59+00:00",
+   "summary": "The retailer published its 2025/2026 Sustainability and Ethics Progress Report.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    },
+    {
+     "name": "sustainability",
+     "score": 0.5
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-01T20:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T20:07:11+00:00"
+    }
+   ],
+   "title_zh": "Primark在循环时尚目标方面取得进展"
+  },
+  {
+   "id": "3815f21aa7dc7a8d",
+   "title": "Shoe Brand Leaders on Their Winning Relationships With Bloomingdale’s",
+   "url": "https://wwd.com/footwear-news/shoe-features/bloomingdales-shoe-brand-executive-remarks-fnaas-2026-1239473922",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-01T19:15:00+00:00",
+   "summary": "Six footwear executives show support to the company ahead of its Retailer of the Year honor at the 2026 FNAAs.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-01T20:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T20:07:11+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T20:07:11+00:00"
+    }
+   ],
+   "title_zh": "鞋类品牌领袖谈其与Bloomingdale’s的成功合作关系"
+  },
+  {
+   "id": "ae37a3efd04a1a19",
+   "title": "A New Height of Updo Was All the Rage at the 2026 Gotham Film Awards",
+   "url": "https://wwd.com/pop-culture/celebrity-news/mid-level-updo-hair-2026-gotham-film-awards-1239473326",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T19:09:31+00:00",
+   "summary": "Inde Navarrette and Zoe Saldaña were among the stars sporting mid-level buns and twists.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T20:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T20:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "4060fd4049375a4f",
    "title": "Why LVMH Has Dropped Out of Bidding for Giorgio Armani Stake",
    "url": "https://wwd.com/business-news/mergers-acquisitions/why-lvmh-has-dropped-out-of-giorgio-armani-stake-bidding-1239473954",
@@ -7398,9 +7563,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2479,
-   "runs": 17,
-   "items_run": 150
+   "elapsed_ms": 2166,
+   "runs": 18,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -7408,9 +7573,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3442,
-   "runs": 17,
-   "items_run": 225
+   "elapsed_ms": 3484,
+   "runs": 18,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -7418,9 +7583,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2600,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2213,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -7428,9 +7593,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1552,
-   "runs": 17,
-   "items_run": 160
+   "elapsed_ms": 1575,
+   "runs": 18,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -7438,9 +7603,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7082,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 7073,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -7448,9 +7613,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1063,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -7458,9 +7623,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1366,
-   "runs": 17,
-   "items_run": 335
+   "elapsed_ms": 1153,
+   "runs": 18,
+   "items_run": 353
   },
   {
    "id": "retaildive",
@@ -7468,9 +7633,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1082,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -7478,30 +7643,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3134,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1052,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 247,
+  "items": 253,
   "by_topic": {
-   "fashion": 41,
+   "fashion": 42,
    "research": 34,
    "ai-video": 28,
+   "retail": 24,
    "tooling": 24,
-   "retail": 23,
    "beauty": 12
   },
   "by_kind": {
-   "news": 161,
+   "news": 167,
    "paper": 64,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 102,
+  "duplicates_in_run": 104,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-01T19:07:12+00:00",
+ "updated_at": "2026-12-01T20:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
