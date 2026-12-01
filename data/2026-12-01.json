@@ -3,6 +3,134 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "dd8946d11337df40",
+   "title": "Tommy Hilfiger and Other Founders on What Makes Ronnie Fieg So Successful",
+   "url": "https://wwd.com/footwear-news/shoe-features/ronnie-fieg-founders-award-fnaas-2026-opinion-1239466509",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-01T15:00:00+00:00",
+   "summary": "Kith's lead man is being recognized with the inaugural FNAA Founders Award.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T15:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T15:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T15:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "db4328a89e7608fa",
+   "title": "BATEXPO Postponed: How the War On Wages Has Ravaged Bangladesh’s Momentum",
+   "url": "https://wwd.com/sourcing-journal/trade/batexpo-postponed-wages-labor-bangladesh-rmg-apparel-production-trade-1239470453",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T15:00:00+00:00",
+   "summary": "Originally scheduled for Nov. 18, the silver edition of Bangladesh Apparel and Textile Exposition was unexpectedly postponed just weeks before it was due to begin.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-01T15:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T15:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "081bb39e911c4fe3",
+   "title": "Hed Mayner’s Deconstructed Reebok NPC Boot and Insignia Sneaker Are Finally Here",
+   "url": "https://wwd.com/footwear-news/sneaker-news/hed-mayner-reebok-npc-boot-insignia-sneaker-release-date-1239472128",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-01T15:00:00+00:00",
+   "summary": "The shoes were first revealed at the designer's fall/winter 2026 runway show at Pitti Uomo in June.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-01T15:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T15:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T15:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "92accbf8cfaa8218",
+   "title": "Ronnie Fieg Rides a Banner 15th Year for Kith Into FNAA’s Inaugural Founders Award",
+   "url": "https://wwd.com/footwear-news/shoe-features/ronnie-fieg-founder-award-fnaas-2026-1239466134",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-01T14:30:00+00:00",
+   "summary": "Fieg continues to push the brand and retailer into new realms and heights.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-01T15:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T15:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T15:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "d001fe35d9098276",
    "title": "Mapping Beauty’s Future: From Selfie Beauty to Self Beauty",
    "url": "https://wwd.com/beauty-industry-news/beauty-features/cosmoprof-from-selfie-beauty-to-self-beauty-1239472376",
@@ -27,6 +155,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-01T14:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8ad3712fc6ffe5c8",
+   "title": "Hublot and Jeff Koons Unveil a $1.2 Million USD High Jewelry MP-14 Origin",
+   "url": "https://hypebeast.com/2026/12/hublot-mp-14-origin-by-jeff-koons-high-jewelry-sapphire-yellow-gold-44mm-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T14:00:41+00:00",
+   "summary": "Summary Hublot unveils a one-of-one High Jewelry MP-14 Origin by Jeff Koons at Miami Art Week.Its 44mm blue sapphire case pairs with 525 baguette-cut gems and a central tourbillon.The Gazing Ball -inspired piece retails for $1,205,000 USD. At Miami Art Week, Hublot unveiled the…",
+   "topics": [],
+   "retrieved_at": "2026-12-01T15:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T15:07:08+00:00"
     }
    ]
   },
@@ -6340,22 +6491,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_429",
-   "elapsed_ms": 2276,
-   "runs": 13,
-   "items_run": 110
+   "error": "",
+   "elapsed_ms": 2674,
+   "runs": 14,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 18304,
-   "runs": 13,
-   "items_run": 165
+   "error": "",
+   "elapsed_ms": 3276,
+   "runs": 14,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -6363,9 +6514,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2192,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2294,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -6373,9 +6524,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1606,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 1616,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -6383,9 +6534,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7089,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 7122,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -6393,9 +6544,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1066,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1077,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -6403,9 +6554,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1140,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1148,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "retaildive",
@@ -6413,9 +6564,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1112,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1073,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -6423,30 +6574,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2674,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2783,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 208,
+  "items": 213,
   "by_topic": {
    "research": 34,
-   "fashion": 29,
+   "fashion": 31,
    "ai-video": 28,
    "tooling": 24,
-   "retail": 18,
+   "retail": 19,
    "beauty": 12
   },
   "by_kind": {
-   "news": 122,
+   "news": 127,
    "paper": 64,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 80,
+  "duplicates_in_run": 104,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-01T14:07:07+00:00",
+ "updated_at": "2026-12-01T15:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
