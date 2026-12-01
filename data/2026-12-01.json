@@ -3,6 +3,112 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "373d9343eb12474f",
+   "title": "Pantone Reveals ‘Aqua Splash’ as 2027 Color of the Year",
+   "url": "https://wwd.com/eye/lifestyle/pantone-2027-color-of-the-year-aqua-splash-1239470856",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T11:00:00+00:00",
+   "summary": "The bright blue-green hue represents a refreshing and revitalizing shade and a fresh vision.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T11:07:22+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T11:07:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5324ff61c0d61455",
+   "title": "Prada Group Rebrands as 1913 Group",
+   "url": "https://wwd.com/fashion-news/designer-luxury/prada-group-rebrands-new-identity-1913-group-1239472334",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T10:34:52+00:00",
+   "summary": "The new moniker of the Italian luxury group reflects its expanded portfolio following the Versace acquisition and comprises Prada, Miu Miu, Church’s, Car Shoe, Marchesi 1824 and Luna Rossa.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T11:07:22+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T11:07:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ddda4310414ac51a",
+   "title": "TVR Taps Lotus to Finally Bring the V8 Griffith to Life",
+   "url": "https://hypebeast.com/2026/12/tvr-griffith-v8-lotus-revival-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T10:03:33+00:00",
+   "summary": "Summary TVR will build the Griffith at Lotus’ Hethel Performance Hub.The coupe retains its manual 5.0-liter V8 alongside refreshed styling and cabin tech.Testing begins soon, targeting 2028 customer deliveries. The historic British marque TVR is officially back, partnering with…",
+   "topics": [],
+   "retrieved_at": "2026-12-01T11:07:22+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T11:07:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "624c62895d553976",
+   "title": "Inside HAPPENING: How Oscar Wang Is Building Shanghai’s Next Cultural Landmark for Future Toy Collectibles",
+   "url": "https://hypebeast.com/2026/12/oscar-wang-happening-shanghai-opening-interview",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T09:45:03+00:00",
+   "summary": "Shanghai’s retail landscape has seen countless hype boutiques, but few capture the multidisciplinary spirit of legendary cultural epicenters like Paris’ Colette. Enter HAPPENING (哈玩社), a new multi-hyphenate concept masterminded by artist and designer Oscar Wang.Occupying a…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    },
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-01T11:07:22+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T11:07:22+00:00"
+    }
+   ],
+   "title_zh": "独家揭秘：王嘉尔如何打造上海未来玩具收藏新文化地标"
+  },
+  {
    "id": "14886af3f77455db",
    "title": "The Rock Teases His WWE Retirement by Leaving His Sunglasses and Mic in the Ring",
    "url": "https://hypebeast.com/2026/12/the-rock-teases-wwe-retirement-at-survivor-series",
@@ -666,6 +772,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-01T05:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bb46538c5f8b6272",
+   "title": "Instagram Reels and product demos are coming out ahead in creator content",
+   "url": "https://www.glossy.co/beauty/instagram-reels-and-product-demos-are-coming-out-ahead-in-creator-content",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-01T05:00:00+00:00",
+   "summary": "As brands take different approaches to creator content, Glossy took a look at what formats and platforms are paying off the most.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T11:07:22+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T11:07:22+00:00"
     }
    ]
   },
@@ -5811,9 +5940,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2115,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2522,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -5821,9 +5950,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3506,
-   "runs": 10,
-   "items_run": 150
+   "elapsed_ms": 3379,
+   "runs": 11,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -5831,9 +5960,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2196,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2223,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
@@ -5841,9 +5970,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1880,
-   "runs": 10,
-   "items_run": 90
+   "elapsed_ms": 1664,
+   "runs": 11,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -5851,9 +5980,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6699,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 6970,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -5861,9 +5990,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1073,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -5871,9 +6000,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1143,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1164,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "retaildive",
@@ -5881,9 +6010,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1107,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1065,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -5891,30 +6020,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1056,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 189,
+  "items": 194,
   "by_topic": {
    "research": 34,
    "ai-video": 28,
-   "fashion": 24,
+   "fashion": 25,
    "tooling": 22,
    "retail": 18,
    "beauty": 10
   },
   "by_kind": {
-   "news": 105,
+   "news": 110,
    "paper": 64,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-01T10:07:09+00:00",
+ "updated_at": "2026-12-01T11:07:22+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
