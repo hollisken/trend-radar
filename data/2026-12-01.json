@@ -3,6 +3,81 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "7003e99eb6bc326a",
+   "title": "From Console to Course: Min Woo Lee and lululemon Bring “Chef Woozy” to Life in a New Gaming-Inspired Capsule",
+   "url": "https://hypebeast.com/2026/11/lululemon-min-woo-lee-let-him-cook-capsule-interview-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T02:30:28+00:00",
+   "summary": "lululemon and Australian No. 1 golfer Min Woo Lee have teamed up for Let Him Cook, a four-piece golf-inspired capsule launching exclusively in Australia on December 1. Co-designed with the lululemon Ambassador, the collection draws from Lee’s love of video gaming—a pastime he…",
+   "topics": [],
+   "retrieved_at": "2026-12-01T03:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T03:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "067e0c5ed9977517",
+   "title": "Kelly Osbourne Brings Glittering Platforms And Semi-Sheer Style to 2026 Fashion Awards",
+   "url": "https://wwd.com/footwear-news/shoe-trends/kelly-osbourne-platform-sandals-2026-fashion-awards-1239471878",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T01:44:05+00:00",
+   "summary": "Osbourne paired the shoes with an emerald and black dress which also featured a high-shine finish.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T03:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T03:07:13+00:00"
+    }
+   ],
+   "title_zh": "凯莉·奥斯本亮相2026年时尚大奖，身着闪亮厚底鞋与半透视风格造型"
+  },
+  {
+   "id": "c4b4e47e10088790",
+   "title": "Sophie Okonedo Takes Pom-Poms to Dramatic New Lengths in Givenchy by Sarah Burton at the 2026 Gotham Awards",
+   "url": "https://wwd.com/pop-culture/celebrity-news/sophie-okonedo-givenchy-outfit-gotham-awards-2026-1239471828",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T01:39:51+00:00",
+   "summary": "The \"Clarissa\" actress experimented with shades of blue and contrasting textures in a fall 2026 runway look.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T03:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T03:07:13+00:00"
+    }
+   ]
+  },
+  {
    "id": "709b1f9ec0debb3d",
    "title": "Julianne Moore Goes Strapless on the Gotham Awards 2026 Red Carpet",
    "url": "https://wwd.com/pop-culture/celebrity-news/julianne-moore-strapless-dress-gotham-awards-2026-1239470060",
@@ -1545,6 +1620,41 @@
    }
   },
   {
+   "id": "d53e98ed65f00351",
+   "title": "CrossSwitch: Can Video Generators Combine Evidence Split Across Videos?",
+   "url": "http://arxiv.org/abs/2611.39078v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-28T20:06:52+00:00",
+   "summary": "CrossSwitch tests cross-video reasoning in generation: producing a view whose attributes require evidence split across two input videos. Existing generation benchmarks do not directly test this dependence. In our controlled task, one video reveals two cubes' colored patches…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T03:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T03:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Sara Ghazanfari",
+     "Farshad Khorrami",
+     "Prashanth Krishnamurthy"
+    ]
+   }
+  },
+  {
    "id": "37ea8ca769ef129b",
    "title": "Winners and losers of Black Friday 2026",
    "url": "https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821",
@@ -1566,6 +1676,41 @@
      "retrieved_at": "2026-12-01T00:07:06+00:00"
     }
    ]
+  },
+  {
+   "id": "37ddb35084639ec7",
+   "title": "LandV: Multimodal World Modeling for Autonomous Driving via Modality-Aligned Asymmetric Dual-Stream Architecture",
+   "url": "http://arxiv.org/abs/2611.38945v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-28T16:11:26+00:00",
+   "summary": "Joint video-LiDAR generation is essential for multimodal driving world models to simulate dynamic scenes with consistent visual and geometric observations. However, existing approaches either compromise modality-specific modeling through shared generative backbones or limit…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T03:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T03:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jiasong Feng",
+     "Chen Liu",
+     "Zhanjie Zhang"
+    ]
+   }
   },
   {
    "id": "7ee93fb7acae5590",
@@ -1603,6 +1748,76 @@
      "ai-engineering",
      "ai-model",
      "ai-tools"
+    ]
+   }
+  },
+  {
+   "id": "67a1f88618a5c784",
+   "title": "Taming Video Generative Models for One-Step Mask-Free Video Overlay Removal",
+   "url": "http://arxiv.org/abs/2611.38788v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-28T12:42:54+00:00",
+   "summary": "Video overlay removal aims to recover clean footage obscured by overlays such as subtitles, watermarks, and logos. Existing methods often require multiple inference steps and input masks. We present SmartEraser, which adapts a video generative model for one-step mask-free…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T03:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T03:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zijie Lou",
+     "Xiangwei Feng",
+     "Jifei Che"
+    ]
+   }
+  },
+  {
+   "id": "689e7c16cd0087cb",
+   "title": "DexWM-Bench: Evaluating Fine-Grained Control and Interaction Fidelity for Dexterous World Models",
+   "url": "http://arxiv.org/abs/2611.38699v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-28T09:52:44+00:00",
+   "summary": "World models for dexterous manipulation promise to support planning and policy learning by predicting the consequences of robot actions. Their utility depends on faithfully capturing fine-grained finger motions and hand-object interactions, where small control differences can…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T03:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T03:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xinyi Chen",
+     "Bin Wang",
+     "Zhongxi Chen"
     ]
    }
   },
@@ -3667,9 +3882,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2825,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2488,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3677,9 +3892,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3067,
-   "runs": 3,
-   "items_run": 45
+   "elapsed_ms": 3595,
+   "runs": 4,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3687,9 +3902,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2634,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2200,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3697,9 +3912,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1476,
-   "runs": 3,
-   "items_run": 20
+   "elapsed_ms": 1591,
+   "runs": 4,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3707,9 +3922,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6978,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 6851,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3717,9 +3932,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1079,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1074,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3727,9 +3942,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1176,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1134,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "retaildive",
@@ -3737,9 +3952,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1113,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3747,30 +3962,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1652,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1051,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 121,
+  "items": 128,
   "by_topic": {
    "tooling": 21,
-   "fashion": 17,
-   "research": 15,
+   "research": 19,
+   "fashion": 18,
    "retail": 14,
    "ai-video": 12,
    "beauty": 7
   },
   "by_kind": {
-   "news": 72,
-   "paper": 29,
+   "news": 75,
+   "paper": 33,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 105,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-01T02:07:05+00:00",
+ "updated_at": "2026-12-01T03:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
