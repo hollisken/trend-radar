@@ -3,6 +3,75 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "709b1f9ec0debb3d",
+   "title": "Julianne Moore Goes Strapless on the Gotham Awards 2026 Red Carpet",
+   "url": "https://wwd.com/pop-culture/celebrity-news/julianne-moore-strapless-dress-gotham-awards-2026-1239470060",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T01:27:51+00:00",
+   "summary": "Moore is nominated for her leading performance in \"The Debut.\"",
+   "topics": [],
+   "retrieved_at": "2026-12-01T02:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T02:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "66af7e925fa3d459",
+   "title": "Parker Posey Brings Her Brand of Eccentric Glamour to the 2026 Gotham Awards in Tory Burch",
+   "url": "https://wwd.com/pop-culture/celebrity-news/parker-posey-tory-burch-dress-gotham-awards-2026-1239471774",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T01:06:38+00:00",
+   "summary": "The \"Wild Horse Nine\" actress was styled by Leith Clark.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T02:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T02:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a662cb0157cd9af9",
+   "title": "Zoe Saldaña Slithers in Sculptural Saint Laurent Snake Heels at the 2026 Gotham Awards",
+   "url": "https://wwd.com/footwear-news/shoe-trends/zoe-saldana-saint-laurent-snake-heels-2026-gotham-awards-1239471731",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T00:44:05+00:00",
+   "summary": "She was accompanied by husband Marco Perego.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T02:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T02:07:05+00:00"
+    }
+   ]
+  },
+  {
    "id": "485b0f68489458f3",
    "title": "Inde Navarrette Plays With Proportions and Peekaboo Details in Alaïa at the 2026 Gotham Awards",
    "url": "https://wwd.com/pop-culture/celebrity-news/inde-navarrette-alaia-dress-gotham-awards-2026-1239470085",
@@ -50,6 +119,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-01T00:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "52e54829c8fdd842",
+   "title": "Julia Stiles Gives Modern Greek Goddess Dressing a Metallic Finish at the 2026 Gotham Awards",
+   "url": "https://wwd.com/footwear-news/shoe-trends/julia-stiles-metallic-shoes-gotham-awards-2026-1239471364",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-11-30T23:05:44+00:00",
+   "summary": "The \"Dancing With the Stars\" Season 35 contestant paired her flowing gown with high-shine footwear for Monday night's ceremony in New York City.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T02:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T02:07:05+00:00"
     }
    ]
   },
@@ -1515,6 +1607,45 @@
    }
   },
   {
+   "id": "f5a723ca568d394f",
+   "title": "Dreaming in Distribution: Understanding the Out-of-Distribution Capabilities of Video Generation Models",
+   "url": "http://arxiv.org/abs/2611.38491v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-28T03:57:43+00:00",
+   "summary": "Video Generation Models (VGMs) synthesize visually plausible motion, yet it remains unclear whether they can accurately continue an observed scene when impending physical cues point toward an unintentional action rather than a routine activity. To this end, we introduce the…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T02:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T02:07:05+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Rohith Peddi",
+     "Shravan Shanmugam",
+     "Likhitha Pallapothula"
+    ]
+   }
+  },
+  {
    "id": "a3fdcb5642d8ce52",
    "title": "longduyngn/Virtual-TryOn-ComfyUI",
    "url": "https://github.com/longduyngn/Virtual-TryOn-ComfyUI",
@@ -1545,6 +1676,80 @@
     "stars": 0,
     "language": "Python",
     "topics": []
+   }
+  },
+  {
+   "id": "24cb13c03b72da86",
+   "title": "Beyond Copy-Paste: How Well Do Subject-Driven Video Models Understand Their Subjects?",
+   "url": "http://arxiv.org/abs/2611.38456v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-28T02:51:49+00:00",
+   "summary": "Subject-driven video generation aims to produce videos that incorporate user-provided reference subjects. Current evaluation uses free generation followed by reference-similarity scoring, which rewards a shortcut: models can score highly by reproducing visible cues from the…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T02:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T02:07:05+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zun Wang",
+     "Kenan Deng",
+     "Daniel Blackburn"
+    ]
+   }
+  },
+  {
+   "id": "c1d8e8cb867bfa6c",
+   "title": "VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+   "url": "http://arxiv.org/abs/2611.38151v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-27T19:00:03+00:00",
+   "summary": "Executable environments let coding agents improve themselves; the key is reliable program verification. In code-to-video generation, an LLM director writes a 3D scene program that a video model renders realistically. Coupling geometry, physics, motion and camera, this complex…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T02:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T02:07:05+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Cheng Chen",
+     "Yi Tan",
+     "Tianrun Chen"
+    ]
    }
   },
   {
@@ -2711,6 +2916,44 @@
    }
   },
   {
+   "id": "fb55758c42e6c169",
+   "title": "TERZI: Three-dimensional Garment Generation and Retargeting via Optimization-free Inference",
+   "url": "http://arxiv.org/abs/2611.38028v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-24T14:17:23+00:00",
+   "summary": "Virtual try-on, animation and garment retargeting need clothing as an independent asset, yet single-image methods either fuse body and clothing into one surface or recover garments through per-subject optimization taking 10--46 minutes per image followed by post-hoc collision…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T02:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T02:07:05+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Emirhan Bilgic",
+     "Riza Alp Guler"
+    ]
+   }
+  },
+  {
    "id": "ef717d3d22d4db8b",
    "title": "How Dibs Beauty uses heat maps to optimize its Ulta Beauty presence",
    "url": "https://www.glossy.co/beauty/how-dibs-beauty-uses-heat-maps-to-optimize-its-ulta-beauty-presence",
@@ -3424,9 +3667,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2508,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2825,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3434,9 +3677,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 4973,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 3067,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3444,9 +3687,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2181,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2634,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3454,9 +3697,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1520,
-   "runs": 2,
-   "items_run": 10
+   "elapsed_ms": 1476,
+   "runs": 3,
+   "items_run": 20
   },
   {
    "id": "github_video",
@@ -3464,9 +3707,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7035,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6978,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3474,9 +3717,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1079,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3484,9 +3727,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1150,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1176,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "retaildive",
@@ -3494,9 +3737,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1100,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1070,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3504,30 +3747,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1515,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1652,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 113,
+  "items": 121,
   "by_topic": {
    "tooling": 21,
-   "fashion": 16,
-   "research": 14,
+   "fashion": 17,
+   "research": 15,
    "retail": 14,
-   "ai-video": 10,
+   "ai-video": 12,
    "beauty": 7
   },
   "by_kind": {
-   "news": 68,
-   "paper": 25,
+   "news": 72,
+   "paper": 29,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 101,
+  "duplicates_in_run": 105,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-01T01:07:12+00:00",
+ "updated_at": "2026-12-01T02:07:05+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
