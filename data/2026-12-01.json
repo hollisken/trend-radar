@@ -3,6 +3,176 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "4060fd4049375a4f",
+   "title": "Why LVMH Has Dropped Out of Bidding for Giorgio Armani Stake",
+   "url": "https://wwd.com/business-news/mergers-acquisitions/why-lvmh-has-dropped-out-of-giorgio-armani-stake-bidding-1239473954",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T19:04:53+00:00",
+   "summary": "The French group was concerned about profitability and limited growth prospects for the Italian fashion house amid a prolonged slump in luxury spending, sources said.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-01T19:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T19:07:12+00:00"
+    }
+   ],
+   "title_zh": "LVMH为何退出对乔治·阿玛尼股权的竞标"
+  },
+  {
+   "id": "50ef985d4af00d4b",
+   "title": "Who Gets to Decide Fashion’s Next Colors?",
+   "url": "https://wwd.com/sourcing-journal/industry-news/osca-open-source-color-forecasting-fashion-textiles-2-1239469934",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T19:00:00+00:00",
+   "summary": "Three former WGSN colleagues are developing a free color-forecasting resource grounded in practitioners’ research and creative judgment.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T19:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T19:07:12+00:00"
+    }
+   ],
+   "title_zh": "谁来决定时尚界的下一波流行色？"
+  },
+  {
+   "id": "c8d1fca170eb80d8",
+   "title": "Kith Gets Its Own Moon Boot Collab for Annual ‘Kithmas’ Launch",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/kith-moon-boot-icon-low-release-date-kithmas-1239474040",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-01T18:59:22+00:00",
+   "summary": "The limited-edition shoe is an update to Moon Boot’s signature Icon Low silhouette.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T19:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T19:07:12+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T19:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3411b5c2f01ed1dd",
+   "title": "Key Highlights in 2026 by Amer Sports’ Three Brands Helped it Win the Company of the Year Award at the 2026 FNAAs",
+   "url": "https://wwd.com/footwear-news/shoe-features/amer-sports-company-of-the-year-award-fnaas-2026-1239468604",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-01T18:54:26+00:00",
+   "summary": "Winning moves this year by Amer Sports' three brands.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T19:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T19:07:12+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T19:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c726379d54f28b63",
+   "title": "Tech Tuesday: Bridging Strategy, Science and AI Shopping Agents",
+   "url": "https://wwd.com/sourcing-journal/industry-news/bridging-strategy-science-and-ai-shopping-agents-1239473347",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T18:28:58+00:00",
+   "summary": "Technology is being used to enhance business intelligence as well as making fashion more functional.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T19:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T19:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "af4d2bddabafaa61",
+   "title": "Christian Louboutin’s Holiday Gift Guide: Luxury Essentials & Standout Statements",
+   "url": "https://hypebeast.com/2026/12/christian-louboutins-holiday-gift-guide-2026-luxury-essentials",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T18:00:35+00:00",
+   "summary": "Holiday gift shopping is an annual dilemma for many, especially when shopping for people of different walks of life, styles, and generations. Under Men's Creative Director Jaden Smith, Christian Louboutin’s recently refreshed collection offers a versatile range of shoes, leather…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-01T19:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T19:07:12+00:00"
+    }
+   ],
+   "title_zh": "克里斯提·鲁布托节日礼物指南：奢华必备单品与个性宣言"
+  },
+  {
    "id": "c3fe10206772067e",
    "title": "How Bloomingdale’s Thriving Shoe Business Led to Its FNAA Retailer of the Year Award",
    "url": "https://wwd.com/footwear-news/shoe-features/bloomingdales-retailer-of-the-year-award-fnaas-2026-1239473491",
@@ -37,6 +207,29 @@
     }
    ],
    "title_zh": "Bloomingdale’s鞋类业务蓬勃发展，荣获FNAA年度零售商大奖"
+  },
+  {
+   "id": "384142281b8df10e",
+   "title": "Legendary Oscar-Winning Actor Sir Michael Caine Dies at 93",
+   "url": "https://hypebeast.com/2026/12/legendary-oscar-winning-actor-sir-michael-caine-dies-at-93",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T17:56:01+00:00",
+   "summary": "Summary Two-time Academy Award winner Sir Michael Caine has passed away peacefully at his home in London at the age of 93Over a storied six-decade career encompassing 160 films, Caine earned Best Supporting Actor Oscars for 'Hannah and Her Sisters' and 'The Cider House Rules'The…",
+   "topics": [],
+   "retrieved_at": "2026-12-01T19:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T19:07:12+00:00"
+    }
+   ]
   },
   {
    "id": "e796fc10aff295c2",
@@ -7205,9 +7398,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2694,
-   "runs": 16,
-   "items_run": 140
+   "elapsed_ms": 2479,
+   "runs": 17,
+   "items_run": 150
   },
   {
    "id": "arxiv_video",
@@ -7215,9 +7408,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3348,
-   "runs": 16,
-   "items_run": 210
+   "elapsed_ms": 3442,
+   "runs": 17,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -7225,9 +7418,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2679,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2600,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -7235,9 +7428,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1743,
-   "runs": 16,
-   "items_run": 150
+   "elapsed_ms": 1552,
+   "runs": 17,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -7245,9 +7438,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6844,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 7082,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -7255,9 +7448,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1062,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -7265,9 +7458,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1190,
-   "runs": 16,
-   "items_run": 317
+   "elapsed_ms": 1366,
+   "runs": 17,
+   "items_run": 335
   },
   {
    "id": "retaildive",
@@ -7275,9 +7468,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1083,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1085,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -7285,15 +7478,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2848,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 3134,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 240,
+  "items": 247,
   "by_topic": {
-   "fashion": 38,
+   "fashion": 41,
    "research": 34,
    "ai-video": 28,
    "tooling": 24,
@@ -7301,7 +7494,7 @@
    "beauty": 12
   },
   "by_kind": {
-   "news": 154,
+   "news": 161,
    "paper": 64,
    "repo": 22
   },
@@ -7309,6 +7502,6 @@
   "duplicates_in_run": 102,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-01T18:07:09+00:00",
+ "updated_at": "2026-12-01T19:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
