@@ -3,6 +3,116 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "a56c7b4ea2abf5c1",
+   "title": "A Ma Maniére Turns Up the Saturation on a Six-Pair Nike Air Force 1 Low Pack",
+   "url": "https://hypebeast.com/2026/12/a-ma-maniere-nike-air-force-1-low-collab-io1543-200-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T07:34:10+00:00",
+   "summary": "Name: A Ma Maniére x Nike Air Force 1 LowColorway: Multi-colorSKU: IO1543-200MSRP: $150 USDRelease Date: Holiday 2026Where to Buy: A Ma ManiéreA Ma Maniére is joining forces with Nike once again to put an elevated spin on the Air Force 1 Low. Spanning six distinct colorways, the…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "title_zh": "A Ma Maniére 推出六双装 Nike Air Force 1 Low 系列，色彩饱和度拉满"
+  },
+  {
+   "id": "efc36283fff8349e",
+   "title": "EXCLUSIVE: Unibail-Rodamco-Westfield Rebrands as Westfield Group, Expands Data and AI Strategy",
+   "url": "https://wwd.com/business-news/retail/westfield-group-rebrands-expands-ai-data-retail-strategy-1239469369",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T07:00:00+00:00",
+   "summary": "The shopping center operator is aligning its corporate identity with its consumer-facing brand as it develops data services for retailers and pursues U.S. growth with luxury brands.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "title_zh": "独家：Unibail-Rodamco-Westfield 更名为 Westfield Group，扩展数据与 AI 战略"
+  },
+  {
+   "id": "25f405d14517d9b4",
+   "title": "Jacquemus Teams Up With Moon Boot to Reimagine the Iconic Snow Boot in Soft Felt",
+   "url": "https://hypebeast.com/2026/11/jacquemus-moon-boot",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T06:28:52+00:00",
+   "summary": "Jacquemus and heritage footwear brand Moon Boot have launched their third collaboration, introducing two new après-ski boots. This season, the Jacquemus x Moon Boot collection reimagines Moon Boot's signature Icon Low snow boot in a soft felt material. The new release arrives in…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "title_zh": "Jacquemus 携手 Moon Boot，以柔软毛毡重塑标志性雪地靴"
+  },
+  {
+   "id": "2ac86d7cd2c000ea",
+   "title": "FULLCOUNT Releases a World-Exclusive 16-Piece M43 Setup",
+   "url": "https://hypebeast.com/2026/12/fullcount-m43-otakara-nyc-limited-16-pieces-worldwide-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T06:28:30+00:00",
+   "summary": "Japanese denim brand FULLCOUNT is set to release a collaborative setup with OTAKARA NYC, a brand helmed by New York-based hand embroidery artist Satoshi Suzuki. The release features a jacket and trousers based on the military M43 model, limited to just 16 pieces worldwide.This…",
+   "topics": [],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ]
+  },
+  {
    "id": "ede3699f3778285a",
    "title": "For Its Encore to ‘Louvre Couture,’ the Museum Is Tackling Objects and Contemporary Art",
    "url": "https://wwd.com/pop-culture/culture-news/louvre-exhibition-objects-contemporary-art-pompidou-2027-1239466925",
@@ -995,6 +1105,45 @@
    ]
   },
   {
+   "id": "14393afaed3f1fc5",
+   "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+   "url": "http://arxiv.org/abs/2611.41909v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T18:59:50+00:00",
+   "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xu He",
+     "Runqi Wang",
+     "Hejia Chen"
+    ]
+   }
+  },
+  {
    "id": "a10e294354a02a58",
    "title": "Caitlin Clark’s Nike Christmas Sneakers Pay Homage to One of Kobe Bryant’s Most Popular Shoes",
    "url": "https://wwd.com/footwear-news/sneaker-news/nike-caitlin-1-christmas-release-date-ja4289-300-1239470157",
@@ -1044,6 +1193,110 @@
      "retrieved_at": "2026-12-01T00:07:06+00:00"
     }
    ]
+  },
+  {
+   "id": "71f299b4711579c7",
+   "title": "Anchor the Man, Move the Camera",
+   "url": "http://arxiv.org/abs/2611.41760v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T18:00:46+00:00",
+   "summary": "Existing camera-controlled video generation methods often fail when a person is the main subject. Due to the ambiguous implicit camera representation or inaccurate explicit geometry estimation, the generated video often displays incoherent camera changes between the human and…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yuntian Ke",
+     "Weijie Lyu",
+     "Shuo Chen"
+    ]
+   }
+  },
+  {
+   "id": "7d435cf460463641",
+   "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+   "url": "http://arxiv.org/abs/2611.41729v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T17:44:56+00:00",
+   "summary": "Embodied navigation requires spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hongjin Chen",
+     "Liangwei Qin",
+     "Shaojie Ren"
+    ]
+   }
+  },
+  {
+   "id": "fdd13e624fd24323",
+   "title": "Decoupled Adaptation, Joint Alteration: Instruction-Guided Audio-Video Editing Made Simple",
+   "url": "http://arxiv.org/abs/2611.41728v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T17:44:54+00:00",
+   "summary": "Recent advances in audio-video generation have demonstrated strong capabilities in jointly modeling visual content and sound. However, instruction-guided editing of existing audio-video content remains challenging, as it requires coordinated modifications to both modalities…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yujia Hu",
+     "Songhua Liu"
+    ]
+   }
   },
   {
    "id": "7c6d950cd7718a64",
@@ -1125,6 +1378,76 @@
    ]
   },
   {
+   "id": "f8b2f8245048955c",
+   "title": "Generative Models are Generalist Multi-Task Dense Predictors",
+   "url": "http://arxiv.org/abs/2611.41576v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T16:37:06+00:00",
+   "summary": "Transferring pretrained video generators to dense perception involves a central design choice: how to expose their learned representations to multi-task dense predictions. A common approach is to share not only the generative backbone but also its synthesis output space, casting…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yangyang Xu",
+     "Yingjie Wang",
+     "Xi Ye"
+    ]
+   }
+  },
+  {
+   "id": "640520af4cc587c8",
+   "title": "Blur2Dynamics: Adapting Video Encoders to Infer Latent-Video Features from a Single Blurred Image",
+   "url": "http://arxiv.org/abs/2611.41561v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T16:31:05+00:00",
+   "summary": "Blur-to-video generation is a challenging inverse problem where the goal is to take a single blurred image and generate the underlying clean video. However, since motion blur is the result of temporal integration and there are infinitely many pathways that can lead to the same…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Harshana Weligampola",
+     "Tharindu Wickramasinghe",
+     "Yu Yuan"
+    ]
+   }
+  },
+  {
    "id": "92f2bd67a51d7895",
    "title": "Anthropologie scrambles to meet a new fashion moment",
    "url": "https://www.retaildive.com/news/anthroplogie-scrambles-fashion-urban-outfitters-q3-earnings/875757",
@@ -1187,6 +1510,80 @@
      "retrieved_at": "2026-12-01T00:07:06+00:00"
     }
    ]
+  },
+  {
+   "id": "463bb02c5bac242e",
+   "title": "RealMobility-117K: A Realistic Articulated Object Dataset via Aligning Video Motion with 3D Generation",
+   "url": "http://arxiv.org/abs/2611.41540v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T16:22:52+00:00",
+   "summary": "Articulated objects are important for games, virtual reality, and robotic interaction, which require assets with both correct motion structures and realistic appearance. Existing methods struggle to achieve both at scale: manual modeling is costly, learning-based generation is…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Puxin Yan",
+     "Hui-Ze Tan",
+     "Yuanzheng Zhao"
+    ]
+   }
+  },
+  {
+   "id": "bea233f5b25d5321",
+   "title": "GenOne: Generate Once, Render Multiple Views for Multi-Camera Driving Video Generation",
+   "url": "http://arxiv.org/abs/2611.41524v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T16:15:50+00:00",
+   "summary": "Multi-camera video generation is essential for driving world models. However, existing methods typically generate a separate video representation for each camera, repeatedly synthesizing overlapping scene content while requiring additional mechanisms to maintain cross-view…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Tianyu Liu",
+     "Kunming Luo",
+     "Weitao Xiong"
+    ]
+   }
   },
   {
    "id": "d6bd051315317c94",
@@ -1286,6 +1683,41 @@
    ]
   },
   {
+   "id": "6fc6b904be0c9e12",
+   "title": "AVCodeEdit: Benchmarking Coding Agents on Audio-Video Editing",
+   "url": "http://arxiv.org/abs/2611.41298v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T14:38:36+00:00",
+   "summary": "Code-based audio-video editing offers precise control over visual and audio content, enabling flexible modifications across extended timelines. Advances in multimodal agents have made such editing increasingly practical, requiring the integration of multimodal understanding…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhenghan Chen",
+     "Zekai Shao",
+     "Leting Cheng"
+    ]
+   }
+  },
+  {
    "id": "31d8fbe2cf7d190d",
    "title": "Steller-Chen/VideoRSI-code",
    "url": "https://github.com/Steller-Chen/VideoRSI-code",
@@ -1316,6 +1748,80 @@
     "stars": 22,
     "language": "Python",
     "topics": []
+   }
+  },
+  {
+   "id": "62480bf209c0043b",
+   "title": "Fix4D: Repurposing Video Generative Priors for 4D Tracking Refinement",
+   "url": "http://arxiv.org/abs/2611.41273v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T14:26:16+00:00",
+   "summary": "Feed-forward 4D reconstruction methods recover geometry and motion from monocular video, but their trajectories can start at inaccurate 3D positions and underestimate displacement, especially during rapid articulation and object manipulation. We introduce Fix4D, which repurposes…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Rui Wang",
+     "Haofei Xu",
+     "Quentin Lohmeyer"
+    ]
+   }
+  },
+  {
+   "id": "ae522b64e20f1162",
+   "title": "GroupRef: Benchmarking and Improving Identity-Faithful Video Generation with Multi-Person References",
+   "url": "http://arxiv.org/abs/2611.41197v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T13:46:10+00:00",
+   "summary": "Multi-person reference-to-video generation requires preserving individual identities while assigning actions to the corresponding people. Existing benchmarks often provide limited coverage of larger groups and allow textual appearance descriptions, making it difficult to…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.83
+    },
+    {
+     "name": "ai-video",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xuan Wang",
+     "Song Wang",
+     "Bing Deng"
+    ]
    }
   },
   {
@@ -1396,6 +1902,45 @@
      "retrieved_at": "2026-12-01T00:07:06+00:00"
     }
    ]
+  },
+  {
+   "id": "342e163d5dd35061",
+   "title": "Semantic Delta Tokens for Autoregressive Video Generation",
+   "url": "http://arxiv.org/abs/2611.40891v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T10:42:04+00:00",
+   "summary": "Autoregressive (AR) generation is essential for long videos, as each segment builds on the last. AR diffusion models entangle motion with appearance and model physics poorly. Agents separate them only via slow tool calls. Prior decoupled designs train tokenizers for…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Liyu Jia",
+     "Mingyuan Zhang",
+     "Wang Lin"
+    ]
+   }
   },
   {
    "id": "272309a069994919",
@@ -1479,6 +2024,45 @@
      "retrieved_at": "2026-12-01T00:07:06+00:00"
     }
    ]
+  },
+  {
+   "id": "6b64ec6b1d3b6531",
+   "title": "ClayBench: Evaluating Text-to-Clay-to-Video Generation",
+   "url": "http://arxiv.org/abs/2611.40848v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T10:14:01+00:00",
+   "summary": "Video generation models synthesize photorealistic shots, yet their 4D geometry frequently deviates from complex instructions governing subject staging, occlusion order, camera motion, and event timing. A two-stage code-then-paint pipeline addresses this gap: a coding agent first…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hohin Kwan",
+     "Xianghao Kong",
+     "Songlin Yang"
+    ]
+   }
   },
   {
    "id": "e81dea2e6f7a791e",
@@ -1565,6 +2149,45 @@
    ]
   },
   {
+   "id": "bef80db58c64b8df",
+   "title": "KLI-Quant: Task-Sensitive W4A4 Quantization for Diffusion Models via Decoupled Activation and Weight Error Control",
+   "url": "http://arxiv.org/abs/2611.40827v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T09:58:23+00:00",
+   "summary": "Diffusion models have become the leading approach to high-fidelity image and video generation, but their large memory footprint and long sampling latency make deployment costly. Quantizing both weights and activations to 4 bits (W4A4) substantially reduces both, but makes…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Mo Song",
+     "Sen Dong",
+     "Ruiliang Zhou"
+    ]
+   }
+  },
+  {
    "id": "4a117491b6e3ac6d",
    "title": "Nike Dresses Kevin Durant's KD 19 in a Dark \"Lightning Bolt\" Colorway",
    "url": "https://hypebeast.com/2026/11/nike-kd-19-lightning-bolt-iz9936-001-first-look-release-info",
@@ -1609,6 +2232,45 @@
      "retrieved_at": "2026-12-01T00:07:06+00:00"
     }
    ]
+  },
+  {
+   "id": "e6ccb2225edbd1ba",
+   "title": "PhysQ2QBench: Trustworthy Evaluation of Physical Consistency in Video Generation from Qualitative to Quantitative",
+   "url": "http://arxiv.org/abs/2611.40807v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T09:49:53+00:00",
+   "summary": "Video generators serve as world models and supply training data for embodied agents. A falling ball can look convincing even when it accelerates at the wrong rate. When qualitative and quantitative tests use different scenes, it is hard to separate errors in the physics from…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T08:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T08:07:17+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yakun Cui",
+     "Bocheng Zeng",
+     "Wangchenhui Wu"
+    ]
+   }
   },
   {
    "id": "0c069170a4c056e3",
@@ -4885,9 +5547,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2169,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2446,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "arxiv_video",
@@ -4895,9 +5557,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3483,
-   "runs": 7,
-   "items_run": 105
+   "elapsed_ms": 3459,
+   "runs": 8,
+   "items_run": 120
   },
   {
    "id": "footwearnews",
@@ -4905,9 +5567,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2239,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2196,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -4915,9 +5577,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1621,
-   "runs": 7,
-   "items_run": 60
+   "elapsed_ms": 1576,
+   "runs": 8,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -4925,9 +5587,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6866,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 6939,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -4935,9 +5597,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1110,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1082,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -4945,9 +5607,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1136,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1157,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "retaildive",
@@ -4955,9 +5617,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1071,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -4965,30 +5627,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2885,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 160,
+  "items": 179,
   "by_topic": {
-   "research": 25,
-   "ai-video": 22,
+   "research": 34,
+   "ai-video": 28,
+   "fashion": 21,
    "tooling": 21,
-   "fashion": 20,
-   "retail": 15,
+   "retail": 17,
    "beauty": 10
   },
   "by_kind": {
-   "news": 91,
-   "paper": 49,
+   "news": 95,
+   "paper": 64,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 96,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-01T06:07:06+00:00",
+ "updated_at": "2026-12-01T08:07:17+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
