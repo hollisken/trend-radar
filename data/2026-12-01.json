@@ -3,6 +3,134 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "79b07f8a5947fe02",
+   "title": "Fendi Presents Via by Gustav Craft at Design Miami 2026",
+   "url": "https://wwd.com/eye/lifestyle/fendi-via-by-gustav-craft-design-miami-2026-1239474428",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T21:59:31+00:00",
+   "summary": "The 26-year-old Swedish designer is the inaugural recipient of the Fendi Design Prize.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8fb4688124075222",
+   "title": "So Far, A-OK Spending for Holiday 2026",
+   "url": "https://wwd.com/business-news/retail/holiday-2026-spending-exceeds-expectations-so-far-1239473097",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T21:46:12+00:00",
+   "summary": "Just-released data from the NRF, Adobe and Shopify point to robust gift spending, suggesting forecasts made in recent weeks could be on the low side.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "381d4ec71f0b4dc9",
+   "title": "In a Luxury First, Court Holds Richemont Unit Liable for Supplier’s Workers",
+   "url": "https://wwd.com/sourcing-journal/sustainability/richemont-montblanc-italy-court-workers-exploitation-1239474387",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T21:43:22+00:00",
+   "summary": "A Florence court has held Montblanc's parent operation legally responsible for a contractor's fired employees, a first for luxury amid growing scrutiny of the sector.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-01T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T22:07:08+00:00"
+    }
+   ],
+   "title_zh": "奢侈品行业首例：法院裁定历峰集团子公司需对供应商工人承担责任"
+  },
+  {
+   "id": "403dda16d99fd938",
+   "title": "Inside the Making of Celine’s Sold-Out Collaboration of the Year With Reebok",
+   "url": "https://wwd.com/footwear-news/shoe-features/celine-reebok-collaboration-of-the-year-award-fnaas-2026-1239474437",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-01T21:24:25+00:00",
+   "summary": "Released in September, the Celine/Reebok Freestyle Lo sneaker quickly became a runaway hit.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T22:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8f79efcee7c184df",
+   "title": "EXCLUSIVE: Artemis Patrick Named President and Chief Executive Officer of Sephora Americas",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/sephora-artemis-patrick-latin-america-1239473497",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T21:20:00+00:00",
+   "summary": "The appointment marks an expansion of Patrick’s role, as she currently holds the position of president and chief executive officer of Sephora North America.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T22:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "131557c15149c45f",
    "title": "The Most Stylish Handbags of 2026 Have One Thing in Common — Their ’90s Roots",
    "url": "https://wwd.com/shop/shop-fashion/90s-bag-trends-to-shop-chic-affordable-luxury-1239472530",
@@ -96,6 +224,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-01T21:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fd92f5b4b7e9c472",
+   "title": "Chip Wilson: Lululemon’s Controversially Quotable Firebrand Founder",
+   "url": "https://wwd.com/business-news/business-features/chip-wilson-lululemon-controversial-founder-legacy-1239474324",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T20:34:29+00:00",
+   "summary": "The outspoken former CEO has a long-standing knack for saying things that offend or outrage.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T22:07:08+00:00"
     }
    ]
   },
@@ -7712,18 +7863,18 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2403,
-   "runs": 19,
-   "items_run": 170
+   "elapsed_ms": 2187,
+   "runs": 20,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3668,
-   "runs": 19,
+   "error": "http_403",
+   "elapsed_ms": 3628,
+   "runs": 20,
    "items_run": 255
   },
   {
@@ -7732,9 +7883,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2267,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2184,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -7742,9 +7893,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1739,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 1600,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "github_video",
@@ -7752,9 +7903,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6957,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 6964,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -7762,9 +7913,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1067,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1062,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -7772,9 +7923,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1144,
-   "runs": 19,
-   "items_run": 371
+   "elapsed_ms": 1280,
+   "runs": 20,
+   "items_run": 389
   },
   {
    "id": "retaildive",
@@ -7782,9 +7933,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1100,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1070,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -7792,15 +7943,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1052,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 259,
+  "items": 265,
   "by_topic": {
-   "fashion": 43,
+   "fashion": 44,
    "research": 34,
    "ai-video": 28,
    "retail": 24,
@@ -7808,14 +7959,14 @@
    "beauty": 13
   },
   "by_kind": {
-   "news": 173,
+   "news": 179,
    "paper": 64,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 106,
+  "duplicates_in_run": 91,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-01T21:07:10+00:00",
+ "updated_at": "2026-12-01T22:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
