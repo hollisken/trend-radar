@@ -3,6 +3,104 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "ede3699f3778285a",
+   "title": "For Its Encore to ‘Louvre Couture,’ the Museum Is Tackling Objects and Contemporary Art",
+   "url": "https://wwd.com/pop-culture/culture-news/louvre-exhibition-objects-contemporary-art-pompidou-2027-1239466925",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T06:00:00+00:00",
+   "summary": "It teamed with the Centre Pompidou for the exhibition, which will pair 150 of its objects and artworks with the Louvre's treasures. It runs Feb. 17 to Aug. 30, amid the third annual Grand Dîner du Louvre.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T06:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T06:07:06+00:00"
+    }
+   ],
+   "title_zh": "卢浮宫时装秀返场，博物馆将聚焦器物与当代艺术"
+  },
+  {
+   "id": "16627e6099219d14",
+   "title": "Prada Designs Onstage Outfits for Enhypen ‘Blood Saga’ Tour",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/prada-designs-enhypen-blood-saga-tour-looks-1239470062",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T06:00:00+00:00",
+   "summary": "The K-pop band is kicking off the second leg of the tour at the Tokyo Dome on Tuesday.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T06:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T06:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "12b89fabdb9afd70",
+   "title": "La Perla Reintroduces Signature Swimwear Line for Women and Men",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/la-perla-swimwear-pre-fall-2027-1239470087",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T06:00:00+00:00",
+   "summary": "Drawing from its archives, which include designs for James Bond and Bond girls, alike, the range debuts for pre-fall 2027.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T06:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T06:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f30cd80e652b49f4",
+   "title": "The Top 10 Brands by Growth on Nectar’s Resonance Index Score",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/top-10-brands-nectars-resonance-index-score-1239462575",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T05:28:00+00:00",
+   "summary": "A slate of celebrity- and founder-led brands ranked in the top 10, chief among them Hailey Bieber’s Rhode and Cécred by Beyoncé Knowles-Carter, according to Nectar.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T06:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T06:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "f994b680c07016b2",
    "title": "Valentino CEO Riccardo Bellini on Brand Evolution, Vision, Strategies",
    "url": "https://wwd.com/business-news/business-features/valentino-ceo-riccardo-bellini-strategies-1239467486",
@@ -275,6 +373,35 @@
      "retrieved_at": "2026-12-01T05:07:17+00:00"
     }
    ]
+  },
+  {
+   "id": "58b72cf2b9152cb4",
+   "title": "McLaren Sues Former Chief Designer Gordon Murray Over F1-Inspired S1",
+   "url": "https://hypebeast.com/2026/11/mclaren-gordon-murray-automotive-s1-design-infringement-lawsuit",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T04:56:07+00:00",
+   "summary": "Summary McLaren is suing Gordon Murray over the GMA S1’s alleged F1 design infringement.GMA denies the claims and vows to contest the lawsuit in court.The clash follows Land Rover’s EU court win over BYD. McLaren is taking legal action against former chief designer Gordon Murray…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-01T06:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T06:07:06+00:00"
+    }
+   ],
+   "title_zh": "迈凯伦起诉前首席设计师戈登·默里，因其推出F1灵感车型S1"
   },
   {
    "id": "7003e99eb6bc326a",
@@ -4758,9 +4885,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2538,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2169,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -4768,9 +4895,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3334,
-   "runs": 6,
-   "items_run": 90
+   "elapsed_ms": 3483,
+   "runs": 7,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -4778,9 +4905,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2187,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2239,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -4788,9 +4915,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1494,
-   "runs": 6,
-   "items_run": 50
+   "elapsed_ms": 1621,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -4798,9 +4925,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7352,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 6866,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -4808,9 +4935,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1110,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -4818,9 +4945,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1151,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1136,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "retaildive",
@@ -4828,9 +4955,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1062,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -4838,30 +4965,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1051,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 155,
+  "items": 160,
   "by_topic": {
    "research": 25,
    "ai-video": 22,
    "tooling": 21,
-   "fashion": 18,
+   "fashion": 20,
    "retail": 15,
    "beauty": 10
   },
   "by_kind": {
-   "news": 86,
+   "news": 91,
    "paper": 49,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 88,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-01T05:07:17+00:00",
+ "updated_at": "2026-12-01T06:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
