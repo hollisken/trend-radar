@@ -3,6 +3,182 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "d001fe35d9098276",
+   "title": "Mapping Beauty’s Future: From Selfie Beauty to Self Beauty",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/cosmoprof-from-selfie-beauty-to-self-beauty-1239472376",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T14:01:00+00:00",
+   "summary": "WWD’s Beauty Inc executive editor Jenny B. Fine brought together Fernanda Pigatto of BEAUTYSTREAMS and Francesca Maturi of COSMOPROF to discuss the beauty industry’s latest evolution.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-01T14:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T14:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6a18af83ad44aadd",
+   "title": "Adidas Pro Evo 3: How the FNAA Shoe of the Year Dominated Races and Creates a Trickle-down Effect",
+   "url": "https://wwd.com/footwear-news/shoe-features/adidas-pro-evo-3-shoe-of-the-year-fnaas-2026-1239466123",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-01T14:00:00+00:00",
+   "summary": "Weighing less than 100 grams, the super shoe was worn for the world's first sub-two-hour marathon.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T14:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T14:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T14:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "46f9724e260d604c",
+   "title": "Wrangler and Represent Collaborate on Coated Denim Collection",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/wrangler-represent-collaborate-coated-denim-collection-1239469930",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T14:00:00+00:00",
+   "summary": "The partnership is another opportunity for Wrangler to push the boundaries of its heritage designs.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T14:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T14:07:07+00:00"
+    }
+   ],
+   "title_zh": "Wrangler 与 Represent 合作推出涂层牛仔系列"
+  },
+  {
+   "id": "1f006529c00f00db",
+   "title": "Roads Daily Wants to Be the Ford F-150 of Men’s Socks",
+   "url": "https://wwd.com/menswear-news/mens-fashion/roads-daily-mens-socks-1239467920",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T14:00:00+00:00",
+   "summary": "What happens when a group of best friends start looking around at each other’s ankles? A new hero product.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T14:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T14:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "00dc7999fad79f4d",
+   "title": "How Stuart Weitzman Turned an Obsession With Shoes Into a Smart Marketing Formula",
+   "url": "https://wwd.com/footwear-news/shoe-features/stuart-weitzman-marketing-strategy-celebrities-campaigns-1239472156",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-01T14:00:00+00:00",
+   "summary": "As the brand hits 40 years, how clever messaging has always been front and center.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T14:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T14:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T14:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4d070f196ac25122",
+   "title": "How Stuart Weitzman Is Modernizing Its Classics With a Focus on Fashion, Comfort and Fit",
+   "url": "https://wwd.com/footwear-news/shoe-features/stuart-weitzman-product-strategy-1239472380",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-01T13:28:27+00:00",
+   "summary": "The 40-year-old brand is resonating across generations with everyday essentials.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T14:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T14:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T14:07:07+00:00"
+    }
+   ],
+   "title_zh": "Stuart Weitzman 如何聚焦时尚、舒适与合身度以焕新经典"
+  },
+  {
    "id": "e83d7482dfdd172c",
    "title": "Shark Beauty Unveils Travel Hair Dryer",
    "url": "https://wwd.com/beauty-industry-news/hair/shark-beauty-travel-hair-dryer-1239470581",
@@ -3833,6 +4009,39 @@
    }
   },
   {
+   "id": "5d029ef4cf8e8e7a",
+   "title": "dienakdz/ai-affiliate-studio",
+   "url": "https://github.com/dienakdz/ai-affiliate-studio",
+   "publisher": "dienakdz",
+   "kind": "repo",
+   "published_at": "2026-11-29T03:10:00+00:00",
+   "summary": "An AI-powered affiliate content production studio for product research, virtual try-on, realistic video generation, and automated content workflows. Copy repository name",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-01T14:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T14:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "d53e98ed65f00351",
    "title": "CrossSwitch: Can Video Generators Combine Evidence Split Across Videos?",
    "url": "http://arxiv.org/abs/2611.39078v1",
@@ -6133,9 +6342,9 @@
    "kind": "arxiv",
    "status": "error",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17093,
-   "runs": 12,
+   "error": "http_429",
+   "elapsed_ms": 2276,
+   "runs": 13,
    "items_run": 110
   },
   {
@@ -6144,8 +6353,8 @@
    "status": "error",
    "items": 15,
    "error": "transport_TimeoutError",
-   "elapsed_ms": 17100,
-   "runs": 12,
+   "elapsed_ms": 18304,
+   "runs": 13,
    "items_run": 165
   },
   {
@@ -6154,9 +6363,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2125,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2192,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_tryon",
@@ -6164,9 +6373,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1625,
-   "runs": 12,
-   "items_run": 110
+   "elapsed_ms": 1606,
+   "runs": 13,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -6174,9 +6383,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6951,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 7089,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -6184,9 +6393,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1066,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "hypebeast",
@@ -6194,9 +6403,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1140,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "retaildive",
@@ -6204,9 +6413,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1112,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "wwd",
@@ -6214,30 +6423,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2674,
+   "runs": 13,
+   "items_run": 130
   }
  ],
  "stats": {
-  "items": 201,
+  "items": 208,
   "by_topic": {
    "research": 34,
+   "fashion": 29,
    "ai-video": 28,
-   "fashion": 27,
-   "tooling": 23,
+   "tooling": 24,
    "retail": 18,
-   "beauty": 11
+   "beauty": 12
   },
   "by_kind": {
-   "news": 116,
+   "news": 122,
    "paper": 64,
-   "repo": 21
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 83,
+  "duplicates_in_run": 80,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-01T13:07:12+00:00",
+ "updated_at": "2026-12-01T14:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
