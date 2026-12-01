@@ -3,6 +3,161 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "e83d7482dfdd172c",
+   "title": "Shark Beauty Unveils Travel Hair Dryer",
+   "url": "https://wwd.com/beauty-industry-news/hair/shark-beauty-travel-hair-dryer-1239470581",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T13:00:00+00:00",
+   "summary": "The dual-voltage Shark Jet hair dryer delivers full-size power in a smartphone-sized design, launching in six colorways and two configurations.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T13:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T13:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e6bb5c7440fba5e6",
+   "title": "What the USTR Section 301 Reporting Says About China, Vietnam and Bangladesh Apparel and Textiles",
+   "url": "https://wwd.com/sourcing-journal/trade/ustr-section-301-china-vietnam-bangladesh-apparel-textiles-rmg-tariffs-1239471729",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T13:00:00+00:00",
+   "summary": "Government interventions, China dependence and labor issues figured heavily into the trade agency's reasoning for proposing new tariffs on these economies.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-01T13:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T13:07:12+00:00"
+    }
+   ],
+   "title_zh": "美国贸易代表办公室第301条款报告关于中国、越南和孟加拉国服装及纺织品的内容"
+  },
+  {
+   "id": "96929af820490cd3",
+   "title": "Diesel Pre-Fall 2027: Keep the Engine Running",
+   "url": "https://wwd.com/runway/pre-fall-2027/milan/diesel/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T13:00:00+00:00",
+   "summary": "After Glenn Martens’ exit, the in-house design team continued to focus on all-things-denim, utility and unfussy tailoring — adding a curve-flattering silhouette that will turn heads in the mix.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T13:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T13:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1f2309e3a87cf0db",
+   "title": "How Pantone’s Color of the Year Highlights Fashion’s Water Footprint",
+   "url": "https://wwd.com/sourcing-journal/industry-news/pantone-2027-color-year-fashions-water-footprint-1239469535",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T13:00:00+00:00",
+   "summary": "Pantone announced its first partnership with Water.org.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-01T13:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T13:07:12+00:00"
+    }
+   ],
+   "title_zh": "潘通年度代表色如何凸显时尚产业的水足迹"
+  },
+  {
+   "id": "aad69c10ce23af4f",
+   "title": "Pinterest enhances AI tools in time for the holidays",
+   "url": "https://www.retaildive.com/news/pinterest-ai-tools-holidays-wishlists-product-comparison-deals/875655",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-01T12:00:00+00:00",
+   "summary": "The social platform’s new AI features aim to help shoppers sift through product suggestions.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T13:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T13:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6fa376c5e191561c",
+   "title": "ONE OK ROCK Takes “Fever” Into the California Desert for a Stripped-Back Live Video",
+   "url": "https://hypebeast.com/2026/12/one-ok-rock-fever-live-performance-video-stream-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T11:00:13+00:00",
+   "summary": "Summary ONE OK ROCK released a live performance video for new single “Fever,” filmed in the California desert.The track is the sole new song on their 20th-anniversary album, ONE OK ROCK: A DECADE OF GREATEST HITS .The Japanese rock quartet is also confirmed to perform at Las…",
+   "topics": [],
+   "retrieved_at": "2026-12-01T13:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T13:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "373d9343eb12474f",
    "title": "Pantone Reveals ‘Aqua Splash’ as 2027 Color of the Year",
    "url": "https://wwd.com/eye/lifestyle/pantone-2027-color-of-the-year-aqua-splash-1239470856",
@@ -4906,6 +5061,45 @@
    }
   },
   {
+   "id": "df2015da101252a7",
+   "title": "Cinderella-Man/vramshare",
+   "url": "https://github.com/Cinderella-Man/vramshare",
+   "publisher": "Cinderella-Man",
+   "kind": "repo",
+   "published_at": "2026-11-25T09:55:47+00:00",
+   "summary": "Share video memory between NVIDIA GPUs of different generations: one opt-in nvidia-drm option, a dma-buf, Vulkan, and an experimental NCCL fork for CUDA programs (not CUDA P2P). Formerly DRMShare. Tesla V100, RTX 20/30, GTX 10; drivers 580, 595, 615.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-01T13:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T13:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 20,
+    "language": "Python",
+    "topics": [
+     "dma-buf",
+     "gpu",
+     "linux",
+     "llama-cpp",
+     "nvidia"
+    ]
+   }
+  },
+  {
    "id": "d2938748397e8499",
    "title": "Cinderella-Man/drmshare",
    "url": "https://github.com/Cinderella-Man/drmshare",
@@ -5937,21 +6131,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2522,
-   "runs": 11,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17093,
+   "runs": 12,
    "items_run": 110
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3379,
-   "runs": 11,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17100,
+   "runs": 12,
    "items_run": 165
   },
   {
@@ -5960,9 +6154,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2223,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2125,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -5970,9 +6164,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1664,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 1625,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -5980,9 +6174,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6970,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 6951,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -5990,9 +6184,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1069,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -6000,9 +6194,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1164,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1074,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "retaildive",
@@ -6010,9 +6204,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1065,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1075,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -6020,30 +6214,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1051,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 194,
+  "items": 201,
   "by_topic": {
    "research": 34,
    "ai-video": 28,
-   "fashion": 25,
-   "tooling": 22,
+   "fashion": 27,
+   "tooling": 23,
    "retail": 18,
-   "beauty": 10
+   "beauty": 11
   },
   "by_kind": {
-   "news": 110,
+   "news": 116,
    "paper": 64,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 83,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-01T11:07:22+00:00",
+ "updated_at": "2026-12-01T13:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
