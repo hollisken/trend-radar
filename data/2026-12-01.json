@@ -3,6 +3,29 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "485b0f68489458f3",
+   "title": "Inde Navarrette Plays With Proportions and Peekaboo Details in Alaïa at the 2026 Gotham Awards",
+   "url": "https://wwd.com/pop-culture/celebrity-news/inde-navarrette-alaia-dress-gotham-awards-2026-1239470085",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T00:10:14+00:00",
+   "summary": "The actress is the recipient of the Spotlight Tribute honor at Monday night's awards show.",
+   "topics": [],
+   "retrieved_at": "2026-12-01T01:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T01:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "3704b8e575bce76d",
    "title": "Carolyne Roehm, Fashion Designer, Author and Businesswoman, Dies at 75",
    "url": "https://wwd.com/fashion-news/designer-luxury/carolyne-roehm-fashion-designer-author-businesswoman-dies-at-75-1239470533",
@@ -1094,6 +1117,39 @@
    ]
   },
   {
+   "id": "46a25b0b5266d871",
+   "title": "Abhay-dd/virtual-try-on-clothes-2D",
+   "url": "https://github.com/Abhay-dd/virtual-try-on-clothes-2D",
+   "publisher": "Abhay-dd",
+   "kind": "repo",
+   "published_at": "2026-11-30T09:19:26+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-01T01:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T01:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "82d3431672688870",
    "title": "BAJOWOO x COMME des GARÇONS \"THE M1%RACLE\" Is Held Together by Safety Pins",
    "url": "https://hypebeast.com/2026/11/trading-museum-comme-des-garcons-bajowjoo-99-is-collaboration-collection-release-info",
@@ -1120,6 +1176,39 @@
      "retrieved_at": "2026-12-01T00:07:06+00:00"
     }
    ]
+  },
+  {
+   "id": "072ffd5e5f92cf89",
+   "title": "Abhay-dd/virtual-try-on-clothes",
+   "url": "https://github.com/Abhay-dd/virtual-try-on-clothes",
+   "publisher": "Abhay-dd",
+   "kind": "repo",
+   "published_at": "2026-11-30T09:03:32+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-01T01:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T01:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "Python",
+    "topics": []
+   }
   },
   {
    "id": "3d5c8db564973788",
@@ -1298,6 +1387,72 @@
    ]
   },
   {
+   "id": "5969cf4a152dce3e",
+   "title": "miloneetank/Virtual-Try-on",
+   "url": "https://github.com/miloneetank/Virtual-Try-on",
+   "publisher": "miloneetank",
+   "kind": "repo",
+   "published_at": "2026-11-29T16:17:26+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-01T01:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T01:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "HTML",
+    "topics": []
+   }
+  },
+  {
+   "id": "daefa9c247629a1b",
+   "title": "GLAMOUR-UJJAL/GLAMOUR-VIRTUAL-TRY-ON",
+   "url": "https://github.com/GLAMOUR-UJJAL/GLAMOUR-VIRTUAL-TRY-ON",
+   "publisher": "GLAMOUR-UJJAL",
+   "kind": "repo",
+   "published_at": "2026-11-29T13:00:26+00:00",
+   "summary": "TRY GARMENTS VIRTUALY",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-01T01:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T01:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "HTML",
+    "topics": []
+   }
+  },
+  {
    "id": "37ea8ca769ef129b",
    "title": "Winners and losers of Black Friday 2026",
    "url": "https://www.retaildive.com/news/winners-and-losers-black-friday-2026/875821",
@@ -1357,6 +1512,39 @@
      "ai-model",
      "ai-tools"
     ]
+   }
+  },
+  {
+   "id": "a3fdcb5642d8ce52",
+   "title": "longduyngn/Virtual-TryOn-ComfyUI",
+   "url": "https://github.com/longduyngn/Virtual-TryOn-ComfyUI",
+   "publisher": "longduyngn",
+   "kind": "repo",
+   "published_at": "2026-11-28T03:03:16+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-01T01:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T01:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Python",
+    "topics": []
    }
   },
   {
@@ -1655,6 +1843,39 @@
      "Donald Shenaj",
      "Davide Bacciu"
     ]
+   }
+  },
+  {
+   "id": "01c4027b84ea7e15",
+   "title": "ugurkarakas/virtual-try-on",
+   "url": "https://github.com/ugurkarakas/virtual-try-on",
+   "publisher": "ugurkarakas",
+   "kind": "repo",
+   "published_at": "2026-11-27T09:44:48+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-01T01:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T01:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "JavaScript",
+    "topics": []
    }
   },
   {
@@ -2013,6 +2234,39 @@
    ]
   },
   {
+   "id": "a4af23f176d5d6de",
+   "title": "tryiton-now/tryiton-live",
+   "url": "https://github.com/tryiton-now/tryiton-live",
+   "publisher": "tryiton-now",
+   "kind": "repo",
+   "published_at": "2026-11-26T15:13:43+00:00",
+   "summary": "Browser SDK for TryItOn live (real-time webcam) virtual try-on",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-01T01:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T01:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "TypeScript",
+    "topics": []
+   }
+  },
+  {
    "id": "e5d6afdb597f9ac1",
    "title": "Kling-Keye/VibeVideoAgent",
    "url": "https://github.com/Kling-Keye/VibeVideoAgent",
@@ -2049,6 +2303,39 @@
      "coding-agents",
      "gemini"
     ]
+   }
+  },
+  {
+   "id": "5541c94072547b15",
+   "title": "thanhnghi62952-create/Virtual_try_on",
+   "url": "https://github.com/thanhnghi62952-create/Virtual_try_on",
+   "publisher": "thanhnghi62952-create",
+   "kind": "repo",
+   "published_at": "2026-11-26T07:33:29+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-01T01:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T01:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": null,
+    "topics": []
    }
   },
   {
@@ -2213,6 +2500,39 @@
    }
   },
   {
+   "id": "66a577e6da60870b",
+   "title": "manibharathi1964/Al-Virtual-Dress-TryOn",
+   "url": "https://github.com/manibharathi1964/Al-Virtual-Dress-TryOn",
+   "publisher": "manibharathi1964",
+   "kind": "repo",
+   "published_at": "2026-11-25T09:30:15+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-01T01:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T01:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Kotlin",
+    "topics": []
+   }
+  },
+  {
    "id": "70e07686fd0ae321",
    "title": "ghost233lism/StateWeaver",
    "url": "https://github.com/ghost233lism/StateWeaver",
@@ -2275,6 +2595,39 @@
    "meta": {
     "stars": 30,
     "language": null,
+    "topics": []
+   }
+  },
+  {
+   "id": "68b28d8deb79fd2c",
+   "title": "Immad-Baber/Virtual-TryOn",
+   "url": "https://github.com/Immad-Baber/Virtual-TryOn",
+   "publisher": "Immad-Baber",
+   "kind": "repo",
+   "published_at": "2026-11-25T05:14:06+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-01T01:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-01T01:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Jupyter Notebook",
     "topics": []
    }
   },
@@ -3071,9 +3424,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2244,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2508,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
@@ -3081,9 +3434,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3773,
-   "runs": 1,
-   "items_run": 15
+   "elapsed_ms": 4973,
+   "runs": 2,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3091,19 +3444,19 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2271,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2181,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 0,
-   "error": "http_403",
-   "elapsed_ms": 1068,
-   "runs": 1,
-   "items_run": 0
+   "error": "",
+   "elapsed_ms": 1520,
+   "runs": 2,
+   "items_run": 10
   },
   {
    "id": "github_video",
@@ -3111,9 +3464,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7430,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 7035,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "glossy",
@@ -3121,9 +3474,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1093,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1069,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "hypebeast",
@@ -3131,9 +3484,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1163,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1150,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "retaildive",
@@ -3141,9 +3494,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1118,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1100,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "wwd",
@@ -3151,30 +3504,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2906,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1515,
+   "runs": 2,
+   "items_run": 20
   }
  ],
  "stats": {
-  "items": 102,
+  "items": 113,
   "by_topic": {
+   "tooling": 21,
    "fashion": 16,
    "research": 14,
    "retail": 14,
-   "tooling": 11,
    "ai-video": 10,
    "beauty": 7
   },
   "by_kind": {
-   "news": 67,
+   "news": 68,
    "paper": 25,
-   "repo": 10
+   "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 0,
+  "duplicates_in_run": 101,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-01T00:07:06+00:00",
+ "updated_at": "2026-12-01T01:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
