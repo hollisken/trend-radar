@@ -3,6 +3,104 @@
  "date": "2026-12-01",
  "items": [
   {
+   "id": "14886af3f77455db",
+   "title": "The Rock Teases His WWE Retirement by Leaving His Sunglasses and Mic in the Ring",
+   "url": "https://hypebeast.com/2026/12/the-rock-teases-wwe-retirement-at-survivor-series",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T08:51:03+00:00",
+   "summary": "Summary Dwayne \"The Rock\" Johnson makes his return to WWE television at Survivor Series: WarGamesThe in-ring segment marked the 30th anniversary of his professional wrestling debutJohnson teased an official retirement by leaving his sunglasses and microphone on the mat After an…",
+   "topics": [],
+   "retrieved_at": "2026-12-01T10:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T10:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ad36c4babde6d000",
+   "title": "Schott and NANGA Fuse Cowhide Leather With Technical Down for FW26",
+   "url": "https://hypebeast.com/2026/12/schott-nanga-2026-fw-leather-comb-hooded-down-jacket-collab-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T08:50:32+00:00",
+   "summary": "Summary NANGA’s waterproof AURORA-TEX® shell pairs with Schott’s durable cowhide leather panels.Recycled 650-fill down delivers dependable warmth for everyday or active wear.The jacket is available now on mix.tokyo for approx. $688 USD. Schott and NANGA have teamed up for a…",
+   "topics": [],
+   "retrieved_at": "2026-12-01T10:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T10:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9c54ac863501f9ee",
+   "title": "Whoever Controls the Spice Controls KFC's New ‘Dune: Part Three’ 12th Spice Meal",
+   "url": "https://hypebeast.com/2026/12/kfc-dune-part-three-special-menu-announcement",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T08:48:58+00:00",
+   "summary": "Summary KFC has teamed up with 'Dune: Part Three' on a limited 12th Spice modeled on the Spice of ArrakisThe seasoning layers warm cinnamon with chilis, earthy spices and savory notes, rounded out with a touch of sweetnessThe tie-in also brings fried cinnamon pastry bites, a…",
+   "topics": [],
+   "retrieved_at": "2026-12-01T10:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T10:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e74ce30d0733dd35",
+   "title": "Tyler, The Creator Takes GOLF WANG Back to the Mall With a New Westfield Century City Store",
+   "url": "https://hypebeast.com/2026/12/tyler-the-creator-golf-wang-westfield-century-city-store-los-angeles-opening-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-01T08:44:49+00:00",
+   "summary": "Summary GOLF WANG has opened a new store inside Westfield Century City in Los AngelesTyler, The Creator's nostalgia for early-2000s mall culture is the driving idea behind the spaceThe roughly 2,526-square-foot store is built from warm wood, white walls and soft blue accents…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-01T10:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-01T10:07:09+00:00"
+    }
+   ],
+   "title_zh": "Tyler, The Creator 携 GOLF WANG 重返商场，在 Westfield Century City 开设新店"
+  },
+  {
    "id": "ccb4908427d7b8da",
    "title": "nonnative x Pendleton Rework Three Inline Staples in Patchwork Plaid Wool",
    "url": "https://hypebeast.com/2026/12/nonnative-pendleton-fall-winter-2026-exclusive-capsule-collaboration-release-info",
@@ -5713,9 +5811,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2374,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2115,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -5723,9 +5821,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3519,
-   "runs": 9,
-   "items_run": 135
+   "elapsed_ms": 3506,
+   "runs": 10,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -5733,9 +5831,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2127,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2196,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
@@ -5743,9 +5841,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1995,
-   "runs": 9,
-   "items_run": 80
+   "elapsed_ms": 1880,
+   "runs": 10,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -5753,9 +5851,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6696,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 6699,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -5763,9 +5861,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1065,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1062,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -5773,9 +5871,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1152,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1143,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "retaildive",
@@ -5783,9 +5881,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1107,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -5793,30 +5891,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1058,
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 185,
+  "items": 189,
   "by_topic": {
    "research": 34,
    "ai-video": 28,
    "fashion": 24,
    "tooling": 22,
-   "retail": 17,
+   "retail": 18,
    "beauty": 10
   },
   "by_kind": {
-   "news": 101,
+   "news": 105,
    "paper": 64,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-01T09:07:21+00:00",
+ "updated_at": "2026-12-01T10:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
