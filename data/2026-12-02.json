@@ -26,6 +26,34 @@
    ]
   },
   {
+   "id": "9dec9b1e7b38cbc8",
+   "title": "Southern California Retailers Weather Storm Amid Holiday Shopping Season",
+   "url": "https://wwd.com/fashion-news/fashion-features/southern-california-storm-fashion-retail-store-closures-1239474684",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-01T23:05:19+00:00",
+   "summary": "While several major shopping centers remained open, others shut down as retailers across the region closed stores or shortened operating hours amid flooding and evacuation orders.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-02T01:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T01:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "b8ce33c5cc4e040f",
    "title": "Y-3 Transforms the Adidas Stan Smith Into a Square-toe Dress Sneaker",
    "url": "https://wwd.com/footwear-news/sneaker-news/adidas-y-3-stan-smith-sq-release-date-1239474683",
@@ -2406,8 +2434,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 2411,
-   "runs": 1,
+   "elapsed_ms": 2371,
+   "runs": 2,
    "items_run": 0
   },
   {
@@ -2416,8 +2444,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 3420,
-   "runs": 1,
+   "elapsed_ms": 3453,
+   "runs": 2,
    "items_run": 0
   },
   {
@@ -2426,9 +2454,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2190,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2203,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_tryon",
@@ -2436,9 +2464,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1744,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1530,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_video",
@@ -2446,9 +2474,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6855,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 6952,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "glossy",
@@ -2456,9 +2484,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1061,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1076,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "hypebeast",
@@ -2466,9 +2494,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1165,
-   "runs": 1,
-   "items_run": 18
+   "elapsed_ms": 1147,
+   "runs": 2,
+   "items_run": 36
   },
   {
    "id": "retaildive",
@@ -2476,9 +2504,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1083,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "wwd",
@@ -2487,26 +2515,26 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1058,
-   "runs": 1,
-   "items_run": 10
+   "runs": 2,
+   "items_run": 20
   }
  ],
  "stats": {
-  "items": 86,
+  "items": 87,
   "by_topic": {
    "tooling": 20,
    "fashion": 11,
-   "retail": 10,
+   "retail": 11,
    "beauty": 7
   },
   "by_kind": {
-   "news": 66,
+   "news": 67,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 0,
+  "duplicates_in_run": 85,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T00:07:08+00:00",
+ "updated_at": "2026-12-02T01:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
