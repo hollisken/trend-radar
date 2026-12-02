@@ -3,6 +3,108 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "54b0ec433d2ef905",
+   "title": "Kith Unveils Its Sixth Annual Kithmas 2026 Collection Featuring Braun, Birkenstock, and Disney's 'The Muppets'",
+   "url": "https://hypebeast.com/2026/12/kith-sixth-annual-kithmas-2026-collection-featuring-asics-yeti-swarovski-monopoly-braun-birkenstock-disney-the-muppets-tumi",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T09:33:17+00:00",
+   "summary": "Summary Kith has officially announced its sixth annual Kithmas 2026 collection spanning men's, women's, and kids sizing alongside home goods and collectiblesHighlights include a 15-Year Anniversary Monopoly board, Braun Swiss watches, Fellow coffee equipment, Birkenstock…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-02T10:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T10:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fcd128b2e04b8391",
+   "title": "LEGO Summons Shai-Hulud With a $150 USD 'Dune' Icons Sandworm Set Built for Display",
+   "url": "https://hypebeast.com/2026/12/lego-dune-dune-shai-hulud-sandworm-of-arrakis-set-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T09:29:54+00:00",
+   "summary": "Summary LEGO unveiled the 1,837-piece Dune Icons Sandworm diorama ahead of Dune: Part Three.Measuring over 8.5 inches tall, it includes a Paul Atreides minifigure and working thumper.It releases January 1, 2027 online and in physical stores, for $150 USD. LEGO has officially…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-02T10:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T10:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "334181472830d304",
+   "title": "Porsche 918 Spyder Values Nearly Double as Modern-Classic Hypercars Hit Record Highs",
+   "url": "https://hypebeast.com/2026/12/porsche-918-spyder-sale-modern-classic-hypercar-boom",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T09:00:43+00:00",
+   "summary": "Summary Porsche 918 Spyder values nearly doubled to £2.3M GBP (approx. $3M USD) this year.A 918 hit $6.05M USD and an Enzo reached $17.875M USD at 2026 auctions.Buyers increasingly view 2000s and mid-2010s hypercars as blue-chip assets. Demand for the Porsche 918 Spyder has…",
+   "topics": [],
+   "retrieved_at": "2026-12-02T10:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T10:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9b7d2d8c4c4cf616",
+   "title": "PANTONE 14-4812 \"Aqua Splash\" Is the Color of the Year for 2027",
+   "url": "https://hypebeast.com/2026/12/pantone-14-4812-aqua-splash-color-of-the-year-2027",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T09:00:38+00:00",
+   "summary": "Summary Pantone has officially selected PANTONE 14-4812 Aqua Splash as its Color of the Year for 2027Blending calming blue with harmonious green, the water-borne shade symbolizes fluidity, adaptability, and ocean conservationTo celebrate the launch, Pantone is hosting a free…",
+   "topics": [],
+   "retrieved_at": "2026-12-02T10:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T10:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "0b0be73bd59a37ab",
    "title": "Studio Nicholson and ASICS Reunite for a Pared-Back Take on the HYPERSYNC Sneaker",
    "url": "https://hypebeast.com/2026/12/studio-nicholson-asics-hypersync-collaboration-black-brown-cream-cream-release-info",
@@ -3345,8 +3447,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 2456,
-   "runs": 10,
+   "elapsed_ms": 2346,
+   "runs": 11,
    "items_run": 0
   },
   {
@@ -3355,8 +3457,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 3343,
-   "runs": 10,
+   "elapsed_ms": 3474,
+   "runs": 11,
    "items_run": 0
   },
   {
@@ -3365,9 +3467,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2115,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2228,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
@@ -3375,9 +3477,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1723,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1870,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -3385,9 +3487,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7010,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 6918,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -3395,9 +3497,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1093,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1075,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -3405,9 +3507,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1154,
-   "runs": 10,
-   "items_run": 181
+   "elapsed_ms": 1130,
+   "runs": 11,
+   "items_run": 201
   },
   {
    "id": "retaildive",
@@ -3415,9 +3517,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1286,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -3425,27 +3527,27 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1245,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1045,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 121,
+  "items": 125,
   "by_topic": {
    "tooling": 23,
-   "fashion": 18,
-   "retail": 15,
+   "fashion": 19,
+   "retail": 16,
    "beauty": 7
   },
   "by_kind": {
-   "news": 98,
+   "news": 102,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 84,
+  "duplicates_in_run": 85,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T09:07:06+00:00",
+ "updated_at": "2026-12-02T10:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
