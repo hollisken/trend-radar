@@ -3,6 +3,36 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "c5d7c82ce43b2678",
+   "title": "A Comprehensive List of All the FN Achievement Award Winners Through the Years",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/fnaa-past-winners-2-1237699587",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T22:32:12+00:00",
+   "summary": "The Achievement Awards have honored an impressive list of people, companies and brands since 1986.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T23:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T23:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T23:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "3d70ce1646ac642f",
    "title": "Taylor Swift’s Icy Pink Sugarplum Fairy Glam Is the Perfect Pop of Color for Winter",
    "url": "https://wwd.com/pop-culture/celebrity-news/taylor-swift-icy-pink-glam-thr-breakfast-gala-1239476607",
@@ -6362,9 +6392,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2394,
-   "runs": 21,
-   "items_run": 60
+   "elapsed_ms": 3449,
+   "runs": 22,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -6372,9 +6402,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3457,
-   "runs": 21,
-   "items_run": 90
+   "elapsed_ms": 2484,
+   "runs": 22,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -6382,9 +6412,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2157,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2320,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -6392,9 +6422,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2198,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1558,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -6402,9 +6432,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6456,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 7228,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "glossy",
@@ -6412,9 +6442,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1058,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -6422,9 +6452,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1159,
-   "runs": 21,
-   "items_run": 398
+   "elapsed_ms": 1869,
+   "runs": 22,
+   "items_run": 417
   },
   {
    "id": "retaildive",
@@ -6432,9 +6462,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1073,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -6442,13 +6472,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1555,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1049,
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 224,
+  "items": 225,
   "by_topic": {
    "fashion": 36,
    "retail": 26,
@@ -6458,14 +6488,14 @@
    "ai-video": 8
   },
   "by_kind": {
-   "news": 175,
+   "news": 176,
    "paper": 25,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 106,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T22:07:08+00:00",
+ "updated_at": "2026-12-02T23:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
