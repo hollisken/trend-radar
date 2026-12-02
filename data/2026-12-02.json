@@ -3,6 +3,52 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "d5371bfe3f8b80e3",
+   "title": "Kering Confirms Target of Doubling Jewelry Business by 2030",
+   "url": "https://wwd.com/business-news/financial/kering-jewelry-target-2030-1239474813",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T06:30:00+00:00",
+   "summary": "The French luxury group set a mid-term target of a double-digit recurring operating margin for its jewelry operations.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T07:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T07:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3e3e2b5aee7df40d",
+   "title": "Porsche's One-of-One 'Project Gold' 911 Turbo S Heads to Auction With a $4 Million USD Estimate",
+   "url": "https://hypebeast.com/2026/12/porsche-one-of-one-project-gold-911-turbo-s-rm-sothebys-auction-4-million-usd-estimate",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T06:26:40+00:00",
+   "summary": "Summary Porsche's one-of-a-kind 993-series 911 Turbo S \"Project Gold\" is returning to the auction block eight years after its initial $3.415 million USD saleHand-assembled by Porsche Classic using over 6,500 genuine parts, the 450-horsepower machine has been driven just 92…",
+   "topics": [],
+   "retrieved_at": "2026-12-02T07:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T07:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "b337114bb3aecff9",
    "title": "How Akano Is Putting Lagos on the High Jewelry Map",
    "url": "https://wwd.com/accessories-news/jewelry/akano-high-jewelry-akunna-nwala-1239420392",
@@ -47,6 +93,39 @@
      "retrieved_at": "2026-12-02T06:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "81928110596d88db",
+   "title": "Mountain Research and TAION Reunite for Reversible Down Collection",
+   "url": "https://hypebeast.com/2026/12/mountain-research-taion-second-collab-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T05:51:34+00:00",
+   "summary": "Summary The second collaboration pairs TAION down staples with archival GENERAL RESEARCH sukajan embroidery.Four reversible, 800-fill-power silhouettes come in gray, navy, and black.The collection is available now from approx. $112 to $224 USD. Mountain Research and Japanese…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-02T07:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T07:07:07+00:00"
+    }
+   ],
+   "title_zh": "Mountain Research 与 TAION 再度携手推出可双面穿着羽绒服系列"
   },
   {
    "id": "a223959cfc06b5b9",
@@ -3044,8 +3123,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 2380,
-   "runs": 7,
+   "elapsed_ms": 2355,
+   "runs": 8,
    "items_run": 0
   },
   {
@@ -3054,8 +3133,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 3415,
-   "runs": 7,
+   "elapsed_ms": 3445,
+   "runs": 8,
    "items_run": 0
   },
   {
@@ -3064,9 +3143,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2185,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2130,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -3074,9 +3153,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1700,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1750,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -3084,9 +3163,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6979,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 6748,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -3094,9 +3173,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1080,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -3104,9 +3183,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1185,
-   "runs": 7,
-   "items_run": 126
+   "elapsed_ms": 1130,
+   "runs": 8,
+   "items_run": 144
   },
   {
    "id": "retaildive",
@@ -3114,9 +3193,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1071,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -3124,27 +3203,27 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1050,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 110,
+  "items": 113,
   "by_topic": {
    "tooling": 21,
-   "fashion": 16,
+   "fashion": 17,
    "retail": 13,
    "beauty": 7
   },
   "by_kind": {
-   "news": 89,
+   "news": 92,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 85,
+  "duplicates_in_run": 84,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T06:07:08+00:00",
+ "updated_at": "2026-12-02T07:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
