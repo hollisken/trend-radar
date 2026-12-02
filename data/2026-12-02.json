@@ -3,6 +3,238 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "8055a43c0a44cdc3",
+   "title": "Osanna Visconti’s Abstract Spin on Dior Maison Floral",
+   "url": "https://wwd.com/home-design/home-decor/osanna-visconti-bois-de-rose-dior-maison-collection-1239475271",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T18:05:20+00:00",
+   "summary": "The Milan-based artist continues her enduring collaboration with Dior Maison with a new porcelain tableware collection inspired by the rose and its natural nuances.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T18:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T18:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0fd7f9a33e2f3550",
+   "title": "Spike Lee Recalls His Formative Years at Morehouse and NYU and His Scrappy Days as a Young Filmmaker",
+   "url": "https://wwd.com/footwear-news/shoe-features/spike-lee-early-film-career-interview-shes-gotta-have-it-1239468735",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T18:00:00+00:00",
+   "summary": "In conversation with FN, the director discussed pivotal figures who impacted his career and putting together his breakout feature \"She's Gotta Have It\" on a shoestring budget.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T18:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T18:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T18:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0b7302b9c92a56a0",
+   "title": "Hapag-Lloyd Plans Full Suez Comeback in Q1 2027",
+   "url": "https://wwd.com/sourcing-journal/logistics/hapag-lloyd-full-suez-canal-red-sea-comeback-q1-2027-gemini-maersk-1239475889",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T18:00:00+00:00",
+   "summary": "The Red Sea return comes as congestion forces its Gemini vessel-sharing alliance with Maersk to redesign its port network next year.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T18:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T18:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cd83ed9087796d66",
+   "title": "ArdAzAei Targets DTC Growth With Harrods Launch",
+   "url": "https://wwd.com/business-news/retail/ardazaei-harrods-uk-launch-ready-to-wear-collection-1239473142",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T17:59:45+00:00",
+   "summary": "The Paris-based house will create an exclusive knitwear capsule and offer its new ready-to-wear, while its couture will be available through the private shopping service.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T18:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T18:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "450ce74603d7c5a0",
+   "title": "BofA’s 2027 Outlook Projects Steady Global Growth, But Uneven Paths for Apparel Sourcing",
+   "url": "https://wwd.com/sourcing-journal/industry-news/2027-outlook-projects-steady-global-growth-1239475469",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T17:44:13+00:00",
+   "summary": "While AI investment buoys the U.S. economy, sluggish growth in Europe and China alongside early-year rate hikes will test supplier liquidity and force regional shifts in the textile supply chain.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-02T18:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T18:07:07+00:00"
+    }
+   ],
+   "title_zh": "美银2027年展望预测全球稳步增长，但服装采购路径不均"
+  },
+  {
+   "id": "f986d95e2d81d2e5",
+   "title": "Kallmeyer Brings Fashion to the World Team Tennis Court",
+   "url": "https://wwd.com/eye/parties/kallmeyer-world-team-tennis-court-dinner-barclays-1239475606",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T17:36:27+00:00",
+   "summary": "Louisa Jacobson, Sue Bird and more joined the New York designer at Barclays for the kickoff of World Team Tennis, where she is the league’s exclusive apparel partner.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-02T18:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T18:07:07+00:00"
+    }
+   ],
+   "title_zh": "Kallmeyer将时尚带入世界团队网球赛场"
+  },
+  {
+   "id": "16b94c63f27beeca",
+   "title": "Former RadioShack owners ordered to pay SEC over $6.6M",
+   "url": "https://www.retaildive.com/news/retail-ecommerce-ventures-pay-sec-over-6-million-tai-lopez/876148",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-02T17:35:00+00:00",
+   "summary": "Three leaders of the now-defunct Retail Ecommerce Ventures company settled a year after the agency alleged it ran a Ponzi scheme business.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-02T18:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T18:07:07+00:00"
+    }
+   ],
+   "title_zh": "RadioShack前所有者被责令向SEC支付逾660万美元"
+  },
+  {
+   "id": "e4bb8aee1d68a7d0",
+   "title": "Macy’s hits its stride",
+   "url": "https://www.retaildive.com/news/macys-hits-its-stride-q3/876122",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-02T17:17:00+00:00",
+   "summary": "Tepid Q3 growth belies the department store’s progress in improving vendor relationships and stores and, longer term, gaining market share.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T18:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T18:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d7b4ca7e55a283ce",
+   "title": "Signet is focused on value this holiday season. And it’s working.",
+   "url": "https://www.retaildive.com/news/signet-value-focus-holiday-season/876140",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-02T17:11:00+00:00",
+   "summary": "Consumers are prioritizing value and shopping later in the season. Meanwhile, website refreshes at the company’s biggest brands are showing results.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T18:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T18:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "a899764e6f944773",
    "title": "New AI Labeling Rules Take Effect for Fashion: What Fashion Companies Need to Know",
    "url": "https://wwd.com/sourcing-journal/industry-news/new-ai-labeling-rules-take-effect-fashion-retail-1239474214",
@@ -30,6 +262,35 @@
     }
    ],
    "title_zh": "时尚行业新AI标签规则生效：时尚公司需要了解的内容"
+  },
+  {
+   "id": "38b5c0fffdeffa3e",
+   "title": "Justin Bieber's SKYLRK AUDIO Is Officially Launching Nationwide",
+   "url": "https://hypebeast.com/2026/12/justin-bieber-skylrk-audio-officially-launching-nationwide-target-partnership-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T17:00:56+00:00",
+   "summary": "Summary SKYLRK is teaming up with Target to bring its SKYLRK AUDIO collection to consumers nationwide for the first timeSpanning speakers, headphones, and audio accessories, the lineup features the DOMO Speaker in two sizes, wired earbuds, a magnetic power bank, and charging…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T18:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T18:07:07+00:00"
+    }
+   ],
+   "title_zh": "Justin Bieber的SKYLRK AUDIO正式在全国推出"
   },
   {
    "id": "d1d540ced8902bbe",
@@ -5424,9 +5685,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2129,
-   "runs": 16,
-   "items_run": 20
+   "elapsed_ms": 3291,
+   "runs": 17,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -5434,9 +5695,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3454,
-   "runs": 16,
-   "items_run": 30
+   "elapsed_ms": 2630,
+   "runs": 17,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -5444,9 +5705,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2118,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2178,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -5454,9 +5715,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1084,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1570,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -5464,9 +5725,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7001,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 7201,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -5474,9 +5735,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1068,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -5484,9 +5745,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 3972,
-   "runs": 16,
-   "items_run": 301
+   "elapsed_ms": 1227,
+   "runs": 17,
+   "items_run": 321
   },
   {
    "id": "retaildive",
@@ -5494,9 +5755,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1071,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1150,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -5504,30 +5765,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1046,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 187,
+  "items": 197,
   "by_topic": {
-   "fashion": 31,
+   "fashion": 33,
+   "retail": 24,
    "tooling": 24,
-   "retail": 22,
    "research": 15,
    "beauty": 9,
    "ai-video": 8
   },
   "by_kind": {
-   "news": 138,
+   "news": 148,
    "paper": 25,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 96,
+  "duplicates_in_run": 103,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T17:07:07+00:00",
+ "updated_at": "2026-12-02T18:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
