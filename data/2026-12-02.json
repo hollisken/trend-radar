@@ -3,6 +3,58 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "0dd0406c83cfd164",
+   "title": "Legendary Investor and \"Oracle of Omaha\" Warren Buffett Dies at 96",
+   "url": "https://hypebeast.com/2026/12/legendary-investor-oracle-of-omaha-warren-buffett-dies-at-96",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T01:47:22+00:00",
+   "summary": "Summary Legendary investor and former Berkshire Hathaway chairman and CEO Warren Buffett has passed away at the age of 96Dubbed the \"Oracle of Omaha,\" Buffett held a net worth of $160 billion USD as of December 1 and grew Berkshire Hathaway's share price by 5,500,000% between…",
+   "topics": [],
+   "retrieved_at": "2026-12-02T03:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T03:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c73a62b34b6610b9",
+   "title": "Chanel's Matthieu Blazy Takes Home Designer of the Year at the 2026 Fashion Awards",
+   "url": "https://hypebeast.com/2026/12/chanel-matthieu-blazy-designer-of-the-year-2026-fashion-awards",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T01:44:42+00:00",
+   "summary": "Summary Chanel's Matthieu Blazy claimed the night's top prize, Designer of the Year, at the 2026 Fashion Awards in LondonHosted by Ncuti Gatwa at the Royal Albert Hall, the ceremony also recognized Simone Rocha, Louise Trotter, Awar Odhiang, and Gabriel MosesYohji Yamamoto…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-02T03:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T03:07:05+00:00"
+    }
+   ],
+   "title_zh": "香奈儿的马修·布拉齐荣获2026年时尚大奖年度设计师"
+  },
+  {
    "id": "9920ecd7d51dee3f",
    "title": "Alexander McQueen Taps Virginia Burlina as Creative Director",
    "url": "https://hypebeast.com/2026/12/alexander-mcqueen-taps-virginia-burlina-as-creative-director",
@@ -2467,8 +2519,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 2324,
-   "runs": 3,
+   "elapsed_ms": 2399,
+   "runs": 4,
    "items_run": 0
   },
   {
@@ -2477,8 +2529,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 3490,
-   "runs": 3,
+   "elapsed_ms": 3447,
+   "runs": 4,
    "items_run": 0
   },
   {
@@ -2487,9 +2539,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2147,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2218,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -2497,9 +2549,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1543,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1587,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -2507,9 +2559,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6886,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 6995,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -2517,9 +2569,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1079,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1059,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -2527,9 +2579,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 14152,
-   "runs": 3,
-   "items_run": 54
+   "elapsed_ms": 1139,
+   "runs": 4,
+   "items_run": 72
   },
   {
    "id": "retaildive",
@@ -2537,9 +2589,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1080,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1085,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -2547,27 +2599,27 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2922,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1053,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 88,
+  "items": 90,
   "by_topic": {
    "tooling": 20,
-   "fashion": 12,
+   "fashion": 13,
    "retail": 11,
    "beauty": 7
   },
   "by_kind": {
-   "news": 68,
+   "news": 70,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 85,
+  "duplicates_in_run": 84,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T02:07:12+00:00",
+ "updated_at": "2026-12-02T03:07:05+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
