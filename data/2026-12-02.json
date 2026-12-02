@@ -3,6 +3,39 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "9920ecd7d51dee3f",
+   "title": "Alexander McQueen Taps Virginia Burlina as Creative Director",
+   "url": "https://hypebeast.com/2026/12/alexander-mcqueen-taps-virginia-burlina-as-creative-director",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T01:39:46+00:00",
+   "summary": "Summary Alexander McQueen and parent company Kering have appointed Virginia Burlina as the London-based fashion house's new creative directorMost recently head of design at Maison Margiela, Burlina succeeds Seán McGirr and becomes the second female designer to lead the brandHer…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T02:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T02:07:12+00:00"
+    }
+   ],
+   "title_zh": "Alexander McQueen 任命 Virginia Burlina 为创意总监"
+  },
+  {
    "id": "d6c9f715d7226c16",
    "title": "WiseTech Global Denies Sale Report: ‘Not in Discussions with Any Party’",
    "url": "https://wwd.com/sourcing-journal/logistics/wisetech-global-denies-sale-report-descartes-goldman-axios-1239474662",
@@ -2434,8 +2467,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 2371,
-   "runs": 2,
+   "elapsed_ms": 2324,
+   "runs": 3,
    "items_run": 0
   },
   {
@@ -2444,8 +2477,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 3453,
-   "runs": 2,
+   "elapsed_ms": 3490,
+   "runs": 3,
    "items_run": 0
   },
   {
@@ -2454,9 +2487,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2203,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2147,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -2464,9 +2497,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1530,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1543,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -2474,9 +2507,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6952,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6886,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -2484,9 +2517,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1076,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1079,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -2494,9 +2527,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1147,
-   "runs": 2,
-   "items_run": 36
+   "elapsed_ms": 14152,
+   "runs": 3,
+   "items_run": 54
   },
   {
    "id": "retaildive",
@@ -2504,9 +2537,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1083,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1080,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -2514,27 +2547,27 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2922,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 87,
+  "items": 88,
   "by_topic": {
    "tooling": 20,
-   "fashion": 11,
+   "fashion": 12,
    "retail": 11,
    "beauty": 7
   },
   "by_kind": {
-   "news": 67,
+   "news": 68,
    "repo": 20
   },
   "rules_version": "1",
   "duplicates_in_run": 85,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T01:07:07+00:00",
+ "updated_at": "2026-12-02T02:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
