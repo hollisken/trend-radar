@@ -3,6 +3,241 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "646ff3ac87d4516e",
+   "title": "Aerie Continues to Drive American Eagle Outfitters in Q3",
+   "url": "https://wwd.com/business-news/financial/american-eagle-outfitters-aeo-q3-2026-earnings-sales-1239475291",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T21:05:00+00:00",
+   "summary": "The company beat analysts' earnings estimates for the quarter and raised its outlook for the year.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T21:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T21:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "72f64c199e0382d3",
+   "title": "Signet Reports Strong Q3 Bottom Line Amid Slowing Sales",
+   "url": "https://wwd.com/business-news/retail/signet-q3-bottom-line-gains-slowing-sales-1239476228",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T20:55:14+00:00",
+   "summary": "CEO J.K. Symancyk cited earnings growth beating expectations despite a “broad-based softening” in the jewelry industry later in the third quarter.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T21:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T21:07:07+00:00"
+    }
+   ],
+   "title_zh": "Signet在销售放缓背景下公布强劲的第三季度净利润"
+  },
+  {
+   "id": "cae2c691d5a8a696",
+   "title": "Graham Fraser, Cofounder of London Fashion Label Workers for Freedom, Dies at 78",
+   "url": "https://wwd.com/eye/people/graham-fraser-co-founder-workers-for-freedom-label-dead-78-1239475341",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T20:50:22+00:00",
+   "summary": "Fraser and his partner Richard Nott launched the label in 1985 and it quickly became a runway sensation, with Diana Ross, Paul McCartney and members of Duran Duran snapping up the breezy, embellished bohemian looks.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-02T21:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T21:07:07+00:00"
+    }
+   ],
+   "title_zh": "伦敦时尚品牌“Workers for Freedom”联合创始人格雷厄姆·弗雷泽逝世，享年78岁"
+  },
+  {
+   "id": "cfe801dda6ffd623",
+   "title": "Taylor Swift Gives Her Simple Valentino Minidress a Touch of Winter Frost With Sparkling Details",
+   "url": "https://wwd.com/pop-culture/celebrity-news/taylor-swift-valentino-dress-thr-women-in-entertainment-1239476335",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T20:49:32+00:00",
+   "summary": "The singer attended Wednesday's Women in Entertainment Breakfast Gala, hosted by The Hollywood Reporter.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T21:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T21:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a082b2af0e951c91",
+   "title": "Chanel’s Bruno Pavlovsky on Expansion, Sustainability and Métiers d’Art Vision",
+   "url": "https://wwd.com/business-news/business-features/chanel-bruno-pavlovsky-expansion-sustainability-metiers-dart-1239476486",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T20:43:48+00:00",
+   "summary": "Ahead of the Métiers d’Art fashion show in Rome, the executive discussed Italy, the brand’s global expansion, its commitment to sustainability, focus on craftsmanship, and Matthieu Blazy.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T21:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T21:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "353e594f7aae118b",
+   "title": "Chanel Métiers d’Art 2027: A Love Letter to Rome",
+   "url": "https://wwd.com/runway/pre-fall-2027/all/chanel-metiers-dart/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T20:35:42+00:00",
+   "summary": "Set against the historic backdrop of Palazzo Farnese, the chic collection by Matthieu Blazy celebrated Italian culture, the craft of the brand's artisans and Gabrielle Chanel's legacy.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T21:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T21:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "320d7fc92c98728d",
+   "title": "Destination XL Details FullBeauty’s Challenging Financials as Potential Merger Looms",
+   "url": "https://wwd.com/menswear-news/mens-retail-business/destination-xl-fullbeauty-merger-shareholders-1239476437",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T20:33:50+00:00",
+   "summary": "The two retailers had agreed to combine forces last year, but DXL has reversed course.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-02T21:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T21:07:07+00:00"
+    }
+   ],
+   "title_zh": "Destination XL披露FullBeauty严峻财务状况，潜在合并迫在眉睫"
+  },
+  {
+   "id": "a28de1119b4a2f6e",
+   "title": "Strathberry Set to Open on London’s Regent Street in 2027, and the Next Stop Is New York",
+   "url": "https://wwd.com/accessories-news/handbags/strathberry-london-regent-street-2027-1239476202",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T20:27:18+00:00",
+   "summary": "The Scottish leather accessories brand plans to open a 1,900-square-foot store at 90 Regent Street in London following investment earlier this year from Soho Square Capital.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T21:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T21:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "98cb3d824abef038",
+   "title": "Marks & Spencer Maintains UK Fashion Lead With Quality and Value Strategy",
+   "url": "https://wwd.com/sourcing-journal/industry-news/marks-and-spencer-maintains-uk-fashion-lead-quality-value-1239476439",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T20:22:04+00:00",
+   "summary": "GlobalData’s October survey of U.K. consumers found that apparel shoppers are prioritizing quality and perceived value over low prices.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-02T21:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T21:07:07+00:00"
+    }
+   ],
+   "title_zh": "玛莎百货凭借品质与价值策略保持英国时尚领先地位"
+  },
+  {
    "id": "14c7d3a111d837a6",
    "title": "The new rules of beauty discovery, from TikTok to AI",
    "url": "https://www.glossy.co/sponsored/the-new-rules-of-beauty-discovery-from-tiktok-to-ai",
@@ -50,6 +285,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-02T20:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9c4deaa8b30441fc",
+   "title": "Jay Piccola, the Beloved Former President of Puma North America, Dies at 74",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/jay-piccola-obituary-former-puma-north-america-president-1239476372",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T19:39:55+00:00",
+   "summary": "He passed away on Nov. 25 after a long battle with cancer.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T21:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T21:07:07+00:00"
     }
    ]
   },
@@ -5917,22 +6175,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 0,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17166,
-   "runs": 19,
-   "items_run": 40
+   "error": "",
+   "elapsed_ms": 3012,
+   "runs": 20,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 0,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17086,
-   "runs": 19,
-   "items_run": 60
+   "error": "",
+   "elapsed_ms": 3071,
+   "runs": 20,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -5940,9 +6198,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2204,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2157,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -5950,9 +6208,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1754,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1719,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -5960,9 +6218,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6983,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 6928,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -5970,9 +6228,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1691,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1065,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -5980,9 +6238,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1166,
-   "runs": 19,
-   "items_run": 360
+   "elapsed_ms": 1159,
+   "runs": 20,
+   "items_run": 379
   },
   {
    "id": "retaildive",
@@ -5990,9 +6248,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1062,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -6000,30 +6258,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2828,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 206,
+  "items": 216,
   "by_topic": {
-   "fashion": 34,
-   "retail": 25,
+   "fashion": 36,
+   "retail": 26,
    "tooling": 24,
    "research": 15,
-   "beauty": 10,
+   "beauty": 11,
    "ai-video": 8
   },
   "by_kind": {
-   "news": 157,
+   "news": 167,
    "paper": 25,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 84,
+  "duplicates_in_run": 104,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T20:07:10+00:00",
+ "updated_at": "2026-12-02T21:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
