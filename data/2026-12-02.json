@@ -3,6 +3,64 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "16673e1f7696a850",
+   "title": "Vivobarefoot Unveils Its New ‘Dune: Part Three’ Footwear Edit Built for the Sands of Arrakis",
+   "url": "https://hypebeast.com/2026/12/vivobarefoot-dune-part-three-edit-collab-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T07:36:06+00:00",
+   "summary": "Name: Vivobarefoot x Dune: Part Three EditMSRP: $160 USD to $280 USDRelease Date: December 1Where to Buy: VivobarefootVivobarefoot is stepping into the sands of Arrakis with a new Warner Bros. Pictures and Legendary Entertainment partnership celebrating Denis Villeneuve’s Dune…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-02T08:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T08:07:10+00:00"
+    }
+   ],
+   "title_zh": "Vivobarefoot 推出专为阿拉基斯沙漠打造的全新《沙丘：第三部分》鞋履系列"
+  },
+  {
+   "id": "26497c257dd05d60",
+   "title": "Nike Re-Create King's Iconic 'Tekken 3' Look With New Apparel Collection",
+   "url": "https://hypebeast.com/2026/12/nike-kings-iconic-tekken-3-look-new-apparel-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T07:19:30+00:00",
+   "summary": "Summary Nike and Bandai Namco are spotlighting masked wrestler King with a new collaborative apparel collection inspired by his iconic in-game outfitsHeadlined by a navy Nike Tech jacket and matching snow leopard print pants from 'Tekken 3', the lineup also includes two graphic…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-02T08:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T08:07:10+00:00"
+    }
+   ],
+   "title_zh": "Nike 以全新服饰系列重现《铁拳 3》中“国王”的经典造型"
+  },
+  {
    "id": "d5371bfe3f8b80e3",
    "title": "Kering Confirms Target of Doubling Jewelry Business by 2030",
    "url": "https://wwd.com/business-news/financial/kering-jewelry-target-2030-1239474813",
@@ -2136,6 +2194,39 @@
    }
   },
   {
+   "id": "e59b0bab374b90ce",
+   "title": "yfbacc/EvoMA",
+   "url": "https://github.com/yfbacc/EvoMA",
+   "publisher": "yfbacc",
+   "kind": "repo",
+   "published_at": "2026-11-30T06:34:07+00:00",
+   "summary": "Project page for EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-02T08:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T08:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 4,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "a7482eddddda86d0",
    "title": "‘There is still a little bit more risk aversion’: How beauty M&A is shaping up for 2027",
    "url": "https://www.glossy.co/beauty/there-is-still-a-little-bit-more-risk-aversion-how-beauty-ma-is-shaping-up-for-2027",
@@ -2722,6 +2813,39 @@
    }
   },
   {
+   "id": "5541c94072547b15",
+   "title": "thanhnghi62952-create/Virtual_try_on",
+   "url": "https://github.com/thanhnghi62952-create/Virtual_try_on",
+   "publisher": "thanhnghi62952-create",
+   "kind": "repo",
+   "published_at": "2026-11-26T07:33:29+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-02T08:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T08:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": null,
+    "topics": []
+   }
+  },
+  {
    "id": "ece8520d53fa0d0d",
    "title": "megaartaiking-cmd/super-video-generation-prompt",
    "url": "https://github.com/megaartaiking-cmd/super-video-generation-prompt",
@@ -3123,8 +3247,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 2355,
-   "runs": 8,
+   "elapsed_ms": 2358,
+   "runs": 9,
    "items_run": 0
   },
   {
@@ -3133,8 +3257,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 3445,
-   "runs": 8,
+   "elapsed_ms": 3439,
+   "runs": 9,
    "items_run": 0
   },
   {
@@ -3143,9 +3267,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2130,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2142,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -3153,9 +3277,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1750,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1761,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -3163,9 +3287,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6748,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 6805,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -3173,9 +3297,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1080,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1063,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -3183,9 +3307,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1130,
-   "runs": 8,
-   "items_run": 144
+   "elapsed_ms": 4198,
+   "runs": 9,
+   "items_run": 162
   },
   {
    "id": "retaildive",
@@ -3193,9 +3317,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1071,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1131,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -3203,27 +3327,27 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1051,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 113,
+  "items": 117,
   "by_topic": {
-   "tooling": 21,
-   "fashion": 17,
-   "retail": 13,
+   "tooling": 23,
+   "fashion": 18,
+   "retail": 14,
    "beauty": 7
   },
   "by_kind": {
-   "news": 92,
-   "repo": 21
+   "news": 94,
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 84,
+  "duplicates_in_run": 83,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T07:07:07+00:00",
+ "updated_at": "2026-12-02T08:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
