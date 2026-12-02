@@ -3,6 +3,52 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "b337114bb3aecff9",
+   "title": "How Akano Is Putting Lagos on the High Jewelry Map",
+   "url": "https://wwd.com/accessories-news/jewelry/akano-high-jewelry-akunna-nwala-1239420392",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T06:01:00+00:00",
+   "summary": "Akunna Nwala-Akano, founder of Akano, talks turning a lockdown distraction into a brand imbued with meaning and a knack for boldly tasteful designs.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T06:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0995f12899444ec3",
+   "title": "MM6 Maison Margiela Pre-Fall 2027: Six Ways to Sunday",
+   "url": "https://wwd.com/runway/pre-fall-2027/paris/mm6-maison-martin-margiela/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T06:00:00+00:00",
+   "summary": "The design collective turned familiar items topsy-turvy, but also knew when to leave them alone.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T06:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "a223959cfc06b5b9",
    "title": "EXCLUSIVE: Rhone Taps Tom Ford, Americas Exec as Its First President",
    "url": "https://wwd.com/business-news/human-resources/rhone-tom-ford-americas-president-simon-kendall-nate-checketts-1239470725",
@@ -2998,8 +3044,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 2346,
-   "runs": 6,
+   "elapsed_ms": 2380,
+   "runs": 7,
    "items_run": 0
   },
   {
@@ -3008,8 +3054,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 3455,
-   "runs": 6,
+   "elapsed_ms": 3415,
+   "runs": 7,
    "items_run": 0
   },
   {
@@ -3018,9 +3064,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2203,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2185,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -3028,9 +3074,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1659,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1700,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -3038,9 +3084,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6951,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 6979,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -3048,9 +3094,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1065,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1063,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -3058,9 +3104,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1162,
-   "runs": 6,
-   "items_run": 108
+   "elapsed_ms": 1185,
+   "runs": 7,
+   "items_run": 126
   },
   {
    "id": "retaildive",
@@ -3068,9 +3114,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1069,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -3078,13 +3124,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1049,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 108,
+  "items": 110,
   "by_topic": {
    "tooling": 21,
    "fashion": 16,
@@ -3092,13 +3138,13 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 87,
+   "news": 89,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 72,
+  "duplicates_in_run": 85,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T05:07:11+00:00",
+ "updated_at": "2026-12-02T06:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
