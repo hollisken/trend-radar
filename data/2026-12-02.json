@@ -3,6 +3,80 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "14c7d3a111d837a6",
+   "title": "The new rules of beauty discovery, from TikTok to AI",
+   "url": "https://www.glossy.co/sponsored/the-new-rules-of-beauty-discovery-from-tiktok-to-ai",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-02T20:05:58+00:00",
+   "summary": "Leah Sallen, U.S. head of CPG and retail strategy, MiQ A twenty-something scrolls on TikTok late at night when she discovers a new beauty serum through one of her favorite creators. She screenshots it. The next day, while searching for the product on sephora.com, she discovers…",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-02T20:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T20:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ba196529dba7f0a7",
+   "title": "The Top 10 Red Carpet Moments of 2026",
+   "url": "https://wwd.com/pop-culture/celebrity-news/top-10-red-carpet-moments-2026-1239425582",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T20:00:00+00:00",
+   "summary": "The lesson of the year? Take a risk and please have fun.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T20:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T20:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fce5ef2bb824083b",
+   "title": "Editor's Picks: The Stanley 1913 Holiday Edit",
+   "url": "https://hypebeast.com/2026/12/editors-picks-the-stanley-1913-holiday-edit",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T19:26:36+00:00",
+   "summary": "Editor's Picks:The Stanley 1913 Holiday EditFrom the Quencher® ProTour to the Julienne Mini Cooler, our editors pick the Stanley 1913 essentials worth gifting this season.There's an art to holiday gifting. And judging by some of the gifts we've unwrapped over the years, not…",
+   "topics": [],
+   "retrieved_at": "2026-12-02T20:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T20:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "b5b7216a5514ce3b",
    "title": "Gen Z Is Driving a Retail Revival at the Mall",
    "url": "https://wwd.com/sourcing-journal/industry-news/generation-z-is-driving-a-retail-revival-at-the-mall-1239476154",
@@ -5843,21 +5917,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 0,
-   "error": "",
-   "elapsed_ms": 2177,
-   "runs": 18,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17166,
+   "runs": 19,
    "items_run": 40
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 0,
-   "error": "",
-   "elapsed_ms": 3477,
-   "runs": 18,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17086,
+   "runs": 19,
    "items_run": 60
   },
   {
@@ -5866,9 +5940,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2210,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2204,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -5876,9 +5950,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1679,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1754,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_video",
@@ -5886,9 +5960,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7051,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 6983,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -5896,9 +5970,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1691,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -5906,9 +5980,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1148,
-   "runs": 18,
-   "items_run": 341
+   "elapsed_ms": 1166,
+   "runs": 19,
+   "items_run": 360
   },
   {
    "id": "retaildive",
@@ -5916,9 +5990,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1061,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1070,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -5926,30 +6000,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1488,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1047,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 203,
+  "items": 206,
   "by_topic": {
    "fashion": 34,
    "retail": 25,
    "tooling": 24,
    "research": 15,
-   "beauty": 9,
+   "beauty": 10,
    "ai-video": 8
   },
   "by_kind": {
-   "news": 154,
+   "news": 157,
    "paper": 25,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 84,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T19:07:05+00:00",
+ "updated_at": "2026-12-02T20:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
