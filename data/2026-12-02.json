@@ -3,6 +3,104 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "0b0be73bd59a37ab",
+   "title": "Studio Nicholson and ASICS Reunite for a Pared-Back Take on the HYPERSYNC Sneaker",
+   "url": "https://hypebeast.com/2026/12/studio-nicholson-asics-hypersync-collaboration-black-brown-cream-cream-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T08:34:17+00:00",
+   "summary": "Name: Studio Nicholson x ASICS HYPERSYNCColorway: Black/Brown, Cream/CreamSKU: TBCMSRP: £195 GBP (approx. $254 USD)Release Date: December 4Where to Buy: Studio NicholsonStudio Nicholson reunites with ASICS for their third collaborative effort, unveiling a pared-back…",
+   "topics": [],
+   "retrieved_at": "2026-12-02T09:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T09:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "26ee379eef97ce46",
+   "title": "Slam Jam and Dr. Martens Revisit the OUTLIER 1490 and 1461 Silhouettes in Burgundy",
+   "url": "https://hypebeast.com/2026/12/slam-jam-dr-martens-outlier-1490-1461-silhouettes-burgundy-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T08:24:01+00:00",
+   "summary": "Summary Slam Jam and Dr. Martens are expanding their OUTLIER partnership with Burgundy editions of the 1490 Steel Toe boot and 1461 Steel Toe shoeInspired by a vintage Highlander Steel Toe boot from Luca Benini's personal archive, the models feature silver side lettering and a…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T09:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T09:07:06+00:00"
+    }
+   ],
+   "title_zh": "Slam Jam 与 Dr. Martens 以酒红色重新演绎 OUTLIER 1490 和 1461 鞋型"
+  },
+  {
+   "id": "ac3e77d7c4670fc6",
+   "title": "IKEA Turns Sound Waves Into Sculptural Chrome With the KULTURELL Bluetooth Speaker",
+   "url": "https://hypebeast.com/2026/12/ikea-turns-sound-waves-into-sculptural-chrome-kulturell-bluetooth-speaker-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T08:00:29+00:00",
+   "summary": "Summary IKEA has unveiled KULTURELL, a sculptural chrome Bluetooth speaker imagined by longtime designer Johanna JelinekInspired by 1970s music culture and flowing sound waves, the curved silhouette features a dimmable inner light and fits neatly into KALLAX and BILLY…",
+   "topics": [],
+   "retrieved_at": "2026-12-02T09:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T09:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "09ba487b500475de",
+   "title": "Orange Terry Reads Hong Kong as a City of Finished Surfaces in ‘Faux’",
+   "url": "https://hypebeast.com/2026/12/orange-terry-faux-solo-exhibition-otherthings-by-the-shophouse-hong-kong-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T07:59:21+00:00",
+   "summary": "Summary Orange Terry presents Faux at otherthings by THE SHOPHOUSE in Hong Kong through December 13, 2026.The 10-piece series transforms nailed plywood boxes into colorful faux-wood furniture and lighting.Exhibition explores Cantonese sik seoi , surface finishes, and urban…",
+   "topics": [],
+   "retrieved_at": "2026-12-02T09:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T09:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "16673e1f7696a850",
    "title": "Vivobarefoot Unveils Its New ‘Dune: Part Three’ Footwear Edit Built for the Sands of Arrakis",
    "url": "https://hypebeast.com/2026/12/vivobarefoot-dune-part-three-edit-collab-release-info",
@@ -3247,8 +3345,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 2358,
-   "runs": 9,
+   "elapsed_ms": 2456,
+   "runs": 10,
    "items_run": 0
   },
   {
@@ -3257,8 +3355,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 3439,
-   "runs": 9,
+   "elapsed_ms": 3343,
+   "runs": 10,
    "items_run": 0
   },
   {
@@ -3267,9 +3365,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2142,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2115,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
@@ -3277,9 +3375,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1761,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1723,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -3287,9 +3385,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6805,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 7010,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -3297,9 +3395,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1093,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -3307,9 +3405,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 4198,
-   "runs": 9,
-   "items_run": 162
+   "elapsed_ms": 1154,
+   "runs": 10,
+   "items_run": 181
   },
   {
    "id": "retaildive",
@@ -3317,9 +3415,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1131,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1054,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -3327,27 +3425,27 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1245,
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 117,
+  "items": 121,
   "by_topic": {
    "tooling": 23,
    "fashion": 18,
-   "retail": 14,
+   "retail": 15,
    "beauty": 7
   },
   "by_kind": {
-   "news": 94,
+   "news": 98,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 83,
+  "duplicates_in_run": 84,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T08:07:10+00:00",
+ "updated_at": "2026-12-02T09:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
