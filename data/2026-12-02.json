@@ -3,6 +3,380 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "a223959cfc06b5b9",
+   "title": "EXCLUSIVE: Rhone Taps Tom Ford, Americas Exec as Its First President",
+   "url": "https://wwd.com/business-news/human-resources/rhone-tom-ford-americas-president-simon-kendall-nate-checketts-1239470725",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T05:01:00+00:00",
+   "summary": "Simon Kendall will run the day-to-day operations of the Connecticut-based performance lifestyle brand founded by Nate and Ben Checketts.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T05:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T05:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7a31a479d1da18a4",
+   "title": "EXCLUSIVE: Studio Nicholson to Expand Creative, Retail Network Following New Investment From 1686 Partners",
+   "url": "https://wwd.com/business-news/business-features/studio-nicholson-creative-retail-investment-1686-partners-1239472369",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T05:01:00+00:00",
+   "summary": "After 17 years Studio Nicholson has welcomed its first investor in 1686 Partners, the Luxembourg-based private equity firm founded by David Wertheimer.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T05:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T05:07:11+00:00"
+    }
+   ],
+   "title_zh": "独家：Studio Nicholson在获得1686 Partners新投资后，将扩展创意与零售网络"
+  },
+  {
+   "id": "6b4513c88c9eed1d",
+   "title": "Europerfumes Names Marisa Auciello President as It Transforms Into Intentional Brand Builders",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/europerfumes-strategy-marisa-auciello-president-1239473325",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T05:01:00+00:00",
+   "summary": "Europerfumes is looking to redefine its role in the fragrance industry, evolving from distributor to incubator and accelerator for niche perfume brands under its new strategy.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T05:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T05:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6a1eb1f753805d17",
+   "title": "Boss to Bring ‘The Art of Tailoring’ to Art Basel Miami Beach",
+   "url": "https://wwd.com/fashion-news/designer-luxury/boss-art-of-tailoring-art-basel-miami-beach-marco-falcioni-1239474044",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T05:01:00+00:00",
+   "summary": "The brand has commissioned an artist to create a work that is featured on a Boss Camel elevated capsule.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T05:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T05:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5f3be6064f95a3d2",
+   "title": "Toms Acquired by Iconix, American Exchange Group",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/toms-acquired-iconix-american-exchange-group-blake-mycoskie-1239472546",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T05:01:00+00:00",
+   "summary": "The partners plan to expand the product offering and global distribution of the footwear brand.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T05:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T05:07:11+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T05:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4f6b697796c23ab6",
+   "title": "Gap x Diamond Cross Ranch Partner for Fresh Take on Classic Western Style",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/gap-diamond-cross-ranch-western-style-1239466502",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T05:01:00+00:00",
+   "summary": "Gap has partnered with Diamond Cross Ranch for a 15-piece collection blending authentic Western details with American essentials.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T05:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T05:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "43dfc76ba2c86c3b",
+   "title": "How Is Palm Angels Keeping Its Cultural Cachet?",
+   "url": "https://wwd.com/fashion-news/fashion-features/palm-angels-brand-refinement-growth-strategy-1239464120",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T05:01:00+00:00",
+   "summary": "Bluestar Alliance is sharpening the mainline, expanding womenswear and building on the new PLAY Palm Angels brand as it pursues a more considered, selective distribution.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T05:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T05:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2754547e35be264a",
+   "title": "He Knocked on Dior’s Door at 21. Christian Dior Gave Him a New Name – and a New Life",
+   "url": "https://wwd.com/eye/people/yorn-michaelsen-book-on-christian-dior-1239473288",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T05:01:00+00:00",
+   "summary": "German designer Yorn Michaelsen describes his transformative time at the house in his new book, \"A Season at Dior.\"",
+   "topics": [],
+   "retrieved_at": "2026-12-02T05:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T05:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f66343a1f40f4677",
+   "title": "EXCLUSIVE: Gisou Expands Its Gloss Shop Holiday Pop-up in Partnership With Sephora",
+   "url": "https://wwd.com/beauty-industry-news/hair/gisou-sephora-holiday-pop-up-1239470608",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T05:00:00+00:00",
+   "summary": "The immersive activation, open Thursday through Sunday, will extend from 44 to 46 Grand Street in SoHo.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T05:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T05:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "af9a753c229bf8af",
+   "title": "Aerie bets on lower-priced activewear at its new Fifth Avenue flagship",
+   "url": "https://www.glossy.co/fashion/aerie-offline-flatiron-nyc-flagship",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-02T05:00:00+00:00",
+   "summary": "Bras downstairs, $55 leggings and a putting green upstairs. Inside Aerie’s bet on lower-priced activewear at its new Manhattan flagship.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T05:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T05:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a4befa21fa36760d",
+   "title": "Wellness Briefing: Why is everyone talking about kratom? Plus, news",
+   "url": "https://www.glossy.co/beauty/wellness/why-is-everyone-talking-about-kratom-plus-news",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-02T05:00:00+00:00",
+   "summary": "For the Wellness Briefing, Glossy distills the growing conversation around the controversial supplement kratom. Additionally, weighted vest sales surge, GTA 6 slows gym attendance, and a new A24-produced HBOMax docuseries targets the wellness industry.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T05:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T05:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "05b016722dc6b7e0",
+   "title": "EXCLUSIVE: Karlie Kloss Joins Saisei as Creative Partner and Investor",
+   "url": "https://wwd.com/fashion-news/fashion-features/karlie-kloss-saisei-creative-partner-investor-fashion-1239472767",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T05:00:00+00:00",
+   "summary": "The American model and entrepreneur talks with WWD about her new role as the luxury activewear, loungewear, intimates and lifestyle brand’s creative partner and investor.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T05:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T05:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5b8608ca5802449d",
+   "title": "Tom Wood Opens Its Fifth Japanese Store Inside a 150-Year-Old Kyoto Machiya House",
+   "url": "https://hypebeast.com/2026/12/tom-wood-opens-fifth-japanese-store-inside-150-year-old-kyoto-machiya-house-news",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T04:18:52+00:00",
+   "summary": "Summary Tom Wood has opened Tom Wood House, its fifth retail location in Japan, inside a 150-year-old traditional Machiya house off Sanjo-dori in KyotoDeveloped in collaboration with TORAFU ARCHITECTS, the space pairs original exposed timber beams, shirasu plaster walls, and…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-02T05:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T05:07:11+00:00"
+    }
+   ],
+   "title_zh": "Tom Wood在京都一座拥有150年历史的町屋中开设其日本第五家门店"
+  },
+  {
+   "id": "fc53ce931bc7de89",
+   "title": "Prada Group Officially Rebrands as 1913 Group to Spotlight Expanding Luxury Portfolio",
+   "url": "https://hypebeast.com/2026/12/prada-group-officially-rebrands-1913-group-announcement",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T03:49:32+00:00",
+   "summary": "Summary Prada Group has renamed itself 1913 Group, effective immediately, paying tribute to the year the first Prada store opened in MilanChief marketing officer Lorenzo Bertelli stated the move highlights the company's broader brand portfolio—which includes Miu Miu, Versace…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T05:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T05:07:11+00:00"
+    }
+   ],
+   "title_zh": "Prada集团正式更名为1913集团，以凸显不断扩展的奢侈品组合"
+  },
+  {
+   "id": "6dfd67f92c5b7f17",
+   "title": "‘One-Punch Man’ Season 3 Part 2 Locks in Early January Premiere With a New Teaser Trailer",
+   "url": "https://hypebeast.com/2026/12/one-punch-man-season-3-part-2-trailer-cast-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T03:46:58+00:00",
+   "summary": "Summary A new teaser trailer for One-Punch Man Season 3 Part 2 confirms the anime's return for January 9, 2027.Yōko Hikasa and Mitsuo Iwata join as Monster Association villains Psykos and the Ugly Supreme Leader. One-Punch Man has set a firm date for its return. The anime's…",
+   "topics": [],
+   "retrieved_at": "2026-12-02T05:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T05:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "5b3b0050343d4ffd",
    "title": "Nike's .SWOOSH and Tekken Unveil the Air Max 1 Low Poly \"Combo\" Inspired by King",
    "url": "https://hypebeast.com/2026/12/tekken-nike-air-max-1-low-poly-combo-iw1290-001-official-look-release-info",
@@ -2624,8 +2998,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 2323,
-   "runs": 5,
+   "elapsed_ms": 2346,
+   "runs": 6,
    "items_run": 0
   },
   {
@@ -2634,8 +3008,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 3482,
-   "runs": 5,
+   "elapsed_ms": 3455,
+   "runs": 6,
    "items_run": 0
   },
   {
@@ -2644,9 +3018,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2186,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2203,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -2654,9 +3028,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1662,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1659,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -2664,9 +3038,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6826,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 6951,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -2674,9 +3048,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1099,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1065,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -2684,9 +3058,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1144,
-   "runs": 5,
-   "items_run": 90
+   "elapsed_ms": 1162,
+   "runs": 6,
+   "items_run": 108
   },
   {
    "id": "retaildive",
@@ -2694,9 +3068,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1108,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1068,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -2705,26 +3079,26 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1046,
-   "runs": 5,
-   "items_run": 50
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 93,
+  "items": 108,
   "by_topic": {
    "tooling": 21,
-   "fashion": 15,
-   "retail": 11,
+   "fashion": 16,
+   "retail": 13,
    "beauty": 7
   },
   "by_kind": {
-   "news": 72,
+   "news": 87,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 83,
+  "duplicates_in_run": 72,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T04:07:14+00:00",
+ "updated_at": "2026-12-02T05:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
