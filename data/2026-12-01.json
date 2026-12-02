@@ -8020,5 +8020,73 @@
   "title_duplicates": 0
  },
  "updated_at": "2026-12-01T23:07:08+00:00",
- "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
+ "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md.",
+ "verification": {
+  "generated_at": "2026-12-02T21:46:58+00:00",
+  "summary": {
+   "events": 2,
+   "corroborated": 2,
+   "conflicting": 0,
+   "unconfirmed": 2,
+   "unreadable": 3
+  },
+  "events": [
+   {
+    "subject": "Kith Gets Its Own Moon Boot Collab for Annual ‘Kithmas’ Launch",
+    "publishers": [
+     "Footwear News",
+     "Hypebeast"
+    ],
+    "publisher_count": 2,
+    "readable_articles": 2,
+    "evidence_strength": "corroborated",
+    "same_event_confirmations": 1,
+    "sources": [
+     {
+      "publisher": "Footwear News",
+      "url": "https://wwd.com/footwear-news/shoe-industry-news/kith-moon-boot-icon-low-release-date-kithmas-1239474040",
+      "title": "Kith Gets Its Own Moon Boot Collab for Annual ‘Kithmas’ Launch",
+      "readable": true,
+      "note": "ok"
+     },
+     {
+      "publisher": "Hypebeast",
+      "url": "https://hypebeast.com/2026/11/jacquemus-moon-boot",
+      "title": "Jacquemus Teams Up With Moon Boot to Reimagine the Iconic Snow Boot in Soft Felt",
+      "readable": true,
+      "note": "ok"
+     }
+    ],
+    "checks": []
+   },
+   {
+    "subject": "Legendary Oscar-Winning Actor Sir Michael Caine Dies at 93",
+    "publishers": [
+     "Hypebeast",
+     "WWD"
+    ],
+    "publisher_count": 2,
+    "readable_articles": 2,
+    "evidence_strength": "corroborated",
+    "same_event_confirmations": 1,
+    "sources": [
+     {
+      "publisher": "Hypebeast",
+      "url": "https://hypebeast.com/2026/12/legendary-oscar-winning-actor-sir-michael-caine-dies-at-93",
+      "title": "Legendary Oscar-Winning Actor Sir Michael Caine Dies at 93",
+      "readable": true,
+      "note": "ok"
+     },
+     {
+      "publisher": "WWD",
+      "url": "https://wwd.com/fashion-news/fashion-scoops/michael-caines-harry-palmer-redefined-spy-style-archive-1239474388",
+      "title": "Michael Caine’s Harry Palmer Redefined Spy Style",
+      "readable": true,
+      "note": "ok"
+     }
+    ],
+    "checks": []
+   }
+  ]
+ }
 }
