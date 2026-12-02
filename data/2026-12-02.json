@@ -3,6 +3,34 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "92bf8473c63156c7",
+   "title": "Macy’s Inc. Posts Modest Q3 Gains But Raises Outlook and Bloomingdale’s Shines Again",
+   "url": "https://wwd.com/business-news/retail/macys-q3-report-outlook-raised-bloomingdales-shines-1239474540",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T12:00:00+00:00",
+   "summary": "The results provide further evidence that the retailer's turnaround strategy launched in February 2024 continues to bear fruit.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-02T12:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T12:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "25882c3e2004a7ef",
    "title": "The Enduring Influence of FNAA Hall of Fame Inductee Gianvito Rossi, in the Words of Those Who Know Him Best",
    "url": "https://wwd.com/footwear-news/shoe-features/gianvito-rossi-hall-of-fame-fnaas-2026-1239419253",
@@ -3533,8 +3561,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 2339,
-   "runs": 12,
+   "elapsed_ms": 2318,
+   "runs": 13,
    "items_run": 0
   },
   {
@@ -3543,8 +3571,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 3456,
-   "runs": 12,
+   "elapsed_ms": 3475,
+   "runs": 13,
    "items_run": 0
   },
   {
@@ -3553,9 +3581,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2135,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2179,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_tryon",
@@ -3563,9 +3591,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1769,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1695,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -3573,9 +3601,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6982,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 7036,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -3583,9 +3611,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1052,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "hypebeast",
@@ -3593,9 +3621,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1131,
-   "runs": 12,
-   "items_run": 221
+   "elapsed_ms": 1121,
+   "runs": 13,
+   "items_run": 241
   },
   {
    "id": "retaildive",
@@ -3603,9 +3631,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1065,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "wwd",
@@ -3613,27 +3641,27 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1050,
+   "runs": 13,
+   "items_run": 130
   }
  ],
  "stats": {
-  "items": 128,
+  "items": 129,
   "by_topic": {
    "tooling": 23,
    "fashion": 19,
-   "retail": 18,
+   "retail": 19,
    "beauty": 7
   },
   "by_kind": {
-   "news": 105,
+   "news": 106,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 85,
+  "duplicates_in_run": 88,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T11:07:10+00:00",
+ "updated_at": "2026-12-02T12:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
