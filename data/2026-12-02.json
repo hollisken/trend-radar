@@ -3,6 +3,371 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "aad97479f2417682",
+   "title": "EssilorLuxottica Acquires Storied Italian Plastics Manufacturer Mazzuchelli 1849",
+   "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-plastics-manufacturer-mazzuchelli-1849-1239475059",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T15:04:22+00:00",
+   "summary": "The acquisition strengthens the eyewear giant’s integrated supply chain.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a907d798ea6fea93",
+   "title": "Sunscreen Brand Vacation and Club Med Team Up for Leisurewear Capsule Collection",
+   "url": "https://wwd.com/pop-culture/new-fashion-releases/vacation-sunscreen-club-med-leisurewear-capsule-collection-1239474303",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T15:00:00+00:00",
+   "summary": "Designed for \"comfort and style,\" the 10-piece collection drops on the Vacation website on Wednesday.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "title_zh": "防晒品牌 Vacation 与 Club Med 联手推出休闲服饰胶囊系列"
+  },
+  {
+   "id": "2d636a2ea4548e89",
+   "title": "Kate Middleton’s Night at Windsor Castle Included Sapphire Earrings With Generations of Royal History",
+   "url": "https://wwd.com/pop-culture/celebrity-news/kate-middleton-queen-mother-sapphire-earrings-jenny-packham-1239475032",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T14:58:32+00:00",
+   "summary": "The Princess of Wales wore a sapphire Jenny Packham gown for Tuesday night's event at Windsor Castle.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "98a4a015b0747ab4",
+   "title": "Burberry Unveils Refurbished Store at São Paulo’s JK Iguatemi",
+   "url": "https://wwd.com/business-news/retail/burberry-refurbished-store-sao-paulo-jk-iguatemi-scherbis-1239475022",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T14:49:37+00:00",
+   "summary": "The reopening brings new retail features, including a scarf bar and trenchcoat room, alongside a two-week café takeover at Scherbi’s.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "title_zh": "博柏利在圣保罗 JK Iguatemi 揭幕翻新门店"
+  },
+  {
+   "id": "7793e29384a4f395",
+   "title": "Spike Lee Reflects on His Iconic Role for Jordan Brand and Lifelong Knicks Fandom Ahead of the 2026 FNAAs",
+   "url": "https://wwd.com/footwear-news/shoe-features/spike-lee-lifetime-achievement-fnaas-2026-1239468609",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T14:45:00+00:00",
+   "summary": "The filmmaker will receive the Lifetime Achievement Award at the 2026 Footwear News Achievement Awards on Dec. 2.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "da74a8a10038627c",
+   "title": "V&A East to Stage Exhibition on South Asian Fashion, Art and Design",
+   "url": "https://wwd.com/fashion-news/fashion-features/va-east-2027-exhibition-south-asian-fashion-art-design-1239474887",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T14:43:45+00:00",
+   "summary": "The exhibition will bring more than 200 objects to London, tracing the region’s influence on global culture from April 24, 2027.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "title_zh": "V&A 东区将举办南亚时尚、艺术与设计展览"
+  },
+  {
+   "id": "2c295788485a8e58",
+   "title": "FNAA Hall of Fame Inductee David Weinberg Reflects on Building Skechers Into a $10B Giant",
+   "url": "https://wwd.com/footwear-news/shoe-features/skechers-david-weinberg-hall-of-fame-fnaas-2026-1239465679",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T14:30:00+00:00",
+   "summary": "Weinberg has been instrumental in the company's historic rise.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "11d9cf4835f4a1ad",
+   "title": "Crocs’ Product Innovation — Including Its New Recovery Shoe Franchise — Shows Positive Signs of Progress",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/crocs-baseline-slide-clog-innovation-recovery-shoes-1239474136",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T14:30:00+00:00",
+   "summary": "Wall Street's more confident in the company's ability to diversify its assortment mix.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "07fc56dcee31c45b",
+   "title": "French Luxury Titans Pay Tribute to Warren Buffett",
+   "url": "https://wwd.com/business-news/financial/bernard-arnault-warren-buffet-tribute-1239474865",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T14:14:00+00:00",
+   "summary": "Bernard Arnault lauded the late founder of Berkshire Hathaway for his long-term vision and his convictions. François-Henri Pinault called him \"one of a kind.\"",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "title_zh": "法国奢侈品巨头向沃伦·巴菲特致敬"
+  },
+  {
+   "id": "9a4e5cbc7f68cd5e",
+   "title": "From ‘Girl Least Likely’ to FN’s Emerging Talent Award Winner, Jamie Haller Is Following Her Gut",
+   "url": "https://wwd.com/footwear-news/shoe-features/jamie-haller-emerging-talent-award-fnaas-2026-1239413907",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T14:00:00+00:00",
+   "summary": "After two decades designing clothes for other brands, the Los Angeles designer trusted her instincts, challenged Italian shoemaking traditions and built a footwear business on her own terms.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3f2d4085dfccd60f",
+   "title": "Lainey Wilson Is Wrangler’s New Footwear Brand Ambassador",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/lainey-wilson-wrangler-footwear-brand-ambassador-details-1239475029",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T13:38:37+00:00",
+   "summary": "Her first Wrangler footwear campaign and shoe collection will debut next fall.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "63f68fa20939f5c7",
+   "title": "8 Drops You Don't Want to Miss This Week",
+   "url": "https://hypebeast.com/2026/12/best-drops-december-week-1-palace-nike-undercover",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T13:30:59+00:00",
+   "summary": "With another week upon us, we have yet another installment of our product drops series.This week’s lineup kicks off with Palace Skateboards heading into December with its Holiday 2026 drop, led by the N2-B Parka and a giftable Palace Teddy Bear. Jun Takahashi’s UNDERCOVER and…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    },
+    {
+     "name": "sustainability",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "title_zh": "本周不容错过的 8 款新品"
+  },
+  {
+   "id": "586092fcb2e6922f",
+   "title": "Nike’s Newest Silhouette With Martine Rose Merges Two Track Shoes From the Early 2000s",
+   "url": "https://wwd.com/footwear-news/sneaker-news/martine-rose-nike-mr-trax-sp-release-date-1239471363",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T13:10:22+00:00",
+   "summary": "The sneaker combines elements from the Nike Bowerman Big Brother Track Pike from 2005 with the Nike Air Structure Triax 11 from 2008.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "9d221addbf8605f2",
    "title": "Why Connectivity Is Critical to Greater Textile Supply Chain Transparency",
    "url": "https://wwd.com/sourcing-journal/industry-news/apparel-alliance-connectivity-critical-textile-supply-chain-1239474340",
@@ -284,6 +649,43 @@
     }
    ],
    "title_zh": "LEGO 推出售价 150 美元的《沙丘》图标沙虫展示套装，重现沙丘巨虫"
+  },
+  {
+   "id": "d3212eaa1aba277b",
+   "title": "T0b0i7/isalipls-beauty-experience",
+   "url": "https://github.com/T0b0i7/isalipls-beauty-experience",
+   "publisher": "T0b0i7",
+   "kind": "repo",
+   "published_at": "2026-12-02T09:20:45+00:00",
+   "summary": "Application web d'essayage virtuel (Virtual Try-On) de gloss pour la Maison ISA. Détection faciale et rendu temps réel 100 % côté client (sans serveur, sans inscription) avec 4 gloss signature et 12 teintes numériques.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    },
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "JavaScript",
+    "topics": []
+   }
   },
   {
    "id": "334181472830d304",
@@ -1538,6 +1940,80 @@
    ]
   },
   {
+   "id": "b88c0ee194de1c79",
+   "title": "CoRest: Multi-View Image Restoration with Geometric Guidance",
+   "url": "http://arxiv.org/abs/2612.02445v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-01T18:59:21+00:00",
+   "summary": "Multi-view image collections often contain both sharp and degraded observations of the same scene. Restoring each image independently overlooks details visible in other views, while generative restoration may introduce plausible content that does not match the scene. Using…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yu-Ju Tsai",
+     "Lee Hsin-Ying",
+     "Ming-Hsuan Yang"
+    ]
+   }
+  },
+  {
+   "id": "617e020c50848915",
+   "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
+   "url": "http://arxiv.org/abs/2612.02428v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-01T18:57:01+00:00",
+   "summary": "Computer graphics separates building a scene from rendering it into pixels, whereas early text-to-video models folded both tasks into one generator. Recent systems are separating them again: what a video contains and how it unfolds are increasingly specified upstream -- through…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xinye Li",
+     "Liuzhou Zhang",
+     "Te Sun"
+    ]
+   }
+  },
+  {
    "id": "3411b5c2f01ed1dd",
    "title": "Key Highlights in 2026 by Amer Sports’ Three Brands Helped It Win the Company of the Year Award at the 2026 FNAAs",
    "url": "https://wwd.com/footwear-news/shoe-features/amer-sports-company-of-the-year-award-fnaas-2026-1239468604",
@@ -1559,6 +2035,45 @@
      "retrieved_at": "2026-12-02T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "6ae4a44ae5badbe9",
+   "title": "DominoPlanner: Making Physical Dynamics Programmable in Video Generation",
+   "url": "http://arxiv.org/abs/2612.02403v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-01T18:46:16+00:00",
+   "summary": "Physically grounded video generation aims to synthesize visually realistic videos that faithfully obey physical laws. While existing approaches offer effective control over appearance and coarse motion, they struggle to model complex physical interactions and their underlying…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jinfa Huang",
+     "Yusheng Xie",
+     "Yipeng Gao"
+    ]
+   }
   },
   {
    "id": "af4d2bddabafaa61",
@@ -1615,6 +2130,45 @@
      "retrieved_at": "2026-12-02T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "7a6eda77ff676da9",
+   "title": "PhysGenHOI: Physics-Conditioned Hand--Object Interaction Video Generation",
+   "url": "http://arxiv.org/abs/2612.02329v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-01T17:59:19+00:00",
+   "summary": "Video generation models synthesize visually plausible hand--object interactions, yet visual plausibility does not imply physical validity. How an object is manipulated by a hand depends on both the object's physical properties and the way the hand interacts with it. The same…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Binzhu Xie",
+     "Sicheng Zhang",
+     "Hao Xu"
+    ]
+   }
   },
   {
    "id": "384142281b8df10e",
@@ -1829,6 +2383,76 @@
    ]
   },
   {
+   "id": "afa0b162111562d0",
+   "title": "LeanWAM: Lean Imagination for Efficient World Action Model Training",
+   "url": "http://arxiv.org/abs/2612.02077v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-01T15:45:13+00:00",
+   "summary": "World action models (WAMs) typically leverage pretrained video generation backbones to couple robot action prediction with future visual dynamics modeling, enabling policies to anticipate how the environment may evolve. Although WAMs differ in how predicted futures are used at…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Ruonan Yu",
+     "Junyi Hu",
+     "Zigeng Chen"
+    ]
+   }
+  },
+  {
+   "id": "8b11fbc05c6f2a5e",
+   "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
+   "url": "http://arxiv.org/abs/2612.02018v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-01T15:19:48+00:00",
+   "summary": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Chenxing Jiang",
+     "Zihao Yang",
+     "Zhaohai Li"
+    ]
+   }
+  },
+  {
    "id": "47f9c1285ac0829d",
    "title": "Are employees retailers’ best brand ambassadors?",
    "url": "https://www.retaildive.com/news/retail-employees-brand-ambassadors-gap-davids-bridal/875535",
@@ -1855,6 +2479,45 @@
      "retrieved_at": "2026-12-02T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "23e8389f376e0830",
+   "title": "GOCS: Gradient Backpropagation of One Chunk is All You Need for Streaming Video Generation",
+   "url": "http://arxiv.org/abs/2612.01998v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-01T15:09:50+00:00",
+   "summary": "Autoregressive streaming video generation enables low-latency, long-horizon synthesis, but scaling on-policy training to foundation models is constrained by activation memory. Conventional multi-chunk backward retains a separate computation graph for every supervised chunk, so…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xingyu Zhang",
+     "Yingjie Yin",
+     "Shihao Wang"
+    ]
+   }
   },
   {
    "id": "21c108f5ed279ec9",
@@ -1954,6 +2617,41 @@
    ]
   },
   {
+   "id": "51909cd6aff0fa60",
+   "title": "Control Trajectory Learning for World Action Models via Hierarchical Action-Structured Predictive Alignment",
+   "url": "http://arxiv.org/abs/2612.01879v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-01T14:17:41+00:00",
+   "summary": "A common design in world action models feeds action chunks into a video generation model for joint denoising, with each action token encoding all control channels at a single timestep. However, this layout mixes control channels within token vectors and spreads their waveforms…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yuxuan Yan",
+     "Na Lu",
+     "Zexing Wu"
+    ]
+   }
+  },
+  {
    "id": "8ad3712fc6ffe5c8",
    "title": "Hublot and Jeff Koons Unveil a $1.2 Million USD High Jewelry MP-14 Origin",
    "url": "https://hypebeast.com/2026/12/hublot-mp-14-origin-by-jeff-koons-high-jewelry-sapphire-yellow-gold-44mm-release-info",
@@ -2021,6 +2719,49 @@
      "retrieved_at": "2026-12-02T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "50beaf16069ded58",
+   "title": "Memoria: Memory-Augmented Test-Time Prompt Repair for Compositional Video Generation",
+   "url": "http://arxiv.org/abs/2612.01465v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-01T10:17:53+00:00",
+   "summary": "Recent video generators produce visually compelling clips but remain unreliable at following compositional instructions involving multiple interacting elements. One key contributing factor is prompt-form sensitivity: semantically equivalent prompts can elicit substantially…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hohei Chan",
+     "Mingxuan Zhu",
+     "Shiyuan Liu"
+    ]
+   }
   },
   {
    "id": "ddda4310414ac51a",
@@ -2285,6 +3026,84 @@
    ]
   },
   {
+   "id": "30d29e030a221363",
+   "title": "Video-PiD: One-Step High Resolution Streaming Pixel Diffusion Renderer for Video World Models",
+   "url": "http://arxiv.org/abs/2612.01206v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-01T07:49:46+00:00",
+   "summary": "Interactive video world models require high-fidelity, temporally coherent visual feedback under tight latency constraints, yet low-resolution latents and accelerated sampling degrade visual quality. Standard backends decode latents with a native VAE before applying separate…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xijun Wang",
+     "Yizhen Zhang",
+     "Zanwei Zhou"
+    ]
+   }
+  },
+  {
+   "id": "539a4d23bbb85494",
+   "title": "ARLIFT: Training-Free Resolution Extrapolation for Few-Step Autoregressive Video Generation",
+   "url": "http://arxiv.org/abs/2612.01190v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-01T07:39:06+00:00",
+   "summary": "Extending few-step autoregressive video models beyond their native resolution is challenging: denoising offers few opportunities to correct structural errors before they propagate through the generation history. We present ARLIFT, a training-free framework that couples low- and…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Gezhi Zhu",
+     "Xuemei Zhou",
+     "Teng Long"
+    ]
+   }
+  },
+  {
    "id": "bb46538c5f8b6272",
    "title": "Instagram Reels and product demos are coming out ahead in creator content",
    "url": "https://www.glossy.co/beauty/instagram-reels-and-product-demos-are-coming-out-ahead-in-creator-content",
@@ -2336,6 +3155,115 @@
    ]
   },
   {
+   "id": "347e2c17db5638de",
+   "title": "WorldLifter: Photorealistic, Controllable, and Physics-Grounded Scene Generation from a Single Image",
+   "url": "http://arxiv.org/abs/2612.00969v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-01T04:58:35+00:00",
+   "summary": "Scaling robot learning requires large amounts of visual experience paired with robot actions, yet collecting such data in the real world is costly and difficult to scale. Physics simulators offer controllable interactions and accurate dynamics, while foundation video models…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Lifu Wei",
+     "Songhe Wang",
+     "Shixun Huang"
+    ]
+   }
+  },
+  {
+   "id": "83839eb34bfb5bda",
+   "title": "WM-TRUST: Beyond Perceptual Fidelity, Auditing World Model Trustworthiness and Causal Consistency",
+   "url": "http://arxiv.org/abs/2612.00270v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T19:45:48+00:00",
+   "summary": "Existing works attempting to evaluate world model trustworthiness chiefly do so from a robustness perspective. Furthermore, they are evaluated almost exclusively using performance-measures such as perceptual or consistency-based qualities. In this work, we introduce WM-TRUST to…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Tarık Buğra Akbaş",
+     "Sude Önder",
+     "Omer Burak Cinar"
+    ]
+   }
+  },
+  {
+   "id": "f92a3fba6896356c",
+   "title": "Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation",
+   "url": "http://arxiv.org/abs/2611.41909v2",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T18:59:50+00:00",
+   "summary": "Streaming interactive video generation enables users to dynamically guide evolving video narratives through successive text instructions. However, existing causal video diffusion models often struggle with implausible cross-event transitions and repetitive within-event…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xu He",
+     "Runqi Wang",
+     "Hejia Chen"
+    ]
+   }
+  },
+  {
    "id": "04012036d83dec5c",
    "title": "As Petsense shutters some stores, Pet Supplies Plus takes over",
    "url": "https://www.retaildive.com/news/as-petsense-shutters-some-stores-pet-supplies-plus-takes-over/875879",
@@ -2362,6 +3290,41 @@
      "retrieved_at": "2026-12-02T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "71f299b4711579c7",
+   "title": "Anchor the Man, Move the Camera",
+   "url": "http://arxiv.org/abs/2611.41760v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-30T18:00:46+00:00",
+   "summary": "Existing camera-controlled video generation methods often fail when a person is the main subject. Due to the ambiguous implicit camera representation or inaccurate explicit geometry estimation, the generated video often displays incoherent camera changes between the human and…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yuntian Ke",
+     "Weijie Lyu",
+     "Shuo Chen"
+    ]
+   }
   },
   {
    "id": "355180e2ac791aef",
@@ -2735,6 +3698,40 @@
     "stars": 0,
     "language": "HTML",
     "topics": []
+   }
+  },
+  {
+   "id": "6f26821247de8c47",
+   "title": "Improving and Inspecting Cross-View Consistency in Design-Print Virtual Try-On with a General-Purpose Image Generation API",
+   "url": "http://arxiv.org/abs/2611.39650v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-29T13:09:51+00:00",
+   "summary": "Given a print design and a photograph of a person, a general-purpose image generation API can render try-on images of a specified garment, angle and environment without training. Views generated independently, however, show different garments (length, neckline, cuffs, print…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xinxiao Li",
+     "Eisei Nakahara"
+    ]
    }
   },
   {
@@ -3414,6 +4411,44 @@
    ]
   },
   {
+   "id": "fb55758c42e6c169",
+   "title": "TERZI: Three-dimensional Garment Generation and Retargeting via Optimization-free Inference",
+   "url": "http://arxiv.org/abs/2611.38028v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-24T14:17:23+00:00",
+   "summary": "Virtual try-on, animation and garment retargeting need clothing as an independent asset, yet single-image methods either fuse body and clothing into one surface or recover garments through per-subject optimization taking 10--46 minutes per image followed by post-hoc collision…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Emirhan Bilgic",
+     "Riza Alp Guler"
+    ]
+   }
+  },
+  {
    "id": "ef717d3d22d4db8b",
    "title": "How Dibs Beauty uses heat maps to optimize its Ulta Beauty presence",
    "url": "https://www.glossy.co/beauty/how-dibs-beauty-uses-heat-maps-to-optimize-its-ulta-beauty-presence",
@@ -3508,6 +4543,153 @@
      "retrieved_at": "2026-12-02T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "522818f33ab48ff3",
+   "title": "AvatarAnyone: Agentic Reconstruction of Mesh-Based Layered Avatars from YouTube Video",
+   "url": "http://arxiv.org/abs/2611.30777v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-23T14:44:23+00:00",
+   "summary": "We introduce AvatarAnyone, a method for reconstructing avatars from casual YouTube videos as layered meshes, with each garment and footwear as a separate mesh layered on top of the body mesh. In such videos, people differ in garment classes, clothing types, and layers, and each…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Aymen Mir",
+     "Peter Wonka",
+     "Stefanos Zafeiriou"
+    ]
+   }
+  },
+  {
+   "id": "475b267b20b1a9a4",
+   "title": "LiveMirror: Real-Time Diffusion Virtual Try-On on a Consumer GPU and Its Self-Supervised Adaptation to Indian Ethnic Wear",
+   "url": "http://arxiv.org/abs/2611.30461v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-23T10:52:34+00:00",
+   "summary": "Diffusion virtual try-on (VTO) models produce convincing garment transfers from a single product photograph, but at hundreds of milliseconds to seconds per image every deployment today is offline or falls back to AR mirrors that need a rigged 3D asset per product. We present…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jigyansha Jeevan Rout",
+     "Sukanta Kumar Sabut"
+    ]
+   }
+  },
+  {
+   "id": "d158ab0f4db7d56e",
+   "title": "When Does Reasoning Help Entity Disambiguation? Small LLMs In-Domain and Under Shift",
+   "url": "http://arxiv.org/abs/2611.30334v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-23T09:11:54+00:00",
+   "summary": "Entity disambiguation (mapping ambiguous mentions in text to entities in a knowledge base) is a foundational step in tasks such as knowledge graph construction, question answering, and information extraction. Recent work has applied LLMs to this problem, achieving…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Samy Haffoudhi",
+     "Fabian M Suchanek",
+     "Nils Holzenberger"
+    ]
+   }
+  },
+  {
+   "id": "cc2f643dfde418fb",
+   "title": "ToWo-VTON: Take-Off Wear-On Virtual Try-On via Topology-aware Decoupling",
+   "url": "http://arxiv.org/abs/2611.30203v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-23T07:42:14+00:00",
+   "summary": "Virtual Try-On (VTON) aims to synthesize garment transfer without physical trials. Although recent methods perform well on upper-body garments, they still struggle in lower-body and full-body scenarios with complex occlusions and large silhouette changes. To address this…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhenchen Wan",
+     "Tianxi Chen",
+     "Runqi Lin"
+    ]
+   }
   },
   {
    "id": "d886ce510017af7f",
@@ -3665,28 +4847,176 @@
      "retrieved_at": "2026-12-02T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "bf0ef38dbf8ec4ea",
+   "title": "Multi-View Transformer with Geometry-Guided Multi-Modal ControlNet for 3D Virtual Try-On",
+   "url": "http://arxiv.org/abs/2611.25979v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-19T12:03:04+00:00",
+   "summary": "Editing a 3D Gaussian Splatting (3DGS) capture of a person so that they wear a new garment requires every rendered view to agree on the same garment details. Existing 3D virtual try-on (VTON) pipelines, however, edit training views largely independently and fuse them with…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Sarthak Batra",
+     "Armin Mustafa",
+     "Adrian Hilton"
+    ]
+   }
+  },
+  {
+   "id": "ecfd3760b74ba882",
+   "title": "CURVTON-205K: A Mask-Free Difficulty-Stratified Synthetic Dataset for Robust and Scalable Virtual Try-On",
+   "url": "http://arxiv.org/abs/2611.24042v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-18T08:30:36+00:00",
+   "summary": "Recent advances in 2D virtual try-on (VTON) have largely focused on architectural innovation, yet robust performance in diverse real-world conditions remains challenging. We argue that failure modes in VTON, such as inaccurate occlusion handling, unconstrained poses, and poor…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Dipan Bartaula",
+     "Anuj Shrestha",
+     "Ankit Belbase"
+    ]
+   }
+  },
+  {
+   "id": "7c8b7971c507aa72",
+   "title": "Synthesizing Dexterous Robot Demonstrations from Human Videos via Virtual Try-On",
+   "url": "http://arxiv.org/abs/2611.05163v3",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-03T16:35:42+00:00",
+   "summary": "Robot foundation models have shown remarkable performance in robot control, yet adapting them to a new task still relies heavily on teleoperated demonstrations. Egocentric human videos offer a scalable substitute, but overlaying rendered robots on human videos or retargeting…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Seungyong Lee",
+     "Suhyeok Jang",
+     "Minyoung Kim"
+    ]
+   }
+  },
+  {
+   "id": "543f2f9b8dc59031",
+   "title": "FlexTry-On: A Time-Efficient Framework for Multi-Scenario Virtual Try-on",
+   "url": "http://arxiv.org/abs/2610.39646v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-10-29T09:03:27+00:00",
+   "summary": "Virtual try-on has achieved remarkable progress in recent years, yet most existing methods are designed for a specific scenario, such as cloth-to-person or person-to-person try-on, and often require separate conditioning strategies and processing pipelines for different…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T15:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Phuong Dam",
+     "Quyen Nguyen Duc",
+     "Son Hoang Minh"
+    ]
+   }
   }
  ],
  "sources": [
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 0,
-   "error": "http_403",
-   "elapsed_ms": 2329,
-   "runs": 14,
-   "items_run": 0
+   "error": "",
+   "elapsed_ms": 2445,
+   "runs": 15,
+   "items_run": 10
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 0,
-   "error": "http_403",
-   "elapsed_ms": 3461,
-   "runs": 14,
-   "items_run": 0
+   "error": "",
+   "elapsed_ms": 3487,
+   "runs": 15,
+   "items_run": 15
   },
   {
    "id": "footwearnews",
@@ -3694,9 +5024,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2224,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2158,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -3704,9 +5034,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1788,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2485,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -3714,9 +5044,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6877,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 6109,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -3724,9 +5054,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1068,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -3734,9 +5064,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 3034,
-   "runs": 14,
-   "items_run": 261
+   "elapsed_ms": 1218,
+   "runs": 15,
+   "items_run": 281
   },
   {
    "id": "retaildive",
@@ -3744,9 +5074,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1065,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -3754,27 +5084,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2710,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2691,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 133,
+  "items": 172,
   "by_topic": {
-   "tooling": 23,
-   "fashion": 21,
-   "retail": 19,
-   "beauty": 7
+   "fashion": 26,
+   "tooling": 24,
+   "retail": 20,
+   "research": 15,
+   "ai-video": 8,
+   "beauty": 8
   },
   "by_kind": {
-   "news": 110,
-   "repo": 23
+   "news": 123,
+   "paper": 25,
+   "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 85,
+  "duplicates_in_run": 72,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T13:07:07+00:00",
+ "updated_at": "2026-12-02T15:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
