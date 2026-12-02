@@ -3,6 +3,426 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "a899764e6f944773",
+   "title": "New AI Labeling Rules Take Effect for Fashion: What Fashion Companies Need to Know",
+   "url": "https://wwd.com/sourcing-journal/industry-news/new-ai-labeling-rules-take-effect-fashion-retail-1239474214",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T17:03:49+00:00",
+   "summary": "The AI Act's transparency obligations cover most public-facing industries such as fashion.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-02T17:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    }
+   ],
+   "title_zh": "时尚行业新AI标签规则生效：时尚公司需要了解的内容"
+  },
+  {
+   "id": "d1d540ced8902bbe",
+   "title": "Justin Bieber’s Skylrk Audio Launches With Target Distribution Deal",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/justin-bieber-skylrk-audio-target-deal-launch-1239474112",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T17:00:00+00:00",
+   "summary": "On Dec. 6, the brand's playful speakers, headphones and audio accessories will be available nationwide online and in-store at the retail giant.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-02T17:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    }
+   ],
+   "title_zh": "贾斯汀·比伯的Skylrk Audio启动，并与Target达成分销协议"
+  },
+  {
+   "id": "5881e2f007e918fa",
+   "title": "Isko’s Parent Company Invests in Bangladesh",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/sanko-dbl-isko-invest-bangladesh-denim-factory-1239473258",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T17:00:00+00:00",
+   "summary": "The proposed investment is $300 million.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T17:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d335f0c2d6a84c2f",
+   "title": "Clarks’ Iconic Wallabee Transforms Into a Knee-High Boot in New OpéraSport Collab",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/clarks-operasport-wallabee-godney-release-date-1239475646",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T16:54:53+00:00",
+   "summary": "The collection also offers a reworked version of the classic Godney boat shoe.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T17:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "05dbb422fff61d0d",
+   "title": "Brooks Nader Opens Up About Her Humble Upbringing and Finally Making a Name for Herself in Fashion",
+   "url": "https://wwd.com/footwear-news/shoe-trends/brooks-nader-fnaas-2026-style-influencer-award-1239474543",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T16:54:08+00:00",
+   "summary": "The model will receive the Style Influencer of the Year award at the 2026 Footwear News Achievement Awards on Dec. 2.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T17:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    }
+   ],
+   "title_zh": "布鲁克斯·纳德谈及其谦逊的成长经历及在时尚界终获声名"
+  },
+  {
+   "id": "36828e6090a5a922",
+   "title": "A Heartfelt Message from Michael Greenberg About Fellow Skechers Exec David Weinberg",
+   "url": "https://wwd.com/footwear-news/shoe-features/skechers-michael-greenberg-message-david-weinberg-fnaas-1239475102",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T16:30:00+00:00",
+   "summary": "Weinberg will be inducted into the 2026 FNAA Hall of Fame.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T17:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "13abe3455d82682b",
+   "title": "How Jamie Haller’s Everyday Shoes Earned a Cult Following Among Celebrities and Fashion Insiders",
+   "url": "https://wwd.com/footwear-news/shoe-trends/jamie-haller-shoes-celebrity-style-1239474484",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T16:24:23+00:00",
+   "summary": "From Emily Ratajkowski’s well-worn penny loafers to Rashida Jones’ early adaptation of the label’s heels, the 2066 FNAA Emerging Talent honoree counts Kelly Rutherford, Mindy Kaling and more among her fans.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T17:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    }
+   ],
+   "title_zh": "杰米·哈勒的日常鞋履如何赢得名流和时尚界人士的狂热追捧"
+  },
+  {
+   "id": "1052e8197b944bc7",
+   "title": "NRF sticks to holiday forecast even after record Black Friday",
+   "url": "https://www.retaildive.com/news/nrf-holiday-retail-sales-forecast-record-black-friday-shopping/876006",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-02T16:24:00+00:00",
+   "summary": "Nearly 220 million people shopped from Thanksgiving Day through Cyber Monday, up from 203 million last year and well past the group’s expectations.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T17:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7a151bc6358a42f7",
+   "title": "Four Celebrity Artists Deliver a Masterclass in Frosted Makeup",
+   "url": "https://wwd.com/beauty-industry-news/color-cosmetics/frosted-makeup-alexandra-french-lilly-keys-carolina-dali-trites-zane-chen-1239418729",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T16:18:23+00:00",
+   "summary": "Alexandra French, Carolina Dalí-Trites and more craft their own icy-inspired makeup looks.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-02T17:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6a2c4456505ed112",
+   "title": "Moonstone Hues and Silver Sparkles Are Lily-Rose Depp’s Glam of Choice for ‘Werwulf’",
+   "url": "https://wwd.com/pop-culture/celebrity-news/lily-rose-depp-silver-grey-makeup-werwulf-1239475093",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T16:11:59+00:00",
+   "summary": "The 27-year-old actress stars in Robert Eggers' upcoming horror film.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T17:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "89c89fbe339f1df7",
+   "title": "Consumers Are Worried About Unethical Leather in Fashion and Other Industries",
+   "url": "https://wwd.com/sourcing-journal/sustainability/oritain-consumers-unethical-leather-deforestation-1239474583",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T16:00:00+00:00",
+   "summary": "Oritain said in a report that nearly 70 percent of survey respondents expressed heightened concern about leather’s link to deforestation.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-02T17:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    }
+   ],
+   "title_zh": "消费者担忧时尚及其他行业中的不道德皮革使用"
+  },
+  {
+   "id": "b48f6aeb4c899029",
+   "title": "How Tory Burch’s Freaky Shoes Owned the Zeitgeist in 2026",
+   "url": "https://wwd.com/footwear-news/shoe-features/tory-burch-designer-of-the-year-fnaas-2026-1239474930",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T15:30:00+00:00",
+   "summary": "The FNAA Designer of the Year dominated American fashion and disrupted the shoe market at a pivotal moment.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-02T17:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    }
+   ],
+   "title_zh": "托里·伯奇2026年的奇特鞋履如何引领时代潮流"
+  },
+  {
+   "id": "d78dfe13171a1b1b",
+   "title": "A Levi's x Saint Laurent Collab is Officially on the Way",
+   "url": "https://hypebeast.com/2026/12/levis-saint-laurent-collab-confirmed-michelle-gass-bof-voices",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T15:12:43+00:00",
+   "summary": "Summary The rumored collaboration between Levi's and Saint Laurent has been confirmed by Levi's CEO Michelle GassThe collection will include three washes of denim, and is based on a 1970s 501 found in the Levi's archive The rumors are true: Levi’s Saint Laurent is officially…",
+   "topics": [],
+   "retrieved_at": "2026-12-02T17:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9491ca42ca1d76f1",
+   "title": "Bloomingdale’s and Bluemercury lead the way at Macy’s, Inc. as higher-income consumers drive sales growth",
+   "url": "https://www.glossy.co/fashion/bloomingdales-and-bluemercury-lead-the-way-at-macys-inc-as-higher-income-consumers-drive-sales-growth",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-02T15:08:50+00:00",
+   "summary": "In the company's Q3 2026 earnings report, single-digit growth at Bloomingdale's and Bluemercury helped to offset flat sales from Macy's nameplate stores as customers opt for designer bags and high-end skin-care and fragrance.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-02T17:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    }
+   ],
+   "title_zh": "Bloomingdale’s和Bluemercury引领梅西百货，高收入消费者推动销售增长"
+  },
+  {
+   "id": "fd92d3a49fb7124f",
+   "title": "How Saucony Used Its Collaboration Momentum to Become Brand of the Year",
+   "url": "https://wwd.com/footwear-news/shoe-features/saucony-brand-of-the-year-fnaas-2026-1239475180",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T15:05:58+00:00",
+   "summary": "The nearly 130-year-old Wolverine Worldwide owned-and-operated label will be honored at the 40th annual FNAAs.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T17:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T17:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "aad97479f2417682",
    "title": "EssilorLuxottica Acquires Storied Italian Plastics Manufacturer Mazzuchelli 1849",
    "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-plastics-manufacturer-mazzuchelli-1849-1239475059",
@@ -5004,9 +5424,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2445,
-   "runs": 15,
-   "items_run": 10
+   "elapsed_ms": 2129,
+   "runs": 16,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
@@ -5014,9 +5434,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3487,
-   "runs": 15,
-   "items_run": 15
+   "elapsed_ms": 3454,
+   "runs": 16,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -5024,9 +5444,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2158,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2118,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -5034,9 +5454,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2485,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1084,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -5044,9 +5464,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6109,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 7001,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -5054,9 +5474,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1059,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -5064,9 +5484,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1218,
-   "runs": 15,
-   "items_run": 281
+   "elapsed_ms": 3972,
+   "runs": 16,
+   "items_run": 301
   },
   {
    "id": "retaildive",
@@ -5074,9 +5494,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1065,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1071,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -5084,30 +5504,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2691,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1047,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 172,
+  "items": 187,
   "by_topic": {
-   "fashion": 26,
+   "fashion": 31,
    "tooling": 24,
-   "retail": 20,
+   "retail": 22,
    "research": 15,
-   "ai-video": 8,
-   "beauty": 8
+   "beauty": 9,
+   "ai-video": 8
   },
   "by_kind": {
-   "news": 123,
+   "news": 138,
    "paper": 25,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 72,
+  "duplicates_in_run": 96,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T15:07:07+00:00",
+ "updated_at": "2026-12-02T17:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
