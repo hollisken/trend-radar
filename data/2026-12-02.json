@@ -3,6 +3,111 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "5b3b0050343d4ffd",
+   "title": "Nike's .SWOOSH and Tekken Unveil the Air Max 1 Low Poly \"Combo\" Inspired by King",
+   "url": "https://hypebeast.com/2026/12/tekken-nike-air-max-1-low-poly-combo-iw1290-001-official-look-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T03:29:21+00:00",
+   "summary": "Summary Nike's .SWOOSH division is teaming up with Tekken for a two-pair Air Max 1 collection headlined by the masked wrestler KingDrawing from King's 1997 'Tekken 3' outfit, the Air Max 1 Low Poly \"Combo\" features pixelated leopard print pony hair, blue nubuck, and angular red…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-02T04:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T04:07:14+00:00"
+    }
+   ],
+   "title_zh": "Nike .SWOOSH与《铁拳》联合发布受King启发的Air Max 1 Low Poly“Combo”"
+  },
+  {
+   "id": "1029ce0e8b0621da",
+   "title": "ideasglow/ideasglow-studio",
+   "url": "https://github.com/ideasglow/ideasglow-studio",
+   "publisher": "ideasglow",
+   "kind": "repo",
+   "published_at": "2026-12-02T03:23:49+00:00",
+   "summary": "Open-source creative frontend for AI video generation, short-drama production, infinite node canvas, and 3D previs direction.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-02T04:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-02T04:07:14+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 4,
+    "language": "TypeScript",
+    "topics": [
+     "3d-previs",
+     "agent-skills",
+     "ai-filmmaking",
+     "ai-video",
+     "claude-code-skills"
+    ]
+   }
+  },
+  {
+   "id": "d05c7a3589e34169",
+   "title": "Louis Vuitton Names Damien Bertrand as Chief Executive Officer",
+   "url": "https://hypebeast.com/2026/12/louis-vuitton-names-damien-bertrand-chief-executive-officer-news",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T02:43:44+00:00",
+   "summary": "Summary LVMH has officially appointed Damien Bertrand as the new chief executive officer of Louis Vuitton, effective January 1, 2027Bertrand previously led Loro Piana before joining Louis Vuitton as deputy CEO in June 2025 and entering the group's executive committee in January…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-02T04:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T04:07:14+00:00"
+    }
+   ],
+   "title_zh": "路易威登任命Damien Bertrand为首席执行官"
+  },
+  {
    "id": "0dd0406c83cfd164",
    "title": "Legendary Investor and \"Oracle of Omaha\" Warren Buffett Dies at 96",
    "url": "https://hypebeast.com/2026/12/legendary-investor-oracle-of-omaha-warren-buffett-dies-at-96",
@@ -2519,8 +2624,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 2399,
-   "runs": 4,
+   "elapsed_ms": 2323,
+   "runs": 5,
    "items_run": 0
   },
   {
@@ -2529,8 +2634,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 3447,
-   "runs": 4,
+   "elapsed_ms": 3482,
+   "runs": 5,
    "items_run": 0
   },
   {
@@ -2539,9 +2644,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2218,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2186,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -2549,9 +2654,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1587,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1662,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -2559,9 +2664,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6995,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 6826,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -2569,9 +2674,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1099,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -2579,9 +2684,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1139,
-   "runs": 4,
-   "items_run": 72
+   "elapsed_ms": 1144,
+   "runs": 5,
+   "items_run": 90
   },
   {
    "id": "retaildive",
@@ -2589,9 +2694,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1108,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -2599,27 +2704,27 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1046,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 90,
+  "items": 93,
   "by_topic": {
-   "tooling": 20,
-   "fashion": 13,
+   "tooling": 21,
+   "fashion": 15,
    "retail": 11,
    "beauty": 7
   },
   "by_kind": {
-   "news": 70,
-   "repo": 20
+   "news": 72,
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 84,
+  "duplicates_in_run": 83,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T03:07:05+00:00",
+ "updated_at": "2026-12-02T04:07:14+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
