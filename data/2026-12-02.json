@@ -3,6 +3,114 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "9d221addbf8605f2",
+   "title": "Why Connectivity Is Critical to Greater Textile Supply Chain Transparency",
+   "url": "https://wwd.com/sourcing-journal/industry-news/apparel-alliance-connectivity-critical-textile-supply-chain-1239474340",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T13:00:00+00:00",
+   "summary": "The Apparel Alliance's new report details the gains and opportunities for more global supply chain transparency.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-02T13:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T13:07:07+00:00"
+    }
+   ],
+   "title_zh": "为何互联性对提升纺织品供应链透明度至关重要"
+  },
+  {
+   "id": "8d4f4a7b4804db51",
+   "title": "The Year of Michelle Pfeiffer",
+   "url": "https://wwd.com/eye/people/michelle-pfeiffer-the-madison-margos-got-money-troubles-henry-rose-1239421936",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T13:00:00+00:00",
+   "summary": "The legendary actress opens up about a return to the screen in \"The Madison\" and \"Margo’s Got Money Troubles,\" her important life as an entrepreneur and the creative pursuits that feed her soul.",
+   "topics": [],
+   "retrieved_at": "2026-12-02T13:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T13:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4cb532ac950fd30e",
+   "title": "Lingua Franca Launches Limited-Edition ‘The Great Gatsby’ Sweater Collection",
+   "url": "https://wwd.com/fashion-news/fashion-features/lingua-franca-llimited-edition-the-great-gatsby-sweater-collection-ipartnership-f-scott-fitzgerald-estate-1239474770",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T13:00:00+00:00",
+   "summary": "The literary-inspired sweater collection celebrates iconic lines from \"The Great Gatsby\"",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-02T13:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T13:07:07+00:00"
+    }
+   ],
+   "title_zh": "Lingua Franca 推出限量版《了不起的盖茨比》毛衣系列"
+  },
+  {
+   "id": "84c9ff3713db22c5",
+   "title": "Michelle Pfeiffer on Her Favorite Gift to Give and the Scents of Her Characters",
+   "url": "https://wwd.com/video/michelle-pfeiffer-on-her-favorite-gift-to-give-and-the-scents-of-her-characters",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T12:59:28+00:00",
+   "summary": "WWD Icebreakers with Michelle Pfeiffer",
+   "topics": [],
+   "retrieved_at": "2026-12-02T13:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T13:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "92bf8473c63156c7",
    "title": "Macy’s Inc. Posts Modest Q3 Gains But Raises Outlook and Bloomingdale’s Shines Again",
    "url": "https://wwd.com/business-news/retail/macys-q3-report-outlook-raised-bloomingdales-shines-1239474540",
@@ -28,7 +136,8 @@
      "engine": "",
      "retrieved_at": "2026-12-02T12:07:06+00:00"
     }
-   ]
+   ],
+   "title_zh": "梅西百货公司公布第三季度温和增长，上调业绩展望，Bloomingdale’s 表现再度亮眼"
   },
   {
    "id": "25882c3e2004a7ef",
@@ -63,7 +172,8 @@
      "engine": "",
      "retrieved_at": "2026-12-02T11:07:10+00:00"
     }
-   ]
+   ],
+   "title_zh": "FNAA 名人堂入选者 Gianvito Rossi 的持久影响力：来自最了解他的人的评述"
   },
   {
    "id": "1396fbeed50e2053",
@@ -91,7 +201,8 @@
      "engine": "",
      "retrieved_at": "2026-12-02T11:07:10+00:00"
     }
-   ]
+   ],
+   "title_zh": "Zara 母公司 Inditex 11 月销售额增长 8%，备战假日季"
   },
   {
    "id": "61d3cf144d143add",
@@ -142,7 +253,8 @@
      "engine": "",
      "retrieved_at": "2026-12-02T10:07:08+00:00"
     }
-   ]
+   ],
+   "title_zh": "Kith 发布其第六届年度 Kithmas 2026 系列，携手 Braun、Birkenstock 及迪士尼《布偶大电影》"
   },
   {
    "id": "fcd128b2e04b8391",
@@ -170,7 +282,8 @@
      "engine": "",
      "retrieved_at": "2026-12-02T10:07:08+00:00"
     }
-   ]
+   ],
+   "title_zh": "LEGO 推出售价 150 美元的《沙丘》图标沙虫展示套装，重现沙丘巨虫"
   },
   {
    "id": "334181472830d304",
@@ -3561,8 +3674,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 2318,
-   "runs": 13,
+   "elapsed_ms": 2329,
+   "runs": 14,
    "items_run": 0
   },
   {
@@ -3571,8 +3684,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 3475,
-   "runs": 13,
+   "elapsed_ms": 3461,
+   "runs": 14,
    "items_run": 0
   },
   {
@@ -3581,9 +3694,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2179,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2224,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -3591,9 +3704,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1695,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1788,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -3601,9 +3714,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7036,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 6877,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -3611,9 +3724,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1058,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -3621,9 +3734,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1121,
-   "runs": 13,
-   "items_run": 241
+   "elapsed_ms": 3034,
+   "runs": 14,
+   "items_run": 261
   },
   {
    "id": "retaildive",
@@ -3631,9 +3744,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1065,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1057,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -3641,27 +3754,27 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2710,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 129,
+  "items": 133,
   "by_topic": {
    "tooling": 23,
-   "fashion": 19,
+   "fashion": 21,
    "retail": 19,
    "beauty": 7
   },
   "by_kind": {
-   "news": 106,
+   "news": 110,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 88,
+  "duplicates_in_run": 85,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T12:07:06+00:00",
+ "updated_at": "2026-12-02T13:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
