@@ -3,6 +3,92 @@
  "date": "2026-12-02",
  "items": [
   {
+   "id": "25882c3e2004a7ef",
+   "title": "The Enduring Influence of FNAA Hall of Fame Inductee Gianvito Rossi, in the Words of Those Who Know Him Best",
+   "url": "https://wwd.com/footwear-news/shoe-features/gianvito-rossi-hall-of-fame-fnaas-2026-1239419253",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-02T11:00:00+00:00",
+   "summary": "From Carine Roitfeld to key retailers and his daughter Sofia, here’s what the industry has to say on the long-lasting charm and success of Gianvito Rossi.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-02T11:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T11:07:10+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T11:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1396fbeed50e2053",
+   "title": "Inditex Sales Up 8% in November as Zara Parent Company Heads into the Holiday Season",
+   "url": "https://wwd.com/business-news/financial/inditex-sales-rise-8-percent-ahead-holiday-season-1239474845",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-02T10:24:42+00:00",
+   "summary": "Q3 sales rose 9.4% at constant currency, while the retailer navigates higher transportation costs due to conflict in the Middle East.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-02T11:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T11:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "61d3cf144d143add",
+   "title": "Dr. Martens and NEIGHBORHOOD Rework the Archive-Inspired Lowell Moc Toe Shoe",
+   "url": "https://hypebeast.com/2026/12/dr-martens-neighborhood-lowell-moc-toe-shoe-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-02T09:50:09+00:00",
+   "summary": "Summary Dr. Martens and NEIGHBORHOOD have reunited to present a new collaborative chapter centered on the archive-inspired Lowell Moc Toe shoeThe four-eye silhouette is elevated with premium suede uppers, weave-effect vamps, brushed silver top eyelets, and rugged smoke BEN…",
+   "topics": [],
+   "retrieved_at": "2026-12-02T11:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-02T11:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "54b0ec433d2ef905",
    "title": "Kith Unveils Its Sixth Annual Kithmas 2026 Collection Featuring Braun, Birkenstock, and Disney's 'The Muppets'",
    "url": "https://hypebeast.com/2026/12/kith-sixth-annual-kithmas-2026-collection-featuring-asics-yeti-swarovski-monopoly-braun-birkenstock-disney-the-muppets-tumi",
@@ -3447,8 +3533,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 2346,
-   "runs": 11,
+   "elapsed_ms": 2339,
+   "runs": 12,
    "items_run": 0
   },
   {
@@ -3457,8 +3543,8 @@
    "status": "error",
    "items": 0,
    "error": "http_403",
-   "elapsed_ms": 3474,
-   "runs": 11,
+   "elapsed_ms": 3456,
+   "runs": 12,
    "items_run": 0
   },
   {
@@ -3467,9 +3553,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2228,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2135,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -3477,9 +3563,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1870,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1769,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -3487,9 +3573,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6918,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 6982,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -3497,9 +3583,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1073,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -3507,9 +3593,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1130,
-   "runs": 11,
-   "items_run": 201
+   "elapsed_ms": 1131,
+   "runs": 12,
+   "items_run": 221
   },
   {
    "id": "retaildive",
@@ -3517,9 +3603,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1286,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1057,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -3527,27 +3613,27 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1045,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1054,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 125,
+  "items": 128,
   "by_topic": {
    "tooling": 23,
    "fashion": 19,
-   "retail": 16,
+   "retail": 18,
    "beauty": 7
   },
   "by_kind": {
-   "news": 102,
+   "news": 105,
    "repo": 23
   },
   "rules_version": "1",
   "duplicates_in_run": 85,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-02T10:07:08+00:00",
+ "updated_at": "2026-12-02T11:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
