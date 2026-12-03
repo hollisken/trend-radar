@@ -3,6 +3,744 @@
  "date": "2026-12-03",
  "items": [
   {
+   "id": "9799c189c640ca3a",
+   "title": "‘Pride and Prejudice’ Costume Designer Charlotte Walter Dives Into the Vision Boards and ‘Very Authentic’ Wardrobe of the Limited Series",
+   "url": "https://wwd.com/pop-culture/culture-news/pride-and-prejudice-costume-designer-interview-1239475354",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T14:00:00+00:00",
+   "summary": "The latest adaptation of Jane Austen's novel, starring Emma Corrin, is available to stream on Netflix.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ],
+   "title_zh": "《傲慢与偏见》剧集服装设计师夏洛特·沃尔特揭秘灵感板与“极具真实感”的限定剧服装"
+  },
+  {
+   "id": "4170aa316f3f9135",
+   "title": "Etro Pre-Fall 2027: Queen of Peace",
+   "url": "https://wwd.com/runway/pre-fall-2027/milan/etro/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T14:00:00+00:00",
+   "summary": "The in-house design team conjured another uncomplicated collection hinged on Etro’s codes, from paisley galore to ‘70s boho frocks that could fit into muse-du-jour Florence Welch’s closet.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "304388ad24f3f84d",
+   "title": "EXCLUSIVE: Equinox Acquires L.A. Fitness and Social Club Heimat",
+   "url": "https://wwd.com/eye/scoops/equinox-acquires-heimat-los-angeles-fitness-club-1239477086",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T14:00:00+00:00",
+   "summary": "The property will be rebranded as Equinox La Brea.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1bcf053729867eee",
+   "title": "This Scarf Wants You to Know the Women Who Made It",
+   "url": "https://wwd.com/sourcing-journal/sustainability/aid-by-trade-foundation-cotton-cashmere-women-farmers-1239476864",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T14:00:00+00:00",
+   "summary": "The Aid by Trade Foundation's cobalt blue cotton-and-cashmere \"Origin\" scarf anchors a campaign that links shoppers to the women farmers behind their fibers.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "054d047db8e05d7c",
+   "title": "Guerlain’s Viral Customizable Lipstick Cases Might Just Be the Chicest Luxury Stocking Stuffers Under $40",
+   "url": "https://wwd.com/shop/shop-beauty/guerlain-custom-lipstick-case-where-buy-holiday-promo-code-1239477136",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T14:00:00+00:00",
+   "summary": "With interchangeable designs and built-in mirrors, these little luxuries are almost too chic to wrap.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ],
+   "title_zh": "娇兰可定制口红外壳成爆款，或是40美元以下最时髦的圣诞袜礼物"
+  },
+  {
+   "id": "35e658afe5e3046d",
+   "title": "Canada-US Trade Deal Could be Reached at G20, Officials Believe",
+   "url": "https://wwd.com/sourcing-journal/trade/canada-us-trade-deal-tariffs-g20-summit-trump-carney-1239477056",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T13:59:14+00:00",
+   "summary": "The nation’s ambassador to the U.S. believes negotiators will come to a truce “in short order.”",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e192244432343071",
+   "title": "Erdem Pre-Fall 2027: Eerily Glamorous",
+   "url": "https://wwd.com/runway/pre-fall-2027/london/erdem/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T13:25:39+00:00",
+   "summary": "Erdem Moralioglu wanted to create a Hitchcock-ian sense of \"psychological unease\" in this collection, which he described as a fusion of British and American gothic.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f4fe20a6fbf580a5",
+   "title": "Caleres Sees Mixed Q3 as It Continues to Right-Size Its Lifestyle Athletic Inventory",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/caleres-cal-q3-2026-earnings-famous-footwear-1239477908",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T13:17:13+00:00",
+   "summary": "Net sales in the third quarter of fiscal 2026 increased 0.3 percent to $792.2 million.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ],
+   "title_zh": "Caleres第三季度业绩喜忧参半，持续调整生活方式运动品类库存"
+  },
+  {
+   "id": "9ac4cb9cde020dc5",
+   "title": "MAS Holdings Launches Its Own Venture Capital Arm",
+   "url": "https://wwd.com/sourcing-journal/industry-news/mas-holdings-venture-capital-arm-twinery-ventures-1239476495",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T13:00:00+00:00",
+   "summary": "Called Twinery Ventures, it will invest globally in early-stage companies that innovate the industry.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5050e3e04b785f4c",
+   "title": "Abercrombie’s Holiday Campaign Features Real-Life Couple Abdalla and Heuston",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/abercrombie-holiday-campaign-mike-abdalla-josh-heuston-off-campus-1239475901",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T13:00:00+00:00",
+   "summary": "The actors, who met while starring in the Prime Video series \"Off Campus,\" play themselves in the film.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "20b9b6aaec88fbec",
+   "title": "Bentley Mulliner Channels Antoni Gaudí and Barcelona in Bespoke Hybrid Grand Tourers",
+   "url": "https://hypebeast.com/2026/12/bentley-mulliner-continental-gt-gtc-azure-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T09:55:52+00:00",
+   "summary": "Summary Hybrid V8 powertrains deliver 671 horsepower and 686 lb-ft of torque beneath Aegean Blue paintwork.Cabins pair coastal hides with geometric stitching, trencadís cushions, and skyline displays inspired by Gaudí.Custom presentation suites complete the two-car Barcelona…",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7db2595b34954db5",
+   "title": "G-SHOCK and CLOT Unveil the \"Stay Wild Moon Child\" DW-5600 Timepiece",
+   "url": "https://hypebeast.com/2026/12/g-shock-clot-stay-wild-moon-child-dw-5600-watch-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T09:54:11+00:00",
+   "summary": "Summary G-SHOCK and CLOT have teamed up for a new collaborative DW-5600 timepiece titled 'Stay Wild Moon Child'The square watch features a pink-to-blue sunrise and sunset gradient dial accented with \"凝結集團\" lettering, a backlight CLOT logo, ancestral patterns, and the Silk Royale…",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2ceaf6ebc4e4ecbd",
+   "title": "Apple TV Reveals 'The Studio' Season 2 Premiere Date and Star-Studded Teaser Featuring A$AP Rocky and Emma Stone",
+   "url": "https://hypebeast.com/2026/12/apple-tv-the-studio-season-2-premiere-date-star-studded-teaser-featuring-asap-rocky-emma-stone-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T09:21:03+00:00",
+   "summary": "Summary Apple TV has released a teaser trailer for 'The Studio' Season 2 alongside a March 17 premiere dateThe upcoming 10-episode season takes the ensemble to the Venice Film Festival and adds guest stars including A$AP Rocky, Emma Stone, Paul Rudd, Madonna, and Donald…",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "71b70520d66c5734",
+   "title": "Start 2027 in the Fast Lane With the LEGO Technic Ferrari F80",
+   "url": "https://hypebeast.com/2026/12/start-2027-in-the-fast-lane-with-the-lego-technic-ferrari-f80",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T09:19:16+00:00",
+   "summary": "Summary The 1:10 scale Ferrari F80 arrives as an 18+ build.It packs a rear V6, simulated front electric motors, and butterfly doors.The set launches January 1, 2027, on LEGO.com for $269.99 USD. LEGO isn't slowing down its 2027 reveal cycle, officially pulling the cover off its…",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c86cbe2a9b1aeed7",
+   "title": "Nike Strips the Side-Panel Swoosh From Devin Booker's Book 3 for \"WNBA ASW\"",
+   "url": "https://hypebeast.com/2026/12/nike-book-3-wnba-asw-jv0522-900-first-look-swooshless-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T09:00:01+00:00",
+   "summary": "Summary Nike Basketball has previewed a Swooshless version of Devin Booker's third signature shoe, the Nike Book 3, in New YorkPrepared for the 2027 WNBA All-Star Weekend, the White and Metallic Silver edition removes the large side-panel Swoosh to spotlight its sunburst upper…",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0c9864833957617d",
+   "title": "All 29 Seasons of 'South Park' Return to HBO Max Under Co-Exclusive Streaming Deal",
+   "url": "https://hypebeast.com/2026/12/all-29-seasons-south-park-return-hbo-max-under-co-exclusive-streaming-deal-news",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T08:48:38+00:00",
+   "summary": "Summary All 29 seasons of 'South Park' and its made-for-streaming specials are returning to HBO Max in the U.S. starting December 2The move follows the Skydance-led merger of Paramount and Warner Bros. Discovery, which plans to launch a discounted HBO Max-Paramount+ bundle in…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ],
+   "title_zh": "《南方公园》全部 29 季将通过联合独家流媒体协议重返 HBO Max"
+  },
+  {
+   "id": "57b591506346edb6",
+   "title": "Questlove’s Records Became an Archive, Then a Room for Everyone",
+   "url": "https://hypebeast.com/2026/12/questlove-jim-mollica-questloves-record-room-series-interview",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T08:35:41+00:00",
+   "summary": "Questlove's Records Became an Archive, Then a Room for EveryoneAfter 30 years of digging, he opens his 200,000-record collection in Questlove's Record Room with Bose Luxury and McIntosh.Words by Sophie CaraanPhotos by Charlie Trey-Masters Ahmir “Questlove” Thompson faces a…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ],
+   "title_zh": "Questlove的黑胶唱片从档案库变为大众共享空间"
+  },
+  {
+   "id": "9376970a1a6e0247",
+   "title": "G-SHOCK and J Balvin Team up for Limited-Edition Timepiece With Roman Numerals",
+   "url": "https://hypebeast.com/2026/12/g-shock-j-balvin-limited-edition-gm5600-timepiece-roman-numerals-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T08:22:15+00:00",
+   "summary": "Summary Casio America, Inc. has officially announced a new G-SHOCK collaboration with Colombian reggaeton superstar J BalvinBuilt on the GM5600 silhouette in silver and yellow, the watch pairs a stainless-steel bezel and Roman numeral indexes with a leather-like textured…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ],
+   "title_zh": "G-SHOCK携手J Balvin推出带罗马数字刻度的限量版腕表"
+  },
+  {
+   "id": "d9687ebaab1eab4b",
+   "title": "Cecilie Bahnsen and Alpha Industries Scatter Hybrid Tea Roses Across the MA-1 Bomber",
+   "url": "https://hypebeast.com/2026/12/alpha-industries-cecilie-bahnsen-collaboration-capsule-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T08:15:52+00:00",
+   "summary": "Summary Cecilie Bahnsen and Alpha Industries reunite for a collaborative collection centering on \"Between Strength and Softness.\"Releasing on December 7, 2027, the drop features two Hybrid Tea Rose MA-1 bombers and two patched utility bags. Cecilie Bahnsen and Alpha Industries…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ],
+   "title_zh": "Cecilie Bahnsen与Alpha Industries联名，在MA-1飞行员夹克上点缀混合茶玫瑰"
+  },
+  {
+   "id": "bc3ccd1a3d0cf8c3",
+   "title": "Supreme and the Virgil Abloh Foundation to Release Rare Pan-African Box Logo Sweatshirt",
+   "url": "https://hypebeast.com/2026/12/supreme-virgil-abloh-foundation-release-rare-pan-african-box-logo-sweatshirt-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T08:00:42+00:00",
+   "summary": "Summary Supreme and the Virgil Abloh Foundation are officially releasing Virgil Abloh's rare Pan-African Box Logo design more than seven years after its initial debutOriginally showcased at the 2019 'Figures of Speech' exhibition at the Museum of Contemporary Art Chicago, the…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ],
+   "title_zh": "Supreme 与 Virgil Abloh 基金会将发布稀有泛非 Box Logo 卫衣"
+  },
+  {
+   "id": "6d0e6d6ad7517975",
+   "title": "Vacheron Constantin's Latest Pièce Unique Is a Double-Sided Astronomical Masterpiece",
+   "url": "https://hypebeast.com/2026/12/vacheron-constantin-les-cabinotiers-grand-complication-acanthus-leaves-piece-unique-9700c-000g-204c-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T08:00:41+00:00",
+   "summary": "Summary Vacheron Constantin unveils the one-of-a-kind Les Cabinotiers Grand Complication “Acanthus Leaves.”Housed in a 47mm white gold case hand-engraved via micro-sculpture over three months.Double-sided Calibre 2755 GC15 packs 15 astronomical, calendar, and minute repeater…",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5c61950c71ac19a1",
+   "title": "Check Out Wikipedia’s Most-Read English Articles of 2026",
+   "url": "https://hypebeast.com/2026/12/most-read-wikipedia-articles-2026-list-world-cup-the-odyssey-obsession",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T07:47:00+00:00",
+   "summary": "Summary The Wikimedia Foundation's 2026 ranking of English Wikipedia's most-read articles puts the annual deaths list in first place, about 1.9 million views ahead of the FIFA World CupFilms took a large share of the top 25, led by 'The Odyssey' with more than 27 million views…",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "67bb74f7b7d0444c",
+   "title": "Studio Nicholson Sells First Outside Stake to David Wertheimer’s 1686 Partners",
+   "url": "https://hypebeast.com/2026/12/studio-nicholson-first-outside-investment-minority-stake-to-1686-partners",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T07:41:39+00:00",
+   "summary": "Summary Studio Nicholson takes its first outside investment as 1686 Partners acquires a minority stake.Funding will support New York and Paris flagships, store refits and creative development.The brand reports record sales growth of 33% and doubled profitability. London label…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ],
+   "title_zh": "Studio Nicholson向David Wertheimer旗下1686 Partners出售首个外部股权"
+  },
+  {
+   "id": "1717061d048a797a",
+   "title": "Rihanna Wants to Host a Free Nationwide Homecoming Concert in Barbados",
+   "url": "https://hypebeast.com/2026/12/rihanna-wants-to-host-free-nationwide-homecoming-concert-in-barbados",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T07:26:02+00:00",
+   "summary": "Summary Rihanna has publicly proposed hosting a free concert large enough for the entire nation of BarbadosThe superstar made the request directly to Prime Minister Mia Amor Mottley during the 'Made in Barbados' conversation at the Richard Stoute AmphitheatreHeld ahead of the…",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4c827d08024b7005",
+   "title": "The Lily Allen x Aries Capsule Is Head-to-Toe \"Cats and Castles\" Fleece",
+   "url": "https://hypebeast.com/2026/12/lily-allen-aries-collaboration-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T07:21:55+00:00",
+   "summary": "Summary Aries has made a limited capsule for longtime friend Lily Allen, built around a custom all-over print of cats and castlesThe collection is just three fleece pieces, a cropped hoodie, a sweat and matching sweatpants that combine into a full setThe artwork applies Aries'…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ],
+   "title_zh": "Lily Allen x Aries胶囊系列主打“猫与城堡”主题全套装抓绒服饰"
+  },
+  {
+   "id": "3faa19856859aa6f",
+   "title": "20 Seasons Too Many? Netflix's ‘THE ONE PIECE’ Is Your Way Onto the Grand Line",
+   "url": "https://hypebeast.com/2026/12/netflix-the-one-piece-trailer-premiere-release-date-announcement-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T07:00:16+00:00",
+   "summary": "Summary Netflix's 'THE ONE PIECE' starts Eiichiro Oda's pirate saga over from the beginning in a new anime adaptation produced by WIT StudioThe first season runs seven episodes and about 300 minutes, covering the first 50 chapters of the East Blue SagaMasashi Koizuka directs…",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5d0b17718a4fad7a",
+   "title": "Bow Before Hot Toys' Stitch as Doctor Doom, Latveria's Fluffiest Tyrant",
+   "url": "https://hypebeast.com/2026/12/stitch-dr-doom-hot-toys-figure-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T06:47:17+00:00",
+   "summary": "Summary Hot Toys has dressed Disney's Experiment 626 as Marvel's Doctor Doom for its Movie Masterpiece series, a crossover design available only from Hot ToysThe figure has a plush blue-fur body, silver gauntlets, gold clasps and a metal chain, with an internal skeleton that…",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7c29c5b7dec473c9",
+   "title": "Westside Gunn Unveils Collaborative Saucony Grid Jazz 9 With Exotic Leathers and Griselda Details",
+   "url": "https://hypebeast.com/2026/12/westside-gunn-collaborative-saucony-grid-jazz-9-exotic-leathers-griselda-details-raffle-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T06:40:55+00:00",
+   "summary": "Summary Westside Gunn has introduced a collaborative Grid Jazz 9 crafted from snakeskin-embossed leather, hair-on leather, and quilted nubuckFinished with satin lining, a red translucent outsole, and an embroidered scorpion, the shoe includes a US-exclusive scorpion tagThe pair…",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bec70b35b54b0bd3",
+   "title": "Stüssy and COMME des GARÇONS’ CDG Reunite With a 12-Piece Capsule",
+   "url": "https://hypebeast.com/2026/12/stussy-x-comme-des-garcons-cdg-capsule-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T06:36:59+00:00",
+   "summary": "Summary Stüssy and COMME des GARÇONS’ CDG reunite for their first collaborative drop in five years.The 12-piece lineup spans graphic tees, hoodies, a coach jacket, knitwear, and winter accessories.Global launch takes place Friday, December 4 via Stüssy, CDG, and Dover Street…",
+   "topics": [],
+   "retrieved_at": "2026-12-03T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T14:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "d3435fd0c675fcd6",
    "title": "This Nile Cruise Boat Is Named After a Sun-Worshipping Pharaoh’s Capital",
    "url": "https://wwd.com/home-design/interior-design/lazuli-nile-cruise-amarna-solar-powered-dahabeah-boat-1239414094",
@@ -4836,9 +5574,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2098,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 8236,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "arxiv_video",
@@ -4846,9 +5584,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3473,
-   "runs": 7,
-   "items_run": 105
+   "elapsed_ms": 14212,
+   "runs": 8,
+   "items_run": 120
   },
   {
    "id": "footwearnews",
@@ -4856,9 +5594,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2122,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2223,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -4866,9 +5604,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1607,
-   "runs": 7,
-   "items_run": 60
+   "elapsed_ms": 1770,
+   "runs": 8,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -4876,9 +5614,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6949,
-   "runs": 7,
-   "items_run": 60
+   "elapsed_ms": 7021,
+   "runs": 8,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -4886,9 +5624,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1062,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -4896,9 +5634,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 8633,
-   "runs": 7,
-   "items_run": 133
+   "elapsed_ms": 1878,
+   "runs": 8,
+   "items_run": 152
   },
   {
    "id": "retaildive",
@@ -4906,9 +5644,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1054,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -4916,30 +5654,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2824,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 159,
+  "items": 188,
   "by_topic": {
+   "tooling": 23,
    "research": 22,
-   "tooling": 22,
+   "fashion": 21,
    "ai-video": 19,
-   "fashion": 17,
-   "retail": 13,
+   "retail": 18,
    "beauty": 8
   },
   "by_kind": {
-   "news": 94,
+   "news": 123,
    "paper": 44,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 84,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-03T06:07:05+00:00",
+ "updated_at": "2026-12-03T14:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
