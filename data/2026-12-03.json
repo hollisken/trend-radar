@@ -3,6 +3,350 @@
  "date": "2026-12-03",
  "items": [
   {
+   "id": "c331ddfd4eeed2ad",
+   "title": "Aknvas Pre-Fall 2027: Fantasy Summer in the City",
+   "url": "https://wwd.com/runway/pre-fall-2027/new-york/aknvas/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T17:57:31+00:00",
+   "summary": "Christian Juul Nielsen indulged his fanciful vernacular, finding inspiration in Manhattan’s flower district and business opportunity in occasion dressing.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T18:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T18:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3f1ce7cd991d6975",
+   "title": "Destination XL is confident in its strategy. It just needs shoppers to come through its doors",
+   "url": "https://www.retaildive.com/news/destination-xl-fit-for-growth-strategy-fullbeauty/876263",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-03T17:48:00+00:00",
+   "summary": "Meanwhile, executives declined to answer questions about FullBeauty after releasing the company’s financials on Wednesday.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T18:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T18:07:12+00:00"
+    }
+   ],
+   "title_zh": "Destination XL对其战略充满信心，只待顾客光临"
+  },
+  {
+   "id": "22be8a790c157d0d",
+   "title": "Kate Middleton Embraces the Holidays With Subtle, Seasonal Color",
+   "url": "https://wwd.com/pop-culture/celebrity-news/kate-middleton-rnas-yeovilton-visit-outfit-coat-1239478592",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T17:40:25+00:00",
+   "summary": "The Princess of Wales joined Prince William for a visit to RNAS Yeovilton on Thursday.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T18:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T18:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "304f3a30e97edfea",
+   "title": "Victoria’s Secret renews focus on international growth",
+   "url": "https://www.retaildive.com/news/victorias-secret-international-growth-q3-earnings/876279",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-03T17:40:00+00:00",
+   "summary": "Four years ago, the company’s goal was $3 billion from sales abroad by 2027, but last year that revenue failed to reach $1 billion.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-03T18:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T18:07:12+00:00"
+    }
+   ],
+   "title_zh": "维多利亚的秘密重新聚焦国际增长"
+  },
+  {
+   "id": "989ae472df72bf29",
+   "title": "Nike’s Kobe Brand Is Getting Its First-Ever New Slide Release and It Features a Revitalized Technology",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-free-kobe-slide-release-date-1239478653",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T17:36:01+00:00",
+   "summary": "Find a first look at the upcoming Nike Free Kobe Slide here.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T18:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T18:07:12+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T18:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "48a2db1a12160dd3",
+   "title": "Dragon Diffusion Opens First Global Store in Paris, Plans for Growth",
+   "url": "https://wwd.com/business-news/retail/dragon-diffusion-paris-store-opening-global-expansion-1239478684",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T17:34:58+00:00",
+   "summary": "The fast-growing accessories label is expanding into direct retail with a Paris boutique, while footwear will follow as its founder looks to turn an organically built product business into a more fully developed brand.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    },
+    {
+     "name": "ai-video",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T18:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T18:07:12+00:00"
+    }
+   ],
+   "title_zh": "Dragon Diffusion在巴黎开设首家全球门店，并计划扩张"
+  },
+  {
+   "id": "590dace9aa40c072",
+   "title": "Kacey Musgraves Performs at Ralph Lauren’s Holiday Celebration in Los Angeles",
+   "url": "https://wwd.com/eye/parties/kacey-musgraves-ralph-lauren-holiday-party-los-angeles-2026-1239478783",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T17:30:16+00:00",
+   "summary": "Kate Hudson, Molly Sims, Mindy Kaling and Monica Barbaro gathered for the opening of the fashion house’s woodland-inspired holiday market in West Hollywood.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T18:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T18:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cdbd6e962bf941bd",
+   "title": "Montirex’s New ALPEX Line Is Instilled With Hometown Glory",
+   "url": "https://hypebeast.com/2026/12/montirex-alpex-collection-liverpool-campaign-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T17:29:28+00:00",
+   "summary": "Montirex is ushering in an exciting new era with ALPEX. Revealed earlier this week, the collection expands on the label’s ultra-sporty attire with versatile lifestyle wear, as it continues to evolve in sync with its community.To kick off the launch, Montirex went on the ground…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-03T18:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T18:07:12+00:00"
+    }
+   ],
+   "title_zh": "Montirex全新ALPEX系列注入家乡荣耀"
+  },
+  {
+   "id": "853d4b2d5c3f07ee",
+   "title": "Valentino Garavani Celebrated With Commemorative Coin",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/valentino-garavani-commemorative-coin-honors-legacy-1239478616",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T17:24:26+00:00",
+   "summary": "“It is a special way to celebrate not only his talent, but also what he has meant to culture and to the image of our country and the world,” said Giancarlo Giammetti, president of the Fondazione Valentino Garavani e Giancarlo Giammetti.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T18:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T18:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ce75e553d6bca439",
+   "title": "Inside the Alvin Ailey Dance Theater Opening Night Gala",
+   "url": "https://wwd.com/eye/parties/alvin-ailey-dance-theater-opening-night-gala-1239478689",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T17:20:58+00:00",
+   "summary": "SZA, Spike and Tonya Lee, Misty Copeland and more attend the world premiere of “Power of Love” honoring Luther Vandross.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T18:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T18:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "389b48585b9463fa",
+   "title": "Elle Fanning Celebrates Her Engagement at New York Magazine’s ‘Culturati’ Party",
+   "url": "https://wwd.com/eye/parties/new-york-magazine-culturati-party-2026-1239478011",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T17:15:07+00:00",
+   "summary": "Hours after getting engaged, Fanning and Gus Wenner kept the celebrations rolling at New York Magazine's \"Culturati\" party, along with Colman Domingo, Carrie Coon, Druski and more.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T18:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T18:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8214e3dc384b9b3a",
+   "title": "Zendaya’s Moody Mullet and Florence Pugh’s Swooping Updo Were the Stars of the ‘Dune: Part Three’ Premiere",
+   "url": "https://wwd.com/pop-culture/celebrity-news/zendaya-mullet-florence-pugh-updo-dune-part-three-premiere-1239477986",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T17:07:46+00:00",
+   "summary": "The two were joined by costars Timothée Chalamet, Anya Taylor-Joy and more at the TCL Chinese Theatre in Los Angeles on Wednesday.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T18:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T18:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "43ed00230f3eeadd",
+   "title": "Could more store associates solve Dollar General’s FTC woes?",
+   "url": "https://www.retaildive.com/news/dollar-general-store-associates-solve-ftc-pricing-lawsuit-q3-earnings/876285",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-03T17:01:00+00:00",
+   "summary": "The retailer wouldn’t comment directly on the lawsuit, which alleged pricing discrepancies, but defended its existing labor investments.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-03T18:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T18:07:12+00:00"
+    }
+   ],
+   "title_zh": "增加门店员工能否解决Dollar General面临的FTC困境？"
+  },
+  {
    "id": "0244c11969799d36",
    "title": "Made by Her: How US Group Is Turning Denim into a Canvas for Pakistani Craft",
    "url": "https://wwd.com/sourcing-journal/sj-denim/made-by-her-us-group-denim-pakistani-craft-1239476887",
@@ -5981,9 +6325,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2493,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2592,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
@@ -5991,9 +6335,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3363,
-   "runs": 11,
-   "items_run": 165
+   "elapsed_ms": 6494,
+   "runs": 12,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -6001,9 +6345,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2171,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2218,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -6011,9 +6355,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2111,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 1732,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -6021,9 +6365,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6598,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 6754,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -6031,9 +6375,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1113,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1142,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -6041,9 +6385,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1164,
-   "runs": 11,
-   "items_run": 209
+   "elapsed_ms": 1184,
+   "runs": 12,
+   "items_run": 228
   },
   {
    "id": "retaildive",
@@ -6051,9 +6395,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1067,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1082,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -6061,30 +6405,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1048,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 203,
+  "items": 216,
   "by_topic": {
-   "fashion": 24,
+   "fashion": 25,
+   "retail": 24,
    "tooling": 23,
    "research": 22,
-   "retail": 20,
    "ai-video": 19,
    "beauty": 8
   },
   "by_kind": {
-   "news": 138,
+   "news": 151,
    "paper": 44,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 104,
+  "duplicates_in_run": 100,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-03T17:07:08+00:00",
+ "updated_at": "2026-12-03T18:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
