@@ -3,6 +3,166 @@
  "date": "2026-12-03",
  "items": [
   {
+   "id": "5f3c4b4ca8c2a3aa",
+   "title": "North Carolina Organizations Partner to Advance Textile Recycling",
+   "url": "https://wwd.com/sourcing-journal/industry-news/north-carolina-organizations-advance-textile-recycling-1239478596",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T16:06:05+00:00",
+   "summary": "The organizations are working to fill gaps where capabilities don’t yet exist.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    },
+    {
+     "name": "tooling",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T16:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T16:07:07+00:00"
+    }
+   ],
+   "title_zh": "北卡罗来纳州机构合作推动纺织品回收"
+  },
+  {
+   "id": "c8181e291b798aba",
+   "title": "Allbirds owner acquires Toms in joint venture with Iconix",
+   "url": "https://www.retaildive.com/news/toms-footwear-brand-acquired-iconix-allbirds-owner-american-exchange-group/876268",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-03T15:56:00+00:00",
+   "summary": "American Exchange Group CEO Alen Mamrout said the brand management partnership would help expand the footwear company “into new categories and markets.”",
+   "topics": [],
+   "retrieved_at": "2026-12-03T16:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T16:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6b893d3f264157b5",
+   "title": "Pop Mart Euro Boss on Oxford Street Flagship and Further Expansion",
+   "url": "https://wwd.com/business-news/retail/pop-mart-oxford-street-flagship-further-european-expansion-1239477892",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T15:51:32+00:00",
+   "summary": "The 14,930-square-foot store is the company’s largest in the U.K. and part of a broader push to deepen its presence in markets including Germany, Italy and Spain.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T16:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T16:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "304e7a83ce3cc907",
+   "title": "Prabal Gurung Pre-Fall 2027: Basking in the ‘Afterglow’",
+   "url": "https://wwd.com/?runway-review=prabal-gurung-pre-fall-2027-1239477176",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T15:44:20+00:00",
+   "summary": "The designer, who likes to get up at the crack of dawn, hit snooze on his alarm clock, exploring the way women dress for unplanned New York evenings.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T16:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T16:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d06dae278663c0bc",
+   "title": "EXCLUSIVE: The A List Taps Tu M. Tran to Lead New Luxury Fashion Division, Avenue",
+   "url": "https://wwd.com/business-news/mergers-acquisitions/the-a-list-tu-tran-new-luxury-fashion-division-avenue-1239477650",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T15:41:40+00:00",
+   "summary": "The Los Angeles entertainment marketing agency has acquired Tran's West Hollywood showroom, LIT Inc., which gives it a direct line to Asian labels including Charles & Keith, Fancì Club and Tonywack.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-03T16:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T16:07:07+00:00"
+    }
+   ],
+   "title_zh": "独家：The A List 任命 Tu M. Tran 领导新奢侈品时尚部门 Avenue"
+  },
+  {
+   "id": "8f2a2070f8ed8552",
+   "title": "AI power shoppers will remain scant in 2027, but that’s not stopping retailers",
+   "url": "https://www.retaildive.com/news/ai-power-shoppers-retail-strategy/876178",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-03T15:18:00+00:00",
+   "summary": "A small portion of consumers will be comfortable giving autonomous agents full purchasing power in the near future, but retailers are preparing for them anyway, a new study finds.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-03T16:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T16:07:07+00:00"
+    }
+   ],
+   "title_zh": "2027年AI驱动型购物者仍将稀少，但这并未阻止零售商"
+  },
+  {
    "id": "04e387e6a6f7fec2",
    "title": "Making Plastic-free Fashion? Cotton Is a Natural Solution",
    "url": "https://wwd.com/sourcing-journal/lifestyle-monitor/plastic-free-fashion-cotton-natural-fibers-1239462621",
@@ -5662,9 +5822,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2155,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2855,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -5672,9 +5832,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3414,
-   "runs": 9,
-   "items_run": 135
+   "elapsed_ms": 3549,
+   "runs": 10,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -5682,9 +5842,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2112,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2206,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
@@ -5692,9 +5852,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1715,
-   "runs": 9,
-   "items_run": 80
+   "elapsed_ms": 1876,
+   "runs": 10,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -5702,9 +5862,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7454,
-   "runs": 9,
-   "items_run": 80
+   "elapsed_ms": 6781,
+   "runs": 10,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -5712,9 +5872,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1082,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1108,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -5722,9 +5882,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1130,
-   "runs": 9,
-   "items_run": 171
+   "elapsed_ms": 1147,
+   "runs": 10,
+   "items_run": 190
   },
   {
    "id": "retaildive",
@@ -5732,9 +5892,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1111,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -5742,30 +5902,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2961,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2556,
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 191,
+  "items": 197,
   "by_topic": {
+   "fashion": 24,
    "tooling": 23,
-   "fashion": 22,
    "research": 22,
+   "retail": 20,
    "ai-video": 19,
-   "retail": 19,
    "beauty": 8
   },
   "by_kind": {
-   "news": 126,
+   "news": 132,
    "paper": 44,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-03T15:07:07+00:00",
+ "updated_at": "2026-12-03T16:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
