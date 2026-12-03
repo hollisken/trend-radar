@@ -3,6 +3,65 @@
  "date": "2026-12-03",
  "items": [
   {
+   "id": "78a5d0ca53e85db1",
+   "title": "Meet JYT, the Gen Alpha Boy Band Who Are Gap’s First ‘Fashiontainment’ Partner",
+   "url": "https://wwd.com/eye/people/jyt-group-gap-fashiontainment-jingle-ball-1239476019",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T00:45:00+00:00",
+   "summary": "The teenagers on \"fire fits,\" matcha addictions and what's next.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T01:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T01:07:08+00:00"
+    }
+   ],
+   "title_zh": "认识JYT：Gap首个“时尚娱乐”合作伙伴，Gen Alpha男子组合"
+  },
+  {
+   "id": "c4d435f0f9c84963",
+   "title": "Mandy Moore Dresses Head-to-Toe in Jamie Haller for the Footwear News Achievement Awards",
+   "url": "https://wwd.com/footwear-news/shoe-trends/mandy-moore-jamie-haller-shoes-2026-fnaa-red-carpet-1239477058",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T00:30:58+00:00",
+   "summary": "The actress sported an all black look for the evening, which included heels from the 2026 FNAA Emerging Talent Award winner's collection.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T01:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T01:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T01:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "af7f1853300edb2c",
    "title": "As Longevity Becomes Wellness’ Biggest Obsession, Here’s What to Know Before Investing in Supplements",
    "url": "https://wwd.com/shop/shop-beauty/longevity-supplements-nad-collagen-peptides-aging-buy-1239476806",
@@ -3353,9 +3412,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 5806,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2217,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
@@ -3363,9 +3422,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2435,
-   "runs": 1,
-   "items_run": 15
+   "elapsed_ms": 3915,
+   "runs": 2,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3373,28 +3432,28 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2109,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2747,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 1639,
-   "runs": 1,
+   "error": "http_403",
+   "elapsed_ms": 1060,
+   "runs": 2,
    "items_run": 10
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 7128,
-   "runs": 1,
+   "error": "http_403",
+   "elapsed_ms": 7002,
+   "runs": 2,
    "items_run": 10
   },
   {
@@ -3403,9 +3462,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1093,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1062,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "hypebeast",
@@ -3413,9 +3472,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1199,
-   "runs": 1,
-   "items_run": 19
+   "elapsed_ms": 1165,
+   "runs": 2,
+   "items_run": 38
   },
   {
    "id": "retaildive",
@@ -3423,9 +3482,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1066,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1080,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "wwd",
@@ -3433,30 +3492,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1049,
+   "runs": 2,
+   "items_run": 20
   }
  ],
  "stats": {
-  "items": 113,
+  "items": 115,
   "by_topic": {
    "tooling": 20,
    "research": 15,
+   "fashion": 11,
    "retail": 11,
-   "fashion": 10,
    "ai-video": 8,
    "beauty": 7
   },
   "by_kind": {
-   "news": 68,
+   "news": 70,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 0,
+  "duplicates_in_run": 90,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-03T00:07:11+00:00",
+ "updated_at": "2026-12-03T01:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
