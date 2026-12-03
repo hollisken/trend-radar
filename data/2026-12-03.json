@@ -3,6 +3,85 @@
  "date": "2026-12-03",
  "items": [
   {
+   "id": "b3a8ad0b63d4c890",
+   "title": "Former Eddie Bauer, Cotopaxi Exec Launches New Outdoor Brand",
+   "url": "https://wwd.com/menswear-news/mens-sportswear/eddie-bauer-cotopaxi-damien-huang-maveral-1239479510",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T22:27:00+00:00",
+   "summary": "Damien Huang has created Maveral, an outerwear collection designed to be easily repaired by consumers.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T23:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T23:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a6ed14f4ecc0c701",
+   "title": "Ulta Beauty Surpasses Q3 Expectations, Unveils NFL Partnership",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/ulta-beauty-surpasses-q3-expectation-nfl-partnership-1239479697",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T22:24:08+00:00",
+   "summary": "The beauty retailer revealed its exclusive partnership with the NFL, marking a new era of collaboration at the intersection of beauty, wellness, sports and culture.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-03T23:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T23:07:07+00:00"
+    }
+   ],
+   "title_zh": "Ulta Beauty 第三季度业绩超预期，宣布与 NFL 合作"
+  },
+  {
+   "id": "e268b46decaeedd3",
+   "title": "EU Panel Votes to Drop SCIP Chemical Reporting Rule",
+   "url": "https://wwd.com/sourcing-journal/industry-news/eu-environment-omnibus-scip-chemicals-industrial-emissions-1239478883",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T22:17:10+00:00",
+   "summary": "Proposed changes to EU environmental law would ease chemical reporting for importers and narrow hazardous substance assessments at textile mills.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T23:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T23:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "ebb6ad21c6aa5f64",
    "title": "Ulta Beauty signs on as the NFL’s first exclusive beauty retail partner",
    "url": "https://www.glossy.co/beauty/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner",
@@ -351,6 +430,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-03T21:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f699fe2398bc4a52",
+   "title": "Jordyn Woods Goes for Glamorous Embellished Heels to Celebrate Her People at 2026 FNAAs",
+   "url": "https://wwd.com/footwear-news/shoe-trends/jordyn-woods-roger-vivier-embellished-heels-2026-fnaas-1239479550",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T20:27:22+00:00",
+   "summary": "Woods was there to support best friend Jaden Smith, Spike Lee and Ronnie Fieg.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T23:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T23:07:07+00:00"
     }
    ]
   },
@@ -949,6 +1051,35 @@
      "retrieved_at": "2026-12-03T18:07:12+00:00"
     }
    ]
+  },
+  {
+   "id": "326e5e2b8d33c932",
+   "title": "Heart and Sole: Celebrating Footwear, and Family, at the 40th Annual FNAAs",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/fnaas-2026-jaden-smith-spike-lee-tory-burch-best-moments-1239478877",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T17:23:22+00:00",
+   "summary": "The milestone celebration saluted the year's standout companies, retailers, designers, brands and style stars.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-03T23:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T23:07:07+00:00"
+    }
+   ],
+   "title_zh": "心与足：在第 40 届年度 FNAA 颁奖典礼上致敬鞋履与家庭"
   },
   {
    "id": "ce75e553d6bca439",
@@ -7049,9 +7180,9 @@
    "kind": "arxiv",
    "status": "error",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17082,
-   "runs": 16,
+   "error": "http_429",
+   "elapsed_ms": 2234,
+   "runs": 17,
    "items_run": 150
   },
   {
@@ -7059,9 +7190,9 @@
    "kind": "arxiv",
    "status": "error",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 2214,
-   "runs": 16,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 18314,
+   "runs": 17,
    "items_run": 225
   },
   {
@@ -7070,28 +7201,28 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2651,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2748,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 1800,
-   "runs": 16,
+   "error": "http_403",
+   "elapsed_ms": 1042,
+   "runs": 17,
    "items_run": 150
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 6751,
-   "runs": 16,
+   "error": "http_403",
+   "elapsed_ms": 6983,
+   "runs": 17,
    "items_run": 150
   },
   {
@@ -7100,9 +7231,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1047,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -7110,9 +7241,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1684,
-   "runs": 16,
-   "items_run": 300
+   "elapsed_ms": 1376,
+   "runs": 17,
+   "items_run": 318
   },
   {
    "id": "retaildive",
@@ -7120,9 +7251,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1075,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -7130,30 +7261,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1038,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1039,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 243,
+  "items": 248,
   "by_topic": {
    "fashion": 29,
-   "retail": 28,
+   "retail": 29,
    "tooling": 24,
    "research": 22,
    "ai-video": 19,
-   "beauty": 10
+   "beauty": 11
   },
   "by_kind": {
-   "news": 178,
+   "news": 183,
    "paper": 44,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 78,
+  "duplicates_in_run": 62,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-03T22:07:09+00:00",
+ "updated_at": "2026-12-03T23:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
