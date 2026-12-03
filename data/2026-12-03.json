@@ -3,6 +3,59 @@
  "date": "2026-12-03",
  "items": [
   {
+   "id": "a01778cfd1c5f54a",
+   "title": "Ronnie Fieg Just Debuted Never-Before-Seen Nike Air Max 95s at the Footwear News Achievement Awards",
+   "url": "https://wwd.com/footwear-news/sneaker-news/ronnie-fieg-nike-air-max-95-neon-fnaa-2026-1239477127",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T01:40:42+00:00",
+   "summary": "Pony hair appears on the classic sneaker's original colorway.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T02:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T02:07:06+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T02:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "57c519540b131951",
+   "title": "IShowSpeed Launches Independent Footwear Brand Balun With the Speedy 01",
+   "url": "https://hypebeast.com/2026/12/ishowspeed-launches-independent-footwear-brand-balun-speedy-01-launch-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T01:18:07+00:00",
+   "summary": "Summary Three-time Streamer of the Year winner IShowSpeed has officially launched his independent footwear brand Balun alongside its debut silhouette, the Speedy 01Crafted from EVA foam, the laceless slip-on features multiple rows of forefoot ventilation and a sculpted sole unit…",
+   "topics": [],
+   "retrieved_at": "2026-12-03T02:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T02:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "78a5d0ca53e85db1",
    "title": "Meet JYT, the Gen Alpha Boy Band Who Are Gap’s First ‘Fashiontainment’ Partner",
    "url": "https://wwd.com/eye/people/jyt-group-gap-fashiontainment-jingle-ball-1239476019",
@@ -32,6 +85,36 @@
    "title_zh": "认识JYT：Gap首个“时尚娱乐”合作伙伴，Gen Alpha男子组合"
   },
   {
+   "id": "307ee0b0c8695e6c",
+   "title": "Anderson .Paak Gives Another Cult-favorite Tory Burch Shoe a Red Carpet Moment at the 2026 FNAAs",
+   "url": "https://wwd.com/footwear-news/shoe-trends/anderson-paak-tory-burch-pierced-loafers-2026-fnaas-1239477077",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T00:35:26+00:00",
+   "summary": "After sporting the designer's Reva ballet flats at the 2026 Met Gala, the musician returned to her footwear in a pair of Pierced mules.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T02:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T02:07:06+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T02:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "c4d435f0f9c84963",
    "title": "Mandy Moore Dresses Head-to-Toe in Jamie Haller for the Footwear News Achievement Awards",
    "url": "https://wwd.com/footwear-news/shoe-trends/mandy-moore-jamie-haller-shoes-2026-fnaa-red-carpet-1239477058",
@@ -58,6 +141,36 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-03T01:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "97d62246d2ba6524",
+   "title": "Jada Pinkett Smith Supports Son Jaden at the 2026 FNAAs in Classic Louboutin So Kate Pumps",
+   "url": "https://wwd.com/footwear-news/shoe-trends/jada-pinkett-smith-louboutin-so-kate-shoes-jaden-2026-fnaas-1239477013",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T00:02:34+00:00",
+   "summary": "The actor is being honored with the Men’s Collection of the Year for his work with Christian Louboutin.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T02:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T02:07:06+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T02:07:06+00:00"
     }
    ]
   },
@@ -1299,6 +1412,45 @@
    }
   },
   {
+   "id": "e2886a0109a9c696",
+   "title": "LogicDirector: Enforcing Temporal Composition in Text-to-Video Generation",
+   "url": "http://arxiv.org/abs/2612.02684v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-01T19:57:13+00:00",
+   "summary": "Accurately rendering temporal composition is fundamental to text-to-video (T2V) generation. While recent efforts incorporate temporal structure for long-horizon coherence, the intrinsic temporal understanding capability of T2V models remains underexplored. We observe that…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T02:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-03T02:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yujiang Pu",
+     "Zixu Cheng",
+     "Shaogang Gong"
+    ]
+   }
+  },
+  {
    "id": "6a9bb0f042e9eecf",
    "title": "enba778/virtual-try-on",
    "url": "https://github.com/enba778/virtual-try-on",
@@ -1329,6 +1481,45 @@
     "stars": 0,
     "language": "Python",
     "topics": []
+   }
+  },
+  {
+   "id": "b05ac0f9a0d86efd",
+   "title": "Skip Now, Correct Later: Hindsight Integration for Step-Skipping Diffusion Caching",
+   "url": "http://arxiv.org/abs/2612.02624v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-01T19:06:51+00:00",
+   "summary": "Diffusion models underpin state-of-the-art image and video generation, but their iterative sampling remains expensive. Many caching methods offset the cost of repeated network evaluations by reusing or skipping network outputs, at the price of error that accumulates and samples…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T02:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-03T02:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yazan Masoud",
+     "Anand Jayarajan",
+     "Gennady Pekhimenko"
+    ]
    }
   },
   {
@@ -2828,6 +3019,45 @@
    }
   },
   {
+   "id": "589c4fe4ff7b1588",
+   "title": "xunxingyuan/Colab-Studio",
+   "url": "https://github.com/xunxingyuan/Colab-Studio",
+   "publisher": "xunxingyuan",
+   "kind": "repo",
+   "published_at": "2026-11-27T01:09:56+00:00",
+   "summary": "Self-hosted Google Colab GPU video generation workbench (ComfyUI, Wan2.1, MiniMax-H3) with VM auto-shutdown watchdog, orphan GPU adoption, SSH auto-reconnect, batch workflow queue, and Chinese subtitle burning.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-03T02:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-03T02:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 5,
+    "language": "Python",
+    "topics": [
+     "ai-video",
+     "comfyui",
+     "fastapi",
+     "google-colab",
+     "gpu"
+    ]
+   }
+  },
+  {
    "id": "c53f01e9d8de87e1",
    "title": "Fashion Briefing: Luxury brands are mythologizing their founders in cartoons, comics and video games",
    "url": "https://www.glossy.co/fashion/fashion-briefing-luxury-brands-are-mythologizing-their-founders-in-cartoons-comics-and-video-games",
@@ -3412,9 +3642,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2217,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2504,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3422,9 +3652,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3915,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 4584,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3432,29 +3662,29 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2747,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2179,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 1060,
-   "runs": 2,
-   "items_run": 10
+   "error": "",
+   "elapsed_ms": 1526,
+   "runs": 3,
+   "items_run": 20
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 7002,
-   "runs": 2,
-   "items_run": 10
+   "error": "",
+   "elapsed_ms": 7065,
+   "runs": 3,
+   "items_run": 20
   },
   {
    "id": "glossy",
@@ -3462,9 +3692,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1102,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3472,9 +3702,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1165,
-   "runs": 2,
-   "items_run": 38
+   "elapsed_ms": 1157,
+   "runs": 3,
+   "items_run": 57
   },
   {
    "id": "retaildive",
@@ -3482,9 +3712,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1080,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1068,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3492,30 +3722,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1050,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 115,
+  "items": 122,
   "by_topic": {
-   "tooling": 20,
+   "tooling": 21,
    "research": 15,
    "fashion": 11,
    "retail": 11,
-   "ai-video": 8,
+   "ai-video": 10,
    "beauty": 7
   },
   "by_kind": {
-   "news": 70,
-   "paper": 25,
-   "repo": 20
+   "news": 74,
+   "paper": 27,
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 90,
+  "duplicates_in_run": 102,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-03T01:07:08+00:00",
+ "updated_at": "2026-12-03T02:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
