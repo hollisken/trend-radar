@@ -3,6 +3,52 @@
  "date": "2026-12-03",
  "items": [
   {
+   "id": "d3435fd0c675fcd6",
+   "title": "This Nile Cruise Boat Is Named After a Sun-Worshipping Pharaoh’s Capital",
+   "url": "https://wwd.com/home-design/interior-design/lazuli-nile-cruise-amarna-solar-powered-dahabeah-boat-1239414094",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T06:00:00+00:00",
+   "summary": "Modeled after traditional dahabeah, the Amarna swapped engines for sails and uses the sun to power life on board.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T06:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T06:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3d8f2806268e7e1f",
+   "title": "Lanvin Pre-Fall 2027: All in the Family",
+   "url": "https://wwd.com/runway/pre-fall-2027/paris/lanvin/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T06:00:00+00:00",
+   "summary": "Peter Copping had mothers and daughters in mind when he designed this handsome, versatile collection.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T06:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T06:07:05+00:00"
+    }
+   ]
+  },
+  {
    "id": "931c43328359dabc",
    "title": "Luka Modric Fronts Mackage’s Holiday Men’s Campaign",
    "url": "https://wwd.com/fashion-news/fashion-scoops/luka-modric-mackage-holiday-mens-campaign-1239474568",
@@ -191,6 +237,42 @@
      "retrieved_at": "2026-12-03T05:07:06+00:00"
     }
    ]
+  },
+  {
+   "id": "1467d2d57355b600",
+   "title": "Adidas CEO Bjørn Gulden Calls Out Nike CFO Revenue Comments at 2026 FNAAs",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/adidas-ceo-bjorn-gulden-nike-cfo-response-fnaa-2026-1239477310",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T04:58:47+00:00",
+   "summary": "Gulden took home the Shoe of the Year Award for the Adidas Adizero Adios Pro Evo 3.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T06:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T06:07:05+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T06:07:05+00:00"
+    }
+   ],
+   "title_zh": "阿迪达斯CEO比约恩·古尔登在2026年FNAAs会议上批评耐克CFO关于营收的言论"
   },
   {
    "id": "d014ab3bae0acf90",
@@ -4754,9 +4836,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2171,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2098,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -4764,9 +4846,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3678,
-   "runs": 6,
-   "items_run": 90
+   "elapsed_ms": 3473,
+   "runs": 7,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -4774,9 +4856,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2164,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2122,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -4784,9 +4866,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1579,
-   "runs": 6,
-   "items_run": 50
+   "elapsed_ms": 1607,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -4794,9 +4876,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7170,
-   "runs": 6,
-   "items_run": 50
+   "elapsed_ms": 6949,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -4804,9 +4886,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1060,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -4814,9 +4896,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1255,
-   "runs": 6,
-   "items_run": 114
+   "elapsed_ms": 8633,
+   "runs": 7,
+   "items_run": 133
   },
   {
    "id": "retaildive",
@@ -4824,9 +4906,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1065,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1064,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -4834,30 +4916,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1045,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1053,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 156,
+  "items": 159,
   "by_topic": {
    "research": 22,
    "tooling": 22,
    "ai-video": 19,
    "fashion": 17,
-   "retail": 12,
+   "retail": 13,
    "beauty": 8
   },
   "by_kind": {
-   "news": 91,
+   "news": 94,
    "paper": 44,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 97,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-03T05:07:06+00:00",
+ "updated_at": "2026-12-03T06:07:05+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
