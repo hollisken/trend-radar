@@ -3,6 +3,152 @@
  "date": "2026-12-03",
  "items": [
   {
+   "id": "fffa8f5e1b3c410d",
+   "title": "Small Retailers Risk Costly Holiday Disruptions as Outage and Cyber Defenses Lag, Report Finds",
+   "url": "https://wwd.com/sourcing-journal/industry-news/retailers-risk-costly-disruptions-as-outage-defenses-lag-1239479062",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T19:03:45+00:00",
+   "summary": "Comcast Business polled SMB retailers and found loses could reach $2,500 per hour.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-03T19:07:04+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T19:07:04+00:00"
+    }
+   ],
+   "title_zh": "报告显示：因停电与网络防御滞后，小型零售商面临代价高昂的节日运营中断风险"
+  },
+  {
+   "id": "57b05f442bea417e",
+   "title": "Material World: Carbios and Wankai Scrap PET Deal",
+   "url": "https://wwd.com/sourcing-journal/sustainability/material-world-carbios-wankai-pet-recycling-spinnova-afyren-1239474182",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T19:00:00+00:00",
+   "summary": "Spinnova signs a fabric development agreement with Positive Materials and Afyren lines up $13.6 million to expand production of beet-based acids.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T19:07:04+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T19:07:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9f8eaf5a5ed9b973",
+   "title": "Jaden Smith on How He Learned About Christian Louboutin at a Young Age + His ‘Crazy’ Outfit to Meet the Designer",
+   "url": "https://wwd.com/footwear-news/shoe-features/jaden-smith-fnaa-2026-speech-christian-louboutin-1239479215",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T18:56:51+00:00",
+   "summary": "He dedicated his Men's Collection of the Year award to Mr. Louboutin.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-03T19:07:04+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T19:07:04+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T19:07:04+00:00"
+    }
+   ],
+   "title_zh": "贾登·史密斯谈年少时如何了解克里斯提·鲁布托，以及他见设计师时穿的“疯狂”造型"
+  },
+  {
+   "id": "a4a36d9fb56fef92",
+   "title": "Augment Raises $100M Series B to Scale Agentic AI Across Supply Chains",
+   "url": "https://wwd.com/sourcing-journal/logistics/augment-raises-100-million-series-b-agentic-ai-supply-chain-funding-augie-1239478867",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T18:32:00+00:00",
+   "summary": "The company plans to further develop its agentic AI platform \"Augie\" deeper into freight and wholesale distribution.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T19:07:04+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T19:07:04+00:00"
+    }
+   ],
+   "title_zh": "Augment 完成 1 亿美元 B 轮融资，以在供应链中扩展代理式 AI"
+  },
+  {
+   "id": "1c0aaf4997710059",
+   "title": "Destination XL joins Meta’s Muse as shoppers shift to AI",
+   "url": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-03T18:23:00+00:00",
+   "summary": "Dave Potter, senior vice president of technology at DXL, said its plus-size shoppers are already asking AI “where to find clothes that fit.”",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-03T19:07:04+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T19:07:04+00:00"
+    }
+   ],
+   "title_zh": "随着消费者转向 AI，Destination XL 加入 Meta 的 Muse 计划"
+  },
+  {
    "id": "c331ddfd4eeed2ad",
    "title": "Aknvas Pre-Fall 2027: Fantasy Summer in the City",
    "url": "https://wwd.com/runway/pre-fall-2027/new-york/aknvas/review",
@@ -6325,9 +6471,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2592,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2097,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
@@ -6335,9 +6481,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 6494,
-   "runs": 12,
-   "items_run": 180
+   "elapsed_ms": 3544,
+   "runs": 13,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -6345,9 +6491,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2218,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2173,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_tryon",
@@ -6355,9 +6501,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1732,
-   "runs": 12,
-   "items_run": 110
+   "elapsed_ms": 1712,
+   "runs": 13,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -6365,9 +6511,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6754,
-   "runs": 12,
-   "items_run": 110
+   "elapsed_ms": 7129,
+   "runs": 13,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -6375,9 +6521,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1142,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1110,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "hypebeast",
@@ -6385,9 +6531,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1184,
-   "runs": 12,
-   "items_run": 228
+   "elapsed_ms": 1171,
+   "runs": 13,
+   "items_run": 246
   },
   {
    "id": "retaildive",
@@ -6396,8 +6542,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1082,
-   "runs": 12,
-   "items_run": 120
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "wwd",
@@ -6405,30 +6551,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2814,
+   "runs": 13,
+   "items_run": 130
   }
  ],
  "stats": {
-  "items": 216,
+  "items": 221,
   "by_topic": {
-   "fashion": 25,
-   "retail": 24,
+   "retail": 27,
+   "fashion": 26,
    "tooling": 23,
    "research": 22,
    "ai-video": 19,
    "beauty": 8
   },
   "by_kind": {
-   "news": 151,
+   "news": 156,
    "paper": 44,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 100,
+  "duplicates_in_run": 106,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-03T18:07:12+00:00",
+ "updated_at": "2026-12-03T19:07:04+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
