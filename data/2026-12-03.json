@@ -3,6 +3,158 @@
  "date": "2026-12-03",
  "items": [
   {
+   "id": "72018835f8991c3e",
+   "title": "Lafayette 148 Pre-Fall 2027: Seas the Day",
+   "url": "https://wwd.com/runway/pre-fall-2027/new-york/lafayette-148-collection/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T20:06:09+00:00",
+   "summary": "“What's more summer than sailing?” asked Lafayette 148 creative director Emily Smith of her optimistic maritime-inspired pre-fall collection.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T20:07:19+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T20:07:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0175ed83f91d5917",
+   "title": "DressX and Rakuten Advertising Team Up to Bring Performance-Based Ads to AI Search",
+   "url": "https://wwd.com/sourcing-journal/industry-news/dressx-rakuten-brings-performance-based-ads-to-ai-search-1239478620",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T20:00:00+00:00",
+   "summary": "The global partnership gives top brands pay-per-conversion access to DressX’s More Dash Ads platform.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T20:07:19+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T20:07:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "076b070212150ae5",
+   "title": "New Balance’s Latest Limited-Edition Collaboration Is With One of the Hottest Skate Brands Around",
+   "url": "https://wwd.com/footwear-news/sneaker-news/sci-fi-fantasy-new-balance-numeric-480-770-hierro-v9-release-date-1239479116",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T19:50:22+00:00",
+   "summary": "The Sci-Fi Fantasy x New Balance Numeric collection will be released Friday.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T20:07:19+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T20:07:19+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T20:07:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "93958471e6b191f1",
+   "title": "Nicky Hilton Rothschild and Kathy Hilton Make the 2026 FNAAs a Family Affair in Sculptural Heels and Classic Pumps",
+   "url": "https://wwd.com/footwear-news/shoe-trends/nicky-kathy-hilton-larroude-mules-fnaa-2026-1239479005",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T19:31:31+00:00",
+   "summary": "Kathy Hilton recalled a story about raising Paris and Nicky while presenting the Collaboration of the Year Award to Celine and Reebok.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T20:07:19+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T20:07:19+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T20:07:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d3cd76014d2c0ffd",
+   "title": "Mary Beth Barone Proves Warm Glam Still Works in Winter",
+   "url": "https://wwd.com/pop-culture/celebrity-news/mary-beth-barone-warm-glam-hollywood-reporter-breakfast-1239478925",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T19:28:53+00:00",
+   "summary": "The 35-year-old comedian hosted The Hollywood Reporter's Women in Entertainment event on Wednesday.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T20:07:19+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T20:07:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "095e7cb5e31ac823",
+   "title": "F1 Academy, Sephora Team Up for a Victory Lap in NYC",
+   "url": "https://wwd.com/eye/parties/f1-academy-sephora-victory-lap-celebration-nyc-1239479052",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T19:14:32+00:00",
+   "summary": "The evening honored the female drivers who are redefining motorsport.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T20:07:19+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T20:07:19+00:00"
+    }
+   ]
+  },
+  {
    "id": "fffa8f5e1b3c410d",
    "title": "Small Retailers Risk Costly Holiday Disruptions as Outage and Cyber Defenses Lag, Report Finds",
    "url": "https://wwd.com/sourcing-journal/industry-news/retailers-risk-costly-disruptions-as-outage-defenses-lag-1239479062",
@@ -89,6 +241,35 @@
     }
    ],
    "title_zh": "贾登·史密斯谈年少时如何了解克里斯提·鲁布托，以及他见设计师时穿的“疯狂”造型"
+  },
+  {
+   "id": "f1be19542c0f49f3",
+   "title": "Leica Introduces the Q3 43 Monochrom and a Sculptural Daniel Arsham Edition",
+   "url": "https://hypebeast.com/2026/12/leica-introduces-the-q3-43-monochrom-and-a-sculptural-daniel-arsham-edition",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T18:54:30+00:00",
+   "summary": "Leica is expanding its monochrome camera lineup with the Q3 43 Monochrom, arriving alongside a limited-edition release created with contemporary artist Daniel Arsham. Continuing a dedicated black-and-white tradition dating back to 2012, the launch brings together a fixed 43 mm…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T20:07:19+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T20:07:19+00:00"
+    }
+   ],
+   "title_zh": "徕卡推出 Q3 43 单色版及 Daniel Arsham 雕塑限量版"
   },
   {
    "id": "a4a36d9fb56fef92",
@@ -6471,9 +6652,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2097,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2412,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -6481,9 +6662,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3544,
-   "runs": 13,
-   "items_run": 195
+   "elapsed_ms": 3473,
+   "runs": 14,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -6491,9 +6672,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2173,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2685,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -6501,9 +6682,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1712,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 1610,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -6511,9 +6692,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7129,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 6935,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -6521,9 +6702,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1110,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1057,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -6531,9 +6712,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1171,
-   "runs": 13,
-   "items_run": 246
+   "elapsed_ms": 2863,
+   "runs": 14,
+   "items_run": 264
   },
   {
    "id": "retaildive",
@@ -6541,9 +6722,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1082,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1079,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -6551,15 +6732,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2814,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1038,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 221,
+  "items": 228,
   "by_topic": {
-   "retail": 27,
+   "retail": 28,
    "fashion": 26,
    "tooling": 23,
    "research": 22,
@@ -6567,14 +6748,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 156,
+   "news": 163,
    "paper": 44,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 106,
+  "duplicates_in_run": 103,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-03T19:07:04+00:00",
+ "updated_at": "2026-12-03T20:07:19+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
