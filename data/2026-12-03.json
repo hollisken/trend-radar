@@ -3,6 +3,94 @@
  "date": "2026-12-03",
  "items": [
   {
+   "id": "04e387e6a6f7fec2",
+   "title": "Making Plastic-free Fashion? Cotton Is a Natural Solution",
+   "url": "https://wwd.com/sourcing-journal/lifestyle-monitor/plastic-free-fashion-cotton-natural-fibers-1239462621",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T15:00:00+00:00",
+   "summary": "Consumers are increasingly aware of microplastic pollution and are beginning to connect it with their clothing.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T15:07:07+00:00"
+    }
+   ],
+   "title_zh": "打造无塑料时尚？棉花是天然解决方案"
+  },
+  {
+   "id": "e66d07f4eb63532a",
+   "title": "Genesco’s Q3 Earnings Report Shows Progress",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/genesco-q3-sales-headwinds-comp-sales-growth-journeys-1239477897",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T14:20:01+00:00",
+   "summary": "Genesco's third quarter earnings report show that strategic actions to strengthen its business is taking hold, with Journeys and Johnston & Murphy extending their quarters of comp sales growth.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T15:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T15:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7a5e66fce93b1783",
+   "title": "Pacsun and Uniqlo Look to Expand Store Footprints in 2027",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/pacsun-uniqlo-look-expand-store-footprints-in-2027-1239476975",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T14:12:14+00:00",
+   "summary": "Pacsun said Black Friday weekend drew “unprecedented crowds.”",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T15:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T15:07:07+00:00"
+    }
+   ],
+   "title_zh": "Pacsun和优衣库计划于2027年扩大门店规模"
+  },
+  {
    "id": "9799c189c640ca3a",
    "title": "‘Pride and Prejudice’ Costume Designer Charlotte Walter Dives Into the Vision Boards and ‘Very Authentic’ Wardrobe of the Limited Series",
    "url": "https://wwd.com/pop-culture/culture-news/pride-and-prejudice-costume-designer-interview-1239475354",
@@ -5574,9 +5662,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 8236,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2155,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -5584,9 +5672,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 14212,
-   "runs": 8,
-   "items_run": 120
+   "elapsed_ms": 3414,
+   "runs": 9,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -5594,9 +5682,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2223,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2112,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -5604,9 +5692,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1770,
-   "runs": 8,
-   "items_run": 70
+   "elapsed_ms": 1715,
+   "runs": 9,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -5614,9 +5702,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7021,
-   "runs": 8,
-   "items_run": 70
+   "elapsed_ms": 7454,
+   "runs": 9,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -5624,9 +5712,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1082,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -5634,9 +5722,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1878,
-   "runs": 8,
-   "items_run": 152
+   "elapsed_ms": 1130,
+   "runs": 9,
+   "items_run": 171
   },
   {
    "id": "retaildive",
@@ -5644,9 +5732,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1070,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -5654,30 +5742,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2824,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2961,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 188,
+  "items": 191,
   "by_topic": {
    "tooling": 23,
+   "fashion": 22,
    "research": 22,
-   "fashion": 21,
    "ai-video": 19,
-   "retail": 18,
+   "retail": 19,
    "beauty": 8
   },
   "by_kind": {
-   "news": 123,
+   "news": 126,
    "paper": 44,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 84,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-03T14:07:12+00:00",
+ "updated_at": "2026-12-03T15:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
