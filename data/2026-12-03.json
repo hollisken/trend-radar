@@ -3,6 +3,162 @@
  "date": "2026-12-03",
  "items": [
   {
+   "id": "2803717c644671ca",
+   "title": "Amazon’s 10 Biggest Beauty Winners During Cyber 5",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/top-beauty-brands-amazon-medicube-anua-1239478999",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T21:03:51+00:00",
+   "summary": "While the number-one brand — Medicube — remained unchanged versus last year, several other players shook up the leaderboard, according to Navigo Marketing.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T21:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2adcfa0dba8fa553",
+   "title": "How Infrared Saunas Are the Ultimate Wellness Therapy This Winter",
+   "url": "https://wwd.com/beauty-industry-news/wellness/infrared-saunas-wellness-new-york-1239407930",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T21:00:00+00:00",
+   "summary": "Aestheticians and dermatologists share the wellness benefits of heat therapy, plus where to warm up in New York cold-weather season.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T21:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6f4825b3df78531d",
+   "title": "Sara Beltrán’s Design Dispute Rekindles Jewelry Industry’s Intellectual Property Debate",
+   "url": "https://wwd.com/accessories-news/jewelry/sara-beltrans-dispute-jewelry-intellectual-property-panel-1239479400",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T20:57:55+00:00",
+   "summary": "At a panel convened by the Jewelry Edit Foundation, legal and industry experts examined the limitations of copyright protection, dupe culture and the power of the court of public opinion.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T21:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2ab2f1621670c8d7",
+   "title": "Class Action Suit Seeks $31B in Refunds for Importers That Paid Expired Section 122 Tariffs",
+   "url": "https://wwd.com/sourcing-journal/trade/class-action-lawsuit-31b-refunds-section-122-tariffs-liberty-justice-center-1239479475",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T20:47:14+00:00",
+   "summary": "The lawsuit aims to preserve refund rights for the companies that paid the Section 122 tariffs that terminated in July.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T21:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fbc8a8453f7af14b",
+   "title": "Lands’ End Posts Q3 Declines, Lowers Full-Year Forecast",
+   "url": "https://wwd.com/business-news/retail/lands-end-reports-q3-declines-lowers-full-year-forecast-1239478874",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T20:47:09+00:00",
+   "summary": "CEO Charlie Cole says there's momentum in the holiday business following a “challenging” third quarter.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T21:07:09+00:00"
+    }
+   ],
+   "title_zh": "Lands’ End第三季度业绩下滑，下调全年预期"
+  },
+  {
+   "id": "171b229c096864f2",
+   "title": "First Look: Michael Jordan’s Iconic Air Jordan 3 Is Getting a Wild New Collaboration",
+   "url": "https://wwd.com/footwear-news/sneaker-news/free-the-youth-air-jordan-3-retro-release-date-iu0737-001-1239479544",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T20:35:42+00:00",
+   "summary": "The Free the Youth x Air Jordan 3 Retro is expected to arrive in early 2027.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T21:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T21:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "72018835f8991c3e",
    "title": "Lafayette 148 Pre-Fall 2027: Seas the Day",
    "url": "https://wwd.com/runway/pre-fall-2027/new-york/lafayette-148-collection/review",
@@ -776,6 +932,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-03T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8a5fd6b1132ef107",
+   "title": "Six Degrees of Knicks Separation: Ronnie Fieg, Jordyn Woods and Spike Lee Bring Their Fandom to the 2026 FNAAs",
+   "url": "https://wwd.com/footwear-news/shoe-features/knicks-fans-fnaas-2026-spike-lee-ronnie-fieg-jordyn-woods-1239478662",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T16:18:27+00:00",
+   "summary": "Several Knicks devotees were in the house at the 40th annual Footwear News Achievement Awards in New York City on Wednesday.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T21:07:09+00:00"
     }
    ]
   },
@@ -6652,9 +6831,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2412,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2087,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "arxiv_video",
@@ -6662,9 +6841,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3473,
-   "runs": 14,
-   "items_run": 210
+   "elapsed_ms": 3465,
+   "runs": 15,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -6672,9 +6851,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2685,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 3038,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -6682,9 +6861,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1610,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 1651,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -6692,9 +6871,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6935,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 7046,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -6702,9 +6881,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1054,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -6712,9 +6891,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 2863,
-   "runs": 14,
-   "items_run": 264
+   "elapsed_ms": 1943,
+   "runs": 15,
+   "items_run": 282
   },
   {
    "id": "retaildive",
@@ -6722,9 +6901,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1079,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1089,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -6732,23 +6911,23 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1038,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2951,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 228,
+  "items": 235,
   "by_topic": {
    "retail": 28,
    "fashion": 26,
-   "tooling": 23,
+   "tooling": 24,
    "research": 22,
    "ai-video": 19,
-   "beauty": 8
+   "beauty": 9
   },
   "by_kind": {
-   "news": 163,
+   "news": 170,
    "paper": 44,
    "repo": 21
   },
@@ -6756,6 +6935,6 @@
   "duplicates_in_run": 103,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-03T20:07:19+00:00",
+ "updated_at": "2026-12-03T21:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
