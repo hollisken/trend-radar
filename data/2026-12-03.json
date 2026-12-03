@@ -3,6 +3,173 @@
  "date": "2026-12-03",
  "items": [
   {
+   "id": "ebb6ad21c6aa5f64",
+   "title": "Ulta Beauty signs on as the NFL’s first exclusive beauty retail partner",
+   "url": "https://www.glossy.co/beauty/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-03T22:04:19+00:00",
+   "summary": "Ulta Beauty CEO Kecia Steelman announced a partnership with the National Football League during Thursday’s earnings call to become the league’s first and exclusive beauty retail partner.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-03T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T22:07:09+00:00"
+    }
+   ],
+   "title_zh": "Ulta Beauty 成为 NFL 首个独家美妆零售合作伙伴"
+  },
+  {
+   "id": "7199728659622cb0",
+   "title": "Drew Barrymore Is Channeling ‘Charlie’s Angels’ With Her New Hair Color",
+   "url": "https://wwd.com/pop-culture/celebrity-news/drew-barrymore-charlies-angels-new-red-hair-1239479537",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T21:43:23+00:00",
+   "summary": "Barrymore's hairstylist Chris Appleton revealed via Instagram that the 51-year-old actress was now a redhead.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T22:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0f11568db0b0d0e1",
+   "title": "Duke + Dexter Opens NYC Archive Pop-Up, Its First in the U.S.",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/duke-dexter-nyc-archive-pop-up-details-1239479672",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T21:32:41+00:00",
+   "summary": "The shop is located at 262 Mott Street and is open through Sunday.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T22:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T22:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eb183431fdaecb46",
+   "title": "Willy Chavarria's Debut Handbag Collection Has \"Attitude\"",
+   "url": "https://hypebeast.com/2026/12/willy-chavarria-handbags-bronca-w-slouch-release-date-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T21:30:15+00:00",
+   "summary": "Willy Chavarria has officially entered the handbag category, having unveiled two leather models in late November: the W Slouch and the Bronca. While the NYC-based designer has dabbled in the category season after season, this holiday-timed release is the culmination of his…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-03T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T22:07:09+00:00"
+    }
+   ],
+   "title_zh": "Willy Chavarria 首个手袋系列尽显“态度”"
+  },
+  {
+   "id": "249d765e5a0049f8",
+   "title": "LaPointe Pre-Fall 2027: Garden Glam",
+   "url": "https://wwd.com/runway/pre-fall-2027/new-york/lapointe/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T21:21:34+00:00",
+   "summary": "Sally LaPointe looked to her own garden as subtle inspiration for her soft and light yet bold and glamorous pre-fall collection.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T22:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1180f988295e1873",
+   "title": "Sabrina Dhowre Elba Gives Red Carpet Date Night With Idris Elba a Fringed Flourish in Simkhai",
+   "url": "https://wwd.com/pop-culture/celebrity-news/sabrina-elba-simkhai-dress-the-trust-red-carpet-premiere-1239479484",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T21:16:40+00:00",
+   "summary": "The S'Able Labs founder wore a look from the designer's resort 2027 collection for the royal premiere of \"The Trust.\"",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-03T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T22:07:09+00:00"
+    }
+   ],
+   "title_zh": "Sabrina Dhowre Elba 身着 Simkhai 流苏礼服，与 Idris Elba 共度红毯约会之夜"
+  },
+  {
    "id": "2803717c644671ca",
    "title": "Amazon’s 10 Biggest Beauty Winners During Cyber 5",
    "url": "https://wwd.com/beauty-industry-news/beauty-features/top-beauty-brands-amazon-medicube-anua-1239478999",
@@ -29,6 +196,35 @@
      "retrieved_at": "2026-12-03T21:07:09+00:00"
     }
    ]
+  },
+  {
+   "id": "5e3ce7bc8918baad",
+   "title": "MACKAGE & Luka Modrić Master the “Art of Precision” for FW26",
+   "url": "https://hypebeast.com/2026/12/mackage-fw26-collection-luka-modric-art-of-precision",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T21:00:52+00:00",
+   "summary": "For Fall/Winter 2026, MACKAGE has unveiled its \"Art of Precision\" collection, reuniting with football star Luka Modrić to present its latest range of performance-engineered apparel and footwear. Grounded in the Montreal brand's signature \"Aesthetics That Protect\" ethos, the…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-03T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T22:07:09+00:00"
+    }
+   ],
+   "title_zh": "MACKAGE 携手 Luka Modrić 演绎 FW26“精准艺术”"
   },
   {
    "id": "2adcfa0dba8fa553",
@@ -155,6 +351,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-03T21:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4cf58c4e550637e1",
+   "title": "Portuguese Footwear Association APICCAPS Brings 16 Shoe Brands to NYC for FFANY Market Week",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/apiccaps-portuguese-footwear-ffany-market-week-event-1239479517",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T20:18:18+00:00",
+   "summary": "The two-day event took place on Dec. 1 and Dec. 2.",
+   "topics": [],
+   "retrieved_at": "2026-12-03T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-03T22:07:09+00:00"
     }
    ]
   },
@@ -6828,21 +7047,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2087,
-   "runs": 15,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17082,
+   "runs": 16,
    "items_run": 150
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3465,
-   "runs": 15,
+   "error": "http_429",
+   "elapsed_ms": 2214,
+   "runs": 16,
    "items_run": 225
   },
   {
@@ -6851,9 +7070,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3038,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2651,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -6861,9 +7080,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1651,
-   "runs": 15,
-   "items_run": 140
+   "elapsed_ms": 1800,
+   "runs": 16,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -6871,9 +7090,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7046,
-   "runs": 15,
-   "items_run": 140
+   "elapsed_ms": 6751,
+   "runs": 16,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -6881,9 +7100,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1051,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -6891,9 +7110,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1943,
-   "runs": 15,
-   "items_run": 282
+   "elapsed_ms": 1684,
+   "runs": 16,
+   "items_run": 300
   },
   {
    "id": "retaildive",
@@ -6901,9 +7120,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1089,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1064,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -6911,30 +7130,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2951,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1038,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 235,
+  "items": 243,
   "by_topic": {
+   "fashion": 29,
    "retail": 28,
-   "fashion": 26,
    "tooling": 24,
    "research": 22,
    "ai-video": 19,
-   "beauty": 9
+   "beauty": 10
   },
   "by_kind": {
-   "news": 170,
+   "news": 178,
    "paper": 44,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 103,
+  "duplicates_in_run": 78,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-03T21:07:09+00:00",
+ "updated_at": "2026-12-03T22:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }

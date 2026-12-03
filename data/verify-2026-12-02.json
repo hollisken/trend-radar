@@ -1,0 +1,153 @@
+{
+ "date": "2026-12-02",
+ "generated_at": "2026-12-03T21:47:40+00:00",
+ "events": [
+  {
+   "subject": "Alexander McQueen Taps Virginia Burlina as Creative Director",
+   "publishers": [
+    "Hypebeast",
+    "WWD"
+   ],
+   "publisher_count": 2,
+   "readable_articles": 2,
+   "evidence_strength": "corroborated",
+   "same_event_confirmations": 1,
+   "sources": [
+    {
+     "publisher": "WWD",
+     "url": "https://wwd.com/fashion-news/fashion-features/virginia-burlina-creative-director-alexander-mcqueen-kering-1239473130",
+     "title": "Virginia Burlina Named Creative Director of Alexander McQueen, Succeeding Seán McGirr",
+     "readable": true,
+     "note": "ok"
+    },
+    {
+     "publisher": "Hypebeast",
+     "url": "https://hypebeast.com/2026/12/alexander-mcqueen-taps-virginia-burlina-as-creative-director",
+     "title": "Alexander McQueen Taps Virginia Burlina as Creative Director",
+     "readable": true,
+     "note": "ok"
+    }
+   ],
+   "checks": []
+  },
+  {
+   "subject": "Prada Group Officially Rebrands as 1913 Group to Spotlight Expanding Luxury Portfolio",
+   "publishers": [
+    "Hypebeast",
+    "WWD"
+   ],
+   "publisher_count": 2,
+   "readable_articles": 2,
+   "evidence_strength": "corroborated",
+   "same_event_confirmations": 1,
+   "sources": [
+    {
+     "publisher": "WWD",
+     "url": "https://wwd.com/fashion-news/designer-luxury/prada-group-rebrands-new-identity-1913-group-1239472334",
+     "title": "Prada Group Rebrands as 1913 Group",
+     "readable": true,
+     "note": "ok"
+    },
+    {
+     "publisher": "Hypebeast",
+     "url": "https://hypebeast.com/2026/12/prada-group-officially-rebrands-1913-group-announcement",
+     "title": "Prada Group Officially Rebrands as 1913 Group to Spotlight Expanding Luxury Portfolio",
+     "readable": true,
+     "note": "ok"
+    }
+   ],
+   "checks": []
+  },
+  {
+   "subject": "PANTONE 14-4812 \"Aqua Splash\" Is the Color of the Year for 2027",
+   "publishers": [
+    "Hypebeast",
+    "WWD"
+   ],
+   "publisher_count": 2,
+   "readable_articles": 2,
+   "evidence_strength": "corroborated",
+   "same_event_confirmations": 1,
+   "sources": [
+    {
+     "publisher": "WWD",
+     "url": "https://wwd.com/eye/lifestyle/pantone-2027-color-of-the-year-aqua-splash-1239470856",
+     "title": "Pantone Reveals ‘Aqua Splash’ as 2027 Color of the Year",
+     "readable": true,
+     "note": "ok"
+    },
+    {
+     "publisher": "Hypebeast",
+     "url": "https://hypebeast.com/2026/12/pantone-14-4812-aqua-splash-color-of-the-year-2027",
+     "title": "PANTONE 14-4812 \"Aqua Splash\" Is the Color of the Year for 2027",
+     "readable": true,
+     "note": "ok"
+    }
+   ],
+   "checks": []
+  },
+  {
+   "subject": "Legendary Investor and \"Oracle of Omaha\" Warren Buffett Dies at 96",
+   "publishers": [
+    "Hypebeast",
+    "WWD"
+   ],
+   "publisher_count": 2,
+   "readable_articles": 2,
+   "evidence_strength": "corroborated",
+   "same_event_confirmations": 1,
+   "sources": [
+    {
+     "publisher": "Hypebeast",
+     "url": "https://hypebeast.com/2026/12/legendary-investor-oracle-of-omaha-warren-buffett-dies-at-96",
+     "title": "Legendary Investor and \"Oracle of Omaha\" Warren Buffett Dies at 96",
+     "readable": true,
+     "note": "ok"
+    },
+    {
+     "publisher": "WWD",
+     "url": "https://wwd.com/business-news/financial/bernard-arnault-warren-buffet-tribute-1239474865",
+     "title": "French Luxury Titans Pay Tribute to Warren Buffett",
+     "readable": true,
+     "note": "ok"
+    }
+   ],
+   "checks": []
+  },
+  {
+   "subject": "Justin Bieber's SKYLRK AUDIO Is Officially Launching Nationwide",
+   "publishers": [
+    "Hypebeast",
+    "WWD"
+   ],
+   "publisher_count": 2,
+   "readable_articles": 2,
+   "evidence_strength": "corroborated",
+   "same_event_confirmations": 1,
+   "sources": [
+    {
+     "publisher": "Hypebeast",
+     "url": "https://hypebeast.com/2026/12/justin-bieber-skylrk-audio-officially-launching-nationwide-target-partnership-release-info",
+     "title": "Justin Bieber's SKYLRK AUDIO Is Officially Launching Nationwide",
+     "readable": true,
+     "note": "ok"
+    },
+    {
+     "publisher": "WWD",
+     "url": "https://wwd.com/fashion-news/fashion-scoops/justin-bieber-skylrk-audio-target-deal-launch-1239474112",
+     "title": "Justin Bieber’s Skylrk Audio Launches With Target Distribution Deal",
+     "readable": true,
+     "note": "ok"
+    }
+   ],
+   "checks": []
+  }
+ ],
+ "summary": {
+  "events": 5,
+  "corroborated": 5,
+  "conflicting": 0,
+  "unconfirmed": 0,
+  "unreadable": 1
+ }
+}
