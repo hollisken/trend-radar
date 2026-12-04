@@ -3,6 +3,253 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "fc62765ebe3107a8",
+   "title": "EXCLUSIVE: Bottega Veneta Names Jing Boran as New Brand Ambassador",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/bottega-veneta-jing-boran-brand-ambassador-chinese-actor-1239479028",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T07:00:00+00:00",
+   "summary": "The brand will announce the addition of the Chinese actor to its roster of talents at a very specific time; here’s why.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T07:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "87ee1544a2b25587",
+   "title": "Fit Check: Anya Taylor-Joy Wears Dual Maison Margiela Couture Looks to 'Dune: Part Three' Premiere",
+   "url": "https://hypebeast.com/2026/12/fit-check-anya-taylor-joy-wears-dual-maison-margiela-couture-looks-dune-part-three-los-angeles-premiere",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T06:32:36+00:00",
+   "summary": "Summary Anya Taylor-Joy attended the Los Angeles world premiere of Denis Villeneuve's 'Dune: Part Three' wearing two Maison Margiela Artisanal Fall/Winter 2026 couture gowns styled by Law RoachHer first ensemble combined a gold-leaf Bianchetto latex bustier and poured-latex…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-04T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T07:07:10+00:00"
+    }
+   ],
+   "title_zh": "穿搭检查：安雅·泰勒-乔伊身着两套梅森·马吉拉高级定制礼服亮相《沙丘：第三部分》首映礼"
+  },
+  {
+   "id": "7e021141d672f392",
+   "title": "Primitive and 'Naruto Shippuden' Unveil 15-Variant Limited Edition Skate Deck Blind Bag",
+   "url": "https://hypebeast.com/2026/12/primitive-naruto-shippuden-15-variant-limited-edition-skateboard-deck-blind-bag-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T06:21:26+00:00",
+   "summary": "Summary Primitive and 'Naruto Shippuden' are celebrating their latest collaboration with a Limited Edition Skate Deck Blind Bag featuring 15 unique variantsSealed inside tamper-proof golden foil mystery bags, the lineup spans Limited Edition, Rare, and Ultra Rare tiers alongside…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T07:07:10+00:00"
+    }
+   ],
+   "title_zh": "Primitive 与《火影忍者疾风传》推出 15 种变体的限量版滑板板面盲袋"
+  },
+  {
+   "id": "fed0c6493b47a54d",
+   "title": "CHUMS Collabs with Monster Hunter Wilds — 8 Pieces Featuring Booby Bird and Palico",
+   "url": "https://hypebeast.com/2026/12/chums-monster-hunter-wilds-collaboration-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T06:10:58+00:00",
+   "summary": "CHUMS has released a collaborative collection with Capcom's popular hunting action game Monster Hunter Wilds. Grounded in their shared value of \"playing with friends,\" the collaboration features original designs combining CHUMS' mascot Booby Bird with the Felyne Palico from…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T07:07:10+00:00"
+    }
+   ],
+   "title_zh": "CHUMS 与《怪物猎人：荒野》联名——推出包含波波鸟和艾露猫元素的 8 款单品"
+  },
+  {
+   "id": "8bb6fcd071303e25",
+   "title": "aparna1412002-ops/Virtual-tryOn",
+   "url": "https://github.com/aparna1412002-ops/Virtual-tryOn",
+   "publisher": "aparna1412002-ops",
+   "kind": "repo",
+   "published_at": "2026-12-04T06:08:59+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T07:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "JavaScript",
+    "topics": []
+   }
+  },
+  {
+   "id": "654b9d88dce67214",
+   "title": "EXCLUSIVE: These Are Amber Valletta’s Favorite Karl Lagerfeld Designs From the ’80s and ’90s",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/karl-lagerfeld-vintage-reeditions-amber-valletta-collab-1239468238",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T06:00:00+00:00",
+   "summary": "The model and brand ambassador curated a range of clothes, jewels and accessories dubbed Karl Lagerfeld Vintage.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T07:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a78c9d91c7e519d3",
+   "title": "A Decade Later, Mac Miller's 'The Divine Feminine Live' Brings His 2016 Set Back to Life",
+   "url": "https://hypebeast.com/2026/12/mac-miller-estate-the-divine-feminine-live-album-stream",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T05:59:47+00:00",
+   "summary": "Summary The Mac Miller Estate has released 'The Divine Feminine Live' via Warner RecordsThe live album uses audio from a full-length performance of 'The Divine Feminine' recorded in 2016The release caps the album's 10th anniversary year, a record that marked Mac's biggest…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T07:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7a30de476dad89fe",
+   "title": "AAPE Hits the Slopes With Its Debut FW26 UNION Ski Collection",
+   "url": "https://hypebeast.com/2026/12/aape-hits-the-slopes-with-a-debut-fw26-ski-collection",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T05:57:23+00:00",
+   "summary": "Skiing has become a go-to winter pursuit for a younger crowd, offering a way to get outdoors and show off personal style at the same time. With the winter season approaching, AAPE has unveiled its FW26 AAPE UNION Ski Collection, its first-ever ski capsule, taking the brand’s…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T07:07:10+00:00"
+    }
+   ],
+   "title_zh": "AAPE 推出首个 FW26 UNION 滑雪系列，进军雪场"
+  },
+  {
+   "id": "0b33b2c4835ecfde",
+   "title": "Fit Check: Zendaya Channels 'Dune: Part Three' in Two Custom Jean Paul Gaultier Looks",
+   "url": "https://hypebeast.com/2026/12/fit-check-zendaya-channels-dune-part-three-two-custom-jean-paul-gaultier-looks-red-carpet-los-angeles-debut",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T05:53:33+00:00",
+   "summary": "Summary Zendaya attended the Los Angeles premiere of 'Dune: Part Three' wearing a custom Jean Paul Gaultier look designed by current creative director Duran LantinkDrawing from Gaultier's Spring/Summer 1999 Couture 'Divine Jacqueline' collection, the ensemble featured…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T07:07:10+00:00"
+    }
+   ],
+   "title_zh": "穿搭检查：赞达亚身着两套让·保罗·高缇耶定制礼服，致敬《沙丘：第三部分》"
+  },
+  {
    "id": "f14ddab8ec4f33f4",
    "title": "Dolce & Gabbana Pre-Fall 2027: Venice Romance",
    "url": "https://wwd.com/runway/pre-fall-2027/milan/dolce-gabbana/review",
@@ -879,6 +1126,80 @@
    ]
   },
   {
+   "id": "b7fc2a6b5e76ce68",
+   "title": "Divide and Accelerate: Exploiting Source-Target Asymmetry for Efficient Video Editing",
+   "url": "http://arxiv.org/abs/2612.06310v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T18:59:11+00:00",
+   "summary": "Modern video editing models are typically built upon pretrained video generation models, inheriting their substantial computational demands while introducing additional overhead to process the source video. This creates a paradoxical compute regime: editing requires additional…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T07:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hao Phung",
+     "Matan Levy",
+     "Kfir Aberman"
+    ]
+   }
+  },
+  {
+   "id": "2cf6bdb21878ebe5",
+   "title": "DDMD-V: Distilling Uniform Discrete Diffusion Models into a One-Step Video Generator",
+   "url": "http://arxiv.org/abs/2612.06298v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T18:57:07+00:00",
+   "summary": "Discrete diffusion has emerged as a competitive paradigm for visual generation, yet high-quality generation still relies on repeated refinement steps, limiting its use in low-latency interactive video generation. Compressing this process into a single forward pass is…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T07:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jinbin Bai",
+     "Yuanzhi Zhu",
+     "Zheng Lu"
+    ]
+   }
+  },
+  {
    "id": "9f8eaf5a5ed9b973",
    "title": "Jaden Smith on How He Learned About Christian Louboutin at a Young Age + His ‘Crazy’ Outfit to Meet the Designer",
    "url": "https://wwd.com/footwear-news/shoe-features/jaden-smith-fnaa-2026-speech-christian-louboutin-1239479215",
@@ -933,6 +1254,41 @@
      "retrieved_at": "2026-12-04T00:07:10+00:00"
     }
    ]
+  },
+  {
+   "id": "64434ad96033cd0b",
+   "title": "IPE: Inverse Physics Engine for Video",
+   "url": "http://arxiv.org/abs/2612.06280v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T18:53:52+00:00",
+   "summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T07:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Nuo Chen",
+     "Bangya Liu",
+     "Jian Zhang"
+    ]
+   }
   },
   {
    "id": "1c0aaf4997710059",
@@ -4475,9 +4831,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2062,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2570,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -4485,9 +4841,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3488,
-   "runs": 6,
-   "items_run": 90
+   "elapsed_ms": 3696,
+   "runs": 7,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -4495,9 +4851,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2080,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2087,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -4505,9 +4861,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1480,
-   "runs": 6,
-   "items_run": 50
+   "elapsed_ms": 1476,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -4515,9 +4871,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7101,
-   "runs": 6,
-   "items_run": 50
+   "elapsed_ms": 7106,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -4525,9 +4881,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1049,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -4535,9 +4891,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1547,
-   "runs": 6,
-   "items_run": 108
+   "elapsed_ms": 1394,
+   "runs": 7,
+   "items_run": 126
   },
   {
    "id": "retaildive",
@@ -4545,9 +4901,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1060,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -4555,30 +4911,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1039,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 146,
+  "items": 158,
   "by_topic": {
-   "tooling": 22,
-   "research": 20,
-   "ai-video": 19,
-   "fashion": 17,
-   "retail": 15,
+   "tooling": 23,
+   "research": 22,
+   "fashion": 21,
+   "ai-video": 20,
+   "retail": 16,
    "beauty": 10
   },
   "by_kind": {
-   "news": 83,
-   "paper": 43,
-   "repo": 20
+   "news": 91,
+   "paper": 46,
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 102,
+  "duplicates_in_run": 100,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T05:07:10+00:00",
+ "updated_at": "2026-12-04T07:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
