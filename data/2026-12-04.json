@@ -1,0 +1,3486 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-04",
+ "items": [
+  {
+   "id": "817cef3ff71c2cb0",
+   "title": "Fashion Nova Faces Proposed Class Action Over Unsolicited Marketing Texts",
+   "url": "https://wwd.com/sourcing-journal/industry-news/fashion-nova-proposed-class-action-lawsuit-1239479716",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T23:21:05+00:00",
+   "summary": "The plaintiff claimed to have received hundreds of texts, including at night.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b3a8ad0b63d4c890",
+   "title": "Former Eddie Bauer, Cotopaxi Exec Launches New Outdoor Brand",
+   "url": "https://wwd.com/menswear-news/mens-sportswear/eddie-bauer-cotopaxi-damien-huang-maveral-1239479510",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T22:27:00+00:00",
+   "summary": "Damien Huang has created Maveral, an outerwear collection designed to be easily repaired by consumers.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a6ed14f4ecc0c701",
+   "title": "Ulta Beauty Surpasses Q3 Expectations, Unveils NFL Partnership",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/ulta-beauty-surpasses-q3-expectation-nfl-partnership-1239479697",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T22:24:08+00:00",
+   "summary": "The beauty retailer revealed its exclusive partnership with the NFL, marking a new era of collaboration at the intersection of beauty, wellness, sports and culture.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e268b46decaeedd3",
+   "title": "EU Panel Votes to Drop SCIP Chemical Reporting Rule",
+   "url": "https://wwd.com/sourcing-journal/industry-news/eu-environment-omnibus-scip-chemicals-industrial-emissions-1239478883",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T22:17:10+00:00",
+   "summary": "Proposed changes to EU environmental law would ease chemical reporting for importers and narrow hazardous substance assessments at textile mills.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ebb6ad21c6aa5f64",
+   "title": "Ulta Beauty signs on as the NFL’s first exclusive beauty retail partner",
+   "url": "https://www.glossy.co/beauty/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-03T22:04:19+00:00",
+   "summary": "Ulta Beauty CEO Kecia Steelman announced a partnership with the National Football League during Thursday’s earnings call to become the league’s first and exclusive beauty retail partner.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7199728659622cb0",
+   "title": "Drew Barrymore Is Channeling ‘Charlie’s Angels’ With Her New Hair Color",
+   "url": "https://wwd.com/pop-culture/celebrity-news/drew-barrymore-charlies-angels-new-red-hair-1239479537",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T21:43:23+00:00",
+   "summary": "Barrymore's hairstylist Chris Appleton revealed via Instagram that the 51-year-old actress was now a redhead.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0f11568db0b0d0e1",
+   "title": "Duke + Dexter Opens NYC Archive Pop-Up, Its First in the U.S.",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/duke-dexter-nyc-archive-pop-up-details-1239479672",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T21:32:41+00:00",
+   "summary": "The shop is located at 262 Mott Street and is open through Sunday.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eb183431fdaecb46",
+   "title": "Willy Chavarria's Debut Handbag Collection Has \"Attitude\"",
+   "url": "https://hypebeast.com/2026/12/willy-chavarria-handbags-bronca-w-slouch-release-date-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T21:30:15+00:00",
+   "summary": "Willy Chavarria has officially entered the handbag category, having unveiled two leather models in late November: the W Slouch and the Bronca. While the NYC-based designer has dabbled in the category season after season, this holiday-timed release is the culmination of his…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "249d765e5a0049f8",
+   "title": "LaPointe Pre-Fall 2027: Garden Glam",
+   "url": "https://wwd.com/runway/pre-fall-2027/new-york/lapointe/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T21:21:34+00:00",
+   "summary": "Sally LaPointe looked to her own garden as subtle inspiration for her soft and light yet bold and glamorous pre-fall collection.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1180f988295e1873",
+   "title": "Sabrina Dhowre Elba Gives Red Carpet Date Night With Idris Elba a Fringed Flourish in Simkhai",
+   "url": "https://wwd.com/pop-culture/celebrity-news/sabrina-elba-simkhai-dress-the-trust-red-carpet-premiere-1239479484",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T21:16:40+00:00",
+   "summary": "The S'Able Labs founder wore a look from the designer's resort 2027 collection for the royal premiere of \"The Trust.\"",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2803717c644671ca",
+   "title": "Amazon’s 10 Biggest Beauty Winners During Cyber 5",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/top-beauty-brands-amazon-medicube-anua-1239478999",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T21:03:51+00:00",
+   "summary": "While the number-one brand — Medicube — remained unchanged versus last year, several other players shook up the leaderboard, according to Navigo Marketing.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5e3ce7bc8918baad",
+   "title": "MACKAGE & Luka Modrić Master the “Art of Precision” for FW26",
+   "url": "https://hypebeast.com/2026/12/mackage-fw26-collection-luka-modric-art-of-precision",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T21:00:52+00:00",
+   "summary": "For Fall/Winter 2026, MACKAGE has unveiled its \"Art of Precision\" collection, reuniting with football star Luka Modrić to present its latest range of performance-engineered apparel and footwear. Grounded in the Montreal brand's signature \"Aesthetics That Protect\" ethos, the…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2adcfa0dba8fa553",
+   "title": "How Infrared Saunas Are the Ultimate Wellness Therapy This Winter",
+   "url": "https://wwd.com/beauty-industry-news/wellness/infrared-saunas-wellness-new-york-1239407930",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T21:00:00+00:00",
+   "summary": "Aestheticians and dermatologists share the wellness benefits of heat therapy, plus where to warm up in New York cold-weather season.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "171b229c096864f2",
+   "title": "First Look: Michael Jordan’s Iconic Air Jordan 3 Is Getting a Wild New Collaboration",
+   "url": "https://wwd.com/footwear-news/sneaker-news/free-the-youth-air-jordan-3-retro-release-date-iu0737-001-1239479544",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T20:35:42+00:00",
+   "summary": "The Free the Youth x Air Jordan 3 Retro is expected to arrive in early 2027.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f699fe2398bc4a52",
+   "title": "Jordyn Woods Goes for Glamorous Embellished Heels to Celebrate Her People at 2026 FNAAs",
+   "url": "https://wwd.com/footwear-news/shoe-trends/jordyn-woods-roger-vivier-embellished-heels-2026-fnaas-1239479550",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T20:27:22+00:00",
+   "summary": "Woods was there to support best friend Jaden Smith, Spike Lee and Ronnie Fieg.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4cf58c4e550637e1",
+   "title": "Portuguese Footwear Association APICCAPS Brings 16 Shoe Brands to NYC for FFANY Market Week",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/apiccaps-portuguese-footwear-ffany-market-week-event-1239479517",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T20:18:18+00:00",
+   "summary": "The two-day event took place on Dec. 1 and Dec. 2.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "076b070212150ae5",
+   "title": "New Balance’s Latest Limited-Edition Collaboration Is With One of the Hottest Skate Brands Around",
+   "url": "https://wwd.com/footwear-news/sneaker-news/sci-fi-fantasy-new-balance-numeric-480-770-hierro-v9-release-date-1239479116",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T19:50:22+00:00",
+   "summary": "The Sci-Fi Fantasy x New Balance Numeric collection will be released Friday.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "93958471e6b191f1",
+   "title": "Nicky Hilton Rothschild and Kathy Hilton Make the 2026 FNAAs a Family Affair in Sculptural Heels and Classic Pumps",
+   "url": "https://wwd.com/footwear-news/shoe-trends/nicky-kathy-hilton-larroude-mules-fnaa-2026-1239479005",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T19:31:31+00:00",
+   "summary": "Kathy Hilton recalled a story about raising Paris and Nicky while presenting the Collaboration of the Year Award to Celine and Reebok.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9f8eaf5a5ed9b973",
+   "title": "Jaden Smith on How He Learned About Christian Louboutin at a Young Age + His ‘Crazy’ Outfit to Meet the Designer",
+   "url": "https://wwd.com/footwear-news/shoe-features/jaden-smith-fnaa-2026-speech-christian-louboutin-1239479215",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T18:56:51+00:00",
+   "summary": "He dedicated his Men's Collection of the Year award to Mr. Louboutin.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f1be19542c0f49f3",
+   "title": "Leica Introduces the Q3 43 Monochrom and a Sculptural Daniel Arsham Edition",
+   "url": "https://hypebeast.com/2026/12/leica-introduces-the-q3-43-monochrom-and-a-sculptural-daniel-arsham-edition",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T18:54:30+00:00",
+   "summary": "Leica is expanding its monochrome camera lineup with the Q3 43 Monochrom, arriving alongside a limited-edition release created with contemporary artist Daniel Arsham. Continuing a dedicated black-and-white tradition dating back to 2012, the launch brings together a fixed 43 mm…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1c0aaf4997710059",
+   "title": "Destination XL joins Meta’s Muse as shoppers shift to AI",
+   "url": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-03T18:23:00+00:00",
+   "summary": "Dave Potter, senior vice president of technology at DXL, said its plus-size shoppers are already asking AI “where to find clothes that fit.”",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3f1ce7cd991d6975",
+   "title": "Destination XL is confident in its strategy. It just needs shoppers to come through its doors",
+   "url": "https://www.retaildive.com/news/destination-xl-fit-for-growth-strategy-fullbeauty/876263",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-03T17:48:00+00:00",
+   "summary": "Meanwhile, executives declined to answer questions about FullBeauty after releasing the company’s financials on Wednesday.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "304f3a30e97edfea",
+   "title": "Victoria’s Secret renews focus on international growth",
+   "url": "https://www.retaildive.com/news/victorias-secret-international-growth-q3-earnings/876279",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-03T17:40:00+00:00",
+   "summary": "Four years ago, the company’s goal was $3 billion from sales abroad by 2027, but last year that revenue failed to reach $1 billion.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "989ae472df72bf29",
+   "title": "Nike’s Kobe Brand Is Getting Its First-Ever New Slide Release and It Features a Revitalized Technology",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-free-kobe-slide-release-date-1239478653",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T17:36:01+00:00",
+   "summary": "Find a first look at the upcoming Nike Free Kobe Slide here.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cdbd6e962bf941bd",
+   "title": "Montirex’s New ALPEX Line Is Instilled With Hometown Glory",
+   "url": "https://hypebeast.com/2026/12/montirex-alpex-collection-liverpool-campaign-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T17:29:28+00:00",
+   "summary": "Montirex is ushering in an exciting new era with ALPEX. Revealed earlier this week, the collection expands on the label’s ultra-sporty attire with versatile lifestyle wear, as it continues to evolve in sync with its community.To kick off the launch, Montirex went on the ground…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "326e5e2b8d33c932",
+   "title": "Heart and Sole: Celebrating Footwear, and Family, at the 40th Annual FNAAs",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/fnaas-2026-jaden-smith-spike-lee-tory-burch-best-moments-1239478877",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T17:23:22+00:00",
+   "summary": "The milestone celebration saluted the year's standout companies, retailers, designers, brands and style stars.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "43ed00230f3eeadd",
+   "title": "Could more store associates solve Dollar General’s FTC woes?",
+   "url": "https://www.retaildive.com/news/dollar-general-store-associates-solve-ftc-pricing-lawsuit-q3-earnings/876285",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-03T17:01:00+00:00",
+   "summary": "The retailer wouldn’t comment directly on the lawsuit, which alleged pricing discrepancies, but defended its existing labor investments.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d7e245b9b556b9f6",
+   "title": "Victoria’s Secret & Co. will shut down Adore Me next year",
+   "url": "https://www.retaildive.com/news/victorias-secret-shuts-down-adore-me/876246",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-03T16:45:00+00:00",
+   "summary": "The brand, acquired four years ago, was among several direct-to-consumer upstarts chasing the lingerie giant’s market share, but their threat has fizzled.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "add36252d505268d",
+   "title": "Brooks Nader Celebrates Her Style Influencer Award at the FNAAs 2026 in Gianvito Rossi Plexi Slingbacks",
+   "url": "https://wwd.com/footwear-news/shoe-trends/brooks-nader-style-influencer-award-fnaas-gianvito-rossi-1239478527",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-03T16:44:58+00:00",
+   "summary": "She leaned into her penchant for sultry styling with a sheer lace gown and heels.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "11a42497ad0766a5",
+   "title": "Buchanan’s and Kids of Immigrants Toast to Chosen Familia With Limited-Edition Holiday Capsule",
+   "url": "https://hypebeast.com/2026/12/buchanans-kids-of-immigrants-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T16:00:39+00:00",
+   "summary": "Summary The capsule features an AMOR sweatshirt, sweatpants, blanket, and playing cards.Honoring chosen familia, the designs reimagine KOI’s original LOVE logo.Launching with a short film, it is available now at KOI’s flagship and KidsofImmigrants.us. Marking five years of…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c8181e291b798aba",
+   "title": "Allbirds owner acquires Toms in joint venture with Iconix",
+   "url": "https://www.retaildive.com/news/toms-footwear-brand-acquired-iconix-allbirds-owner-american-exchange-group/876268",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-03T15:56:00+00:00",
+   "summary": "American Exchange Group CEO Alen Mamrout said the brand management partnership would help expand the footwear company “into new categories and markets.”",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8f2a2070f8ed8552",
+   "title": "AI power shoppers will remain scant in 2027, but that’s not stopping retailers",
+   "url": "https://www.retaildive.com/news/ai-power-shoppers-retail-strategy/876178",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-03T15:18:00+00:00",
+   "summary": "A small portion of consumers will be comfortable giving autonomous agents full purchasing power in the near future, but retailers are preparing for them anyway, a new study finds.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "91fe23e9dc2e7d80",
+   "title": "harish200504-arch/virtual-try-on",
+   "url": "https://github.com/harish200504-arch/virtual-try-on",
+   "publisher": "harish200504-arch",
+   "kind": "repo",
+   "published_at": "2026-12-03T11:57:01+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "JavaScript",
+    "topics": []
+   }
+  },
+  {
+   "id": "20b9b6aaec88fbec",
+   "title": "Bentley Mulliner Channels Antoni Gaudí and Barcelona in Bespoke Hybrid Grand Tourers",
+   "url": "https://hypebeast.com/2026/12/bentley-mulliner-continental-gt-gtc-azure-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T09:55:52+00:00",
+   "summary": "Summary Hybrid V8 powertrains deliver 671 horsepower and 686 lb-ft of torque beneath Aegean Blue paintwork.Cabins pair coastal hides with geometric stitching, trencadís cushions, and skyline displays inspired by Gaudí.Custom presentation suites complete the two-car Barcelona…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7db2595b34954db5",
+   "title": "G-SHOCK and CLOT Unveil the \"Stay Wild Moon Child\" DW-5600 Timepiece",
+   "url": "https://hypebeast.com/2026/12/g-shock-clot-stay-wild-moon-child-dw-5600-watch-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T09:54:11+00:00",
+   "summary": "Summary G-SHOCK and CLOT have teamed up for a new collaborative DW-5600 timepiece titled 'Stay Wild Moon Child'The square watch features a pink-to-blue sunrise and sunset gradient dial accented with \"凝結集團\" lettering, a backlight CLOT logo, ancestral patterns, and the Silk Royale…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6fb157703e25b738",
+   "title": "Seungwon-hub/virtual-try-on",
+   "url": "https://github.com/Seungwon-hub/virtual-try-on",
+   "publisher": "Seungwon-hub",
+   "kind": "repo",
+   "published_at": "2026-12-03T09:28:13+00:00",
+   "summary": "2025-2 Computer Vision: Image-based virtual clothing try-on with MediaPipe Pose & OpenCV warping",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Jupyter Notebook",
+    "topics": []
+   }
+  },
+  {
+   "id": "2ceaf6ebc4e4ecbd",
+   "title": "Apple TV Reveals 'The Studio' Season 2 Premiere Date and Star-Studded Teaser Featuring A$AP Rocky and Emma Stone",
+   "url": "https://hypebeast.com/2026/12/apple-tv-the-studio-season-2-premiere-date-star-studded-teaser-featuring-asap-rocky-emma-stone-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T09:21:03+00:00",
+   "summary": "Summary Apple TV has released a teaser trailer for 'The Studio' Season 2 alongside a March 17 premiere dateThe upcoming 10-episode season takes the ensemble to the Venice Film Festival and adds guest stars including A$AP Rocky, Emma Stone, Paul Rudd, Madonna, and Donald…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "71b70520d66c5734",
+   "title": "Start 2027 in the Fast Lane With the LEGO Technic Ferrari F80",
+   "url": "https://hypebeast.com/2026/12/start-2027-in-the-fast-lane-with-the-lego-technic-ferrari-f80",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T09:19:16+00:00",
+   "summary": "Summary The 1:10 scale Ferrari F80 arrives as an 18+ build.It packs a rear V6, simulated front electric motors, and butterfly doors.The set launches January 1, 2027, on LEGO.com for $269.99 USD. LEGO isn't slowing down its 2027 reveal cycle, officially pulling the cover off its…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c86cbe2a9b1aeed7",
+   "title": "Nike Strips the Side-Panel Swoosh From Devin Booker's Book 3 for \"WNBA ASW\"",
+   "url": "https://hypebeast.com/2026/12/nike-book-3-wnba-asw-jv0522-900-first-look-swooshless-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T09:00:01+00:00",
+   "summary": "Summary Nike Basketball has previewed a Swooshless version of Devin Booker's third signature shoe, the Nike Book 3, in New YorkPrepared for the 2027 WNBA All-Star Weekend, the White and Metallic Silver edition removes the large side-panel Swoosh to spotlight its sunburst upper…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0c9864833957617d",
+   "title": "All 29 Seasons of 'South Park' Return to HBO Max Under Co-Exclusive Streaming Deal",
+   "url": "https://hypebeast.com/2026/12/all-29-seasons-south-park-return-hbo-max-under-co-exclusive-streaming-deal-news",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T08:48:38+00:00",
+   "summary": "Summary All 29 seasons of 'South Park' and its made-for-streaming specials are returning to HBO Max in the U.S. starting December 2The move follows the Skydance-led merger of Paramount and Warner Bros. Discovery, which plans to launch a discounted HBO Max-Paramount+ bundle in…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "57b591506346edb6",
+   "title": "Questlove’s Records Became an Archive, Then a Room for Everyone",
+   "url": "https://hypebeast.com/2026/12/questlove-jim-mollica-questloves-record-room-series-interview",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T08:35:41+00:00",
+   "summary": "Questlove's Records Became an Archive, Then a Room for EveryoneAfter 30 years of digging, he opens his 200,000-record collection in Questlove's Record Room with Bose Luxury and McIntosh.Words by Sophie CaraanPhotos by Charlie Trey-Masters Ahmir “Questlove” Thompson faces a…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9376970a1a6e0247",
+   "title": "G-SHOCK and J Balvin Team up for Limited-Edition Timepiece With Roman Numerals",
+   "url": "https://hypebeast.com/2026/12/g-shock-j-balvin-limited-edition-gm5600-timepiece-roman-numerals-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T08:22:15+00:00",
+   "summary": "Summary Casio America, Inc. has officially announced a new G-SHOCK collaboration with Colombian reggaeton superstar J BalvinBuilt on the GM5600 silhouette in silver and yellow, the watch pairs a stainless-steel bezel and Roman numeral indexes with a leather-like textured…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d9687ebaab1eab4b",
+   "title": "Cecilie Bahnsen and Alpha Industries Scatter Hybrid Tea Roses Across the MA-1 Bomber",
+   "url": "https://hypebeast.com/2026/12/alpha-industries-cecilie-bahnsen-collaboration-capsule-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T08:15:52+00:00",
+   "summary": "Summary Cecilie Bahnsen and Alpha Industries reunite for a collaborative collection centering on \"Between Strength and Softness.\"Releasing on December 7, 2027, the drop features two Hybrid Tea Rose MA-1 bombers and two patched utility bags. Cecilie Bahnsen and Alpha Industries…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bc3ccd1a3d0cf8c3",
+   "title": "Supreme and the Virgil Abloh Foundation to Release Rare Pan-African Box Logo Sweatshirt",
+   "url": "https://hypebeast.com/2026/12/supreme-virgil-abloh-foundation-release-rare-pan-african-box-logo-sweatshirt-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T08:00:42+00:00",
+   "summary": "Summary Supreme and the Virgil Abloh Foundation are officially releasing Virgil Abloh's rare Pan-African Box Logo design more than seven years after its initial debutOriginally showcased at the 2019 'Figures of Speech' exhibition at the Museum of Contemporary Art Chicago, the…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6d0e6d6ad7517975",
+   "title": "Vacheron Constantin's Latest Pièce Unique Is a Double-Sided Astronomical Masterpiece",
+   "url": "https://hypebeast.com/2026/12/vacheron-constantin-les-cabinotiers-grand-complication-acanthus-leaves-piece-unique-9700c-000g-204c-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T08:00:41+00:00",
+   "summary": "Summary Vacheron Constantin unveils the one-of-a-kind Les Cabinotiers Grand Complication “Acanthus Leaves.”Housed in a 47mm white gold case hand-engraved via micro-sculpture over three months.Double-sided Calibre 2755 GC15 packs 15 astronomical, calendar, and minute repeater…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5c61950c71ac19a1",
+   "title": "Check Out Wikipedia’s Most-Read English Articles of 2026",
+   "url": "https://hypebeast.com/2026/12/most-read-wikipedia-articles-2026-list-world-cup-the-odyssey-obsession",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T07:47:00+00:00",
+   "summary": "Summary The Wikimedia Foundation's 2026 ranking of English Wikipedia's most-read articles puts the annual deaths list in first place, about 1.9 million views ahead of the FIFA World CupFilms took a large share of the top 25, led by 'The Odyssey' with more than 27 million views…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "67bb74f7b7d0444c",
+   "title": "Studio Nicholson Sells First Outside Stake to David Wertheimer’s 1686 Partners",
+   "url": "https://hypebeast.com/2026/12/studio-nicholson-first-outside-investment-minority-stake-to-1686-partners",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-03T07:41:39+00:00",
+   "summary": "Summary Studio Nicholson takes its first outside investment as 1686 Partners acquires a minority stake.Funding will support New York and Paris flagships, store refits and creative development.The brand reports record sales growth of 33% and doubled profitability. London label…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f0373ae5176ee304",
+   "title": "Fashion Briefing: Inside Saucony’s playbook for double-digit growth in lifestyle footwear",
+   "url": "https://www.glossy.co/fashion/fashion-briefing-inside-sauconys-playbook-for-double-digit-growth-in-lifestyle-footwear",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-03T05:00:00+00:00",
+   "summary": "Like many modern performance running brands, Saucony has seen strong growth in its lifestyle segment, which includes fashion-forward shoes designed for style and made with less technical materials. But its approach to growing that side of the business is unique. Saucony has been…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1ad9fcecab46b225",
+   "title": "Tate McRae’s first fragrance generated a 100,000-person waitlist, single-day sellout",
+   "url": "https://www.glossy.co/beauty/tate-mcraes-first-fragrance-generated-a-100000-person-waitlist-single-day-sellout",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-03T05:00:00+00:00",
+   "summary": "How Scent Beauty turned Tate McRae’s inaugural scent into a success.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e8c62d2f125e479f",
+   "title": "javawock7618/ComfyUI-H3-Context-Chain",
+   "url": "https://github.com/javawock7618/ComfyUI-H3-Context-Chain",
+   "publisher": "javawock7618",
+   "kind": "repo",
+   "published_at": "2026-12-03T04:03:24+00:00",
+   "summary": "All-in-one MiniMax-H3 Ref2VA custom node with Chained Context Windows (CCW), built-in sampler, 2nd-pass latent upscale, VAE decode, and deflicker for 15s+ video generation.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 3,
+    "language": "JavaScript",
+    "topics": []
+   }
+  },
+  {
+   "id": "14c7d3a111d837a6",
+   "title": "The new rules of beauty discovery, from TikTok to AI",
+   "url": "https://www.glossy.co/sponsored/the-new-rules-of-beauty-discovery-from-tiktok-to-ai",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-02T20:05:58+00:00",
+   "summary": "Leah Sallen, U.S. head of CPG and retail strategy, MiQ A twenty-something scrolls on TikTok late at night when she discovers a new beauty serum through one of her favorite creators. She screenshots it. The next day, while searching for the product on sephora.com, she discovers…",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "721d00f84a94d7d8",
+   "title": "Rover: Interaction-Preserving Video Reshooting",
+   "url": "http://arxiv.org/abs/2612.04354v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-02T18:59:32+00:00",
+   "summary": "Extending video reshooting from general scenes to object interactions requires preserving contact, motion, and object state across viewpoints. However, existing synchronized multi-view datasets offer limited coverage of interaction dynamics under diverse camera trajectories. We…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Chaoyue Song",
+     "Tianshi Cao",
+     "Kangxue Yin"
+    ]
+   }
+  },
+  {
+   "id": "c422eb742a396f36",
+   "title": "Native Autoregressive Few-step Video Diffusion Model",
+   "url": "http://arxiv.org/abs/2612.04334v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-02T18:53:54+00:00",
+   "summary": "We study whether we can train a native autoregressive video generation model without bidirectional pretraining. Video is a causal visual representation for temporal evolution, yet the common practice of training autoregressive video generators starts from a bidirectional…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Haoyu Wu",
+     "Weiyang Jin",
+     "Sijin Chen"
+    ]
+   }
+  },
+  {
+   "id": "07dada9e81efaedb",
+   "title": "SparkStreamer: A unified acceleration framework for streaming audio-visual generation",
+   "url": "http://arxiv.org/abs/2612.04263v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-02T18:04:06+00:00",
+   "summary": "MiniMax-H3, a 33B diffusion model, generates video with stereo sound at a quality smaller models cannot match, but it renders whole clips offline, and its weights do not fit on a consumer card. SparkStreamer is a unified acceleration framework for streaming audio-visual…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yuxi Liu",
+     "Zhengyang Huang",
+     "Haiming Sun"
+    ]
+   }
+  },
+  {
+   "id": "245d678b1bdf4c47",
+   "title": "Beyond Text Scripts: MMScript for Evidence-Grounded Video-to-Multimodal-Script Generation",
+   "url": "http://arxiv.org/abs/2612.04244v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-02T17:54:53+00:00",
+   "summary": "We introduce Video-to-Multimodal-Script, a multimodal understanding task that converts narrative videos into structured scripts with visual evidence. Each script combines scenes, shots, character actions, and speaker-attributed dialogue with character and scene reference images…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yujiao Shen",
+     "Yitian Hu",
+     "Linfan Dai"
+    ]
+   }
+  },
+  {
+   "id": "16b94c63f27beeca",
+   "title": "Former RadioShack owners ordered to pay SEC over $6.6M",
+   "url": "https://www.retaildive.com/news/retail-ecommerce-ventures-pay-sec-over-6-million-tai-lopez/876148",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-02T17:35:00+00:00",
+   "summary": "Three leaders of the now-defunct Retail Ecommerce Ventures company settled a year after the agency alleged it ran a Ponzi scheme business.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e4bb8aee1d68a7d0",
+   "title": "Macy’s hits its stride",
+   "url": "https://www.retaildive.com/news/macys-hits-its-stride-q3/876122",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-02T17:17:00+00:00",
+   "summary": "Tepid Q3 growth belies the department store’s progress in improving vendor relationships and stores and, longer term, gaining market share.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d7b4ca7e55a283ce",
+   "title": "Signet is focused on value this holiday season. And it’s working.",
+   "url": "https://www.retaildive.com/news/signet-value-focus-holiday-season/876140",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-02T17:11:00+00:00",
+   "summary": "Consumers are prioritizing value and shopping later in the season. Meanwhile, website refreshes at the company’s biggest brands are showing results.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b39484e5fdfcfe26",
+   "title": "Fast and Adaptive Visual Memory for Video and World Models",
+   "url": "http://arxiv.org/abs/2612.04174v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-02T17:02:56+00:00",
+   "summary": "We present CodecMem, a fast (100+ fps) and adaptive codec for long-context video and world models. We introduce the first motion-compensated tubelet codec designed for generative video models: to encode an observation, it warps its own reconstruction of the previous frame with…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Liyuan Zhu",
+     "Chao Liu",
+     "Julius Berner"
+    ]
+   }
+  },
+  {
+   "id": "0b7bc8a81949c54e",
+   "title": "DriveBlox: Driving Video Generation from Code-Defined Blocks World with Instance-Level Memory",
+   "url": "http://arxiv.org/abs/2612.04169v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-02T17:01:22+00:00",
+   "summary": "Video generative models promise driving simulators that can render arbitrary traffic scenarios, but this requires both precise control over the scene and consistency across long rollouts. Existing driving generators condition only on traffic participants and road layout, leaving…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Min-Seop Kwak",
+     "Hyelin Nam",
+     "Yunhao Luo"
+    ]
+   }
+  },
+  {
+   "id": "22db19baafba4346",
+   "title": "Behavioral Hijacking of World Models",
+   "url": "http://arxiv.org/abs/2612.04135v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-02T16:41:37+00:00",
+   "summary": "Video-generative world models have demonstrated remarkable capabilities in synthesizing realistic and physically plausible videos. Yet they can generate visually coherent futures that deviate from the conditioning instructions or control actions. We study targeted behavioral…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Shaoyang Zhang",
+     "Haoran Dai",
+     "Zhixin Liu"
+    ]
+   }
+  },
+  {
+   "id": "bc81c5cf501a19ea",
+   "title": "PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos",
+   "url": "http://arxiv.org/abs/2612.04049v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-02T15:52:48+00:00",
+   "summary": "World modeling aims to predict future observations while retaining a scene state for downstream use. Existing reconstruction and generation-centric methods mainly capture geometry and visual dynamics, and rarely represent the spatially varying material parameters a soft-body…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Changjing Liu",
+     "Yiming Huang",
+     "Beilei Cui"
+    ]
+   }
+  },
+  {
+   "id": "9491ca42ca1d76f1",
+   "title": "Bloomingdale’s and Bluemercury lead the way at Macy’s, Inc. as higher-income consumers drive sales growth",
+   "url": "https://www.glossy.co/fashion/bloomingdales-and-bluemercury-lead-the-way-at-macys-inc-as-higher-income-consumers-drive-sales-growth",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-02T15:08:50+00:00",
+   "summary": "In the company's Q3 2026 earnings report, single-digit growth at Bloomingdale's and Bluemercury helped to offset flat sales from Macy's nameplate stores as customers opt for designer bags and high-end skin-care and fragrance.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4b1773ba4391b9b4",
+   "title": "AutoCache: Agent-Designed Caching for Image and Video Generation",
+   "url": "http://arxiv.org/abs/2612.03856v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-02T13:52:08+00:00",
+   "summary": "Diffusion sampling is expensive because it repeatedly evaluates a large backbone. Caching accelerates it by reusing computations across steps. Existing methods use hand-designed signals and decision rules to determine when reuse is appropriate. These choices require expertise to…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Canyu Shen",
+     "Yang Chen",
+     "Gezhi Zhu"
+    ]
+   }
+  },
+  {
+   "id": "f533e4c057de0efa",
+   "title": "Inverse VFX: Recovering Executable Effect Trees from Text and Video",
+   "url": "http://arxiv.org/abs/2612.03822v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-02T13:30:20+00:00",
+   "summary": "Generative models now produce convincing 3D assets and 4D dynamics, yet the real-time visual effects (VFX) used throughout games and film remain challenging. Video generators output pixels that cannot be edited, and large language models (LLMs) that write engine code face a vast…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Dongge Yu",
+     "Yuran Wang",
+     "Bohan Zeng"
+    ]
+   }
+  },
+  {
+   "id": "ae09c14e8a1ed5cf",
+   "title": "DiRev: Learning Diagnosis for Iterative Prompt Refinement in Video Generation",
+   "url": "http://arxiv.org/abs/2612.03782v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-02T13:03:07+00:00",
+   "summary": "Iterative prompt refinement improves instruction adherence and video quality through feedback on generated videos. Some methods obtain detailed reports through costly calls to large models, while others use scalar scores that offer little guidance on what to correct. Even these…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hefei Mei",
+     "Longrong Yang",
+     "Shanshan Zhao"
+    ]
+   }
+  },
+  {
+   "id": "7363b20e9f6d879c",
+   "title": "DriveForge: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation",
+   "url": "http://arxiv.org/abs/2612.03708v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-02T12:11:43+00:00",
+   "summary": "Scalable training and evaluation of autonomous driving policies call for generative engines that support both controllable data synthesis and high-fidelity, real-time multi-camera simulation. Yet few open models jointly provide these capabilities. To address this gap, we…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Tianle Chen",
+     "Yizao Tang",
+     "Junhao Wang"
+    ]
+   }
+  },
+  {
+   "id": "1eec086ea4a2099c",
+   "title": "VideoSGR: Joint Semantic-Geometric Reinforcement for 3D-Consistent Video Generation",
+   "url": "http://arxiv.org/abs/2612.03521v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-02T09:49:46+00:00",
+   "summary": "While current video generation models produce visually compelling results, they primarily emphasize visual realism without paying attention to the underlying 3D consistency, often leading to object deformation, semantic drift, and scene-structure instability. To address this…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Puxin Yan",
+     "Hui-Ze Tan",
+     "Tianxin Huang"
+    ]
+   }
+  },
+  {
+   "id": "0163b3a9ed23c490",
+   "title": "The Montage Risk: Probing Emergent Semantic Harms in Text-to-Video Generation",
+   "url": "http://arxiv.org/abs/2612.03512v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-02T09:47:49+00:00",
+   "summary": "With the widespread dissemination of high-quality AI-generated videos on social media platforms, their potential safety risks have drawn increasing attention. However, the narrative mechanisms through which implicit harmful semantics emerge from temporal relationships in T2V…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Wenzhe Xu",
+     "Yunqi Xue",
+     "Zefeng Chen"
+    ]
+   }
+  },
+  {
+   "id": "d3212eaa1aba277b",
+   "title": "T0b0i7/isalipls-beauty-experience",
+   "url": "https://github.com/T0b0i7/isalipls-beauty-experience",
+   "publisher": "T0b0i7",
+   "kind": "repo",
+   "published_at": "2026-12-02T09:20:45+00:00",
+   "summary": "Application web d'essayage virtuel (Virtual Try-On) de gloss pour la Maison ISA. Détection faciale et rendu temps réel 100 % côté client (sans serveur, sans inscription) avec 4 gloss signature et 12 teintes numériques.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    },
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "JavaScript",
+    "topics": []
+   }
+  },
+  {
+   "id": "86650de2b0876dff",
+   "title": "Policy Forcing: Learning KV Cache Masking Policy for AR Video Generation",
+   "url": "http://arxiv.org/abs/2612.03240v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-02T06:15:33+00:00",
+   "summary": "Existing forcing strategies mitigate drift in autoregressive video diffusion models by retaining selected historical key-value (KV) cache entries. However, such rule-based retention can restrict dynamic scene evolution, introduce visual artifacts, and propagate errors under…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jaa-Yeon Lee",
+     "Jong Chul Ye"
+    ]
+   }
+  },
+  {
+   "id": "af9a753c229bf8af",
+   "title": "Aerie bets on lower-priced activewear at its new Fifth Avenue flagship",
+   "url": "https://www.glossy.co/fashion/aerie-offline-flatiron-nyc-flagship",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-02T05:00:00+00:00",
+   "summary": "Bras downstairs, $55 leggings and a putting green upstairs. Inside Aerie’s bet on lower-priced activewear at its new Manhattan flagship.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a4befa21fa36760d",
+   "title": "Wellness Briefing: Why is everyone talking about kratom? Plus, news",
+   "url": "https://www.glossy.co/beauty/wellness/why-is-everyone-talking-about-kratom-plus-news",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-02T05:00:00+00:00",
+   "summary": "For the Wellness Briefing, Glossy distills the growing conversation around the controversial supplement kratom. Additionally, weighted vest sales surge, GTA 6 slows gym attendance, and a new A24-produced HBOMax docuseries targets the wellness industry.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1029ce0e8b0621da",
+   "title": "ideasglow/ideasglow-studio",
+   "url": "https://github.com/ideasglow/ideasglow-studio",
+   "publisher": "ideasglow",
+   "kind": "repo",
+   "published_at": "2026-12-02T03:23:49+00:00",
+   "summary": "Open-source creative frontend for AI video generation, short-drama production, infinite node canvas, and 3D previs direction.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 5,
+    "language": "TypeScript",
+    "topics": [
+     "3d-previs",
+     "agent-skills",
+     "ai-filmmaking",
+     "ai-video",
+     "claude-code-skills"
+    ]
+   }
+  },
+  {
+   "id": "6a9bb0f042e9eecf",
+   "title": "enba778/virtual-try-on",
+   "url": "https://github.com/enba778/virtual-try-on",
+   "publisher": "enba778",
+   "kind": "repo",
+   "published_at": "2026-12-01T19:08:39+00:00",
+   "summary": "AI-Based Virtual Try-On System for Online Fashion Shopping",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
+   "id": "1f60b1162a9d092c",
+   "title": "grandeand/GrandeFlow",
+   "url": "https://github.com/grandeand/GrandeFlow",
+   "publisher": "grandeand",
+   "kind": "repo",
+   "published_at": "2026-12-01T17:44:02+00:00",
+   "summary": "Unofficial Chrome extension + local queue that drives Google Flow video generation like a person (experimental)",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "JavaScript",
+    "topics": [
+     "automation",
+     "chrome-extension",
+     "google-flow",
+     "veo",
+     "video-generation"
+    ]
+   }
+  },
+  {
+   "id": "54aac4474b8e91f2",
+   "title": "CeraVe’s ‘Dune’ campaign has generated 3.5 billion impressions. But can Hollywood sell moisturizer?",
+   "url": "https://www.glossy.co/beauty/cerave-dune-part-three-marketing-campaign-results",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-01T17:00:00+00:00",
+   "summary": "CeraVe's first film partnership has generated nearly 3.5 billion earned media impressions and over 7 million organic social views in two weeks. The brand is betting that entertainment-led marketing can recruit new skin-care customers.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bb46538c5f8b6272",
+   "title": "Instagram Reels and product demos are coming out ahead in creator content",
+   "url": "https://www.glossy.co/beauty/instagram-reels-and-product-demos-are-coming-out-ahead-in-creator-content",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-01T05:00:00+00:00",
+   "summary": "As brands take different approaches to creator content, Glossy took a look at what formats and platforms are paying off the most.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9558ea77055f3113",
+   "title": "Beauty Briefing: With consumer feedback reigning supreme, safety rating app Yuka introduces customer reviews",
+   "url": "https://www.glossy.co/beauty/beauty-briefing-with-consumer-feedback-reigning-supreme-safety-rating-app-yuka-introduces-customer-reviews",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-01T05:00:00+00:00",
+   "summary": "This week, I checked in on beauty and food app Yuka’s latest feature, which puts the ratings in consumers' hands. Additionally, European Union antitrust regulators fine Givaudan and other major fragrance developers, Puig adds another major niche fragrance brand to its portfolio…",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "355180e2ac791aef",
+   "title": "KlingAIResearch/Semantic-Forcing",
+   "url": "https://github.com/KlingAIResearch/Semantic-Forcing",
+   "publisher": "KlingAIResearch",
+   "kind": "repo",
+   "published_at": "2026-11-30T17:45:38+00:00",
+   "summary": "Official repository for \"Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation\"",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 13,
+    "language": null,
+    "topics": []
+   }
+  },
+  {
+   "id": "31d8fbe2cf7d190d",
+   "title": "Steller-Chen/VideoRSI-code",
+   "url": "https://github.com/Steller-Chen/VideoRSI-code",
+   "publisher": "Steller-Chen",
+   "kind": "repo",
+   "published_at": "2026-11-30T14:34:30+00:00",
+   "summary": "Code for VideoRSI: Verifiable Self-Improvement for Code-to-Video Generation",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 204,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
+   "id": "46a25b0b5266d871",
+   "title": "Abhay-dd/virtual-try-on-clothes-2D",
+   "url": "https://github.com/Abhay-dd/virtual-try-on-clothes-2D",
+   "publisher": "Abhay-dd",
+   "kind": "repo",
+   "published_at": "2026-11-30T09:19:26+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
+   "id": "072ffd5e5f92cf89",
+   "title": "Abhay-dd/virtual-try-on-clothes",
+   "url": "https://github.com/Abhay-dd/virtual-try-on-clothes",
+   "publisher": "Abhay-dd",
+   "kind": "repo",
+   "published_at": "2026-11-30T09:03:32+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
+   "id": "e59b0bab374b90ce",
+   "title": "yfbacc/EvoMA",
+   "url": "https://github.com/yfbacc/EvoMA",
+   "publisher": "yfbacc",
+   "kind": "repo",
+   "published_at": "2026-11-30T06:34:07+00:00",
+   "summary": "Project page for EvoMA: Evolving Entity Memory Agent for Consistent Long Video Generation.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 5,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
+   "id": "a7482eddddda86d0",
+   "title": "‘There is still a little bit more risk aversion’: How beauty M&A is shaping up for 2027",
+   "url": "https://www.glossy.co/beauty/there-is-still-a-little-bit-more-risk-aversion-how-beauty-ma-is-shaping-up-for-2027",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-11-30T05:00:00+00:00",
+   "summary": "In an environment still adjusting to disruptors like Amazon and TikTok Shop, smaller, more cautious deals have outweighed splashy acquisitions.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "520c97783e1bf602",
+   "title": "Inside E.l.f.’s 5-days-a-week Twitch strategy",
+   "url": "https://www.glossy.co/beauty/elf-twitch-livestreaming-strategy",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-11-30T05:00:00+00:00",
+   "summary": "At TwitchCon, 733 people applied makeup at once while viewers voted on the look in chat. The event grew out of five years of E.l.f. programming on Twitch, where the brand now goes live five days a week.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5a88a5860573b0ac",
+   "title": "mvp-ai-lab/Relay-Forcing",
+   "url": "https://github.com/mvp-ai-lab/Relay-Forcing",
+   "publisher": "mvp-ai-lab",
+   "kind": "repo",
+   "published_at": "2026-11-29T21:43:03+00:00",
+   "summary": "Official implementation of Relay Forcing: Real-Time Streaming Video Generation at 1.58 NFE.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
+   "id": "5969cf4a152dce3e",
+   "title": "miloneetank/Virtual-Try-on",
+   "url": "https://github.com/miloneetank/Virtual-Try-on",
+   "publisher": "miloneetank",
+   "kind": "repo",
+   "published_at": "2026-11-29T16:17:26+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "HTML",
+    "topics": []
+   }
+  },
+  {
+   "id": "6f26821247de8c47",
+   "title": "Improving and Inspecting Cross-View Consistency in Design-Print Virtual Try-On with a General-Purpose Image Generation API",
+   "url": "http://arxiv.org/abs/2611.39650v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-29T13:09:51+00:00",
+   "summary": "Given a print design and a photograph of a person, a general-purpose image generation API can render try-on images of a specified garment, angle and environment without training. Views generated independently, however, show different garments (length, neckline, cuffs, print…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xinxiao Li",
+     "Eisei Nakahara"
+    ]
+   }
+  },
+  {
+   "id": "daefa9c247629a1b",
+   "title": "GLAMOUR-UJJAL/GLAMOUR-VIRTUAL-TRY-ON",
+   "url": "https://github.com/GLAMOUR-UJJAL/GLAMOUR-VIRTUAL-TRY-ON",
+   "publisher": "GLAMOUR-UJJAL",
+   "kind": "repo",
+   "published_at": "2026-11-29T13:00:26+00:00",
+   "summary": "TRY GARMENTS VIRTUALY",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "HTML",
+    "topics": []
+   }
+  },
+  {
+   "id": "5d029ef4cf8e8e7a",
+   "title": "dienakdz/ai-affiliate-studio",
+   "url": "https://github.com/dienakdz/ai-affiliate-studio",
+   "publisher": "dienakdz",
+   "kind": "repo",
+   "published_at": "2026-11-29T03:10:00+00:00",
+   "summary": "An AI-powered affiliate content production studio for product research, virtual try-on, realistic video generation, and automated content workflows. Copy repository name",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
+   "id": "a47e618164bc8fe2",
+   "title": "alif1383/3d_video_generation",
+   "url": "https://github.com/alif1383/3d_video_generation",
+   "publisher": "alif1383",
+   "kind": "repo",
+   "published_at": "2026-11-28T21:22:11+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 4,
+    "language": "TypeScript",
+    "topics": []
+   }
+  },
+  {
+   "id": "7ee93fb7acae5590",
+   "title": "local-uncensored-ai/darknode-local-uncensored-ai",
+   "url": "https://github.com/local-uncensored-ai/darknode-local-uncensored-ai",
+   "publisher": "local-uncensored-ai",
+   "kind": "repo",
+   "published_at": "2026-11-28T15:04:33+00:00",
+   "summary": "🧠 Free local AI agent for PC. Uncensored text, image & video generation (NSFW/18+ allowed). Based on Llama-3-8B. 100% offline, zero cloud. Windows & Linux.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 25,
+    "language": "HTML",
+    "topics": [
+     "ai-agent",
+     "ai-coding",
+     "ai-engineering",
+     "ai-model",
+     "ai-tools"
+    ]
+   }
+  },
+  {
+   "id": "a3fdcb5642d8ce52",
+   "title": "longduyngn/Virtual-TryOn-ComfyUI",
+   "url": "https://github.com/longduyngn/Virtual-TryOn-ComfyUI",
+   "publisher": "longduyngn",
+   "kind": "repo",
+   "published_at": "2026-11-28T03:03:16+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
+   "id": "602f9a7241d62e52",
+   "title": "javawock7618/ComfyUI-H3-Bridge",
+   "url": "https://github.com/javawock7618/ComfyUI-H3-Bridge",
+   "publisher": "javawock7618",
+   "kind": "repo",
+   "published_at": "2026-11-28T00:08:12+00:00",
+   "summary": "ComfyUI custom node for video bridge generation, head cuts, loops, and retakes with timeline trimming, waveform view, and overlap blending.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "JavaScript",
+    "topics": []
+   }
+  },
+  {
+   "id": "1e8d2c8db836313d",
+   "title": "Luxury Briefing: Why luxury retailers keep going back on sale",
+   "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-black-friday-luxury-sales",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-11-27T05:00:00+00:00",
+   "summary": "Black Friday now stretches across much of November. This week, Glossy looks at which luxury brands are discounting and what a longer sale season means for full-price sales. Plus, how Harvey Nichols’ five-day office mandate is landing with staff.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    },
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "12e2a40ea9cee24a",
+   "title": "Unpacking Spate’s 2026 Culture Report: Maximalism is here to stay",
+   "url": "https://www.glossy.co/pop/unpacking-spates-2026-culture-report-maximalism-is-here-to-stay",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-11-27T05:00:00+00:00",
+   "summary": "The data says fashion maximalism is here to stay.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c53f01e9d8de87e1",
+   "title": "Fashion Briefing: Luxury brands are mythologizing their founders in cartoons, comics and video games",
+   "url": "https://www.glossy.co/fashion/fashion-briefing-luxury-brands-are-mythologizing-their-founders-in-cartoons-comics-and-video-games",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-11-26T05:00:00+00:00",
+   "summary": "Over the last year, a surprising number of luxury brands have rolled out campaigns featuring their original founders, often reinterpreted through mediums like animation, video games, comics or even being portrayed by modern actors.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "81f2792395858047",
+   "title": "Inside the trends driving holiday marketing and discovery with Glossy & Modern Retail reporters",
+   "url": "https://www.glossy.co/podcasts/unpacking-the-trends-driving-holiday-marketing-and-discovery-with-glossy-modern-retail-reporters",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-11-26T05:00:00+00:00",
+   "summary": "What does it take to win holiday marketing? In this special Black Friday collab episode, Glossy and Modern Retail reporters Lexy Lebsack, Danny Parisi and Gabi Barkho discuss the impact of TikTok Shop, celebrity partnerships and AI discovery on holiday 2026.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f9bf3c95fce59d35",
+   "title": "Wellness Briefing: How should the wellness section be organized in 2027?",
+   "url": "https://www.glossy.co/beauty/wellness/wellness-briefing-how-should-the-wellness-section-be-organized-in-2027",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-11-25T05:00:00+00:00",
+   "summary": "For the Wellness Briefing, Glossy asked industry leaders from Unilever, Camino Partners, McKinsey and more how the wellness section should be organized in 2027. Additionally, Therabody acquires new technology to better serve women in menopause, and Australia’s in-person…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "210f8a7b0166f0c9",
+   "title": "How Ring Concierge is using the loose diamond social media trend to funnel buyers to its own channels",
+   "url": "https://www.glossy.co/fashion/how-ring-concierge-is-using-the-loose-diamond-social-media-trend-to-funnel-buyers-to-its-own-channels",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-11-25T05:00:00+00:00",
+   "summary": "Online diamond and jewelry brand Ring Concierge saw the appeal of the loose diamond trend for its customers, but wanted to offer something that was more intentional, more trustworthy and not tied to another platform like TikTok or eBay.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fb55758c42e6c169",
+   "title": "TERZI: Three-dimensional Garment Generation and Retargeting via Optimization-free Inference",
+   "url": "http://arxiv.org/abs/2611.38028v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-24T14:17:23+00:00",
+   "summary": "Virtual try-on, animation and garment retargeting need clothing as an independent asset, yet single-image methods either fuse body and clothing into one surface or recover garments through per-subject optimization taking 10--46 minutes per image followed by post-hoc collision…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Emirhan Bilgic",
+     "Riza Alp Guler"
+    ]
+   }
+  },
+  {
+   "id": "ef717d3d22d4db8b",
+   "title": "How Dibs Beauty uses heat maps to optimize its Ulta Beauty presence",
+   "url": "https://www.glossy.co/beauty/how-dibs-beauty-uses-heat-maps-to-optimize-its-ulta-beauty-presence",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-11-24T05:00:00+00:00",
+   "summary": "Selling exclusively through Ulta Beauty and direct-to-consumer, Dibs Beauty has set up heat maps that track individual product sales based on where they sit on its in-store endcaps, as well as overall retail sales by U.S. region, down to the county. Doing so has resulted in “at…",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eb4d3e1bc7b57b88",
+   "title": "Beauty Briefing: What to expect this Black Friday and Cyber Monday",
+   "url": "https://www.glossy.co/beauty/beauty-briefing-what-to-expect-this-black-friday-and-cyber-monday",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-11-24T05:00:00+00:00",
+   "summary": "This week, I checked in on early Black Friday and Cyber Monday predictions as Americans brace for a potentially chaotic travel week. Additionally, niche fragrance retailer Luckyscent hires a new CEO, and Touchland turns a viral coffee cup into a limited-edition hand sanitizer.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "522818f33ab48ff3",
+   "title": "AvatarAnyone: Agentic Reconstruction of Mesh-Based Layered Avatars from YouTube Video",
+   "url": "http://arxiv.org/abs/2611.30777v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-23T14:44:23+00:00",
+   "summary": "We introduce AvatarAnyone, a method for reconstructing avatars from casual YouTube videos as layered meshes, with each garment and footwear as a separate mesh layered on top of the body mesh. In such videos, people differ in garment classes, clothing types, and layers, and each…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Aymen Mir",
+     "Peter Wonka",
+     "Stefanos Zafeiriou"
+    ]
+   }
+  },
+  {
+   "id": "475b267b20b1a9a4",
+   "title": "LiveMirror: Real-Time Diffusion Virtual Try-On on a Consumer GPU and Its Self-Supervised Adaptation to Indian Ethnic Wear",
+   "url": "http://arxiv.org/abs/2611.30461v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-23T10:52:34+00:00",
+   "summary": "Diffusion virtual try-on (VTO) models produce convincing garment transfers from a single product photograph, but at hundreds of milliseconds to seconds per image every deployment today is offline or falls back to AR mirrors that need a rigged 3D asset per product. We present…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jigyansha Jeevan Rout",
+     "Sukanta Kumar Sabut"
+    ]
+   }
+  },
+  {
+   "id": "d158ab0f4db7d56e",
+   "title": "When Does Reasoning Help Entity Disambiguation? Small LLMs In-Domain and Under Shift",
+   "url": "http://arxiv.org/abs/2611.30334v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-23T09:11:54+00:00",
+   "summary": "Entity disambiguation (mapping ambiguous mentions in text to entities in a knowledge base) is a foundational step in tasks such as knowledge graph construction, question answering, and information extraction. Recent work has applied LLMs to this problem, achieving…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Samy Haffoudhi",
+     "Fabian M Suchanek",
+     "Nils Holzenberger"
+    ]
+   }
+  },
+  {
+   "id": "cc2f643dfde418fb",
+   "title": "ToWo-VTON: Take-Off Wear-On Virtual Try-On via Topology-aware Decoupling",
+   "url": "http://arxiv.org/abs/2611.30203v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-23T07:42:14+00:00",
+   "summary": "Virtual Try-On (VTON) aims to synthesize garment transfer without physical trials. Although recent methods perform well on upper-body garments, they still struggle in lower-body and full-body scenarios with complex occlusions and large silhouette changes. To address this…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhenchen Wan",
+     "Tianxi Chen",
+     "Runqi Lin"
+    ]
+   }
+  },
+  {
+   "id": "bf0ef38dbf8ec4ea",
+   "title": "Multi-View Transformer with Geometry-Guided Multi-Modal ControlNet for 3D Virtual Try-On",
+   "url": "http://arxiv.org/abs/2611.25979v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-19T12:03:04+00:00",
+   "summary": "Editing a 3D Gaussian Splatting (3DGS) capture of a person so that they wear a new garment requires every rendered view to agree on the same garment details. Existing 3D virtual try-on (VTON) pipelines, however, edit training views largely independently and fuse them with…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Sarthak Batra",
+     "Armin Mustafa",
+     "Adrian Hilton"
+    ]
+   }
+  },
+  {
+   "id": "ecfd3760b74ba882",
+   "title": "CURVTON-205K: A Mask-Free Difficulty-Stratified Synthetic Dataset for Robust and Scalable Virtual Try-On",
+   "url": "http://arxiv.org/abs/2611.24042v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-18T08:30:36+00:00",
+   "summary": "Recent advances in 2D virtual try-on (VTON) have largely focused on architectural innovation, yet robust performance in diverse real-world conditions remains challenging. We argue that failure modes in VTON, such as inaccurate occlusion handling, unconstrained poses, and poor…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Dipan Bartaula",
+     "Anuj Shrestha",
+     "Ankit Belbase"
+    ]
+   }
+  },
+  {
+   "id": "7c8b7971c507aa72",
+   "title": "Synthesizing Dexterous Robot Demonstrations from Human Videos via Virtual Try-On",
+   "url": "http://arxiv.org/abs/2611.05163v3",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-03T16:35:42+00:00",
+   "summary": "Robot foundation models have shown remarkable performance in robot control, yet adapting them to a new task still relies heavily on teleoperated demonstrations. Egocentric human videos offer a scalable substitute, but overlaying rendered robots on human videos or retargeting…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Seungyong Lee",
+     "Suhyeok Jang",
+     "Minyoung Kim"
+    ]
+   }
+  },
+  {
+   "id": "543f2f9b8dc59031",
+   "title": "FlexTry-On: A Time-Efficient Framework for Multi-Scenario Virtual Try-on",
+   "url": "http://arxiv.org/abs/2610.39646v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-10-29T09:03:27+00:00",
+   "summary": "Virtual try-on has achieved remarkable progress in recent years, yet most existing methods are designed for a specific scenario, such as cloth-to-person or person-to-person try-on, and often require separate conditioning strategies and processing pipelines for different…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T00:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T00:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Phuong Dam",
+     "Quyen Nguyen Duc",
+     "Son Hoang Minh"
+    ]
+   }
+  }
+ ],
+ "sources": [
+  {
+   "id": "arxiv_tryon",
+   "kind": "arxiv",
+   "status": "ok",
+   "items": 10,
+   "error": "",
+   "elapsed_ms": 2965,
+   "runs": 1,
+   "items_run": 10
+  },
+  {
+   "id": "arxiv_video",
+   "kind": "arxiv",
+   "status": "ok",
+   "items": 15,
+   "error": "",
+   "elapsed_ms": 2587,
+   "runs": 1,
+   "items_run": 15
+  },
+  {
+   "id": "footwearnews",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": "",
+   "elapsed_ms": 2080,
+   "runs": 1,
+   "items_run": 10
+  },
+  {
+   "id": "github_tryon",
+   "kind": "github",
+   "status": "ok",
+   "items": 10,
+   "error": "",
+   "elapsed_ms": 1573,
+   "runs": 1,
+   "items_run": 10
+  },
+  {
+   "id": "github_video",
+   "kind": "github",
+   "status": "ok",
+   "items": 10,
+   "error": "",
+   "elapsed_ms": 7158,
+   "runs": 1,
+   "items_run": 10
+  },
+  {
+   "id": "glossy",
+   "kind": "rss",
+   "status": "ok",
+   "items": 20,
+   "error": "",
+   "elapsed_ms": 1049,
+   "runs": 1,
+   "items_run": 20
+  },
+  {
+   "id": "hypebeast",
+   "kind": "rss",
+   "status": "ok",
+   "items": 18,
+   "error": "",
+   "elapsed_ms": 5081,
+   "runs": 1,
+   "items_run": 18
+  },
+  {
+   "id": "retaildive",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": "",
+   "elapsed_ms": 1059,
+   "runs": 1,
+   "items_run": 10
+  },
+  {
+   "id": "wwd",
+   "kind": "rss",
+   "status": "ok",
+   "items": 10,
+   "error": "",
+   "elapsed_ms": 1038,
+   "runs": 1,
+   "items_run": 10
+  }
+ ],
+ "stats": {
+  "items": 112,
+  "by_topic": {
+   "tooling": 22,
+   "retail": 15,
+   "research": 13,
+   "beauty": 10,
+   "fashion": 10,
+   "ai-video": 9
+  },
+  "by_kind": {
+   "news": 67,
+   "paper": 25,
+   "repo": 20
+  },
+  "rules_version": "1",
+  "duplicates_in_run": 0,
+  "title_duplicates": 0
+ },
+ "updated_at": "2026-12-04T00:07:10+00:00",
+ "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
+}
