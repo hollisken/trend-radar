@@ -3,6 +3,29 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "5a1bfa42bfe677ce",
+   "title": "Kinugawa’s Newest Outpost Is Nestled in a St. Barths Tropical Garden",
+   "url": "https://wwd.com/eye/lifestyle/kinugawa-saint-barthelemy-opening-1239414120",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T12:00:00+00:00",
+   "summary": "The fashion set’s favorite Japanese returns to Saint-Barthélemy with 150 seats and a 26-place bar, plus a resident DJ turning dinners into celebrations.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T12:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T12:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "e5f52a821ee97d82",
    "title": "JLR Returns to the 2027 Dakar Rally With a Battle-Tested Defender D7X-R",
    "url": "https://hypebeast.com/2026/12/jaguar-land-rover-defender-d7x-r-2027-dakar-rally-info",
@@ -74,7 +97,8 @@
      "engine": "",
      "retrieved_at": "2026-12-04T10:07:10+00:00"
     }
-   ]
+   ],
+   "title_zh": "Studio Nicholson 香港门店：一座包裹在玻璃与樱桃木中的画廊"
   },
   {
    "id": "91937013840ec5a3",
@@ -171,7 +195,8 @@
      "engine": "",
      "retrieved_at": "2026-12-04T10:07:10+00:00"
     }
-   ]
+   ],
+   "title_zh": "BAPE 向毁灭博士致敬，推出《复仇者联盟：末日》系列"
   },
   {
    "id": "09b5784466ec920e",
@@ -245,7 +270,8 @@
      "engine": "",
      "retrieved_at": "2026-12-04T10:07:10+00:00"
     }
-   ]
+   ],
+   "title_zh": "Nike 在 Kobe 6 Protro \"Coals\" 上致敬圣诞煤块传统"
   },
   {
    "id": "d01d52ac71a08844",
@@ -273,7 +299,8 @@
      "engine": "",
      "retrieved_at": "2026-12-04T10:07:10+00:00"
     }
-   ]
+   ],
+   "title_zh": "Aimé Leon Dore 与 New Balance 用全粒面 Horween 皮革打造 993"
   },
   {
    "id": "fe3f84ffe1d28ec8",
@@ -305,7 +332,8 @@
      "engine": "",
      "retrieved_at": "2026-12-04T10:07:10+00:00"
     }
-   ]
+   ],
+   "title_zh": "奥斯卡颁奖典礼将在 YouTube 官方直播"
   },
   {
    "id": "67bd7eece64d684e",
@@ -337,7 +365,8 @@
      "engine": "",
      "retrieved_at": "2026-12-04T09:07:08+00:00"
     }
-   ]
+   ],
+   "title_zh": "ERL 推出“Sand”和“Oreo”帆布鞋面，扩展其鞋履产品线"
   },
   {
    "id": "e014b09cee091805",
@@ -365,7 +394,8 @@
      "engine": "",
      "retrieved_at": "2026-12-04T09:07:08+00:00"
     }
-   ]
+   ],
+   "title_zh": "HUF 携手漫威，以全新反派胶囊系列开启毁灭博士的统治"
   },
   {
    "id": "32f2469a7b683adc",
@@ -416,7 +446,8 @@
      "engine": "",
      "retrieved_at": "2026-12-04T09:07:08+00:00"
     }
-   ]
+   ],
+   "title_zh": "假期找不到 PS5？索尼现开放 Slim 翻新主机预订"
   },
   {
    "id": "5c19e7ce118c1929",
@@ -5411,18 +5442,18 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2068,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 15418,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3494,
-   "runs": 11,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17062,
+   "runs": 12,
    "items_run": 165
   },
   {
@@ -5431,9 +5462,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2215,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2209,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -5441,9 +5472,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1685,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 1542,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -5451,9 +5482,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6917,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 7035,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -5461,9 +5492,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1053,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -5471,9 +5502,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1283,
-   "runs": 11,
-   "items_run": 206
+   "elapsed_ms": 1442,
+   "runs": 12,
+   "items_run": 226
   },
   {
    "id": "retaildive",
@@ -5481,9 +5512,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1055,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -5491,13 +5522,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1036,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 180,
+  "items": 181,
   "by_topic": {
    "fashion": 27,
    "tooling": 24,
@@ -5507,14 +5538,14 @@
    "beauty": 10
   },
   "by_kind": {
-   "news": 112,
+   "news": 113,
    "paper": 46,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 99,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T11:07:08+00:00",
+ "updated_at": "2026-12-04T12:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
