@@ -3,6 +3,29 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "00340744d77f5f9f",
+   "title": "MSC, ZIM Face FMC Penalties Over Unfiled Vessel-Sharing Agreement",
+   "url": "https://wwd.com/sourcing-journal/logistics/fmc-msc-zim-order-vessel-sharing-alliance-cooperation-agreement-1239479688",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T13:00:00+00:00",
+   "summary": "The ocean carriers were late to fully disclose changes within their shared network, such as port changes and contingency rules for Panama and Suez restrictions.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T13:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T13:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "5a1bfa42bfe677ce",
    "title": "Kinugawa’s Newest Outpost Is Nestled in a St. Barths Tropical Garden",
    "url": "https://wwd.com/eye/lifestyle/kinugawa-saint-barthelemy-opening-1239414120",
@@ -5442,19 +5465,19 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 15418,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2066,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17062,
-   "runs": 12,
-   "items_run": 165
+   "error": "",
+   "elapsed_ms": 3489,
+   "runs": 13,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -5462,9 +5485,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2209,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2860,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_tryon",
@@ -5472,9 +5495,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1542,
-   "runs": 12,
-   "items_run": 110
+   "elapsed_ms": 1550,
+   "runs": 13,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -5482,9 +5505,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7035,
-   "runs": 12,
-   "items_run": 110
+   "elapsed_ms": 7474,
+   "runs": 13,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -5492,9 +5515,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1051,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "hypebeast",
@@ -5502,9 +5525,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1442,
-   "runs": 12,
-   "items_run": 226
+   "elapsed_ms": 5076,
+   "runs": 13,
+   "items_run": 246
   },
   {
    "id": "retaildive",
@@ -5512,9 +5535,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1068,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "wwd",
@@ -5522,13 +5545,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1036,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1038,
+   "runs": 13,
+   "items_run": 130
   }
  ],
  "stats": {
-  "items": 181,
+  "items": 182,
   "by_topic": {
    "fashion": 27,
    "tooling": 24,
@@ -5538,14 +5561,14 @@
    "beauty": 10
   },
   "by_kind": {
-   "news": 113,
+   "news": 114,
    "paper": 46,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 99,
+  "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T12:07:10+00:00",
+ "updated_at": "2026-12-04T13:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
