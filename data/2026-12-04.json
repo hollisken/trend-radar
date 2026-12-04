@@ -3,6 +3,121 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "ccf4e02c34d6b9c6",
+   "title": "Community Goods Founder Opens Restaurant and Lounge in West Hollywood",
+   "url": "https://wwd.com/eye/lifestyle/community-goods-sonico-restaurant-lounge-1239480665",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T18:37:51+00:00",
+   "summary": "Pedro Cavaliere, a DJ who has worked with Virgil Abloh and Puma x Fenty, has partnered with Avondale Hospitality and designer Dean Levin on Sonico, a new dining and nightlife concept.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T19:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T19:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e80916598ecbac26",
+   "title": "Disco Dresses Are Quickly Becoming the Staple Style for the Holiday Season",
+   "url": "https://wwd.com/pop-culture/celebrity-news/disco-dresses-holiday-party-fashion-trend-2026-1239480531",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T18:29:52+00:00",
+   "summary": "Cynthia Erivo, Brittany Snow and Tatiana Maslany are among the stars setting a sparkling tone for winter celebration style.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T19:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T19:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "770ce7a3a15c9f1f",
+   "title": "How Kate Moss, Rosalía and More Stars Are Styling Black Boots for Fall and Winter",
+   "url": "https://wwd.com/footwear-news/shoe-trends/celebrity-style-black-boots-fall-winter-2026-1239480072",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T18:27:22+00:00",
+   "summary": "From avant-garde silhouettes to slouchy leather styles and towering platforms, celebrities are putting their own spin on the cold-weather wardrobe staple.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T19:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T19:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3e467a43524a8036",
+   "title": "RH Makes Middle East Debut With the Mercedes-AMG Petronas Formula 1 Team Abu Dhabi Club",
+   "url": "https://wwd.com/home-design/interior-design/rh-middle-east-debut-mercedes-amg-petronas-abu-dhabi-club-1239480579",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T18:20:39+00:00",
+   "summary": "The Abu Dhabi Club marks RH’s first branded environment in the Middle East.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T19:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T19:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b7ba5de23cda1d79",
+   "title": "P1Harmony on Their Personal Style, Skin Care Tips and K-pop’s Expanding Influence",
+   "url": "https://wwd.com/eye/people/p1harmony-blow-up-style-skincare-kpop-influence-1239479606",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T18:20:25+00:00",
+   "summary": "The K-pop group spoke to WWD about their favorite fashion brands, skin care tips for life on the go and the evolution of their music on the new album \"Blow Up.\"",
+   "topics": [],
+   "retrieved_at": "2026-12-04T19:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T19:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "abf60382976390c5",
    "title": "Tommy Bahama to Host Blue Jacket Fashion Show Kickoff Event",
    "url": "https://wwd.com/menswear-news/mens-lifestyle/tommy-bahama-blue-jacket-fashion-show-prostate-cancer-1239480710",
@@ -6416,9 +6531,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2074,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2369,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -6426,9 +6541,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3487,
-   "runs": 18,
-   "items_run": 255
+   "elapsed_ms": 3519,
+   "runs": 19,
+   "items_run": 270
   },
   {
    "id": "footwearnews",
@@ -6436,9 +6551,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2459,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2803,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -6446,18 +6561,18 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1628,
-   "runs": 18,
-   "items_run": 170
+   "elapsed_ms": 1656,
+   "runs": 19,
+   "items_run": 180
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 7041,
-   "runs": 18,
+   "error": "http_403",
+   "elapsed_ms": 6386,
+   "runs": 19,
    "items_run": 170
   },
   {
@@ -6466,9 +6581,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1046,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -6476,9 +6591,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1655,
-   "runs": 18,
-   "items_run": 340
+   "elapsed_ms": 1782,
+   "runs": 19,
+   "items_run": 358
   },
   {
    "id": "retaildive",
@@ -6486,9 +6601,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1086,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -6496,13 +6611,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2678,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 217,
+  "items": 222,
   "by_topic": {
    "fashion": 34,
    "retail": 28,
@@ -6512,14 +6627,14 @@
    "beauty": 12
   },
   "by_kind": {
-   "news": 148,
+   "news": 153,
    "paper": 46,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 99,
+  "duplicates_in_run": 96,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T18:07:09+00:00",
+ "updated_at": "2026-12-04T19:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
