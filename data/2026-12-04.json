@@ -3,6 +3,254 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "23a798d8d4c63a6c",
+   "title": "Q3 2026 Earnings: Denim Fit Updates and Marketing Campaigns Drive Growth",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/american-eagle-womens-denim-calvin-klein-q3-earnings-1239479559",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T17:00:00+00:00",
+   "summary": "Denim takeaways from recent earnings calls.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T17:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T17:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bd0f40c2ff9cea43",
+   "title": "Rhone names first president and apparel faces new tariff woes",
+   "url": "https://www.retaildive.com/news/rhone-tom-ford-fashion-exec-first-president-apparel-retailers-tariff-woes/876375",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-04T16:54:00+00:00",
+   "summary": "A Tom Ford Fashion alum will drive the DTC brand’s next era, while the Trump administration’s latest levies could mean more pain for retailers.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T17:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T17:07:10+00:00"
+    }
+   ],
+   "title_zh": "Rhone任命首任总裁，服装行业面临新的关税困境"
+  },
+  {
+   "id": "5b61e0f805de0f22",
+   "title": "Es Devlin Turns Soho House's 40 Greek Street Into an Immersive Dining Room",
+   "url": "https://hypebeast.com/2026/12/es-devlin-soho-house-greek-street-london",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T16:45:08+00:00",
+   "summary": "Summary Es Devlin has created an installation inside London's Soho House Greek Street outpostNamed \"The Edible Artist\", the project takes over four dining rooms, responding to the existing interior design Es Devlin has taken over the first-floor dining rooms at Soho House's 40…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T17:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T17:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1a39e8bd05027860",
+   "title": "Velardi Returns With Men’s Collection Rooted in Modern Classics",
+   "url": "https://wwd.com/menswear-news/mens-designer-luxury/velardi-mens-collection-modern-classics-bombas-1239480345",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T16:41:24+00:00",
+   "summary": "The award-winning designer has been working for other brands since shuttering his label in 2013.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T17:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T17:07:10+00:00"
+    }
+   ],
+   "title_zh": "Velardi携植根于现代经典的男装系列回归"
+  },
+  {
+   "id": "166100ba1da4adb9",
+   "title": "Inside ViBi Venezia’s New Store in Rome",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/italian-footwear-brand-vibi-venezia-store-rome-william-white-collab-1239480249",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-04T16:30:35+00:00",
+   "summary": "The Italian niche brand is accelerating its retail rollout — just in time for the holiday season and the launch of a new collaboration with American brand William White.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T17:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T17:07:10+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T17:07:10+00:00"
+    }
+   ],
+   "title_zh": "探访ViBi Venezia在罗马的新店"
+  },
+  {
+   "id": "0df76e4ace21a119",
+   "title": "Amazon retail division sees job cuts, again",
+   "url": "https://www.retaildive.com/news/amazon-hundreds-job-cuts-retail-hr/876352",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-04T16:24:00+00:00",
+   "summary": "The e-commerce giant is eliminating hundreds of roles across retail and HR.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-04T17:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T17:07:10+00:00"
+    }
+   ],
+   "title_zh": "亚马逊零售部门再次裁员"
+  },
+  {
+   "id": "52273e3bb2783f96",
+   "title": "Lily-Rose Depp Continues Her Chanel Showcase in Rome",
+   "url": "https://wwd.com/pop-culture/celebrity-news/lily-rose-depp-chanel-cruise-dress-werwulf-rome-photo-call-1239480124",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T16:20:37+00:00",
+   "summary": "The actress wore a look from the French luxury fashion house's cruise 2027 collection at the \"Werwulf\" Rome photo call.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T17:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T17:07:10+00:00"
+    }
+   ],
+   "title_zh": "Lily-Rose Depp在罗马继续其Chanel展示"
+  },
+  {
+   "id": "19a7f8ae15586996",
+   "title": "Emma Watson Makes Rare Public Appearance in Honey Blond Hair to Honor ‘Harry Potter’ Director",
+   "url": "https://wwd.com/pop-culture/celebrity-news/emma-watson-public-appearance-blond-harry-potter-director-1239480130",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T16:17:29+00:00",
+   "summary": "The 36-year-old actress introduced Chris Columbus at his Hollywood Walk of Fame ceremony on Thursday.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T17:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T17:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "abbb5040ab6d40e2",
+   "title": "Armani Group Promotes Nicola Ferrari to CEO Greater China and APAC",
+   "url": "https://wwd.com/business-news/human-resources/armani-group-promotes-nicola-ferrari-ceo-greater-china-apac-1239480244",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T16:16:23+00:00",
+   "summary": "The promotion is part of a new organizational structure in the region that sees Alessandro Macrì become chief commercial officer and Anna Dale become general manager SEA and Australia.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T17:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T17:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "f5d8140172c88d9b",
    "title": "What Happens to a Shoebox’s Recycling Fee When Brands Switch to Straw?",
    "url": "https://wwd.com/sourcing-journal/sustainability/canopy-packaging-epr-non-wood-fiber-1239478569",
@@ -5830,9 +6078,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2065,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2399,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -5840,9 +6088,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3493,
-   "runs": 16,
-   "items_run": 225
+   "elapsed_ms": 3541,
+   "runs": 17,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -5850,9 +6098,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2846,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2912,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -5860,9 +6108,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1573,
-   "runs": 16,
-   "items_run": 150
+   "elapsed_ms": 1709,
+   "runs": 17,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -5870,9 +6118,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7090,
-   "runs": 16,
-   "items_run": 150
+   "elapsed_ms": 6805,
+   "runs": 17,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -5880,9 +6128,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1050,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -5890,9 +6138,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1611,
-   "runs": 16,
-   "items_run": 304
+   "elapsed_ms": 1379,
+   "runs": 17,
+   "items_run": 322
   },
   {
    "id": "retaildive",
@@ -5900,9 +6148,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1087,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -5910,30 +6158,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1038,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 196,
+  "items": 205,
   "by_topic": {
-   "fashion": 28,
+   "fashion": 31,
    "tooling": 26,
+   "retail": 23,
    "research": 22,
-   "retail": 21,
    "ai-video": 20,
    "beauty": 12
   },
   "by_kind": {
-   "news": 127,
+   "news": 136,
    "paper": 46,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 103,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T16:07:11+00:00",
+ "updated_at": "2026-12-04T17:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
