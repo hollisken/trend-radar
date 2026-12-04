@@ -3,6 +3,80 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "b1f68119cf38c9d0",
+   "title": "How Hollywood Makeup Artists Perfect the Red Carpet Décolletage",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/red-carpet-decolletage-body-makeup-skin-care-tips-1239412268",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T14:00:00+00:00",
+   "summary": "Celebrity makeup artists share their go-to products and techniques for glowing skin below the neck, while plastic surgeon Dr. Jason Diamond weighs in on treatments.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T14:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T14:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2b1adaad15db0478",
+   "title": "Supima’s Cotton Traceability Network Nearly Doubles",
+   "url": "https://wwd.com/sourcing-journal/industry-news/supima-aqre-cotton-traceability-authentication-licensees-1239479397",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T14:00:00+00:00",
+   "summary": "More than 350,000 bales of American Pima cotton have been registered through the nonprofit’s AQRe Project since 2023.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T14:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T14:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "108f4cf3c5a5d9fa",
+   "title": "EXCLUSIVE: ‘No Structure, All Vibes,’ Inside the Society Archive’s Fourth Art Book",
+   "url": "https://wwd.com/fashion-news/fashion-features/the-society-archive-founding-members-book-1239478651",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T14:00:00+00:00",
+   "summary": "Synonymous with noughties prep, stylist, brand consultant and now full-fledged designer Marcus Allen scored one of the era’s most prominent faces to front it: supermodel Carolyn Murphy.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T14:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T14:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "00340744d77f5f9f",
    "title": "MSC, ZIM Face FMC Penalties Over Unfiled Vessel-Sharing Agreement",
    "url": "https://wwd.com/sourcing-journal/logistics/fmc-msc-zim-order-vessel-sharing-alliance-cooperation-agreement-1239479688",
@@ -5465,9 +5539,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2066,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2466,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -5475,9 +5549,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3489,
-   "runs": 13,
-   "items_run": 180
+   "elapsed_ms": 3415,
+   "runs": 14,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -5485,9 +5559,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2860,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2448,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -5495,9 +5569,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1550,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 1754,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -5505,9 +5579,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7474,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 6853,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -5515,9 +5589,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1049,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -5525,9 +5599,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 5076,
-   "runs": 13,
-   "items_run": 246
+   "elapsed_ms": 1834,
+   "runs": 14,
+   "items_run": 266
   },
   {
    "id": "retaildive",
@@ -5535,9 +5609,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1074,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -5545,30 +5619,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1038,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1037,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 182,
+  "items": 185,
   "by_topic": {
    "fashion": 27,
    "tooling": 24,
    "research": 22,
    "ai-video": 20,
    "retail": 20,
-   "beauty": 10
+   "beauty": 11
   },
   "by_kind": {
-   "news": 114,
+   "news": 117,
    "paper": 46,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T13:07:12+00:00",
+ "updated_at": "2026-12-04T14:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
