@@ -3,6 +3,120 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "b4a41c07ce3d64ac",
+   "title": "Sam Taylor-Johnson Is Born Again in Book of Poignant Self-Portraits",
+   "url": "https://wwd.com/eye/people/sam-taylor-johnson-born-again-book-self-portraits-rizzoli-1239460465",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T15:01:00+00:00",
+   "summary": "The acclaimed fine art photographer and film director turns the camera on herself and her world in a new monograph, revealing a lifetime of reinvention and exploration.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T15:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T15:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "960bfd2d2f22cd9b",
+   "title": "Counterfeits Proliferate Online, With 30% of Shoppers Saying They’ve Bought Fakes Over the Past Year",
+   "url": "https://wwd.com/sourcing-journal/industry-news/counterfeits-online-shoppers-marketplaces-livestream-dupes-apparel-fashion-corsearch-1239479826",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T15:00:00+00:00",
+   "summary": "Counterfeits and dupes are an age-old issue, but new research shows their prevalence is escalating as consumers rely more on e-commerce and AI tools to fuel their shopping habits.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T15:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T15:07:11+00:00"
+    }
+   ],
+   "title_zh": "线上假货泛滥，30% 的消费者表示过去一年曾购买过仿冒品"
+  },
+  {
+   "id": "794966dfcb9fd027",
+   "title": "Fashion Created Kantamanto’s Waste Problem. Can It Fix It Too?",
+   "url": "https://wwd.com/sourcing-journal/sustainability/kantamanto-market-textile-waste-apparel-recovery-coalition-1239479795",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T14:30:00+00:00",
+   "summary": "Adidas, H&M Group and Zara owner Inditex are putting money toward Accra's overwhelmed secondhand market, but who owns the waste—or if it is even waste to begin with—is far from settled.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T15:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T15:07:11+00:00"
+    }
+   ],
+   "title_zh": "时尚制造了坎塔曼托的废弃物问题，它能解决这一问题吗？"
+  },
+  {
+   "id": "1f0996e0adad8bd4",
+   "title": "Glossy Pop Newsletter: Grand Theft Auto VI’s in-game fashion is sparking real-life influence. Plus, Glamzilla’s 2027 beauty picks",
+   "url": "https://www.glossy.co/fashion/glossy-pop-newsletter-grand-theft-auto-vis-in-game-fashion-is-becoming-a-real-life-influence-tool",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-04T14:22:57+00:00",
+   "summary": "In the weeks since the game launched, social media has been flooded with in-game outfit pics, with users dressing the two protagonists, Jason and Lucia, in a wide array of realistic clothing. The game includes hundreds of clothing items for both characters, spanning styles from…",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T15:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T15:07:11+00:00"
+    }
+   ],
+   "title_zh": "Glossy Pop 通讯：《侠盗猎车手 VI》的游戏内时尚正引发现实生活中的影响。此外，还有 Glamzilla 的 2027 年美妆精选"
+  },
+  {
    "id": "b1f68119cf38c9d0",
    "title": "How Hollywood Makeup Artists Perfect the Red Carpet Décolletage",
    "url": "https://wwd.com/beauty-industry-news/beauty-features/red-carpet-decolletage-body-makeup-skin-care-tips-1239412268",
@@ -5539,9 +5653,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2466,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2435,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "arxiv_video",
@@ -5549,9 +5663,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3415,
-   "runs": 14,
-   "items_run": 195
+   "elapsed_ms": 3449,
+   "runs": 15,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -5559,9 +5673,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2448,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2963,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -5569,9 +5683,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1754,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 1578,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -5579,9 +5693,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6853,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 7058,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -5589,9 +5703,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1053,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -5599,9 +5713,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1834,
-   "runs": 14,
-   "items_run": 266
+   "elapsed_ms": 1373,
+   "runs": 15,
+   "items_run": 285
   },
   {
    "id": "retaildive",
@@ -5609,9 +5723,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1103,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -5619,30 +5733,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 3251,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 185,
+  "items": 189,
   "by_topic": {
-   "fashion": 27,
+   "fashion": 28,
    "tooling": 24,
    "research": 22,
+   "retail": 21,
    "ai-video": 20,
-   "retail": 20,
-   "beauty": 11
+   "beauty": 12
   },
   "by_kind": {
-   "news": 117,
+   "news": 121,
    "paper": 46,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T14:07:10+00:00",
+ "updated_at": "2026-12-04T15:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
