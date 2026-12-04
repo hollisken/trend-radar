@@ -3,6 +3,117 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "67bd7eece64d684e",
+   "title": "ERL Expands Its Footwear Lineup With \"Sand\" and \"Oreo\" Canvas Vamps",
+   "url": "https://hypebeast.com/2026/12/erl-expands-footwear-lineup-sand-oreo-canvas-vamps-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T08:22:58+00:00",
+   "summary": "Summary ERL has introduced two new textured colorways, \"Sand\" and \"Oreo,\" for its signature Canvas Vamps footwear silhouetteDesigned by Eli Russell Linnetz in Venice Beach, California, the pairs continue the brand's exploration of form and everyday American dressOffered in sizes…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T09:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T09:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e014b09cee091805",
+   "title": "HUF and Marvel Usher In Doctor Doom’s Reign With a Villainous New Capsule",
+   "url": "https://hypebeast.com/2026/12/huf-marvel-avengers-doomsday-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T08:19:49+00:00",
+   "summary": "Summary HUF and Marvel spotlight Doctor Doom in a vintage Avengers: Doomsday capsule.Highlights include studded hoodies, graphic tees, headwear, and collectible blind-bag skate decks.Priced $4 to $130 USD, the collection is available now via HUF. San Francisco streetwear label…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T09:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T09:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "32f2469a7b683adc",
+   "title": "Dimple & Divot Taps Barcelona Knifemaker Florentine for Limited-Edition Golf Divot Tool",
+   "url": "https://hypebeast.com/2026/12/dimple-divot-taps-barcelona-knifemaker-florentine-for-limited-edition-golf-divot-tool",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T08:18:12+00:00",
+   "summary": "Summary Dimple & Divot has partnered with Barcelona-based Florentine Kitchen Knives to release a limited-edition collaborative divot toolHandcrafted in Spain, each tool features a belt-ground stacked handle, a brass ferrule that darkens with use, and dual brand markings across…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T09:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T09:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6a4115c104d30783",
+   "title": "Can't Find a PS5 This Holiday? Sony Has Refurbished Slim Consoles for Preorder",
+   "url": "https://hypebeast.com/2026/12/sony-opens-refurbished-playstation-5-slim-preorders",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T07:51:13+00:00",
+   "summary": "Summary Sony is currently accepting preorders for certified refurbished PlayStation 5 slim consolesThe hardware is scheduled to release on December 18 in both digital and disc drive variantsBoth refurbished console options are priced $100 less than their brand-new counterparts…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T09:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T09:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "5c19e7ce118c1929",
    "title": "First Look at Netflix's Upcoming Dynasty Drama 'Kennedy'",
    "url": "https://hypebeast.com/2026/12/first-look-images-netflix-michael-fassbender-dynasty-drama-kennedy-release-info",
@@ -3830,6 +3941,39 @@
    ]
   },
   {
+   "id": "d4a28739f0ec0457",
+   "title": "RadGB/RadGB",
+   "url": "https://github.com/RadGB/RadGB",
+   "publisher": "RadGB",
+   "kind": "repo",
+   "published_at": "2026-12-01T10:27:14+00:00",
+   "summary": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T09:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T09:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "bb46538c5f8b6272",
    "title": "Instagram Reels and product demos are coming out ahead in creator content",
    "url": "https://www.glossy.co/beauty/instagram-reels-and-product-demos-are-coming-out-ahead-in-creator-content",
@@ -4962,9 +5106,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2064,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2360,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -4972,9 +5116,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3488,
-   "runs": 8,
-   "items_run": 120
+   "elapsed_ms": 3763,
+   "runs": 9,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -4982,9 +5126,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2082,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2208,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -4992,9 +5136,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1510,
-   "runs": 8,
-   "items_run": 70
+   "elapsed_ms": 1515,
+   "runs": 9,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -5002,9 +5146,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7105,
-   "runs": 8,
-   "items_run": 70
+   "elapsed_ms": 7078,
+   "runs": 9,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -5012,9 +5156,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1049,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -5022,9 +5166,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1528,
-   "runs": 8,
-   "items_run": 146
+   "elapsed_ms": 1665,
+   "runs": 9,
+   "items_run": 166
   },
   {
    "id": "retaildive",
@@ -5032,9 +5176,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1064,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -5042,30 +5186,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2973,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 163,
+  "items": 168,
   "by_topic": {
-   "fashion": 23,
-   "tooling": 23,
+   "fashion": 25,
+   "tooling": 24,
    "research": 22,
    "ai-video": 20,
-   "retail": 16,
+   "retail": 17,
    "beauty": 10
   },
   "by_kind": {
-   "news": 96,
+   "news": 100,
    "paper": 46,
-   "repo": 21
+   "repo": 22
   },
   "rules_version": "1",
   "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T08:07:08+00:00",
+ "updated_at": "2026-12-04T09:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
