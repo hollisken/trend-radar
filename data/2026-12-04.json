@@ -3,6 +3,208 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "d1a15270a207c341",
+   "title": "Chanel Métiers d’Art 2027 Shoes Feature Baroque Design, Animal Prints and More",
+   "url": "https://wwd.com/footwear-news/shoe-trends/chanel-metiers-dart-2027-shoes-matthieu-blazy-1239479530",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-04T22:04:56+00:00",
+   "summary": "Matthieu Blazy presented his latest Chanel collection in Rome.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T22:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T22:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "85449186e51d6b9f",
+   "title": "Amanda Baldwin Joins Unilever as Global Beauty & Personal Care Chief Growth & Marketing Officer",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/amanda-baldwin-unilever-beauty-chief-growth-marketing-1239482130",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T21:57:19+00:00",
+   "summary": "Former Olaplex CEO Amanda Baldwin will step into her new role at Unilever on Jan. 1, reporting to Leandro Barreto.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T22:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7567c60290b3d881",
+   "title": "McQueen Reveals New Creative Director & Prada Group Rebrands to 1913 Group in This Week's Top Fashion News",
+   "url": "https://hypebeast.com/2026/12/mcqueen-chanel-saint-lauren-levis-prada-ishowspeed-virgil-ablog-surpreme",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T21:46:36+00:00",
+   "summary": "SummaryAlexander McQueen hired Virginia Burlina as its new Creative Director; Prada Group rebranded as the 1913 Group.Levi's confirmed its Saint Laurent 501s at the BoF Voices summit, while Supreme and the Virgil Abloh Foundation reissued the Pan-African Flag Box Logo…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    },
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T22:07:09+00:00"
+    }
+   ],
+   "title_zh": "本周时尚要闻：麦昆公布新任创意总监，普拉达集团更名为1913集团"
+  },
+  {
+   "id": "6c4c27a0edbb36b3",
+   "title": "First Look: Emily Dawn Long Partners With Mergers on First Los Angeles Store",
+   "url": "https://wwd.com/fashion-news/fashion-features/emily-dawn-long-mergers-los-angeles-store-1239481682",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T21:44:23+00:00",
+   "summary": "The New York-based designer and Kansas City multibrand retailer have joined forces in Echo Park.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-04T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T22:07:09+00:00"
+    }
+   ],
+   "title_zh": "首发预览：Emily Dawn Long与Mergers合作开设首家洛杉矶门店"
+  },
+  {
+   "id": "dd903fdbfdd45a4e",
+   "title": "Birkenstock Releases Shearling Boston and Amsterdam Clogs With Kith",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/birkenstock-kith-collaboration-details-boston-amsterdam-1239482142",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-04T21:43:09+00:00",
+   "summary": "The launch is part of the NYC-based retailer’s annual “Kithmas” celebration.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T22:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T22:07:09+00:00"
+    }
+   ],
+   "title_zh": "Birkenstock携手Kith推出Shearling Boston和Amsterdam厚底拖鞋"
+  },
+  {
+   "id": "4a73a91d816c8fa3",
+   "title": "Amazon Maps Out NYC Delivery Shakeup In Case City Delivery Bill Passes",
+   "url": "https://wwd.com/sourcing-journal/logistics/amazon-nyc-new-york-city-delivery-protection-act-project-onyx-mamdani-1239481749",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T21:40:51+00:00",
+   "summary": "A Business Insider report shed light on Amazon's preliminary \"Project Onyx\" plan, which said the legislation could impact least 11 NYC-area facilities.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T22:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8dd76e0571ebb388",
+   "title": "Breaking Down Bad Bunny’s Fifth Spotify Championship Ring, From Its 315 Stones to Its Puerto Rican Tributes",
+   "url": "https://wwd.com/pop-culture/celebrity-news/bad-bunny-spotify-championship-ring-jason-beverly-hills-1239481751",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T21:14:58+00:00",
+   "summary": "Jason of Beverly Hills founder Jason Arasheben talks to WWD about the surprise commission, its nearly 90 grams of gold and the album artwork behind Bad Bunny’s five championship rings.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T22:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "b298db190fd0bb34",
    "title": "Emma Watson Goes Graphic in Striped Jacquemus Heels to Honor ‘Harry Potter’ Director Chris Columbus",
    "url": "https://wwd.com/footwear-news/shoe-trends/emma-watson-jacquemus-heels-harry-potter-chris-columbus-1239480764",
@@ -6832,9 +7034,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2073,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2440,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "arxiv_video",
@@ -6842,9 +7044,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3481,
-   "runs": 21,
-   "items_run": 300
+   "elapsed_ms": 3439,
+   "runs": 22,
+   "items_run": 315
   },
   {
    "id": "footwearnews",
@@ -6852,9 +7054,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2210,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2636,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -6862,9 +7064,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1734,
-   "runs": 21,
-   "items_run": 200
+   "elapsed_ms": 1611,
+   "runs": 22,
+   "items_run": 210
   },
   {
    "id": "github_video",
@@ -6872,9 +7074,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6861,
-   "runs": 21,
-   "items_run": 190
+   "elapsed_ms": 6994,
+   "runs": 22,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -6882,9 +7084,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1047,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -6892,9 +7094,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1401,
-   "runs": 21,
-   "items_run": 394
+   "elapsed_ms": 9726,
+   "runs": 22,
+   "items_run": 412
   },
   {
    "id": "retaildive",
@@ -6902,9 +7104,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1114,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1068,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -6912,30 +7114,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2928,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 3068,
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 233,
+  "items": 240,
   "by_topic": {
-   "fashion": 38,
-   "retail": 28,
+   "fashion": 39,
+   "retail": 30,
    "tooling": 27,
    "research": 22,
    "ai-video": 20,
-   "beauty": 12
+   "beauty": 13
   },
   "by_kind": {
-   "news": 163,
+   "news": 170,
    "paper": 46,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 103,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T21:07:07+00:00",
+ "updated_at": "2026-12-04T22:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }

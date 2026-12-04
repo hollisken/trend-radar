@@ -7286,5 +7286,101 @@
   "title_duplicates": 0
  },
  "updated_at": "2026-12-03T23:07:07+00:00",
- "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
+ "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md.",
+ "verification": {
+  "generated_at": "2026-12-04T21:46:25+00:00",
+  "summary": {
+   "events": 3,
+   "corroborated": 3,
+   "conflicting": 0,
+   "unconfirmed": 0,
+   "unreadable": 1
+  },
+  "events": [
+   {
+    "subject": "Ulta Beauty signs on as the NFL’s first exclusive beauty retail partner",
+    "publishers": [
+     "Glossy",
+     "WWD"
+    ],
+    "publisher_count": 2,
+    "readable_articles": 2,
+    "evidence_strength": "corroborated",
+    "same_event_confirmations": 1,
+    "sources": [
+     {
+      "publisher": "Glossy",
+      "url": "https://www.glossy.co/beauty/ulta-beauty-signs-on-as-the-nfls-first-exclusive-beauty-retail-partner",
+      "title": "Ulta Beauty signs on as the NFL’s first exclusive beauty retail partner",
+      "readable": true,
+      "note": "ok"
+     },
+     {
+      "publisher": "WWD",
+      "url": "https://wwd.com/beauty-industry-news/beauty-features/ulta-beauty-surpasses-q3-expectation-nfl-partnership-1239479697",
+      "title": "Ulta Beauty Surpasses Q3 Expectations, Unveils NFL Partnership",
+      "readable": true,
+      "note": "ok"
+     }
+    ],
+    "checks": []
+   },
+   {
+    "subject": "Studio Nicholson Sells First Outside Stake to David Wertheimer’s 1686 Partners",
+    "publishers": [
+     "Hypebeast",
+     "WWD"
+    ],
+    "publisher_count": 2,
+    "readable_articles": 2,
+    "evidence_strength": "corroborated",
+    "same_event_confirmations": 1,
+    "sources": [
+     {
+      "publisher": "WWD",
+      "url": "https://wwd.com/business-news/business-features/studio-nicholson-creative-retail-investment-1686-partners-1239472369",
+      "title": "EXCLUSIVE: Studio Nicholson to Expand Creative, Retail Network Following New Investment From 1686 Partners",
+      "readable": true,
+      "note": "ok"
+     },
+     {
+      "publisher": "Hypebeast",
+      "url": "https://hypebeast.com/2026/12/studio-nicholson-first-outside-investment-minority-stake-to-1686-partners",
+      "title": "Studio Nicholson Sells First Outside Stake to David Wertheimer’s 1686 Partners",
+      "readable": true,
+      "note": "ok"
+     }
+    ],
+    "checks": []
+   },
+   {
+    "subject": "MACKAGE & Luka Modrić Master the “Art of Precision” for FW26",
+    "publishers": [
+     "Hypebeast",
+     "WWD"
+    ],
+    "publisher_count": 2,
+    "readable_articles": 2,
+    "evidence_strength": "corroborated",
+    "same_event_confirmations": 1,
+    "sources": [
+     {
+      "publisher": "Hypebeast",
+      "url": "https://hypebeast.com/2026/12/mackage-fw26-collection-luka-modric-art-of-precision",
+      "title": "MACKAGE & Luka Modrić Master the “Art of Precision” for FW26",
+      "readable": true,
+      "note": "ok"
+     },
+     {
+      "publisher": "WWD",
+      "url": "https://wwd.com/fashion-news/fashion-scoops/luka-modric-mackage-holiday-mens-campaign-1239474568",
+      "title": "Luka Modric Fronts Mackage’s Holiday Men’s Campaign",
+      "readable": true,
+      "note": "ok"
+     }
+    ],
+    "checks": []
+   }
+  ]
+ }
 }
