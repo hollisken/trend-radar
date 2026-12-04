@@ -3,6 +3,298 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "abf60382976390c5",
+   "title": "Tommy Bahama to Host Blue Jacket Fashion Show Kickoff Event",
+   "url": "https://wwd.com/menswear-news/mens-lifestyle/tommy-bahama-blue-jacket-fashion-show-prostate-cancer-1239480710",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T17:47:04+00:00",
+   "summary": "A cocktail party will be held at the brand’s Fifth Avenue store on Wednesday.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T18:07:09+00:00"
+    }
+   ],
+   "title_zh": "Tommy Bahama 将举办蓝色夹克时装秀启动活动"
+  },
+  {
+   "id": "f33cc7ac977bd57b",
+   "title": "Denim PV Looks Ahead and Rebrands Its Format for the Next Editions",
+   "url": "https://wwd.com/fashion-news/denim/denim-premiere-vision-trends-economic-outlook-1239480470",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T17:42:15+00:00",
+   "summary": "Moving forward, the fair will transition to a single annual event encompassing the entire denim value chain, from fiber to finished product, while also engaging consumers.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a07ea8fa025fa748",
+   "title": "How Genesco’s 4.0 Journeys Store Concept Continues to Fuel the Business",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/journeys-concept-store-footprint-market-share-genesco-teen-1239479871",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-04T17:41:53+00:00",
+   "summary": "The 4.0 Journeys concept store, with its larger footprint, has the opportunity to capture a market 6 to 7 times more than the banner's current share.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T18:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T18:07:09+00:00"
+    }
+   ],
+   "title_zh": "Genesco 的 4.0 Journeys 门店概念如何持续推动业务发展"
+  },
+  {
+   "id": "9596cd22c85c2d31",
+   "title": "Famous Footwear to Close 50 Underperforming Stores by Year-End",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/famous-footwear-stores-closures-2026-1239480716",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-04T17:37:40+00:00",
+   "summary": "This comes as net sales at the retailer decreased 3.3 percent in the third quarter to $405.1 million",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-04T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T18:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T18:07:09+00:00"
+    }
+   ],
+   "title_zh": "Famous Footwear 将在年底前关闭 50 家业绩不佳的门店"
+  },
+  {
+   "id": "7cc328344f9a12dc",
+   "title": "Delivery Is Becoming a Sales Driver for Dollar General",
+   "url": "https://wwd.com/sourcing-journal/logistics/dollar-general-delivery-fuel-costs-apparel-sales-instacart-doordash-q3-1239480680",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T17:33:45+00:00",
+   "summary": "The discount retailer estimates that approximately 75 percent of its total delivery sales were incremental in its third quarter.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-04T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T18:07:09+00:00"
+    }
+   ],
+   "title_zh": "配送正成为 Dollar General 的销售驱动力"
+  },
+  {
+   "id": "2c223c575b4e1653",
+   "title": "Ulta inks multiyear partnership with NFL",
+   "url": "https://www.retaildive.com/news/ulta-raises-guidance-adjusts-store-hours-holidays/876435",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-04T17:22:00+00:00",
+   "summary": "The tie-up, which spans product, content and experiences, comes as the beauty retailer raised full-year guidance.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T18:07:09+00:00"
+    }
+   ],
+   "title_zh": "Ulta 与 NFL 签署多年合作伙伴关系"
+  },
+  {
+   "id": "9ef7449c9cc11f43",
+   "title": "Will 2027 be Torrid’s year?",
+   "url": "https://www.retaildive.com/news/torrid-q3-earnings-sales-growth-2027/876413",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-04T17:18:00+00:00",
+   "summary": "The plus retailer, pointing to improvements in an otherwise disappointing Q3 as proof its strategy is sound, says it will return to growth next year.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T18:07:09+00:00"
+    }
+   ],
+   "title_zh": "2027 年会是 Torrid 的转折之年吗？"
+  },
+  {
+   "id": "7f91f1aa8fa57a01",
+   "title": "Globe-Trotter Reimagines Centenary Carry-on Signature for Delano Miami Beach",
+   "url": "https://wwd.com/home-design/interior-design/globe-trotter-delano-miami-beach-centenary-carry-on-1239472916",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T17:17:51+00:00",
+   "summary": "On a mission to capture the zeitgeist of wellness, experience and community, the revived Delano Miami Beach has unveiled a collaboration inspired by the property’s new white-on-white design aesthetic.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fbbb7602f54d12ba",
+   "title": "Grace Launches Direct-to-Consumer Luxury Insurance Offer",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/grace-private-luxury-goods-insurance-launch-1239480712",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T17:17:14+00:00",
+   "summary": "Customer requests led the French fintech to build Grace Private, an insurance for individual consumers that covers watches, jewelry, bags and collectibles, set to launch this month.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T18:07:09+00:00"
+    }
+   ],
+   "title_zh": "Grace 推出面向消费者的直接高端保险服务"
+  },
+  {
+   "id": "ad263199b7be374e",
+   "title": "Madhappy x Parachute's “Madhappy Sleep” Collection Makes Rest a Form of Self-Care",
+   "url": "https://hypebeast.com/2026/12/madhappy-parachute-capsule-collabortion-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T17:00:31+00:00",
+   "summary": "Summary Madhappy and Parachute launch \"Madhappy Sleep,\" marking Madhappy’s first home collection.Features whipstitched brushed cotton bedding, Linen Tencel robes, checkered Turkish towels, and co-branded fleece.Drops December 4 at 9 a.m. PST online and in stores. Los…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-04T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T18:07:09+00:00"
+    }
+   ],
+   "title_zh": "Madhappy 与 Parachute 联名推出“Madhappy Sleep”系列，让休息成为自我关怀的一种方式"
+  },
+  {
    "id": "23a798d8d4c63a6c",
    "title": "Q3 2026 Earnings: Denim Fit Updates and Marketing Campaigns Drive Growth",
    "url": "https://wwd.com/sourcing-journal/sj-denim/american-eagle-womens-denim-calvin-klein-q3-earnings-1239479559",
@@ -22,6 +314,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-04T17:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ccb3dd46c926e036",
+   "title": "Rebecca Romijn’s Latest ‘Avengers: Doomsday’ Press Tour Look Honored the Late Patrick Stewart in Style",
+   "url": "https://wwd.com/pop-culture/celebrity-news/rebecca-romijn-patrick-stewart-jacket-avengers-doomsday-1239480648",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T16:55:36+00:00",
+   "summary": "The actress costarred with Stewart in the original \"X-Men\" film trilogy from the early 2000s.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T18:07:09+00:00"
     }
    ]
   },
@@ -391,6 +706,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-04T16:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "787c30af716f3094",
+   "title": "Nike Extends Shanghai Marathon Partnership to 2031",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/nike-extends-shanghai-marathon-partnership-1239480351",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-04T15:01:36+00:00",
+   "summary": "The renewed deal comes ahead of the 30th anniversary of the Shanghai Marathon on Sunday.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T18:07:09+00:00"
     }
    ]
   },
@@ -6078,9 +6416,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2399,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2074,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -6088,9 +6426,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3541,
-   "runs": 17,
-   "items_run": 240
+   "elapsed_ms": 3487,
+   "runs": 18,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -6098,9 +6436,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2912,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2459,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -6108,9 +6446,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1709,
-   "runs": 17,
-   "items_run": 160
+   "elapsed_ms": 1628,
+   "runs": 18,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -6118,9 +6456,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6805,
-   "runs": 17,
-   "items_run": 160
+   "elapsed_ms": 7041,
+   "runs": 18,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -6128,9 +6466,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1053,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -6138,9 +6476,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1379,
-   "runs": 17,
-   "items_run": 322
+   "elapsed_ms": 1655,
+   "runs": 18,
+   "items_run": 340
   },
   {
    "id": "retaildive",
@@ -6148,9 +6486,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1087,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1074,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -6158,30 +6496,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1038,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1037,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 205,
+  "items": 217,
   "by_topic": {
-   "fashion": 31,
+   "fashion": 34,
+   "retail": 28,
    "tooling": 26,
-   "retail": 23,
    "research": 22,
    "ai-video": 20,
    "beauty": 12
   },
   "by_kind": {
-   "news": 136,
+   "news": 148,
    "paper": 46,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 103,
+  "duplicates_in_run": 99,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T17:07:10+00:00",
+ "updated_at": "2026-12-04T18:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
