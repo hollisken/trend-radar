@@ -3,6 +3,59 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "b298db190fd0bb34",
+   "title": "Emma Watson Goes Graphic in Striped Jacquemus Heels to Honor ‘Harry Potter’ Director Chris Columbus",
+   "url": "https://wwd.com/footwear-news/shoe-trends/emma-watson-jacquemus-heels-harry-potter-chris-columbus-1239480764",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T20:25:59+00:00",
+   "summary": "The actress paired the sculptural black-and-white pumps with black leather separates on the Hollywood Walk of Fame.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T21:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T21:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "edaa6cac8591b426",
+   "title": "Tessa Thompson, Anderson .Paak and More Big Names on Tory Burch’s Warmth, Curiosity and Dance Moves",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/tory-burch-fnaa-designer-of-the-year-reaction-1239481190",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-04T20:23:44+00:00",
+   "summary": "The musician presented Burch with the FNAA Designer of the Year award on Wednesday night.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T21:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T21:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T21:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "69819667ae245109",
    "title": "The ‘SNL’ Cast Has a Night Out at the American Museum of Natural History",
    "url": "https://wwd.com/eye/parties/american-museum-of-natural-history-gala-2026-1239480539",
@@ -24,6 +77,35 @@
      "retrieved_at": "2026-12-04T20:07:11+00:00"
     }
    ]
+  },
+  {
+   "id": "9168a2aed576d8d5",
+   "title": "BEAMS PLUS and Suntory Whisky Toki® Partner on a Bowling Shirt Collection Built Around the Finer Details",
+   "url": "https://hypebeast.com/2026/12/beams-plus-suntory-whisky-toki-bowling-shirt-collection",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T20:00:45+00:00",
+   "summary": "BEAMS PLUS is teaming up with Suntory Whisky Toki on a bowling shirt collection, the first time the two have worked together, and Hypebeast has the first look. The collaboration lands as BEAMS marks its 50th anniversary and Toki its 10th, a milestone that carries forward Suntory…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T21:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T21:07:07+00:00"
+    }
+   ],
+   "title_zh": "BEAMS PLUS与三得利威士忌Toki®联名推出以精致细节为核心的保龄球衫系列"
   },
   {
    "id": "a7796f57a88eaad6",
@@ -6750,9 +6832,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2366,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2073,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "arxiv_video",
@@ -6760,9 +6842,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3526,
-   "runs": 20,
-   "items_run": 285
+   "elapsed_ms": 3481,
+   "runs": 21,
+   "items_run": 300
   },
   {
    "id": "footwearnews",
@@ -6770,9 +6852,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3026,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2210,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -6780,9 +6862,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1639,
-   "runs": 20,
-   "items_run": 190
+   "elapsed_ms": 1734,
+   "runs": 21,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -6790,9 +6872,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6934,
-   "runs": 20,
-   "items_run": 180
+   "elapsed_ms": 6861,
+   "runs": 21,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -6800,9 +6882,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1048,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -6810,9 +6892,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1404,
-   "runs": 20,
-   "items_run": 376
+   "elapsed_ms": 1401,
+   "runs": 21,
+   "items_run": 394
   },
   {
    "id": "retaildive",
@@ -6820,9 +6902,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1065,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1114,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -6830,15 +6912,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1038,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2928,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 230,
+  "items": 233,
   "by_topic": {
-   "fashion": 37,
+   "fashion": 38,
    "retail": 28,
    "tooling": 27,
    "research": 22,
@@ -6846,14 +6928,14 @@
    "beauty": 12
   },
   "by_kind": {
-   "news": 160,
+   "news": 163,
    "paper": 46,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 104,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T20:07:11+00:00",
+ "updated_at": "2026-12-04T21:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
