@@ -3,6 +3,52 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "9ddd06af5ebb468d",
+   "title": "Nike Crafts Exclusive Caitlin 1 \"Arizona Wildcats\" PE for the University Program",
+   "url": "https://hypebeast.com/2026/12/nike-crafts-exclusive-caitlin-1-arizona-wildcats-pe-for-the-university-program",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T01:39:55+00:00",
+   "summary": "Summary Nike has created an exclusive \"Arizona Wildcats\" Player Edition of Caitlin Clark's first signature shoe, the Nike Caitlin 1The red and navy design pairs an OptiCast upper patterned with tiny \"CC\" and \"22\" details alongside school and athlete tongue logosBuilt…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T02:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "36317be1c1073725",
+   "title": "Parmigiani Fleurier Celebrates 30 Years With the One-of-One L'Ondine Pocket Watch",
+   "url": "https://hypebeast.com/2026/12/parmigiani-fleurier-objet-dart-londine-pocket-watch-minute-repeater-chronograph-michel-parmigiani-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T01:30:35+00:00",
+   "summary": "Summary Parmigiani Fleurier unveils L'Ondine, a unique pocket watch marking its 30th anniversary.Its restored early-1900s movement combines a minute repeater with a chronograph.Enamel seashells, Ondine guilloché and a sodalite stand complete the water theme. Parmigiani Fleurier…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T02:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "bbc6859369bbe05b",
    "title": "A New Skims Advent Calendar Arrives After November’s Bobby Pin and Scrunchie Backlash – Shop the Updated Version Here",
    "url": "https://wwd.com/shop/shop-fashion/skims-new-2026-advent-calendar-shop-underwear-styles-online-1239479791",
@@ -709,6 +755,13 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-04T00:07:10+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T02:07:09+00:00"
     }
    ]
   },
@@ -3400,9 +3453,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2060,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 4377,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3410,9 +3463,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 17450,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 2050,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3420,29 +3473,29 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3091,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2627,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 1024,
-   "runs": 2,
-   "items_run": 10
+   "error": "",
+   "elapsed_ms": 1504,
+   "runs": 3,
+   "items_run": 20
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 7000,
-   "runs": 2,
-   "items_run": 10
+   "error": "",
+   "elapsed_ms": 7113,
+   "runs": 3,
+   "items_run": 20
   },
   {
    "id": "glossy",
@@ -3451,8 +3504,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1049,
-   "runs": 2,
-   "items_run": 40
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3460,9 +3513,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1951,
-   "runs": 2,
-   "items_run": 36
+   "elapsed_ms": 1375,
+   "runs": 3,
+   "items_run": 54
   },
   {
    "id": "retaildive",
@@ -3470,9 +3523,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1071,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1068,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3480,13 +3533,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1038,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1039,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 113,
+  "items": 115,
   "by_topic": {
    "tooling": 22,
    "retail": 15,
@@ -3496,14 +3549,14 @@
    "ai-video": 9
   },
   "by_kind": {
-   "news": 68,
+   "news": 70,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 91,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T01:07:09+00:00",
+ "updated_at": "2026-12-04T02:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
