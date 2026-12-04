@@ -3,6 +3,150 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "f5d8140172c88d9b",
+   "title": "What Happens to a Shoebox’s Recycling Fee When Brands Switch to Straw?",
+   "url": "https://wwd.com/sourcing-journal/sustainability/canopy-packaging-epr-non-wood-fiber-1239478569",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T16:00:00+00:00",
+   "summary": "Canopy finds most packaging problems treat wood and alternative fibers alike. The UK shows how the choice can affect a brand's bill.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T16:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T16:07:11+00:00"
+    }
+   ],
+   "title_zh": "品牌改用吸管后，鞋盒回收费用会怎样？"
+  },
+  {
+   "id": "1776df0b2175e102",
+   "title": "Paul Smith Plans to Leave His Estate to Namesake Foundation",
+   "url": "https://wwd.com/sustainability/social-impact/paul-smith-leave-estate-to-foundation-talent-support-1239480239",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T15:44:59+00:00",
+   "summary": "The designer vows to transfer assets to the foundation during his lifetime to support emerging creatives.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T16:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T16:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "01a1fd05d8f8f751",
+   "title": "Emma Corrin Swaps Chanel’s Romantic Whimsy for Celine’s Sleek Lines Promoting ‘Pride and Prejudice’",
+   "url": "https://wwd.com/pop-culture/celebrity-news/emma-corrin-celine-dress-pride-and-prejudice-92ny-event-1239480071",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T15:14:20+00:00",
+   "summary": "The actor paired an asymmetric black dress with pointed-toe pumps for Thursday night's event at 92NY.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T16:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T16:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2dceda43c2b9c990",
+   "title": "Reebok and Pierre Gasly Explored All Things Sport at Dubai Event",
+   "url": "https://hypebeast.com/2026/12/reebok-pierre-gasly-dubai-event-recap",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T15:12:58+00:00",
+   "summary": "With the Formula 1 season drawing to a close, Reebok invited Pierre Gasly to its Dubai Hills Mall store for an exclusive community event that celebrated far more than just his achievements on the track.As a global Reebok ambassador, Gasly has been a champion of the brand’s…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T16:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T16:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2a0f543b7796db28",
+   "title": "Talk to My Agent: Devin Is in the Details",
+   "url": "https://wwd.com/sourcing-journal/industry-news/gap-devin-ai-agent-fynd-samsung-1239479059",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T15:12:00+00:00",
+   "summary": "The latest AI updates in retail, from agents that fix bugs to those that style like a pro.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T16:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T16:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "575f12d75618a868",
+   "title": "EXCLUSIVE: Prada Eyewear to Debut Vision Playground in New York",
+   "url": "https://wwd.com/accessories-news/eyewear/prada-eyewear-debut-vision-playground-new-york-essilorluxottica-1239480028",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T15:08:29+00:00",
+   "summary": "The Italian luxury brand is putting prescription eyewear in focus with an interactive installation in SoHo, conceived as a platform that could extend to other markets.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T16:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T16:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "b4a41c07ce3d64ac",
    "title": "Sam Taylor-Johnson Is Born Again in Book of Poignant Self-Portraits",
    "url": "https://wwd.com/eye/people/sam-taylor-johnson-born-again-book-self-portraits-rizzoli-1239460465",
@@ -4854,6 +4998,39 @@
    }
   },
   {
+   "id": "9293d226724b886b",
+   "title": "Hammour-steak/SCENARIO",
+   "url": "https://github.com/Hammour-steak/SCENARIO",
+   "publisher": "Hammour-steak",
+   "kind": "repo",
+   "published_at": "2026-11-29T15:08:50+00:00",
+   "summary": "Official implementation of SCENARIO: Physically Controllable Video Generation with Physical Scene Guidance",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T16:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T16:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "6f26821247de8c47",
    "title": "Improving and Inspecting Cross-View Consistency in Design-Print Virtual Try-On with a General-Purpose Image Generation API",
    "url": "http://arxiv.org/abs/2611.39650v1",
@@ -5653,9 +5830,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2435,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2065,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -5663,9 +5840,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3449,
-   "runs": 15,
-   "items_run": 210
+   "elapsed_ms": 3493,
+   "runs": 16,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -5673,9 +5850,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2963,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2846,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -5683,9 +5860,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1578,
-   "runs": 15,
-   "items_run": 140
+   "elapsed_ms": 1573,
+   "runs": 16,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -5693,9 +5870,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7058,
-   "runs": 15,
-   "items_run": 140
+   "elapsed_ms": 7090,
+   "runs": 16,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -5703,9 +5880,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1055,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -5713,9 +5890,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1373,
-   "runs": 15,
-   "items_run": 285
+   "elapsed_ms": 1611,
+   "runs": 16,
+   "items_run": 304
   },
   {
    "id": "retaildive",
@@ -5723,9 +5900,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1103,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1060,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -5733,30 +5910,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3251,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1037,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 189,
+  "items": 196,
   "by_topic": {
    "fashion": 28,
-   "tooling": 24,
+   "tooling": 26,
    "research": 22,
    "retail": 21,
    "ai-video": 20,
    "beauty": 12
   },
   "by_kind": {
-   "news": 121,
+   "news": 127,
    "paper": 46,
-   "repo": 22
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T15:07:11+00:00",
+ "updated_at": "2026-12-04T16:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
