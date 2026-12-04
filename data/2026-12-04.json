@@ -3,6 +3,29 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "3f3533dc78baeac1",
+   "title": "Oxford University Press Crowns \"Slopaganda\" as Its 2026 Word of the Year",
+   "url": "https://hypebeast.com/2026/12/oxford-university-press-slopaganda-2026-word-of-the-year",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T02:08:49+00:00",
+   "summary": "Summary Oxford University Press has selected 'slopaganda' as its 2026 Word of the Year, defining it as low-quality propaganda produced using generative artificial intelligence and distributed widely onlineUsage rose by more than 1,300 percent over the past year, outpacing…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T03:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "9ddd06af5ebb468d",
    "title": "Nike Crafts Exclusive Caitlin 1 \"Arizona Wildcats\" PE for the University Program",
    "url": "https://hypebeast.com/2026/12/nike-crafts-exclusive-caitlin-1-arizona-wildcats-pe-for-the-university-program",
@@ -947,6 +970,164 @@
    }
   },
   {
+   "id": "4349942316342f13",
+   "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
+   "url": "http://arxiv.org/abs/2612.05501v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T11:23:07+00:00",
+   "summary": "Generative simulators for driving produce mostly camera video, leaving out radar, which measures range and radial velocity directly, even in darkness and glare, where cameras degrade. Existing radar generators derive radar from camera or LiDAR data, so a radar scenario can be…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Merav Keidar",
+     "Tzofi Klinghoffer",
+     "Tomer Borreda"
+    ]
+   }
+  },
+  {
+   "id": "95de162d469ff03b",
+   "title": "Leave Traces Wherever It Goes: Localized Watermark Recovery for Image-to-Video Generation",
+   "url": "http://arxiv.org/abs/2612.05475v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T11:01:54+00:00",
+   "summary": "Although existing image watermarking methods are robust to standard distortions, image-to-video (I2V) generation introduces object motion, viewpoint changes, and scene transitions that can progressively weaken watermark evidence across frames. This allows an adversary to exploit…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yu-Feng Chen",
+     "Wei-Han Chen",
+     "Chun-Shien Lu"
+    ]
+   }
+  },
+  {
+   "id": "111bcb72a86e3a68",
+   "title": "Reading Point Tracks from Frozen Video Diffusion Transformers",
+   "url": "http://arxiv.org/abs/2612.05472v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T11:00:44+00:00",
+   "summary": "We show that readout design substantially improves point tracking from frozen video diffusion transformers, without training a tracking network. Our readout combines confidence-weighted attention heads, bilinear source sampling, local position decoding and visibility estimation…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Luca Scharr",
+     "Paolo Favaro"
+    ]
+   }
+  },
+  {
+   "id": "e29e52c24b6c5b14",
+   "title": "InterPlay: Bridging Physical Simulation and Flexible Video Generation",
+   "url": "http://arxiv.org/abs/2612.05419v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T10:24:03+00:00",
+   "summary": "Image-to-video (I2V) models generate visually convincing videos, yet the physical interactions they produce often violate basic physics. Grounding generation in a physics simulator is a promising remedy, but existing simulation-grounded pipelines are rigid: they are tailored to…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "León Begiristain",
+     "Adam Kortylewski"
+    ]
+   }
+  },
+  {
    "id": "20b9b6aaec88fbec",
    "title": "Bentley Mulliner Channels Antoni Gaudí and Barcelona in Bespoke Hybrid Grand Tourers",
    "url": "https://hypebeast.com/2026/12/bentley-mulliner-continental-gt-gtc-azure-info",
@@ -1151,6 +1332,76 @@
    ]
   },
   {
+   "id": "b06ef3dca6bde8f6",
+   "title": "Localizing Temporal Errors in AI-Generated Videos via JEPA Predictive Inconsistency",
+   "url": "http://arxiv.org/abs/2612.05238v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T08:31:04+00:00",
+   "summary": "Current video generation models produce various localized spatiotemporal defects, from low-level visual artifacts to high-level physically invalid motion. Existing evaluation metrics only measure global visual quality but fail to locate frame/segment-level errors, hindering…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhaoyuan Zhang",
+     "Minshan Xie",
+     "Tien-Tsin Wong"
+    ]
+   }
+  },
+  {
+   "id": "803ad70f99d844f7",
+   "title": "PerturbationCity: Privacy-Preserving Synthetic Video",
+   "url": "http://arxiv.org/abs/2612.05222v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T08:23:23+00:00",
+   "summary": "For privacy, videos used for person tracking should be deleted after use, yet there is demand to retain parts of them for secondary purposes such as behavior analysis. However, the privacy provided by blurring or skeletonization is hard to quantify, and gait recognition can…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Mebae Ushida",
+     "Yoshihiro Matsuyama",
+     "Hiroaki Kikuchi"
+    ]
+   }
+  },
+  {
    "id": "9376970a1a6e0247",
    "title": "G-SHOCK and J Balvin Team up for Limited-Edition Timepiece With Roman Numerals",
    "url": "https://hypebeast.com/2026/12/g-shock-j-balvin-limited-edition-gm5600-timepiece-roman-numerals-release-info",
@@ -1313,6 +1564,84 @@
    ]
   },
   {
+   "id": "77225caaa683769e",
+   "title": "Fixed-Point Smoothing for Group-Wise Quantization",
+   "url": "http://arxiv.org/abs/2612.05140v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T07:22:36+00:00",
+   "summary": "Smoothing enables low-bit quantization of diffusion transformers by scaling down each input activation channel while scaling up its corresponding weights. Existing methods determine the smoothing scale of each channel independently, using only that channel's statistics. Under…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Ba-Thinh Lam",
+     "Tam Ngoc-Bang Nguyen",
+     "Jingyi Xu"
+    ]
+   }
+  },
+  {
+   "id": "89aae6b834634f9b",
+   "title": "EgoWearGen: Egocentric Video Generation for Diverse Wearable Cameras from Third-Person Videos",
+   "url": "http://arxiv.org/abs/2612.05088v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T06:43:12+00:00",
+   "summary": "Egocentric video is valuable for training embodied agents, but collecting it at scale is expensive, and each recording is tied to a fixed camera placement. We present EgoWearGen, a framework that converts third-person videos into egocentric videos conditioned on explicit target…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Gen Li",
+     "Jian Wang",
+     "Chengan He"
+    ]
+   }
+  },
+  {
    "id": "f0373ae5176ee304",
    "title": "Fashion Briefing: Inside Saucony’s playbook for double-digit growth in lifestyle footwear",
    "url": "https://www.glossy.co/fashion/fashion-briefing-inside-sauconys-playbook-for-double-digit-growth-in-lifestyle-footwear",
@@ -1369,6 +1698,45 @@
    ]
   },
   {
+   "id": "b302a6351786870f",
+   "title": "What to Cache for Consistent Autoregressive Video Generation",
+   "url": "http://arxiv.org/abs/2612.04959v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T04:27:14+00:00",
+   "summary": "In autoregressive video generation, the historical key-value (KV) cache is crucial for long-term visual consistency, yet GPU memory and real-time constraints require it to remain bounded. Between the initial sink and recent window lies middle KV, which spans most of the history…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yishan Huang",
+     "Xiaoxi Liang",
+     "Haonan An"
+    ]
+   }
+  },
+  {
    "id": "e8c62d2f125e479f",
    "title": "javawock7618/ComfyUI-H3-Context-Chain",
    "url": "https://github.com/javawock7618/ComfyUI-H3-Context-Chain",
@@ -1399,6 +1767,79 @@
     "stars": 3,
     "language": "JavaScript",
     "topics": []
+   }
+  },
+  {
+   "id": "11292fe0cff8ec1d",
+   "title": "MOTSR: Learning Multi-Order Temporal Dynamics with Spatial Residuals for Generalizable AI-Generated Video Detection",
+   "url": "http://arxiv.org/abs/2612.04851v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T02:34:15+00:00",
+   "summary": "Recent advances in video generation have made AI-generated videos increasingly realistic, posing significant challenges to reliable authenticity verification. Although temporal dynamics provide valuable forensic cues, summarizing them with predefined statistics may discard…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hang Wang",
+     "Chao Shen"
+    ]
+   }
+  },
+  {
+   "id": "066530284600f29c",
+   "title": "The Inactivity Shortcut: Improving Physics Rewards and Metrics in Inference-Time Scaling for Video Generation",
+   "url": "http://arxiv.org/abs/2612.04640v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-02T21:13:34+00:00",
+   "summary": "Best-of-N selection with a physical-plausibility reward is a common inference-time scaling strategy for video generation: a pretrained generator samples candidate videos, and a reward model keeps the most plausible one. We show that this pipeline is vulnerable to an inactivity…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hebao Zhu",
+     "Xun Lyu",
+     "Pu Ren"
+    ]
    }
   },
   {
@@ -3453,9 +3894,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 4377,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2061,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3463,9 +3904,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2050,
-   "runs": 3,
-   "items_run": 45
+   "elapsed_ms": 3795,
+   "runs": 4,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3473,9 +3914,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2627,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2205,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3483,9 +3924,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1504,
-   "runs": 3,
-   "items_run": 20
+   "elapsed_ms": 1510,
+   "runs": 4,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3493,9 +3934,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7113,
-   "runs": 3,
-   "items_run": 20
+   "elapsed_ms": 7009,
+   "runs": 4,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3503,9 +3944,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1047,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3513,9 +3954,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1375,
-   "runs": 3,
-   "items_run": 54
+   "elapsed_ms": 1933,
+   "runs": 4,
+   "items_run": 72
   },
   {
    "id": "retaildive",
@@ -3523,9 +3964,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1046,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3534,29 +3975,29 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1039,
-   "runs": 3,
-   "items_run": 30
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 115,
+  "items": 127,
   "by_topic": {
    "tooling": 22,
+   "research": 17,
+   "ai-video": 16,
    "retail": 15,
-   "research": 13,
    "beauty": 10,
-   "fashion": 10,
-   "ai-video": 9
+   "fashion": 10
   },
   "by_kind": {
-   "news": 70,
-   "paper": 25,
+   "news": 71,
+   "paper": 36,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 99,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T02:07:09+00:00",
+ "updated_at": "2026-12-04T03:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
