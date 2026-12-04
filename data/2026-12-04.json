@@ -3,6 +3,29 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "bbc6859369bbe05b",
+   "title": "A New Skims Advent Calendar Arrives After November’s Bobby Pin and Scrunchie Backlash – Shop the Updated Version Here",
+   "url": "https://wwd.com/shop/shop-fashion/skims-new-2026-advent-calendar-shop-underwear-styles-online-1239479791",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-03T23:27:46+00:00",
+   "summary": "Skims leaves nothing to the imagination with its updated Advent calendar, giving shoppers a clear look at exactly what's inside before they buy.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T01:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T01:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "817cef3ff71c2cb0",
    "title": "Fashion Nova Faces Proposed Class Action Over Unsolicited Marketing Texts",
    "url": "https://wwd.com/sourcing-journal/industry-news/fashion-nova-proposed-class-action-lawsuit-1239479716",
@@ -3377,9 +3400,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2965,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2060,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
@@ -3387,9 +3410,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2587,
-   "runs": 1,
-   "items_run": 15
+   "elapsed_ms": 17450,
+   "runs": 2,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3397,28 +3420,28 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2080,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 3091,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 1573,
-   "runs": 1,
+   "error": "http_403",
+   "elapsed_ms": 1024,
+   "runs": 2,
    "items_run": 10
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 7158,
-   "runs": 1,
+   "error": "http_403",
+   "elapsed_ms": 7000,
+   "runs": 2,
    "items_run": 10
   },
   {
@@ -3428,8 +3451,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1049,
-   "runs": 1,
-   "items_run": 20
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "hypebeast",
@@ -3437,9 +3460,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 5081,
-   "runs": 1,
-   "items_run": 18
+   "elapsed_ms": 1951,
+   "runs": 2,
+   "items_run": 36
   },
   {
    "id": "retaildive",
@@ -3447,9 +3470,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1071,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "wwd",
@@ -3458,12 +3481,12 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1038,
-   "runs": 1,
-   "items_run": 10
+   "runs": 2,
+   "items_run": 20
   }
  ],
  "stats": {
-  "items": 112,
+  "items": 113,
   "by_topic": {
    "tooling": 22,
    "retail": 15,
@@ -3473,14 +3496,14 @@
    "ai-video": 9
   },
   "by_kind": {
-   "news": 67,
+   "news": 68,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 0,
+  "duplicates_in_run": 91,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T00:07:10+00:00",
+ "updated_at": "2026-12-04T01:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
