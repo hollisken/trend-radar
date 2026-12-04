@@ -3,6 +3,192 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "69819667ae245109",
+   "title": "The ‘SNL’ Cast Has a Night Out at the American Museum of Natural History",
+   "url": "https://wwd.com/eye/parties/american-museum-of-natural-history-gala-2026-1239480539",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T20:03:05+00:00",
+   "summary": "Marcello Hernandez hosted the museum’s 150th gala and benefit, which featured a performance by Jack White.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T20:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T20:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a7796f57a88eaad6",
+   "title": "Five Standout New Hotels in Los Angeles Right Now",
+   "url": "https://wwd.com/eye/lifestyle/best-new-hotels-los-angeles-2026-1239413708",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T20:00:00+00:00",
+   "summary": "This year has brought a wave of openings across L.A., from Ian Schrager’s latest Sunset Strip hotel to a converted church in Silver Lake.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T20:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T20:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f58d2d295be9bd3d",
+   "title": "EXCLUSIVE: Luxury Eyewear Label Ahlem Crosses to Paris’ Right Bank",
+   "url": "https://wwd.com/accessories-news/eyewear/ahlem-eyewear-paris-second-store-opening-marais-1239481417",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T19:51:58+00:00",
+   "summary": "Ahlem Manai-Platt’s label has turned a former bank on Rue Debelleyme into its second Paris door, hot on the heels of openings in New York and Tokyo.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T20:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T20:07:11+00:00"
+    }
+   ],
+   "title_zh": "独家：奢侈眼镜品牌 Ahlem 进军巴黎右岸"
+  },
+  {
+   "id": "a81dd9df9e32317f",
+   "title": "Kelsea Ballerini Digs Her Bright Red Louboutins Into a Big Apple for Music Video Shoot in New York",
+   "url": "https://wwd.com/footwear-news/shoe-trends/kelsea-ballerini-kate-max-red-louboutins-music-video-nyc-1239480523",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T19:40:32+00:00",
+   "summary": "The singer was spotted surrounded by dozens of apples on the street.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T20:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T20:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8a3843e8e1fe8cb5",
+   "title": "At 65, Cindy Gelber Launched a Luxury Shoe Brand With Her Family, Betting Big on the Wedge Sneaker",
+   "url": "https://wwd.com/footwear-news/shoe-features/cindy-gelber-cynthia-richard-footwear-brand-interview-1239468740",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-04T19:36:01+00:00",
+   "summary": "The Cynthia Richard cofounder, her husband, veteran footwear designer Rick Gelber, and their daughters discuss turning decades of industry experience into a growing family business.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T20:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T20:07:11+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T20:07:11+00:00"
+    }
+   ],
+   "title_zh": "65 岁的辛迪·格尔伯与家人共同创立奢侈鞋履品牌，押注厚底运动鞋"
+  },
+  {
+   "id": "18ed346694ba967a",
+   "title": "Katseye, Manon, Adéla and More Celebrate Britney Spears in L.A.",
+   "url": "https://wwd.com/eye/parties/katseye-manon-adela-britney-spears-zine-humberto-leon-1239480977",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T19:35:23+00:00",
+   "summary": "Humberto Leon and WePresent hosted a party at Chifa to celebrate the pop icon’s visual legacy and unveil a merchandise collection featuring previously unseen photographs by Ellen von Unwerth.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T20:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T20:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "16bec97dab144053",
+   "title": "How Instagram's \"Saved Collections\" Became the Ultimate Map to Miami Art Week",
+   "url": "https://hypebeast.com/2026/12/how-instagrams-saved-collections-became-the-ultimate-map-to-miami-art-week",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T19:11:12+00:00",
+   "summary": "View this post on InstagramA post shared by HYPEBEAST (@hypebeast) Every great idea has a backstory, and more often than not, it starts inside Instagram's \"Saved Collections\". Long before a collection is sketched or a creative breakthrough hits, there is a quiet ritual of…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-04T20:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T20:07:11+00:00"
+    }
+   ],
+   "title_zh": "Instagram 的“保存合集”如何成为迈阿密艺术周的终极地图"
+  },
+  {
    "id": "ccf4e02c34d6b9c6",
    "title": "Community Goods Founder Opens Restaurant and Lounge in West Hollywood",
    "url": "https://wwd.com/eye/lifestyle/community-goods-sonico-restaurant-lounge-1239480665",
@@ -379,6 +565,39 @@
     }
    ],
    "title_zh": "Grace 推出面向消费者的直接高端保险服务"
+  },
+  {
+   "id": "de326b3478915dcb",
+   "title": "domg73/poser",
+   "url": "https://github.com/domg73/poser",
+   "publisher": "domg73",
+   "kind": "repo",
+   "published_at": "2026-12-04T17:16:19+00:00",
+   "summary": "Minimal standalone 3D pose-composition tool for creating PNG references and JSON scenes for ComfyUI and image/video generation pipelines.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-04T20:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-04T20:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 3,
+    "language": "HTML",
+    "topics": []
+   }
   },
   {
    "id": "ad263199b7be374e",
@@ -6531,9 +6750,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2369,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2366,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "arxiv_video",
@@ -6541,9 +6760,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3519,
-   "runs": 19,
-   "items_run": 270
+   "elapsed_ms": 3526,
+   "runs": 20,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -6551,9 +6770,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2803,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 3026,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -6561,19 +6780,19 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1656,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 1639,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 6386,
-   "runs": 19,
-   "items_run": 170
+   "error": "",
+   "elapsed_ms": 6934,
+   "runs": 20,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -6581,9 +6800,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1047,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -6591,9 +6810,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1782,
-   "runs": 19,
-   "items_run": 358
+   "elapsed_ms": 1404,
+   "runs": 20,
+   "items_run": 376
   },
   {
    "id": "retaildive",
@@ -6601,9 +6820,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1086,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1065,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -6611,30 +6830,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2678,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1038,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 222,
+  "items": 230,
   "by_topic": {
-   "fashion": 34,
+   "fashion": 37,
    "retail": 28,
-   "tooling": 26,
+   "tooling": 27,
    "research": 22,
    "ai-video": 20,
    "beauty": 12
   },
   "by_kind": {
-   "news": 153,
+   "news": 160,
    "paper": 46,
-   "repo": 23
+   "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 96,
+  "duplicates_in_run": 104,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T19:07:06+00:00",
+ "updated_at": "2026-12-04T20:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
