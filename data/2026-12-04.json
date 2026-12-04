@@ -3,6 +3,274 @@
  "date": "2026-12-04",
  "items": [
   {
+   "id": "f14ddab8ec4f33f4",
+   "title": "Dolce & Gabbana Pre-Fall 2027: Venice Romance",
+   "url": "https://wwd.com/runway/pre-fall-2027/milan/dolce-gabbana/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T05:01:00+00:00",
+   "summary": "For their pre-collection for fall, Domenico Dolce and Stefano Gabbana turned to the lagoon city for inspiration.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cf38a2fd3ea81723",
+   "title": "Guess Debuts a Holiday Capsule Collection with I.Am.Gia",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/guess-i-am-gia-debut-holiday-capsule-collection-1239478691",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T05:01:00+00:00",
+   "summary": "I.Am.Gia founder Alana Pallister is a longtime Guess collector.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T05:07:10+00:00"
+    }
+   ],
+   "title_zh": "Guess 携手 I.Am.Gia 推出节日胶囊系列"
+  },
+  {
+   "id": "a2c6bf9016556ad6",
+   "title": "Italian Jeweler Marco Bicego Names Global Communications and Marketing Director",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/jeweler-marco-bicego-global-communications-marketing-director-1239477648",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T05:01:00+00:00",
+   "summary": "Matteo Aceti joins the brand, leveraging years of experience developed at the likes of Versace and Jil Sander, in addition to Swarovski and, most recently, Dsquared2 and Elisabetta Franchi.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "94faf11f99b897e8",
+   "title": "Canada Goose to Open Snowflake Atelier, an Experiential Pop-Up at 318 Lafayette Street in New York",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/canada-goose-snowflake-atelier-experiential-pop-up-1239475273",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T05:01:00+00:00",
+   "summary": "The installation reimagines Canada Goose creative director Haider Ackermann’s designer snowflake through a design laboratory.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8250a97cedbeca30",
+   "title": "Kourtney Kardashian Barker’s Lemme Debuts Lymphatic Drainage Drink Mix Exclusively at Target",
+   "url": "https://wwd.com/beauty-industry-news/wellness/kourtney-kardashian-barker-lemme-lymphatic-drainage-target-1239479379",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T05:01:00+00:00",
+   "summary": "Lemme Depuff launches exclusively at Target on Dec. 10.",
+   "topics": [],
+   "retrieved_at": "2026-12-04T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5c970f1e3fe702ee",
+   "title": "How Archivo Is Using AI to Simplify Fashion Styling",
+   "url": "https://wwd.com/business-news/technology/archivo-ai-app-fashion-stylists-1239479076",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T05:01:00+00:00",
+   "summary": "The app helps stylists manage clothing pulls, receipts, returns and budgets in one place.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T05:07:10+00:00"
+    }
+   ],
+   "title_zh": "Archivo 如何利用人工智能简化时尚造型"
+  },
+  {
+   "id": "cc6223c052a0484c",
+   "title": "Glossy Podcast: Is holiday 2026 the tipping point for smart glasses?",
+   "url": "https://www.glossy.co/podcasts/glossy-podcast-is-holiday-2026-the-tipping-point-for-smart-glasses",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-04T05:00:00+00:00",
+   "summary": "On the Glossy Podcast this week, senior fashion reporter Danny Parisi, international reporter Zofia Zwieglinska and editor-in-chief Jill Manoff discuss the evolution of the smart glasses market, including why this category has caught on when other tech and wearable fads haven't…",
+   "topics": [],
+   "retrieved_at": "2026-12-04T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b59ce4d3bbacee2e",
+   "title": "Luxury Briefing: Can Dior and Chanel turn cultural hype into sales?",
+   "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-dior-chanel-cultural-relevance-2027",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-04T05:00:00+00:00",
+   "summary": "From Dior’s Dublin show to Chanel’s Métiers d’Art collection in New York, luxury brands are looking to translate cultural visibility into sales. Plus, exclusive Traackr data and Kering’s jewelry ambitions.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    },
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-04T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T05:07:10+00:00"
+    }
+   ],
+   "title_zh": "奢侈品简报：Dior 和 Chanel 能否将文化热度转化为销量？"
+  },
+  {
+   "id": "08fff0af74480625",
+   "title": "Roberto Cavalli Pre-Fall 2027: Animal Instinct",
+   "url": "https://wwd.com/runway/pre-fall-2027/milan/roberto-cavalli/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-04T05:00:00+00:00",
+   "summary": "There was a wild energy in the way Fausto Puglisi clashed silhouettes, patterns and colors in this exuberant collection set to further nudge the resurgence of the ‘90s and 2000s fashion trend.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-04T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T05:07:10+00:00"
+    }
+   ],
+   "title_zh": "Roberto Cavalli 2027 早秋系列：动物本能"
+  },
+  {
+   "id": "ed5689c6810d11f4",
+   "title": "Oakley and Action Bronson's BAKLAVA Unveil Debut \"Everything in Between\" Collection",
+   "url": "https://hypebeast.com/2026/12/oakley-action-bronson-baklava-everything-in-between-apparel-sunglasses-collection-collab-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-04T04:07:48+00:00",
+   "summary": "Summary Oakley and Action Bronson's BAKLAVA have joined forces for their first collaborative collection inspired by \"the layers in between everything\"The limited-edition range is anchored by two Eye Jacket Redux colorways, \"Hourglass\" and \"Jasper,\" alongside a 35-liter dry…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-04T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-04T05:07:10+00:00"
+    }
+   ],
+   "title_zh": "Oakley 与 Action Bronson 的 BAKLAVA 发布首个“Everything in Between”系列"
+  },
+  {
    "id": "c5b6b88f9d6af358",
    "title": "Chrome Hearts and Deadly Doll Reunite for Black-and-White Capsule Collection",
    "url": "https://hypebeast.com/2026/12/chrome-hearts-deadly-doll-reunite-black-white-capsule-collection-release-info",
@@ -4207,9 +4475,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2645,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2062,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -4217,9 +4485,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3201,
-   "runs": 5,
-   "items_run": 75
+   "elapsed_ms": 3488,
+   "runs": 6,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -4228,8 +4496,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 2080,
-   "runs": 5,
-   "items_run": 50
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -4237,9 +4505,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1550,
-   "runs": 5,
-   "items_run": 40
+   "elapsed_ms": 1480,
+   "runs": 6,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -4247,9 +4515,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6969,
-   "runs": 5,
-   "items_run": 40
+   "elapsed_ms": 7101,
+   "runs": 6,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -4257,9 +4525,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1057,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -4267,9 +4535,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1275,
-   "runs": 5,
-   "items_run": 90
+   "elapsed_ms": 1547,
+   "runs": 6,
+   "items_run": 108
   },
   {
    "id": "retaildive",
@@ -4277,9 +4545,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1062,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -4287,23 +4555,23 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1041,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1040,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 136,
+  "items": 146,
   "by_topic": {
    "tooling": 22,
    "research": 20,
    "ai-video": 19,
+   "fashion": 17,
    "retail": 15,
-   "fashion": 12,
    "beauty": 10
   },
   "by_kind": {
-   "news": 73,
+   "news": 83,
    "paper": 43,
    "repo": 20
   },
@@ -4311,6 +4579,6 @@
   "duplicates_in_run": 102,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-04T04:07:10+00:00",
+ "updated_at": "2026-12-04T05:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
