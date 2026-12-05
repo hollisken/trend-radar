@@ -3,6 +3,29 @@
  "date": "2026-12-05",
  "items": [
   {
+   "id": "f04cd56c143bcfd6",
+   "title": "Vogue China Editor Under Fire Over Internship Request Mishandling",
+   "url": "https://wwd.com/business-news/media/vogue-china-editor-internship-request-mishandling-1239482539",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-05T14:05:24+00:00",
+   "summary": "An editor at the Condé Nast China title has left the company after publicly making fun of an internship inquiry from a Chinese college student, prompting apologies from both editorial director Rocco Liu and Condé Nast China.",
+   "topics": [],
+   "retrieved_at": "2026-12-05T16:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T16:07:14+00:00"
+    }
+   ]
+  },
+  {
    "id": "baff41b7e3394b52",
    "title": "cbc-bots/let-me-seesee",
    "url": "https://github.com/cbc-bots/let-me-seesee",
@@ -3717,9 +3740,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2433,
-   "runs": 16,
-   "items_run": 150
+   "elapsed_ms": 2075,
+   "runs": 17,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -3727,9 +3750,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3568,
-   "runs": 16,
-   "items_run": 225
+   "elapsed_ms": 3489,
+   "runs": 17,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -3737,9 +3760,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2214,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2079,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -3747,9 +3770,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1613,
-   "runs": 16,
-   "items_run": 140
+   "elapsed_ms": 1507,
+   "runs": 17,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -3757,9 +3780,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6949,
-   "runs": 16,
-   "items_run": 150
+   "elapsed_ms": 7080,
+   "runs": 17,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -3767,9 +3790,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1048,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -3777,9 +3800,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1404,
-   "runs": 16,
-   "items_run": 270
+   "elapsed_ms": 3067,
+   "runs": 17,
+   "items_run": 288
   },
   {
    "id": "retaildive",
@@ -3787,9 +3810,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1092,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1065,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -3797,13 +3820,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1038,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 124,
+  "items": 125,
   "by_topic": {
    "retail": 21,
    "tooling": 21,
@@ -3813,14 +3836,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 77,
+   "news": 78,
    "paper": 25,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-05T15:07:14+00:00",
+ "updated_at": "2026-12-05T16:07:14+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
