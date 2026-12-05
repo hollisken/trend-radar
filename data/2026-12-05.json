@@ -3,6 +3,64 @@
  "date": "2026-12-05",
  "items": [
   {
+   "id": "f15ee4d266e2283a",
+   "title": "Nike’s Classic Air Max Got a New ‘Mummy Safari’ Colorway — and It’s Available Right Now",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-max-90-safari-mummy-ix5026-030-1239482632",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-05T18:51:08+00:00",
+   "summary": "Here's where to find the new Air Max 90 style.",
+   "topics": [],
+   "retrieved_at": "2026-12-05T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T19:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5eedb1ce9c67a118",
+   "title": "Ines de Ramon Shimmers in Aquazzura Sugar Pumps Alongside Boyfriend Brad Pitt at ‘The Further Mis-Adventures of Cliff Booth’ Paris Premiere",
+   "url": "https://wwd.com/footwear-news/shoe-trends/ines-de-ramon-aquazzura-sugar-pumps-brad-pitt-paris-1239482626",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-05T18:28:39+00:00",
+   "summary": "The actress wore glittery pointed-toe pumps with a cream-colored Fendi dress featuring intricate geometric patterns.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-05T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T19:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "3feefad044deadd2",
    "title": "Michael Jordan’s Original Air Jordan 7 Is Coming Back for the First Time in More Than a Decade",
    "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-7-retro-bordeaux-2027-release-date-1239482599",
@@ -3770,9 +3828,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2635,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 2085,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -3780,9 +3838,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3278,
-   "runs": 19,
-   "items_run": 270
+   "elapsed_ms": 3480,
+   "runs": 20,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -3790,9 +3848,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2768,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2632,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -3800,9 +3858,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1572,
-   "runs": 19,
-   "items_run": 170
+   "elapsed_ms": 1512,
+   "runs": 20,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -3810,9 +3868,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7079,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 6992,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -3820,9 +3878,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1048,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -3830,9 +3888,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 5073,
-   "runs": 19,
-   "items_run": 324
+   "elapsed_ms": 1397,
+   "runs": 20,
+   "items_run": 342
   },
   {
    "id": "retaildive",
@@ -3840,9 +3898,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1066,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1081,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -3851,29 +3909,29 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1038,
-   "runs": 19,
-   "items_run": 190
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 126,
+  "items": 128,
   "by_topic": {
+   "tooling": 22,
    "retail": 21,
-   "tooling": 21,
    "fashion": 15,
    "research": 14,
    "ai-video": 9,
    "beauty": 8
   },
   "by_kind": {
-   "news": 79,
+   "news": 81,
    "paper": 25,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-05T18:07:11+00:00",
+ "updated_at": "2026-12-05T19:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
