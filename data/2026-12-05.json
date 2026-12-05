@@ -3,6 +3,45 @@
  "date": "2026-12-05",
  "items": [
   {
+   "id": "baff41b7e3394b52",
+   "title": "cbc-bots/let-me-seesee",
+   "url": "https://github.com/cbc-bots/let-me-seesee",
+   "publisher": "cbc-bots",
+   "kind": "repo",
+   "published_at": "2026-12-05T13:05:08+00:00",
+   "summary": "PoseWear local AI virtual try-on studio integrated with TokenDance gateway (Seedream 5.5 / Qwen Image 2.1 / MiniMax H3) and zero-dependency Node.js proxy server.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-05T14:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-05T14:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "JavaScript",
+    "topics": [
+     "ai-image-generation",
+     "nodejs",
+     "posewear",
+     "seedream",
+     "virtual-try-on"
+    ]
+   }
+  },
+  {
    "id": "fd18b8bf63613df2",
    "title": "Art, Craft and Intellect: Jonathan Anderson Spotlights Irish Culture, Tradition in Dior Pre-Fall 2027 Show",
    "url": "https://wwd.com/fashion-news/fashion-features/jonathan-anderson-irish-culture-dior-pre-fall-2027-dublin-1239482493",
@@ -3678,9 +3717,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2361,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 2338,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -3688,9 +3727,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3459,
-   "runs": 14,
-   "items_run": 195
+   "elapsed_ms": 3569,
+   "runs": 15,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -3698,9 +3737,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2311,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2079,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -3708,9 +3747,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1590,
-   "runs": 14,
-   "items_run": 120
+   "elapsed_ms": 1947,
+   "runs": 15,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -3718,9 +3757,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6907,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 6566,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -3728,9 +3767,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1049,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -3738,9 +3777,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1403,
-   "runs": 14,
-   "items_run": 234
+   "elapsed_ms": 6433,
+   "runs": 15,
+   "items_run": 252
   },
   {
    "id": "retaildive",
@@ -3748,9 +3787,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1106,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1059,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -3758,16 +3797,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1038,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1039,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 123,
+  "items": 124,
   "by_topic": {
    "retail": 21,
-   "tooling": 20,
+   "tooling": 21,
    "fashion": 15,
    "research": 14,
    "ai-video": 9,
@@ -3776,12 +3815,12 @@
   "by_kind": {
    "news": 77,
    "paper": 25,
-   "repo": 21
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-05T13:07:13+00:00",
+ "updated_at": "2026-12-05T14:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
