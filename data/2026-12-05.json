@@ -3,6 +3,65 @@
  "date": "2026-12-05",
  "items": [
   {
+   "id": "f8497a20cc9d4734",
+   "title": "Harry’s Legendary Piano Bar Gets a Glow Up",
+   "url": "https://wwd.com/eye/lifestyle/harrys-bar-paris-piano-bar-renovation-115-anniversary-1239417456",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-05T06:01:00+00:00",
+   "summary": "The Parisian cocktail institution’s Piano Bar was revamped by architect Samy Chams for its 115th birthday, with Art Deco details and modern lighting.",
+   "topics": [],
+   "retrieved_at": "2026-12-05T06:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T06:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fb3e87a83efc6e75",
+   "title": "Brooks Nader on Christie Brinkley Discovering Her, Her Sisters’ Fashion Influence and the Importance of Shoes: ‘I Feel So Carrie Bradshaw’",
+   "url": "https://wwd.com/footwear-news/shoe-features/brooks-nader-fnaas-2026-red-carpet-interview-1239480828",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-05T06:00:00+00:00",
+   "summary": "Nader took home the Style Influencer of the Year Award at the 40th annual Footwear News Achievement Awards. FN caught up with her on the red carpet.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-05T06:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T06:07:12+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T06:07:12+00:00"
+    }
+   ],
+   "title_zh": "布鲁克斯·纳德谈克里斯蒂·布林克利发现她、姐妹们的时尚影响以及鞋子的重要性：“我感觉自己像凯莉·布拉德肖”"
+  },
+  {
    "id": "b2a437edafa3a308",
    "title": "7 Rejuvenating Wellness Retreats in Lush Locales",
    "url": "https://wwd.com/eye/lifestyle/tropical-wellness-escapes-luxury-retreats-longevity-1239404480",
@@ -1807,6 +1866,39 @@
    }
   },
   {
+   "id": "91fe23e9dc2e7d80",
+   "title": "harish200504-arch/virtual-try-on",
+   "url": "https://github.com/harish200504-arch/virtual-try-on",
+   "publisher": "harish200504-arch",
+   "kind": "repo",
+   "published_at": "2026-12-03T11:57:01+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-05T06:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-05T06:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "JavaScript",
+    "topics": []
+   }
+  },
+  {
    "id": "4349942316342f13",
    "title": "RadGB: Joint Radar-RGB Driving Video Generation, Rain or Shine",
    "url": "http://arxiv.org/abs/2612.05501v1",
@@ -3433,21 +3525,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2416,
-   "runs": 6,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17075,
+   "runs": 7,
    "items_run": 60
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3511,
-   "runs": 6,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17058,
+   "runs": 7,
    "items_run": 90
   },
   {
@@ -3456,19 +3548,19 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2215,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2566,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 1043,
-   "runs": 6,
-   "items_run": 40
+   "error": "",
+   "elapsed_ms": 1552,
+   "runs": 7,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3476,9 +3568,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7714,
-   "runs": 6,
-   "items_run": 50
+   "elapsed_ms": 6922,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3486,18 +3578,18 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1051,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
    "kind": "rss",
-   "status": "ok",
+   "status": "error",
    "items": 18,
-   "error": "",
-   "elapsed_ms": 1393,
-   "runs": 6,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 16046,
+   "runs": 7,
    "items_run": 108
   },
   {
@@ -3507,8 +3599,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1040,
-   "runs": 6,
-   "items_run": 60
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -3516,30 +3608,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1041,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1040,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 114,
+  "items": 117,
   "by_topic": {
    "retail": 20,
-   "tooling": 19,
+   "tooling": 20,
+   "fashion": 14,
    "research": 14,
-   "fashion": 13,
    "ai-video": 9,
    "beauty": 8
   },
   "by_kind": {
-   "news": 69,
+   "news": 71,
    "paper": 25,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 98,
+  "duplicates_in_run": 64,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-05T05:07:12+00:00",
+ "updated_at": "2026-12-05T06:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
