@@ -3,6 +3,81 @@
  "date": "2026-12-05",
  "items": [
   {
+   "id": "b2a437edafa3a308",
+   "title": "7 Rejuvenating Wellness Retreats in Lush Locales",
+   "url": "https://wwd.com/eye/lifestyle/tropical-wellness-escapes-luxury-retreats-longevity-1239404480",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-05T05:01:00+00:00",
+   "summary": "The longevity boom is taking over luxury and hospitality like never before, with some escapes born to heal.",
+   "topics": [],
+   "retrieved_at": "2026-12-05T05:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T05:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "52542e5bac8bed94",
+   "title": "From Farm to Glass: How Bar De Vie Is Rethinking Both Kitchen and Cocktail",
+   "url": "https://wwd.com/eye/lifestyle/paris-de-vie-farm-to-bar-sustainability-innovation-1239420109",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-05T05:01:00+00:00",
+   "summary": "From overlooked ingredients to ice-free cocktails, the Paris bar and restaurant is challenging conventional ideas about how food and drinks are sourced and created.",
+   "topics": [],
+   "retrieved_at": "2026-12-05T05:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T05:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d73710844ea03828",
+   "title": "WIND AND SEA’s Second ‘The Mandalorian and Grogu’ Collab Is Cut for the Outer Rim",
+   "url": "https://hypebeast.com/2026/12/star-wars-the-mandalorian-and-grogu-wind-and-sea-second-collaboration-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-05T04:00:46+00:00",
+   "summary": "Summary WIND AND SEA has unveiled an eight-piece collection themed around 'The Mandalorian and Grogu'The lineup covers headwear, T-shirts, a long-sleeve, a crewneck, a hoodie and a blanket credited to Hiroto NishiNearly everything is cut from 100% cotton, while the two caps use…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-05T05:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T05:07:12+00:00"
+    }
+   ],
+   "title_zh": "WIND AND SEA 与《曼达洛人与古古》的第二次联名系列以“外环”为主题"
+  },
+  {
    "id": "96a34f3fa7ec4560",
    "title": "Paul Altieri Opens His Vault in New Book, ‘NOT FOR SALE’",
    "url": "https://hypebeast.com/2026/12/paul-altieri-bobs-watches-ot-for-sale-a-private-collection-of-vintage-rolex-watches-book-release-info",
@@ -3361,9 +3436,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2470,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2416,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -3371,9 +3446,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3487,
-   "runs": 5,
-   "items_run": 75
+   "elapsed_ms": 3511,
+   "runs": 6,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -3381,18 +3456,18 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2076,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2215,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 1517,
-   "runs": 5,
+   "error": "http_403",
+   "elapsed_ms": 1043,
+   "runs": 6,
    "items_run": 40
   },
   {
@@ -3401,9 +3476,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7012,
-   "runs": 5,
-   "items_run": 40
+   "elapsed_ms": 7714,
+   "runs": 6,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3411,9 +3486,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1046,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3421,9 +3496,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1979,
-   "runs": 5,
-   "items_run": 90
+   "elapsed_ms": 1393,
+   "runs": 6,
+   "items_run": 108
   },
   {
    "id": "retaildive",
@@ -3431,9 +3506,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1040,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3441,15 +3516,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1041,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 111,
+  "items": 114,
   "by_topic": {
-   "retail": 19,
+   "retail": 20,
    "tooling": 19,
    "research": 14,
    "fashion": 13,
@@ -3457,14 +3532,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 66,
+   "news": 69,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 98,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-05T04:07:10+00:00",
+ "updated_at": "2026-12-05T05:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
