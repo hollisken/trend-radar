@@ -3,6 +3,58 @@
  "date": "2026-12-05",
  "items": [
   {
+   "id": "413d2f2436405151",
+   "title": "Clémence von Mueffling’s Go-to Facialist, Caterer, Chocolatier and More",
+   "url": "https://wwd.com/beauty-industry-news/wellness/clemence-von-mueffling-black-book-top-facialist-caterer-chocolatier-1239425886",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-05T11:00:00+00:00",
+   "summary": "The New York-based beauty and wellness expert knows just where to go, whether it's the best facial massage in town or a winter-ready self care regimen.",
+   "topics": [],
+   "retrieved_at": "2026-12-05T11:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T11:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0890b897da553f9b",
+   "title": "Free the Youth Reimagines the Air Jordan 3 Retro in Glossy Patent Leather and Iridescent Panels",
+   "url": "https://hypebeast.com/2026/12/free-the-youth-air-jordan-3-retro-iu0737-001-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-05T10:00:13+00:00",
+   "summary": "Name: Free the Youth x Air Jordan 3 RetroColorway: Multi-colorSKU: IU0737-001MSRP: $225 USDRelease Date: January 22, 2027Where to Buy: Free the Youth, Nike SNKRS appFresh off its previous Air Jordan 16 collaboration, Ghanaian streetwear brand Free the Youth is reuniting with…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-05T11:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T11:07:08+00:00"
+    }
+   ],
+   "title_zh": "Free the Youth 重新构想 Air Jordan 3 Retro，采用亮面漆皮与虹彩面板"
+  },
+  {
    "id": "58c713a94a1f0c06",
    "title": "Hunter Schafer Is on a Winning Shoe Streak During the ‘Blade Runner 2099’ Press Tour",
    "url": "https://wwd.com/footwear-news/shoe-trends/hunter-schafer-shoes-boots-blade-runner-2099-press-tour-1239481729",
@@ -3603,9 +3655,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2327,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 2068,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -3613,9 +3665,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3663,
-   "runs": 11,
-   "items_run": 150
+   "elapsed_ms": 3485,
+   "runs": 12,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -3623,9 +3675,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2272,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2204,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -3633,9 +3685,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1563,
-   "runs": 11,
-   "items_run": 90
+   "elapsed_ms": 1525,
+   "runs": 12,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -3643,9 +3695,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6913,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 7166,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -3653,9 +3705,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1082,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1058,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -3663,9 +3715,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 2315,
-   "runs": 11,
-   "items_run": 180
+   "elapsed_ms": 1385,
+   "runs": 12,
+   "items_run": 198
   },
   {
    "id": "retaildive",
@@ -3673,9 +3725,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1067,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -3683,15 +3735,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1036,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1039,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 120,
+  "items": 122,
   "by_topic": {
-   "retail": 20,
+   "retail": 21,
    "tooling": 20,
    "fashion": 15,
    "research": 14,
@@ -3699,14 +3751,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 74,
+   "news": 76,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-05T10:07:11+00:00",
+ "updated_at": "2026-12-05T11:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
