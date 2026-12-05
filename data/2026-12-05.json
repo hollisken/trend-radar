@@ -3,6 +3,57 @@
  "date": "2026-12-05",
  "items": [
   {
+   "id": "daecfbf345e4da62",
+   "title": "Hilary Duff and Husband Matthew Koma Coordinate in Timelessly Chic Styles at Variety’s Hitmaker Brunch",
+   "url": "https://wwd.com/pop-culture/celebrity-news/hilary-duff-matthew-koma-timeless-styles-hitmaker-brunch-1239482663",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-05T22:09:49+00:00",
+   "summary": "The Disney channel star wore a classic black dress while her husband dressed in a button-down shirt and dress pants.",
+   "topics": [],
+   "retrieved_at": "2026-12-05T23:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T23:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cd42c001b0d3acc5",
+   "title": "KATSEYE’s Lara Raj and Megan Skiendiel Wear Ornate Rahul Mishra Gowns to Variety’s Hitmaker Brunch",
+   "url": "https://wwd.com/pop-culture/celebrity-news/katseye-raj-skiendiel-rahul-mishra-hitmaker-brunch-1239482656",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-05T21:57:55+00:00",
+   "summary": "The bandmates looked like walking sculptures in intricately beaded gowns from the Rahul Mishra Fall 2026 Couture collection.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-05T23:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T23:07:13+00:00"
+    }
+   ]
+  },
+  {
    "id": "fd8d8494ea5b6630",
    "title": "Olivia Rodrigo Rocks Lace-Up Frye and Co Boots While Performing at 2026 iHeart Jingle Ball in Los Angeles",
    "url": "https://wwd.com/footwear-news/shoe-trends/olivia-rodrigo-frye-and-co-boots-2026-iheart-jingle-ball-1239482641",
@@ -3851,9 +3902,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2069,
-   "runs": 23,
-   "items_run": 220
+   "elapsed_ms": 2421,
+   "runs": 24,
+   "items_run": 230
   },
   {
    "id": "arxiv_video",
@@ -3861,9 +3912,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3481,
-   "runs": 23,
-   "items_run": 330
+   "elapsed_ms": 3471,
+   "runs": 24,
+   "items_run": 345
   },
   {
    "id": "footwearnews",
@@ -3871,9 +3922,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2202,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 2083,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "github_tryon",
@@ -3881,9 +3932,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1699,
-   "runs": 23,
-   "items_run": 210
+   "elapsed_ms": 1497,
+   "runs": 24,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -3891,9 +3942,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6850,
-   "runs": 23,
-   "items_run": 220
+   "elapsed_ms": 7001,
+   "runs": 24,
+   "items_run": 230
   },
   {
    "id": "glossy",
@@ -3901,9 +3952,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 23,
-   "items_run": 460
+   "elapsed_ms": 1048,
+   "runs": 24,
+   "items_run": 480
   },
   {
    "id": "hypebeast",
@@ -3911,9 +3962,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1377,
-   "runs": 23,
-   "items_run": 396
+   "elapsed_ms": 1416,
+   "runs": 24,
+   "items_run": 414
   },
   {
    "id": "retaildive",
@@ -3921,9 +3972,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1080,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 1079,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "wwd",
@@ -3931,30 +3982,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1044,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 1039,
+   "runs": 24,
+   "items_run": 240
   }
  ],
  "stats": {
-  "items": 129,
+  "items": 131,
   "by_topic": {
    "tooling": 22,
    "retail": 21,
-   "fashion": 15,
+   "fashion": 16,
    "research": 14,
    "ai-video": 9,
    "beauty": 8
   },
   "by_kind": {
-   "news": 82,
+   "news": 84,
    "paper": 25,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-05T22:07:11+00:00",
+ "updated_at": "2026-12-05T23:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
