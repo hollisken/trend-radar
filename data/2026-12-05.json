@@ -3,6 +3,58 @@
  "date": "2026-12-05",
  "items": [
   {
+   "id": "58c713a94a1f0c06",
+   "title": "Hunter Schafer Is on a Winning Shoe Streak During the ‘Blade Runner 2099’ Press Tour",
+   "url": "https://wwd.com/footwear-news/shoe-trends/hunter-schafer-shoes-boots-blade-runner-2099-press-tour-1239481729",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-05T09:00:00+00:00",
+   "summary": "She has worn Rick Owens, Ferragamo, Prada and more.",
+   "topics": [],
+   "retrieved_at": "2026-12-05T09:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T09:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "61796506052d9f49",
+   "title": "Srixon and MANORS Unveil \"The Lost Swing\" Equipment and Apparel Collaboration",
+   "url": "https://hypebeast.com/2026/12/srixon-manors-golf-the-lost-swing-equipment-apparel-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-05T08:00:27+00:00",
+   "summary": "Summary Srixon and MANORS have joined forces for \"The Lost Swing,\" a collaborative release uniting high-performance golf equipment with lifestyle apparelThe lineup features custom ZXi5+ irons bearing a limited-edition signature MANORS eighteen anywhere design, a Z-STAR DIAMOND…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-05T09:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T09:07:08+00:00"
+    }
+   ],
+   "title_zh": "Srixon与MANORS推出“失落挥杆”装备与服饰联名系列"
+  },
+  {
    "id": "f8497a20cc9d4734",
    "title": "Harry’s Legendary Piano Bar Gets a Glow Up",
    "url": "https://wwd.com/eye/lifestyle/harrys-bar-paris-piano-bar-renovation-115-anniversary-1239417456",
@@ -3551,9 +3603,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2376,
-   "runs": 9,
-   "items_run": 80
+   "elapsed_ms": 2066,
+   "runs": 10,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -3561,9 +3613,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3506,
-   "runs": 9,
-   "items_run": 120
+   "elapsed_ms": 3495,
+   "runs": 10,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -3571,9 +3623,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2214,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2528,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
@@ -3581,9 +3633,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1614,
-   "runs": 9,
-   "items_run": 70
+   "elapsed_ms": 1670,
+   "runs": 10,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -3591,9 +3643,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6896,
-   "runs": 9,
-   "items_run": 80
+   "elapsed_ms": 6840,
+   "runs": 10,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -3601,9 +3653,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1051,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -3611,9 +3663,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1934,
-   "runs": 9,
-   "items_run": 144
+   "elapsed_ms": 1418,
+   "runs": 10,
+   "items_run": 162
   },
   {
    "id": "retaildive",
@@ -3621,9 +3673,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1074,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -3631,30 +3683,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1038,
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 118,
+  "items": 120,
   "by_topic": {
    "retail": 20,
    "tooling": 20,
-   "fashion": 14,
+   "fashion": 15,
    "research": 14,
    "ai-video": 9,
    "beauty": 8
   },
   "by_kind": {
-   "news": 72,
+   "news": 74,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-05T08:07:12+00:00",
+ "updated_at": "2026-12-05T09:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
