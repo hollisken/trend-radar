@@ -3,6 +3,29 @@
  "date": "2026-12-05",
  "items": [
   {
+   "id": "fd8d8494ea5b6630",
+   "title": "Olivia Rodrigo Rocks Lace-Up Frye and Co Boots While Performing at 2026 iHeart Jingle Ball in Los Angeles",
+   "url": "https://wwd.com/footwear-news/shoe-trends/olivia-rodrigo-frye-and-co-boots-2026-iheart-jingle-ball-1239482641",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-05T20:02:12+00:00",
+   "summary": "Performing her single “take me home (4 christmas),” Rodrigo paired a vintage Chanel mini-dress with knee-high boots.",
+   "topics": [],
+   "retrieved_at": "2026-12-05T21:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T21:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "f15ee4d266e2283a",
    "title": "Nike’s Classic Air Max Got a New ‘Mummy Safari’ Colorway — and It’s Available Right Now",
    "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-max-90-safari-mummy-ix5026-030-1239482632",
@@ -3828,9 +3851,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2423,
-   "runs": 21,
-   "items_run": 200
+   "elapsed_ms": 2394,
+   "runs": 22,
+   "items_run": 210
   },
   {
    "id": "arxiv_video",
@@ -3838,9 +3861,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3446,
-   "runs": 21,
-   "items_run": 300
+   "elapsed_ms": 3581,
+   "runs": 22,
+   "items_run": 315
   },
   {
    "id": "footwearnews",
@@ -3848,9 +3871,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2216,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2756,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -3858,9 +3881,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1727,
-   "runs": 21,
-   "items_run": 190
+   "elapsed_ms": 1544,
+   "runs": 22,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -3868,9 +3891,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6873,
-   "runs": 21,
-   "items_run": 200
+   "elapsed_ms": 7014,
+   "runs": 22,
+   "items_run": 210
   },
   {
    "id": "glossy",
@@ -3878,9 +3901,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1088,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1049,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -3888,9 +3911,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 7711,
-   "runs": 21,
-   "items_run": 360
+   "elapsed_ms": 1987,
+   "runs": 22,
+   "items_run": 378
   },
   {
    "id": "retaildive",
@@ -3898,9 +3921,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1068,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -3908,13 +3931,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1041,
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 128,
+  "items": 129,
   "by_topic": {
    "tooling": 22,
    "retail": 21,
@@ -3924,14 +3947,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 81,
+   "news": 82,
    "paper": 25,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-05T20:07:10+00:00",
+ "updated_at": "2026-12-05T21:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
