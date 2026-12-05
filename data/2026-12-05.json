@@ -3,6 +3,29 @@
  "date": "2026-12-05",
  "items": [
   {
+   "id": "fd18b8bf63613df2",
+   "title": "Art, Craft and Intellect: Jonathan Anderson Spotlights Irish Culture, Tradition in Dior Pre-Fall 2027 Show",
+   "url": "https://wwd.com/fashion-news/fashion-features/jonathan-anderson-irish-culture-dior-pre-fall-2027-dublin-1239482493",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-05T11:36:36+00:00",
+   "summary": "Jonathan Anderson scoured Ireland's libraries and museums and tapped local craftspeople, makers and creatives to help him put together his pre-fall 2027 show at the Old Library, Trinity College, Dublin.",
+   "topics": [],
+   "retrieved_at": "2026-12-05T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T12:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "413d2f2436405151",
    "title": "Clémence von Mueffling’s Go-to Facialist, Caterer, Chocolatier and More",
    "url": "https://wwd.com/beauty-industry-news/wellness/clemence-von-mueffling-black-book-top-facialist-caterer-chocolatier-1239425886",
@@ -3655,9 +3678,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2068,
-   "runs": 12,
-   "items_run": 110
+   "elapsed_ms": 2467,
+   "runs": 13,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
@@ -3665,9 +3688,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3485,
-   "runs": 12,
-   "items_run": 165
+   "elapsed_ms": 3467,
+   "runs": 13,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -3675,9 +3698,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2204,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2203,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_tryon",
@@ -3685,9 +3708,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1525,
-   "runs": 12,
-   "items_run": 100
+   "elapsed_ms": 1731,
+   "runs": 13,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -3695,9 +3718,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7166,
-   "runs": 12,
-   "items_run": 110
+   "elapsed_ms": 6814,
+   "runs": 13,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -3705,9 +3728,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1048,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "hypebeast",
@@ -3715,9 +3738,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1385,
-   "runs": 12,
-   "items_run": 198
+   "elapsed_ms": 1381,
+   "runs": 13,
+   "items_run": 216
   },
   {
    "id": "retaildive",
@@ -3725,9 +3748,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1067,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1056,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "wwd",
@@ -3735,13 +3758,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1045,
+   "runs": 13,
+   "items_run": 130
   }
  ],
  "stats": {
-  "items": 122,
+  "items": 123,
   "by_topic": {
    "retail": 21,
    "tooling": 20,
@@ -3751,14 +3774,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 76,
+   "news": 77,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-05T11:07:08+00:00",
+ "updated_at": "2026-12-05T12:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
