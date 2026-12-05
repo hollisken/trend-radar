@@ -26,6 +26,29 @@
    ]
   },
   {
+   "id": "2d5d0145b48a01b0",
+   "title": "Nike Lights Up the Hypervenom Phantom RGN in \"Volt Glow\"",
+   "url": "https://hypebeast.com/2026/12/nike-hypervenom-phantom-rgn-volt-glow-ix0123-700-official-images",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-05T06:00:24+00:00",
+   "summary": "Name: Nike Hypervenom Phantom RGN “Volt Glow”Colorway: Volt Glow/BlackSKU: IX0123-700MSRP: $300 USDRelease Date: December 2026Nike is reportedly lining up a \"Volt Glow\" edition of the Hypervenom Phantom RGN. The boot pairs a loud green upper with black accents in a Volt…",
+   "topics": [],
+   "retrieved_at": "2026-12-05T07:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-05T07:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "fb3e87a83efc6e75",
    "title": "Brooks Nader on Christie Brinkley Discovering Her, Her Sisters’ Fashion Influence and the Importance of Shoes: ‘I Feel So Carrie Bradshaw’",
    "url": "https://wwd.com/footwear-news/shoe-features/brooks-nader-fnaas-2026-red-carpet-interview-1239480828",
@@ -3525,22 +3548,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17075,
-   "runs": 7,
-   "items_run": 60
+   "error": "",
+   "elapsed_ms": 2064,
+   "runs": 8,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17058,
-   "runs": 7,
-   "items_run": 90
+   "error": "",
+   "elapsed_ms": 3488,
+   "runs": 8,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -3548,9 +3571,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2566,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2078,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -3558,9 +3581,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1552,
-   "runs": 7,
-   "items_run": 50
+   "elapsed_ms": 1655,
+   "runs": 8,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3568,9 +3591,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6922,
-   "runs": 7,
-   "items_run": 60
+   "elapsed_ms": 6862,
+   "runs": 8,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -3578,19 +3601,19 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1049,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
    "kind": "rss",
-   "status": "error",
+   "status": "ok",
    "items": 18,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 16046,
-   "runs": 7,
-   "items_run": 108
+   "error": "",
+   "elapsed_ms": 1702,
+   "runs": 8,
+   "items_run": 126
   },
   {
    "id": "retaildive",
@@ -3598,9 +3621,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1050,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -3608,13 +3631,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1037,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 117,
+  "items": 118,
   "by_topic": {
    "retail": 20,
    "tooling": 20,
@@ -3624,14 +3647,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 71,
+   "news": 72,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 64,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-05T06:07:12+00:00",
+ "updated_at": "2026-12-05T07:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
