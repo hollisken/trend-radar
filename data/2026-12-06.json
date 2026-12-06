@@ -3,6 +3,34 @@
  "date": "2026-12-06",
  "items": [
   {
+   "id": "3cbe2051ef78d3a7",
+   "title": "ERYON's Debut Fragrance Wardrobe Maps the Swiss Alps From Dawn to Dark",
+   "url": "https://hypebeast.com/2026/12/eryon-swiss-house-of-scent-debut-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-06T04:00:14+00:00",
+   "summary": "Summary ERYON debuts eight Eaux de Parfum by perfumer Clémence Besse across three registers.Each scent captures an alpine moment, from dawn-lit iris to fir-laced, ambery nights.A refillable, river-stone bottle with a magnetic cap mirrors Swiss design restraint. ERYON, a new…",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-06T05:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-06T05:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "ede4708cbccc3485",
    "title": "nayan2830/AI-Lecture-Notes-Generator",
    "url": "https://github.com/nayan2830/AI-Lecture-Notes-Generator",
@@ -3421,21 +3449,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2061,
-   "runs": 5,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17079,
+   "runs": 6,
    "items_run": 50
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3492,
-   "runs": 5,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17060,
+   "runs": 6,
    "items_run": 75
   },
   {
@@ -3444,9 +3472,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2808,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2082,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3454,9 +3482,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1503,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1609,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3464,9 +3492,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6972,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 6958,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3474,9 +3502,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1079,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3484,9 +3512,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1683,
-   "runs": 5,
-   "items_run": 90
+   "elapsed_ms": 3805,
+   "runs": 6,
+   "items_run": 108
   },
   {
    "id": "retaildive",
@@ -3494,9 +3522,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1066,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3504,30 +3532,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2817,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1038,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 113,
+  "items": 114,
   "by_topic": {
    "tooling": 21,
    "retail": 16,
    "fashion": 15,
    "research": 14,
    "ai-video": 9,
-   "beauty": 7
+   "beauty": 8
   },
   "by_kind": {
-   "news": 67,
+   "news": 68,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 85,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-06T04:07:10+00:00",
+ "updated_at": "2026-12-06T05:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
