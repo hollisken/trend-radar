@@ -3,6 +3,52 @@
  "date": "2026-12-06",
  "items": [
   {
+   "id": "a17904fe7b87b263",
+   "title": "Meet the London Jeweler Lighting Up the Red Carpet With Vintage Gems and Ancient Treasures",
+   "url": "https://wwd.com/accessories-news/jewelry/london-jeweler-charlie-barron-red-carpet-vintage-ancient-treasures-1239426982",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-06T07:01:00+00:00",
+   "summary": "Charlie Barron, the London gem expert, dealer and compulsive collector, is shaking up the world of vintage and antique jewelry, and dressing red carpet talent in unique pieces that span millennia.",
+   "topics": [],
+   "retrieved_at": "2026-12-06T07:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-06T07:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e5c16262ea926d4d",
+   "title": "SOULGOODS Reimagines Salomon’s Archival XA Pro 3D in Shaggy Suede",
+   "url": "https://hypebeast.com/2026/12/soulgoods-salomon-xa-pro-3d-l45471300-walnut-dark-earth-lichen-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-06T06:00:54+00:00",
+   "summary": "Name: Salomon x SOULGOODS XA Pro 3DColorway: Walnut/Dark Earth/LichenSKU: L45471300MSRP: $160 USDRelease Date: December 11Where to Buy: SalomonSalomon and Beijing streetwear label SOULGOODS have joined forces on the XA Pro 3D, bringing together two brands shaped by very…",
+   "topics": [],
+   "retrieved_at": "2026-12-06T07:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-06T07:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "bad582ea91cdaacd",
    "title": "Celebrity Go-To Ugg Boots & Clothing Are on Sale, Just In Time for Cozy Season",
    "url": "https://wwd.com/shop/shop-fashion/best-ugg-boots-clothing-cozy-season-pieces-shop-online-1238264769",
@@ -1387,6 +1433,39 @@
      "retrieved_at": "2026-12-06T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "38f7493f628f8f92",
+   "title": "synvia-corp/Open-Higgsfield",
+   "url": "https://github.com/synvia-corp/Open-Higgsfield",
+   "publisher": "synvia-corp",
+   "kind": "repo",
+   "published_at": "2026-12-04T00:36:38+00:00",
+   "summary": "Free and Open-source alternative to Higgsfield — Un-Sensored AI image and video generation & cinema studio with 20+ models (Flux, SDXL, Midjourney, Ideogram). Self-hosted, customizable, MIT licensed.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-06T07:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-06T07:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 52,
+    "language": "HTML",
+    "topics": []
+   }
   },
   {
    "id": "ebb6ad21c6aa5f64",
@@ -3475,9 +3554,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6391,
-   "runs": 7,
-   "items_run": 60
+   "elapsed_ms": 2057,
+   "runs": 8,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -3485,9 +3564,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 5567,
-   "runs": 7,
-   "items_run": 90
+   "elapsed_ms": 3496,
+   "runs": 8,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -3495,9 +3574,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2082,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2200,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -3505,9 +3584,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1542,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1581,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -3515,9 +3594,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6999,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 6931,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -3525,9 +3604,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1108,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1055,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -3535,9 +3614,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 6901,
-   "runs": 7,
-   "items_run": 126
+   "elapsed_ms": 1805,
+   "runs": 8,
+   "items_run": 144
   },
   {
    "id": "retaildive",
@@ -3545,9 +3624,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1060,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -3555,15 +3634,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1038,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 115,
+  "items": 118,
   "by_topic": {
-   "tooling": 21,
+   "tooling": 22,
    "retail": 16,
    "fashion": 15,
    "research": 14,
@@ -3571,14 +3650,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 69,
+   "news": 71,
    "paper": 25,
-   "repo": 21
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-06T06:07:13+00:00",
+ "updated_at": "2026-12-06T07:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
