@@ -3,6 +3,36 @@
  "date": "2026-12-06",
  "items": [
   {
+   "id": "425e5c738a00aa5b",
+   "title": "New Balance’s Newest Collaboration With Joe Freshgoods Is Already Building up Buzz Ahead of Its Release",
+   "url": "https://wwd.com/footwear-news/sneaker-news/joe-freshgoods-new-balance-990v3-uniform-clothes-release-date-1239482824",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-06T16:28:58+00:00",
+   "summary": "Find a detailed look at the upcoming \"Uniform Clothes\" collection.",
+   "topics": [],
+   "retrieved_at": "2026-12-06T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-06T17:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-06T17:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "71533cff32147534",
    "title": "Marc Jacobs’ Nail Artist Yulenny Garcia Creates a Custom Set Just in Time for the Holidays",
    "url": "https://wwd.com/beauty-industry-news/beauty-features/holiday-nails-marc-jacobs-artist-yulenny-garcia-1239419459",
@@ -3712,9 +3742,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2079,
-   "runs": 17,
-   "items_run": 160
+   "elapsed_ms": 2697,
+   "runs": 18,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -3722,9 +3752,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3484,
-   "runs": 17,
-   "items_run": 240
+   "elapsed_ms": 3181,
+   "runs": 18,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -3732,28 +3762,28 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2085,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2570,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 1651,
-   "runs": 17,
+   "error": "http_403",
+   "elapsed_ms": 1062,
+   "runs": 18,
    "items_run": 170
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 7805,
-   "runs": 17,
+   "error": "http_403",
+   "elapsed_ms": 6965,
+   "runs": 18,
    "items_run": 170
   },
   {
@@ -3762,9 +3792,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1049,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -3772,9 +3802,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1413,
-   "runs": 17,
-   "items_run": 306
+   "elapsed_ms": 1536,
+   "runs": 18,
+   "items_run": 324
   },
   {
    "id": "retaildive",
@@ -3782,9 +3812,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 17,
-   "items_run": 160
+   "elapsed_ms": 1087,
+   "runs": 18,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -3792,13 +3822,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1038,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1041,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 124,
+  "items": 125,
   "by_topic": {
    "tooling": 23,
    "retail": 17,
@@ -3808,14 +3838,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 76,
+   "news": 77,
    "paper": 25,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 90,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-06T16:07:12+00:00",
+ "updated_at": "2026-12-06T17:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
