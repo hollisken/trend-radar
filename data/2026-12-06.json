@@ -2416,6 +2416,39 @@
    }
   },
   {
+   "id": "e0fe1336da9d01c4",
+   "title": "Nourhan997/virtual-try-on",
+   "url": "https://github.com/Nourhan997/virtual-try-on",
+   "publisher": "Nourhan997",
+   "kind": "repo",
+   "published_at": "2026-12-03T09:59:30+00:00",
+   "summary": "Virtual try-on service: see yourself in a garment in ~30-60 s. Next.js, TypeScript, Seedream + face lock on fal. Arabic + English.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-06T22:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-06T22:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "TypeScript",
+    "topics": []
+   }
+  },
+  {
    "id": "134837441504ac3e",
    "title": "FashionDraft: Resolving Structural Ambiguity in Text-To-Image Fashion Generation",
    "url": "http://arxiv.org/abs/2612.05373v1",
@@ -3823,9 +3856,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2390,
-   "runs": 22,
-   "items_run": 210
+   "elapsed_ms": 2063,
+   "runs": 23,
+   "items_run": 220
   },
   {
    "id": "arxiv_video",
@@ -3834,8 +3867,8 @@
    "items": 15,
    "error": "",
    "elapsed_ms": 3500,
-   "runs": 22,
-   "items_run": 315
+   "runs": 23,
+   "items_run": 330
   },
   {
    "id": "footwearnews",
@@ -3843,9 +3876,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2223,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 2208,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_tryon",
@@ -3853,9 +3886,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1728,
-   "runs": 22,
-   "items_run": 210
+   "elapsed_ms": 1585,
+   "runs": 23,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -3863,9 +3896,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6902,
-   "runs": 22,
-   "items_run": 210
+   "elapsed_ms": 7023,
+   "runs": 23,
+   "items_run": 220
   },
   {
    "id": "glossy",
@@ -3873,9 +3906,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 22,
-   "items_run": 440
+   "elapsed_ms": 1050,
+   "runs": 23,
+   "items_run": 460
   },
   {
    "id": "hypebeast",
@@ -3883,9 +3916,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1530,
-   "runs": 22,
-   "items_run": 396
+   "elapsed_ms": 1520,
+   "runs": 23,
+   "items_run": 414
   },
   {
    "id": "retaildive",
@@ -3893,9 +3926,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1077,
-   "runs": 22,
-   "items_run": 210
+   "elapsed_ms": 1061,
+   "runs": 23,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -3903,15 +3936,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1041,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1042,
+   "runs": 23,
+   "items_run": 230
   }
  ],
  "stats": {
-  "items": 128,
+  "items": 129,
   "by_topic": {
-   "tooling": 23,
+   "tooling": 24,
    "retail": 18,
    "fashion": 16,
    "research": 14,
@@ -3921,12 +3954,12 @@
   "by_kind": {
    "news": 80,
    "paper": 25,
-   "repo": 23
+   "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-06T21:07:11+00:00",
+ "updated_at": "2026-12-06T22:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
