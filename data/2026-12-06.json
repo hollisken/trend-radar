@@ -3,6 +3,29 @@
  "date": "2026-12-06",
  "items": [
   {
+   "id": "d86a564230dc5a35",
+   "title": "EVISU and SP5DER Link up for Their First-Ever Collaboration",
+   "url": "https://hypebeast.com/2026/12/evisu-sp5der-collaboration-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-06T10:00:12+00:00",
+   "summary": "Summary EVISU and SP5DER unite for a 13-piece collection blending Japanese denim with punk graphics.Highlights include the Red and White-Painted Daicock Jeans, Spider-Web Hoodies, Distressed Cardigans and more. Launches globally on December 14 with priced ranging from $75 - $425…",
+   "topics": [],
+   "retrieved_at": "2026-12-06T11:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-06T11:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "d87203fcedc65dfe",
    "title": "‘The Apothecary Diaries’ Film’s Final Trailer Plunges Maomao Into Her Biggest Crisis Yet",
    "url": "https://hypebeast.com/2026/12/the-apothecary-diaries-film-final-trailer-release-info",
@@ -3610,9 +3633,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2573,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 2462,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -3620,9 +3643,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3312,
-   "runs": 11,
-   "items_run": 150
+   "elapsed_ms": 3577,
+   "runs": 12,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -3630,9 +3653,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2212,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2086,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -3640,9 +3663,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1576,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1710,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -3650,9 +3673,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6946,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 6809,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -3660,9 +3683,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1080,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1067,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -3670,9 +3693,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1717,
-   "runs": 11,
-   "items_run": 198
+   "elapsed_ms": 3885,
+   "runs": 12,
+   "items_run": 216
   },
   {
    "id": "retaildive",
@@ -3680,9 +3703,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1107,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -3690,13 +3713,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1048,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 120,
+  "items": 121,
   "by_topic": {
    "tooling": 23,
    "retail": 16,
@@ -3706,14 +3729,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 72,
+   "news": 73,
    "paper": 25,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-06T10:07:10+00:00",
+ "updated_at": "2026-12-06T11:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
