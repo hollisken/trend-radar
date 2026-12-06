@@ -3,6 +3,45 @@
  "date": "2026-12-06",
  "items": [
   {
+   "id": "ede4708cbccc3485",
+   "title": "nayan2830/AI-Lecture-Notes-Generator",
+   "url": "https://github.com/nayan2830/AI-Lecture-Notes-Generator",
+   "publisher": "nayan2830",
+   "kind": "repo",
+   "published_at": "2026-12-06T02:24:35+00:00",
+   "summary": "AI-powered lecture video transcription and study material generation using Whisper, OpenRouter, BERTScore, Flask, and a responsive Liquid Glass interface.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-06T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-06T04:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "CSS",
+    "topics": [
+     "artificial-intelligence",
+     "bertscore",
+     "dark-mode",
+     "edtech",
+     "ffmpeg"
+    ]
+   }
+  },
+  {
    "id": "7bcf26f6f04d8a60",
    "title": "norda Honors Ultrarunner Rachel Entrekin With Limited-Edition Desert-Hued 055",
    "url": "https://hypebeast.com/2026/12/norda-055-rachel-entrekin-limited-edition-release-info",
@@ -3385,9 +3424,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2441,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2061,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
@@ -3395,9 +3434,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3406,
-   "runs": 4,
-   "items_run": 60
+   "elapsed_ms": 3492,
+   "runs": 5,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3405,9 +3444,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2084,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2808,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3415,9 +3454,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1540,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1503,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3425,9 +3464,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7001,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 6972,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3435,9 +3474,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1049,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3445,9 +3484,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1764,
-   "runs": 4,
-   "items_run": 72
+   "elapsed_ms": 1683,
+   "runs": 5,
+   "items_run": 90
   },
   {
    "id": "retaildive",
@@ -3455,9 +3494,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1044,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1075,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3465,15 +3504,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1038,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2817,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 112,
+  "items": 113,
   "by_topic": {
-   "tooling": 20,
+   "tooling": 21,
    "retail": 16,
    "fashion": 15,
    "research": 14,
@@ -3483,12 +3522,12 @@
   "by_kind": {
    "news": 67,
    "paper": 25,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
   "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-06T03:07:12+00:00",
+ "updated_at": "2026-12-06T04:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
