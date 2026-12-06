@@ -3,6 +3,57 @@
  "date": "2026-12-06",
  "items": [
   {
+   "id": "71533cff32147534",
+   "title": "Marc Jacobs’ Nail Artist Yulenny Garcia Creates a Custom Set Just in Time for the Holidays",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/holiday-nails-marc-jacobs-artist-yulenny-garcia-1239419459",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-06T16:00:00+00:00",
+   "summary": "A breakdown of the festive nails Garcia crafted exclusively for WWD Weekend.",
+   "topics": [],
+   "retrieved_at": "2026-12-06T16:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-06T16:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2b27c11397a8a46c",
+   "title": "UNIMATIC's Modello Cinque SuperSlim Arrives in “Fango” and “Baby Pink”",
+   "url": "https://hypebeast.com/2026/12/unimatic-modello-cinque-superslim-u5ss-sab-u5ss-sa-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-06T15:00:53+00:00",
+   "summary": "Summary UNIMATIC unveiled the 36mm Modello Cinque SuperSlim with an 8.25mm profile.Available in matte fango and baby pink, both offer 300m water resistance.Limited to 150 pieces each, they launch December 6 for $1,000 USD. Milan-based contemporary watchmaker UNIMATIC has…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-06T16:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-06T16:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "e731e327bee80580",
    "title": "Pack Your Getaway Suitcase With These Beachy, Resort-Minded Fashions",
    "url": "https://wwd.com/fashion-news/fashion-trends/beach-resort-fashion-swimwear-accessories-1239410645",
@@ -3661,9 +3712,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2347,
-   "runs": 16,
-   "items_run": 150
+   "elapsed_ms": 2079,
+   "runs": 17,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -3671,9 +3722,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3487,
-   "runs": 16,
-   "items_run": 225
+   "elapsed_ms": 3484,
+   "runs": 17,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -3681,9 +3732,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2083,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2085,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -3691,9 +3742,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2180,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1651,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -3701,9 +3752,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6320,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 7805,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -3711,9 +3762,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1063,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -3721,9 +3772,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 10207,
-   "runs": 16,
-   "items_run": 288
+   "elapsed_ms": 1413,
+   "runs": 17,
+   "items_run": 306
   },
   {
    "id": "retaildive",
@@ -3731,9 +3782,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 16,
-   "items_run": 150
+   "elapsed_ms": 1064,
+   "runs": 17,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -3742,29 +3793,29 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1038,
-   "runs": 16,
-   "items_run": 160
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 122,
+  "items": 124,
   "by_topic": {
    "tooling": 23,
+   "retail": 17,
    "fashion": 16,
-   "retail": 16,
    "research": 14,
    "ai-video": 9,
    "beauty": 8
   },
   "by_kind": {
-   "news": 74,
+   "news": 76,
    "paper": 25,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-06T15:07:14+00:00",
+ "updated_at": "2026-12-06T16:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
