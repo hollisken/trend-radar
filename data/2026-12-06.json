@@ -3,6 +3,29 @@
  "date": "2026-12-06",
  "items": [
   {
+   "id": "d87203fcedc65dfe",
+   "title": "‘The Apothecary Diaries’ Film’s Final Trailer Plunges Maomao Into Her Biggest Crisis Yet",
+   "url": "https://hypebeast.com/2026/12/the-apothecary-diaries-film-final-trailer-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-06T08:00:02+00:00",
+   "summary": "Summary TOHO's final trailer for The Apothecary Diaries: The Late Lady's Treasure turns the palace mystery into a cinematic crisis.Creator Hyuganatsu penned the original story, tie-in novel, and theater-exclusive epilogue.The film opens December 11 in Japan, with Crunchyroll…",
+   "topics": [],
+   "retrieved_at": "2026-12-06T09:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-06T09:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "a17904fe7b87b263",
    "title": "Meet the London Jeweler Lighting Up the Red Carpet With Vintage Gems and Ancient Treasures",
    "url": "https://wwd.com/accessories-news/jewelry/london-jeweler-charlie-barron-red-carpet-vintage-ancient-treasures-1239426982",
@@ -2836,6 +2859,39 @@
    ]
   },
   {
+   "id": "53f83dd70d80e5ef",
+   "title": "huytran303/virtual_try_on",
+   "url": "https://github.com/huytran303/virtual_try_on",
+   "publisher": "huytran303",
+   "kind": "repo",
+   "published_at": "2026-12-01T02:44:31+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-06T09:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-06T09:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Dart",
+    "topics": []
+   }
+  },
+  {
    "id": "355180e2ac791aef",
    "title": "KlingAIResearch/Semantic-Forcing",
    "url": "https://github.com/KlingAIResearch/Semantic-Forcing",
@@ -3554,9 +3610,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2359,
-   "runs": 9,
-   "items_run": 80
+   "elapsed_ms": 2065,
+   "runs": 10,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -3564,9 +3620,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3593,
-   "runs": 9,
-   "items_run": 120
+   "elapsed_ms": 3495,
+   "runs": 10,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -3574,9 +3630,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2075,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2215,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
@@ -3584,9 +3640,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1491,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1520,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -3594,9 +3650,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7009,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 7000,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -3604,9 +3660,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1055,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -3614,9 +3670,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1266,
-   "runs": 9,
-   "items_run": 162
+   "elapsed_ms": 1380,
+   "runs": 10,
+   "items_run": 180
   },
   {
    "id": "retaildive",
@@ -3624,9 +3680,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1071,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1070,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -3635,14 +3691,14 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1038,
-   "runs": 9,
-   "items_run": 90
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 118,
+  "items": 120,
   "by_topic": {
-   "tooling": 22,
+   "tooling": 23,
    "retail": 16,
    "fashion": 15,
    "research": 14,
@@ -3650,14 +3706,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 71,
+   "news": 72,
    "paper": 25,
-   "repo": 22
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-06T08:07:09+00:00",
+ "updated_at": "2026-12-06T09:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
