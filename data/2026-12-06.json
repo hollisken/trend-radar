@@ -3,6 +3,41 @@
  "date": "2026-12-06",
  "items": [
   {
+   "id": "d8efda1984efcbc8",
+   "title": "Nike’s Original Air Max Sneaker Is Getting New Limited-Edition ‘Tekken’ Collaborations",
+   "url": "https://wwd.com/footwear-news/sneaker-news/tekken-nike-air-max-1-low-poly-king-pe-release-date-iw1290-001-iw1296-900-1239482883",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-06T18:17:11+00:00",
+   "summary": "One style will be available for pre-orders, while the other can only be found from one retailer.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-06T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-06T19:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-06T19:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "db575d2f3a11db8c",
    "title": "Dolce & Gabbana Reimagine Opera Coats",
    "url": "https://wwd.com/fashion-news/fashion-scoops/dolce-gabbana-reimagine-opera-coats-la-scala-milan-1239480655",
@@ -3765,9 +3800,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2440,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 2132,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -3775,9 +3810,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3446,
-   "runs": 19,
-   "items_run": 270
+   "elapsed_ms": 3425,
+   "runs": 20,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -3785,9 +3820,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2207,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2088,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -3795,9 +3830,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1498,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 1580,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "github_video",
@@ -3805,9 +3840,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7272,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 7072,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -3815,9 +3850,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1052,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -3825,9 +3860,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1716,
-   "runs": 19,
-   "items_run": 342
+   "elapsed_ms": 1538,
+   "runs": 20,
+   "items_run": 360
   },
   {
    "id": "retaildive",
@@ -3835,9 +3870,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1082,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 1072,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -3846,22 +3881,22 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1039,
-   "runs": 19,
-   "items_run": 190
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 126,
+  "items": 127,
   "by_topic": {
    "tooling": 23,
-   "retail": 17,
+   "retail": 18,
    "fashion": 16,
    "research": 14,
    "ai-video": 9,
    "beauty": 8
   },
   "by_kind": {
-   "news": 78,
+   "news": 79,
    "paper": 25,
    "repo": 23
   },
@@ -3869,6 +3904,6 @@
   "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-06T18:07:10+00:00",
+ "updated_at": "2026-12-06T19:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
