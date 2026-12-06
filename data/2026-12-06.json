@@ -3661,9 +3661,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2822,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 2078,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -3671,9 +3671,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3057,
-   "runs": 14,
-   "items_run": 195
+   "elapsed_ms": 3483,
+   "runs": 15,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -3681,9 +3681,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2219,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2206,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -3691,9 +3691,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1479,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1776,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -3701,9 +3701,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7089,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 6775,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -3711,9 +3711,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1048,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -3721,18 +3721,18 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1744,
-   "runs": 14,
-   "items_run": 252
+   "elapsed_ms": 3845,
+   "runs": 15,
+   "items_run": 270
   },
   {
    "id": "retaildive",
    "kind": "rss",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 1099,
-   "runs": 14,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 16059,
+   "runs": 15,
    "items_run": 140
   },
   {
@@ -3741,9 +3741,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1038,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1040,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
@@ -3762,9 +3762,9 @@
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 101,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-06T13:07:16+00:00",
+ "updated_at": "2026-12-06T14:07:16+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
