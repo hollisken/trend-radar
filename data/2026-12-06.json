@@ -3,6 +3,29 @@
  "date": "2026-12-06",
  "items": [
   {
+   "id": "835bb6852808078f",
+   "title": "Colman Domingo Is King of the Red Carpet",
+   "url": "https://wwd.com/fashion-news/fashion-features/colman-domingo-king-of-the-red-carpet-1239424876",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-06T20:00:00+00:00",
+   "summary": "The actor has made red carpet style his own, using a fearless approach and self-agency to express his singular point of view.",
+   "topics": [],
+   "retrieved_at": "2026-12-06T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-06T20:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "d8efda1984efcbc8",
    "title": "Nike’s Original Air Max Sneaker Is Getting New Limited-Edition ‘Tekken’ Collaborations",
    "url": "https://wwd.com/footwear-news/sneaker-news/tekken-nike-air-max-1-low-poly-king-pe-release-date-iw1290-001-iw1296-900-1239482883",
@@ -3800,9 +3823,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2132,
-   "runs": 20,
-   "items_run": 190
+   "elapsed_ms": 2406,
+   "runs": 21,
+   "items_run": 200
   },
   {
    "id": "arxiv_video",
@@ -3810,9 +3833,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3425,
-   "runs": 20,
-   "items_run": 285
+   "elapsed_ms": 3462,
+   "runs": 21,
+   "items_run": 300
   },
   {
    "id": "footwearnews",
@@ -3820,9 +3843,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2088,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2216,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -3830,9 +3853,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1580,
-   "runs": 20,
-   "items_run": 190
+   "elapsed_ms": 1556,
+   "runs": 21,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -3840,9 +3863,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7072,
-   "runs": 20,
-   "items_run": 190
+   "elapsed_ms": 6986,
+   "runs": 21,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -3851,8 +3874,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1052,
-   "runs": 20,
-   "items_run": 400
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -3860,9 +3883,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1538,
-   "runs": 20,
-   "items_run": 360
+   "elapsed_ms": 2232,
+   "runs": 21,
+   "items_run": 378
   },
   {
    "id": "retaildive",
@@ -3870,9 +3893,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 20,
-   "items_run": 190
+   "elapsed_ms": 1080,
+   "runs": 21,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -3880,13 +3903,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1043,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 127,
+  "items": 128,
   "by_topic": {
    "tooling": 23,
    "retail": 18,
@@ -3896,7 +3919,7 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 79,
+   "news": 80,
    "paper": 25,
    "repo": 23
   },
@@ -3904,6 +3927,6 @@
   "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-06T19:07:08+00:00",
+ "updated_at": "2026-12-06T20:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
