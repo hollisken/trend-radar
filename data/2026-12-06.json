@@ -3,6 +3,34 @@
  "date": "2026-12-06",
  "items": [
   {
+   "id": "e731e327bee80580",
+   "title": "Pack Your Getaway Suitcase With These Beachy, Resort-Minded Fashions",
+   "url": "https://wwd.com/fashion-news/fashion-trends/beach-resort-fashion-swimwear-accessories-1239410645",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-06T13:00:00+00:00",
+   "summary": "The most desirable, sun-ready resort looks from Siedrés, Diotima, Khaite, Chanel and more to buy now for warm-weather travels.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-06T13:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-06T13:07:16+00:00"
+    }
+   ]
+  },
+  {
    "id": "d86a564230dc5a35",
    "title": "EVISU and SP5DER Link up for Their First-Ever Collaboration",
    "url": "https://hypebeast.com/2026/12/evisu-sp5der-collaboration-collection-release-info",
@@ -3633,9 +3661,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2425,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 2822,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
@@ -3643,9 +3671,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3463,
-   "runs": 13,
-   "items_run": 180
+   "elapsed_ms": 3057,
+   "runs": 14,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -3653,9 +3681,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2198,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2219,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -3663,9 +3691,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1616,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1479,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -3673,9 +3701,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6793,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 7089,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -3683,9 +3711,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1046,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -3693,9 +3721,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1538,
-   "runs": 13,
-   "items_run": 234
+   "elapsed_ms": 1744,
+   "runs": 14,
+   "items_run": 252
   },
   {
    "id": "retaildive",
@@ -3703,9 +3731,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1099,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -3713,30 +3741,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1038,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 121,
+  "items": 122,
   "by_topic": {
    "tooling": 23,
+   "fashion": 16,
    "retail": 16,
-   "fashion": 15,
    "research": 14,
    "ai-video": 9,
    "beauty": 8
   },
   "by_kind": {
-   "news": 73,
+   "news": 74,
    "paper": 25,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-06T12:07:15+00:00",
+ "updated_at": "2026-12-06T13:07:16+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
