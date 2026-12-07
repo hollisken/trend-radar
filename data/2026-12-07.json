@@ -3,6 +3,113 @@
  "date": "2026-12-07",
  "items": [
   {
+   "id": "f0befae9aa2a8db9",
+   "title": "Kim Kardashian Turns the F1 Abu Dhabi Grand Prix Into a Family Affair Coordinating Shoes With Her Kids",
+   "url": "https://wwd.com/footwear-news/shoe-trends/kim-kardashian-f1-abu-dhabi-grand-prix-chicago-saint-shoes-1239483730",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T21:55:33+00:00",
+   "summary": "She wore her go-to Manolo Blahnik sandals.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T22:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ac0fcf3928001a94",
+   "title": "More Fashion and Lifestyle Brands Are Coming to Uber Eats",
+   "url": "https://wwd.com/sourcing-journal/industry-news/leap-uber-eats-partnership-von-dutch-bombas-1239483800",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T21:43:17+00:00",
+   "summary": "Uber announced a partnership with retail-as-a-service platform Leap.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T22:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fedeec5f622c1263",
+   "title": "Cash-Strapped Shoppers Feel a Recession Despite Growing Wealth",
+   "url": "https://wwd.com/sourcing-journal/industry-news/cash-strapped-shoppers-feel-a-recession-despite-growth-1239484339",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T21:25:34+00:00",
+   "summary": "New Credit Karma data reveals U.S. households are leaning heavily on debt and buy now, pay later to cover rising everyday costs, even as credit scores and retirement accounts hold steady.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T22:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7aae4d2dbea8cb08",
+   "title": "Florence Pugh Swaps ‘Dune’ Method Dressing for Iris van Herpen’s Otherworldly Couture",
+   "url": "https://wwd.com/pop-culture/celebrity-news/florence-pugh-iris-van-herpen-avengers-doomsday-london-1239483861",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T21:13:53+00:00",
+   "summary": "The actress continued her double press tour in a sculptural, sheer design at Monday night's \"Avengers: Doomsday\" fan event in London.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T22:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "fba02fed8a24d191",
    "title": "4 Key Takeaways on the Running Market From TRE 2026, From the Next Hot Category to Emerging Brands",
    "url": "https://wwd.com/footwear-news/sneaker-news/the-running-event-2026-product-trends-1239483593",
@@ -310,6 +417,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-07T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6aaeefaadd2250a4",
+   "title": "Zendaya Gets Edgy in Berlin With Custom Christian Louboutin Thigh-high Boots",
+   "url": "https://wwd.com/footwear-news/shoe-trends/zendaya-christian-louboutin-custom-boots-givenchy-dune-1239483892",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-07T18:39:55+00:00",
+   "summary": "The Louboutin boots matched a custom Givenchy biker look worn during \"Dune: Part Three\" press.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T22:07:09+00:00"
     }
    ]
   },
@@ -6750,9 +6880,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2076,
-   "runs": 21,
-   "items_run": 200
+   "elapsed_ms": 2564,
+   "runs": 22,
+   "items_run": 210
   },
   {
    "id": "arxiv_video",
@@ -6760,9 +6890,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3477,
-   "runs": 21,
-   "items_run": 300
+   "elapsed_ms": 3319,
+   "runs": 22,
+   "items_run": 315
   },
   {
    "id": "footwearnews",
@@ -6770,9 +6900,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2733,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2774,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -6780,9 +6910,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1639,
-   "runs": 21,
-   "items_run": 200
+   "elapsed_ms": 2017,
+   "runs": 22,
+   "items_run": 210
   },
   {
    "id": "github_video",
@@ -6790,9 +6920,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7027,
-   "runs": 21,
-   "items_run": 200
+   "elapsed_ms": 6588,
+   "runs": 22,
+   "items_run": 210
   },
   {
    "id": "glossy",
@@ -6801,8 +6931,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1049,
-   "runs": 21,
-   "items_run": 420
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -6810,9 +6940,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1389,
-   "runs": 21,
-   "items_run": 415
+   "elapsed_ms": 2064,
+   "runs": 22,
+   "items_run": 435
   },
   {
    "id": "retaildive",
@@ -6820,9 +6950,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1079,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1048,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -6830,30 +6960,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2823,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1040,
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 235,
+  "items": 240,
   "by_topic": {
-   "fashion": 35,
-   "retail": 34,
+   "fashion": 37,
+   "retail": 35,
    "tooling": 29,
    "research": 20,
    "beauty": 14,
    "ai-video": 12
   },
   "by_kind": {
-   "news": 173,
+   "news": 178,
    "paper": 34,
    "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-07T21:07:06+00:00",
+ "updated_at": "2026-12-07T22:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
