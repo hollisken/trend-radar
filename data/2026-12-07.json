@@ -3,6 +3,34 @@
  "date": "2026-12-07",
  "items": [
   {
+   "id": "6742c33bcc1a9482",
+   "title": "Klay Thompson Climbs to No. 3 on the NBA's All-Time 3-Pointers List",
+   "url": "https://hypebeast.com/2026/12/klay-thompson-third-nba-all-time-3-pointers-list-surpasses-ray-allen-milestone",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T02:20:14+00:00",
+   "summary": "Summary Miami Heat guard Klay Thompson has passed Hall of Famer Ray Allen to claim third place on the NBA's all-time 3-pointers made listAfter missing his first seven attempts from deep on Thursday night, Thompson connected from the right wing in the third quarter for his…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-07T03:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T03:07:13+00:00"
+    }
+   ]
+  },
+  {
    "id": "a0c134cea186dffe",
    "title": "A Twisted 1950s Murder Mystery Unfolds in Official Trailer of 'The Boys' Prequel 'Vought Rising'",
    "url": "https://hypebeast.com/2026/12/amazon-mgm-studios-prime-video-vought-rising-jensen-ackles-the-boys-prequel-official-trailer-release-info",
@@ -3480,9 +3508,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3783,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2070,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3490,9 +3518,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 8383,
-   "runs": 3,
-   "items_run": 45
+   "elapsed_ms": 3483,
+   "runs": 4,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3500,9 +3528,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2204,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2079,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3510,9 +3538,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1687,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1540,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3520,9 +3548,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6923,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 7139,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3530,9 +3558,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1048,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3540,9 +3568,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1558,
-   "runs": 3,
-   "items_run": 55
+   "elapsed_ms": 1393,
+   "runs": 4,
+   "items_run": 75
   },
   {
    "id": "retaildive",
@@ -3550,9 +3578,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1045,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1427,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3560,15 +3588,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1040,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 115,
+  "items": 116,
   "by_topic": {
-   "tooling": 19,
+   "tooling": 20,
    "fashion": 16,
    "research": 15,
    "retail": 15,
@@ -3576,14 +3604,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 68,
+   "news": 69,
    "paper": 27,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-07T02:07:14+00:00",
+ "updated_at": "2026-12-07T03:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
