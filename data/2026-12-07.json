@@ -3,6 +3,267 @@
  "date": "2026-12-07",
  "items": [
   {
+   "id": "3060bb5a7bde806a",
+   "title": "Pharrell Williams’ Adidas Jellyfish Debuts Two New Brown Colorways Days After Miami Art Basel Activation",
+   "url": "https://wwd.com/footwear-news/sneaker-news/pharrell-adidas-jellyfish-brown-green-yellow-release-date-1239483923",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-07T19:01:59+00:00",
+   "summary": "The duo's Miami moment featured a floating retail experience.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T19:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5db9e43edcc4f81f",
+   "title": "Kim Kardashian Sports Sleek Pony at F1 Abu Dhabi Grand Prix",
+   "url": "https://wwd.com/pop-culture/celebrity-news/kim-kardashian-sleek-pony-f1-abu-dhabi-grand-prix-ferrari-1239483764",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T18:52:48+00:00",
+   "summary": "The reality star stopped by the Ferrari garage with her children to support her boyfriend Lewis Hamilton.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c685e43af22c0487",
+   "title": "Donatella Versace, Claudio Antonioli Receive Milan’s Highest Civic Honor",
+   "url": "https://wwd.com/fashion-news/designer-luxury/donatella-versace-claudio-antonioli-milan-honor-ambrogino-oro-1239483557",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T18:48:46+00:00",
+   "summary": "The two fashion personalities were among the recipients of Milan’s Ambrogino d’Oro honor, bestowed during a ceremony timed with the celebrations of the city’s patron St. Ambrose.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e81b0f8a1395ccce",
+   "title": "Black Friday and Cyber Monday apparel spending driven by deep discounts",
+   "url": "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-07T18:40:00+00:00",
+   "summary": "A slow fall season created excess inventory heading into the four-day shopping period, which led to incremental discounts despite an overall year-over-year retail sales increase.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4008494a2ab459c3",
+   "title": "What Does Glassblowing Have To Do With Outerwear? Just Ask Ten c",
+   "url": "https://hypebeast.com/2026/12/ten-c-elements-video-live-and-age-film-series",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T18:38:56+00:00",
+   "summary": "Summary Ten c travels to the Venetian island of Murano for 'Elements,' the fourth chapter of its 'Live and Age' film series.The film draws parallels between master glassmaker Fabiano Amadi’s craft and the garment-dyeing process behind Ten c’s signature OJJ fabric.Amadi…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-07T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a83c5a4cc488ebd3",
+   "title": "Federal CDL Crackdown Results in Nearly 5,200 Driver Arrests Since September",
+   "url": "https://wwd.com/sourcing-journal/logistics/federal-trucking-crackdown-cdl-5188-illegal-driver-arrests-cargo-theft-1239483784",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T18:31:04+00:00",
+   "summary": "The DOT’s recent report to Congress on cargo theft describes CDL \"mills\" as clear entry points for organized crime groups.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5c803e7791de1496",
+   "title": "Analysts on Academy’s Q3 Earnings: Gun Sales Poised to Overshadow Footwear and Apparel",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/assortment-mix-academy-sports-outdoors-growth-2027-q3-1239483336",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-07T18:24:48+00:00",
+   "summary": "Can the assortment mix at the retailer continue to generate sustained growth into 2027.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    },
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T19:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d50865f6b5b0a231",
+   "title": "Toes Are Fashion’s ‘Body Part of the Year’ as Demand for Barely-There Shoes Surges",
+   "url": "https://wwd.com/footwear-news/shoe-trends/lyst-year-in-fashion-2026-footwear-trend-toes-1239483517",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-07T18:16:06+00:00",
+   "summary": "Lyst's 2026 Year in Fashion report quantifies fashion's growing fixation on feet, a trend fueled by Chanel's divisive cruise heels, jelly shoes and transparent footwear.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-07T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T19:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0791df9c9ea78805",
+   "title": "CYBEX Taps Dennis Schröder for Its \"MY PLUS ONE\" Apparel Collection",
+   "url": "https://hypebeast.com/2026/12/cybex-taps-dennis-schroder-for-its-my-plus-one-apparel-collection",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T18:00:43+00:00",
+   "summary": "Just in time for the holidays, CYBEX has a gift idea for the whole family. Following the debut of its first-ever Apparel Collection in June, the German brand has unveiled its second release: a Spring/Summer 2027 range of apparel and accessories for adults and children, built on…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-07T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T19:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "9b922fe6960e1371",
    "title": "Anya Taylor-Joy Harnesses the Dark Power of the Bene Gesserit for the Latest ‘Dune: Part Three’ Premiere",
    "url": "https://wwd.com/pop-culture/celebrity-news/anya-taylor-joy-gareth-pugh-dune-part-three-berlin-premiere-1239483629",
@@ -137,6 +398,34 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-07T18:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "de28c29901c6d0b8",
+   "title": "Give Your Footwear Game the Dr. Martens Treatment This Holiday Season",
+   "url": "https://hypebeast.com/2026/12/dr-martens-hypebeast-gift-guide-2026",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T17:35:08+00:00",
+   "summary": "It goes without saying that dressing up during the holiday season requires an elevated approach. Whether you’re swapping sneakers for tassel loafers or furry boots for leather lace-ups, your footwear choice plays an important role as everyday kicks give way to something more…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-07T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T19:07:08+00:00"
     }
    ]
   },
@@ -6258,9 +6547,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2622,
-   "runs": 18,
-   "items_run": 170
+   "elapsed_ms": 5555,
+   "runs": 19,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -6268,9 +6557,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2938,
-   "runs": 18,
-   "items_run": 255
+   "elapsed_ms": 2675,
+   "runs": 19,
+   "items_run": 270
   },
   {
    "id": "footwearnews",
@@ -6278,9 +6567,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2215,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2783,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -6288,9 +6577,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1868,
-   "runs": 18,
-   "items_run": 170
+   "elapsed_ms": 1685,
+   "runs": 19,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -6298,9 +6587,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6839,
-   "runs": 18,
-   "items_run": 170
+   "elapsed_ms": 7114,
+   "runs": 19,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -6309,8 +6598,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1048,
-   "runs": 18,
-   "items_run": 360
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -6318,9 +6607,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1390,
-   "runs": 18,
-   "items_run": 355
+   "elapsed_ms": 1384,
+   "runs": 19,
+   "items_run": 375
   },
   {
    "id": "retaildive",
@@ -6328,9 +6617,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1081,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1073,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -6338,30 +6627,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1038,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 217,
+  "items": 227,
   "by_topic": {
-   "retail": 33,
-   "fashion": 29,
+   "fashion": 34,
+   "retail": 34,
    "tooling": 29,
    "research": 20,
    "beauty": 14,
    "ai-video": 12
   },
   "by_kind": {
-   "news": 155,
+   "news": 165,
    "paper": 34,
    "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 96,
+  "duplicates_in_run": 102,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-07T18:07:12+00:00",
+ "updated_at": "2026-12-07T19:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
