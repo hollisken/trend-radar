@@ -3,6 +3,29 @@
  "date": "2026-12-07",
  "items": [
   {
+   "id": "c8bffd5e265bba1e",
+   "title": "A. Lange & Söhne Reveals a Fifth Odysseus Model, This Time in Platinum",
+   "url": "https://hypebeast.com/2026/12/a-lange-sohne-odysseus-platinum-limited-edition-ref-363-025f-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T10:00:14+00:00",
+   "summary": "Summary A. Lange & Söhne dresses its Odysseus sports watch in 950 platinum with a rhodié dial.A new integrated rubber strap pairs with a push-button-adjustable platinum deployant buckle.The 250-piece edition runs on the L155.1 DATOMATIC Calibre. A. Lange & Söhne has expanded its…",
+   "topics": [],
+   "retrieved_at": "2026-12-07T11:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T11:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "e09c17a17468d587",
    "title": "Why retail is positioned to win the flexible credential opportunity",
    "url": "https://www.retaildive.com/spons/why-retail-is-positioned-to-win-the-flexible-credential-opportunity-2/876465",
@@ -3934,6 +3957,39 @@
    }
   },
   {
+   "id": "e87072ff57646f5a",
+   "title": "royvelich/gtm",
+   "url": "https://github.com/royvelich/gtm",
+   "publisher": "royvelich",
+   "kind": "repo",
+   "published_at": "2026-12-03T09:32:24+00:00",
+   "summary": "Generate, Track, Match (GTM): Zero-Shot 3D Shape Correspondence via Video Generation",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-07T11:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-07T11:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": null,
+    "topics": []
+   }
+  },
+  {
    "id": "6fb157703e25b738",
    "title": "Seungwon-hub/virtual-try-on",
    "url": "https://github.com/Seungwon-hub/virtual-try-on",
@@ -5104,9 +5160,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2076,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 2366,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -5114,9 +5170,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3488,
-   "runs": 11,
-   "items_run": 150
+   "elapsed_ms": 3514,
+   "runs": 12,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -5124,9 +5180,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2082,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2080,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -5134,19 +5190,19 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1843,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 1728,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 6199,
-   "runs": 11,
-   "items_run": 100
+   "error": "",
+   "elapsed_ms": 6902,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -5154,9 +5210,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1061,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1060,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -5164,9 +5220,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 2675,
-   "runs": 11,
-   "items_run": 215
+   "elapsed_ms": 1384,
+   "runs": 12,
+   "items_run": 235
   },
   {
    "id": "retaildive",
@@ -5174,9 +5230,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1102,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -5184,15 +5240,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1038,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 173,
+  "items": 175,
   "by_topic": {
-   "tooling": 26,
+   "tooling": 27,
    "fashion": 24,
    "retail": 24,
    "research": 20,
@@ -5200,14 +5256,14 @@
    "beauty": 12
   },
   "by_kind": {
-   "news": 114,
+   "news": 115,
    "paper": 34,
-   "repo": 25
+   "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 100,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-07T10:07:11+00:00",
+ "updated_at": "2026-12-07T11:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
