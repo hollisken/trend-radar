@@ -3,6 +3,75 @@
  "date": "2026-12-07",
  "items": [
   {
+   "id": "726f5155a67d96ca",
+   "title": "Justin Bieber Teases Cozy SKYLRK Slo Pro Slip-On Sneaker",
+   "url": "https://hypebeast.com/2026/12/justin-bieber-teases-cozy-skylrk-slo-pro-slip-on-sneaker",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T03:38:22+00:00",
+   "summary": "Summary Justin Bieber has previewed the upcoming SKYLRK Slo Pro slip-on sneaker on Instagram in tan, red, and green colorwaysBuilt on a sneaker sole, the lace-free silhouette features a suede-trimmed canvas upper with a soft jersey faux tongue and ultra-padded ankle…",
+   "topics": [],
+   "retrieved_at": "2026-12-07T04:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T04:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5fa84071590641f8",
+   "title": "Drake Unmasks as Captain X and Draws Over 19 Million Players to Record-Breaking 'Fortnite' Concert",
+   "url": "https://hypebeast.com/2026/12/drake-breaks-digital-concert-records-over-19-million-players-join-fortnite-live-event-revealed-captain-x-news",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T03:18:12+00:00",
+   "summary": "Summary Drake was officially unmasked as Captain X ahead of headlining 'Fortnite's record-breaking \"Out of Time\" concert, which drew more than 19 million players on Saturday, December 5Marking his first live performance in three years, the MetaHuman-powered show featured custom…",
+   "topics": [],
+   "retrieved_at": "2026-12-07T04:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T04:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "829b5af2d5847231",
+   "title": "Julia Roberts Hunts a Masked Cyberterrorist in First Teaser Trailer for Sam Esmail's 'Panic Carefully'",
+   "url": "https://hypebeast.com/2026/12/julia-roberts-hunts-masked-cyberterrorist-teaser-trailer-sam-esmail-panic-carefully-thriller-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T03:00:07+00:00",
+   "summary": "Summary Warner Bros. Pictures has debuted the first teaser trailer for writer and director Sam Esmail's upcoming thriller 'Panic Carefully,' starring Julia RobertsFollowing a masked cyberterrorist targeting Wall Street executives and global economic leaders, the story tracks an…",
+   "topics": [],
+   "retrieved_at": "2026-12-07T04:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T04:07:13+00:00"
+    }
+   ]
+  },
+  {
    "id": "6742c33bcc1a9482",
    "title": "Klay Thompson Climbs to No. 3 on the NBA's All-Time 3-Pointers List",
    "url": "https://hypebeast.com/2026/12/klay-thompson-third-nba-all-time-3-pointers-list-surpasses-ray-allen-milestone",
@@ -612,6 +681,39 @@
    ]
   },
   {
+   "id": "43904c73ea7c6a39",
+   "title": "robingg1/CodeV",
+   "url": "https://github.com/robingg1/CodeV",
+   "publisher": "robingg1",
+   "kind": "repo",
+   "published_at": "2026-12-05T18:45:18+00:00",
+   "summary": "Official implementation of Codev: Taming Video Generation via Agentic Coding",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-07T04:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-07T04:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 4,
+    "language": null,
+    "topics": []
+   }
+  },
+  {
    "id": "3feefad044deadd2",
    "title": "Michael Jordan’s Original Air Jordan 7 Is Coming Back for the First Time in More Than a Decade",
    "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-7-retro-bordeaux-2027-release-date-1239482599",
@@ -728,6 +830,39 @@
      "retrieved_at": "2026-12-07T00:07:12+00:00"
     }
    ]
+  },
+  {
+   "id": "924283811a41fd0d",
+   "title": "SarihaAfreen/virtual-try-on-website",
+   "url": "https://github.com/SarihaAfreen/virtual-try-on-website",
+   "publisher": "SarihaAfreen",
+   "kind": "repo",
+   "published_at": "2026-12-05T07:01:19+00:00",
+   "summary": "“An AI-powered virtual try-on web app that lets users see how clothes look on them before buying. It aims for realistic previews, easy uploads, and a smooth shopping experience.”This project is a website where you upload your photo to see clothes on yourself digitally before…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-07T04:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-07T04:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": null,
+    "topics": []
+   }
   },
   {
    "id": "2d5d0145b48a01b0",
@@ -1073,6 +1208,80 @@
    ]
   },
   {
+   "id": "bb264eb570987fc4",
+   "title": "Denoising Predictive Coding: End-to-End Generative World Models",
+   "url": "http://arxiv.org/abs/2612.07941v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-04T18:41:07+00:00",
+   "summary": "World models predict how an environment evolves from past observations and actions, a basis for policy learning and planning. Real-world observations are partial and bury high-level structure in perceptual detail, calling for a stochastic world model whose representation is…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T04:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-07T04:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Dongwon Kim",
+     "Yeho Gwon",
+     "Gawon Seo"
+    ]
+   }
+  },
+  {
+   "id": "b00530dbcf5b0257",
+   "title": "CodeV: Taming Video Generation via Agentic Coding",
+   "url": "http://arxiv.org/abs/2612.07890v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-04T17:58:05+00:00",
+   "summary": "Recent advances in video generation are shifting the paradigm from coarse-grained synthesis toward fine-grained directorial control. However, existing models still struggle to satisfy complex, compositional constraints, particularly in achieving fine-grained intent alignment…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T04:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-07T04:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Longbin Ji",
+     "Wenxue Li",
+     "Kaifei Wang"
+    ]
+   }
+  },
+  {
    "id": "2c223c575b4e1653",
    "title": "Ulta inks multiyear partnership with NFL",
    "url": "https://www.retaildive.com/news/ulta-raises-guidance-adjusts-store-hours-holidays/876435",
@@ -1127,6 +1336,41 @@
      "retrieved_at": "2026-12-07T00:07:12+00:00"
     }
    ]
+  },
+  {
+   "id": "a12c644b9b6fe155",
+   "title": "Beyond Pixels: Grounding Video World Models with State-Centric Information",
+   "url": "http://arxiv.org/abs/2612.07837v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-04T17:17:02+00:00",
+   "summary": "Video world models are trained to predict future video frames from a stream of input actions, with the hope of unlocking fast, interactive and physics-accurate simulation environments from video data only. Many state-of-the-art world models rely on off-the-shelf VAE encoders of…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T04:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-07T04:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Alyx Liao",
+     "Vaclav Volhejn",
+     "Amelie Royer"
+    ]
+   }
   },
   {
    "id": "de326b3478915dcb",
@@ -1358,6 +1602,80 @@
     "stars": 0,
     "language": null,
     "topics": []
+   }
+  },
+  {
+   "id": "2783607a11e57da7",
+   "title": "Code-As-Policy Towards Agentic Generative Intelligence",
+   "url": "http://arxiv.org/abs/2612.06940v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-04T06:26:20+00:00",
+   "summary": "Visual generative models produce realistic images but often struggle with precise spatial and quantitative reasoning. Executable code offers complementary structural control but remains less suited to rendering photorealistic details. We investigate the potential and limitations…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T04:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-07T04:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Chengzu Li",
+     "Shasha Li",
+     "Seokhwan Kim"
+    ]
+   }
+  },
+  {
+   "id": "7d0037b17ad5a969",
+   "title": "OmniStage: Directable Video Generation by Routing Unaligned Appearance References to Coarse 3D Geometry",
+   "url": "http://arxiv.org/abs/2612.06925v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-04T06:09:14+00:00",
+   "summary": "Directable video generation requires models to natively incorporate independently supplied, unaligned appearance references for each foreground subject and the background while supporting precise scene and camera control. Existing multistage workflows pre-align references…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T04:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-07T04:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jiayi Wu",
+     "Zhimin Chen",
+     "Rui Zhao"
+    ]
    }
   },
   {
@@ -1662,6 +1980,44 @@
    }
   },
   {
+   "id": "0459cca7f9efeb7f",
+   "title": "IPE: Inverse Physics Engine for Video",
+   "url": "http://arxiv.org/abs/2612.06280v2",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T18:53:52+00:00",
+   "summary": "We present IPE (Inverse Physics Engine), a feed-forward network that recovers pixel-aligned dense maps of motion-governing physical properties directly from real videos without fitting a simulator to each scene. While static visual cues merely bound an attribute within a…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T04:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-07T04:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Nuo Chen",
+     "Bangya Liu",
+     "Jian Zhang"
+    ]
+   },
+   "flags": [
+    "duplicate_title"
+   ]
+  },
+  {
    "id": "1c0aaf4997710059",
    "title": "Destination XL joins Meta’s Muse as shoppers shift to AI",
    "url": "https://www.retaildive.com/news/destination-xl-joins-metas-muse-ai-shopping/875782",
@@ -1929,6 +2285,44 @@
     "language": "Go",
     "topics": []
    }
+  },
+  {
+   "id": "d88d341d8c0c8418",
+   "title": "Beyond Similarity: Rethinking Temporal Modeling for AI-Generated Video Detection",
+   "url": "http://arxiv.org/abs/2612.05826v2",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T14:40:18+00:00",
+   "summary": "As video generation models produce increasingly realistic frames, temporal relationships provide important forensic evidence beyond individual-frame appearance. Existing temporal detectors primarily characterize feature variations and similarities across frames, overlooking an…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T04:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-07T04:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Wei Shang",
+     "Zhiyuan Li",
+     "Jincheng Huang"
+    ]
+   },
+   "flags": [
+    "duplicate_title"
+   ]
   },
   {
    "id": "274641568371bfe1",
@@ -3508,9 +3902,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2070,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2644,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
@@ -3518,9 +3912,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3483,
-   "runs": 4,
-   "items_run": 60
+   "elapsed_ms": 3345,
+   "runs": 5,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3528,9 +3922,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2079,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2480,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3538,9 +3932,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1540,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1851,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3548,9 +3942,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7139,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 6748,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3558,9 +3952,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1047,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3568,9 +3962,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1393,
-   "runs": 4,
-   "items_run": 75
+   "elapsed_ms": 1805,
+   "runs": 5,
+   "items_run": 95
   },
   {
    "id": "retaildive",
@@ -3578,9 +3972,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1427,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1079,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3588,30 +3982,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1038,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 116,
+  "items": 128,
   "by_topic": {
-   "tooling": 20,
+   "tooling": 22,
+   "research": 20,
    "fashion": 16,
-   "research": 15,
    "retail": 15,
-   "ai-video": 10,
+   "ai-video": 12,
    "beauty": 8
   },
   "by_kind": {
-   "news": 69,
-   "paper": 27,
-   "repo": 20
+   "news": 72,
+   "paper": 34,
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
-  "title_duplicates": 0
+  "duplicates_in_run": 101,
+  "title_duplicates": 2
  },
- "updated_at": "2026-12-07T03:07:13+00:00",
+ "updated_at": "2026-12-07T04:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
