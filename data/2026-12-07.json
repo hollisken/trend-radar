@@ -397,6 +397,44 @@
    ]
   },
   {
+   "id": "aaf90a89a25aaa1d",
+   "title": "mlvlab/CovRAG",
+   "url": "https://github.com/mlvlab/CovRAG",
+   "publisher": "mlvlab",
+   "kind": "repo",
+   "published_at": "2026-12-07T03:48:15+00:00",
+   "summary": "[NeurIPS 2026] Official implementation of \"Retrieve What's Missing: Coverage-Maximizing Retrieval for Consistent Long Video Generation\"",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-07T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-07T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 3,
+    "language": "Python",
+    "topics": [
+     "long-video-generation",
+     "neurips2026",
+     "video-generation",
+     "world-model"
+    ]
+   }
+  },
+  {
    "id": "726f5155a67d96ca",
    "title": "Justin Bieber Teases Cozy SKYLRK Slo Pro Slip-On Sneaker",
    "url": "https://hypebeast.com/2026/12/justin-bieber-teases-cozy-skylrk-slo-pro-slip-on-sneaker",
@@ -4293,21 +4331,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2072,
-   "runs": 6,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17077,
+   "runs": 7,
    "items_run": 60
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3479,
-   "runs": 6,
+   "error": "http_429",
+   "elapsed_ms": 2214,
+   "runs": 7,
    "items_run": 90
   },
   {
@@ -4316,19 +4354,19 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2349,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2081,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 1031,
-   "runs": 6,
-   "items_run": 50
+   "error": "",
+   "elapsed_ms": 1573,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -4336,9 +4374,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7542,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 7239,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -4346,9 +4384,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1765,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1048,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -4356,9 +4394,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1383,
-   "runs": 6,
-   "items_run": 115
+   "elapsed_ms": 6146,
+   "runs": 7,
+   "items_run": 135
   },
   {
    "id": "retaildive",
@@ -4366,9 +4404,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1055,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -4376,15 +4414,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1038,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1039,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 143,
+  "items": 144,
   "by_topic": {
-   "tooling": 22,
+   "tooling": 23,
    "fashion": 21,
    "research": 20,
    "retail": 15,
@@ -4394,12 +4432,12 @@
   "by_kind": {
    "news": 87,
    "paper": 34,
-   "repo": 22
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 90,
+  "duplicates_in_run": 89,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-07T05:07:13+00:00",
+ "updated_at": "2026-12-07T06:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
