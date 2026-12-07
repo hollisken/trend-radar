@@ -3,6 +3,52 @@
  "date": "2026-12-07",
  "items": [
   {
+   "id": "fab93c2fd71afaa9",
+   "title": "Hydrogen Fire Halts Rotterdam Terminals, Cargo Delays Will Linger",
+   "url": "https://wwd.com/sourcing-journal/logistics/port-of-rotterdam-hydrogen-fire-terminals-close-reopen-cargo-delays-1239484668",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T22:37:01+00:00",
+   "summary": "Terminals at Europe's busiest port began resuming operations Monday in phases, with container backlogs expected to take about two days to clear.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T23:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T23:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c4473dc43da83d62",
+   "title": "Florence Pugh in Aquazzura, Vanessa Kirby in Louboutin and More Standout Shoe Looks at the ‘Avengers: Doomsday’ U.K. Fan Event",
+   "url": "https://wwd.com/footwear-news/shoe-trends/avengers-doomsday-fan-event-shoes-florence-pugh-aquazzura-1239484334",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T22:25:14+00:00",
+   "summary": "The latest installment of the Marvel Cinematic Universe is set for release on Dec. 18.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T23:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T23:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "f0befae9aa2a8db9",
    "title": "Kim Kardashian Turns the F1 Abu Dhabi Grand Prix Into a Family Affair Coordinating Shoes With Her Kids",
    "url": "https://wwd.com/footwear-news/shoe-trends/kim-kardashian-f1-abu-dhabi-grand-prix-chicago-saint-shoes-1239483730",
@@ -6880,9 +6926,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2564,
-   "runs": 22,
-   "items_run": 210
+   "elapsed_ms": 2772,
+   "runs": 23,
+   "items_run": 220
   },
   {
    "id": "arxiv_video",
@@ -6890,9 +6936,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3319,
-   "runs": 22,
-   "items_run": 315
+   "elapsed_ms": 3150,
+   "runs": 23,
+   "items_run": 330
   },
   {
    "id": "footwearnews",
@@ -6900,9 +6946,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2774,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 2795,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_tryon",
@@ -6910,9 +6956,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2017,
-   "runs": 22,
-   "items_run": 210
+   "elapsed_ms": 1636,
+   "runs": 23,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -6920,9 +6966,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6588,
-   "runs": 22,
-   "items_run": 210
+   "elapsed_ms": 6922,
+   "runs": 23,
+   "items_run": 220
   },
   {
    "id": "glossy",
@@ -6930,9 +6976,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 22,
-   "items_run": 440
+   "elapsed_ms": 1047,
+   "runs": 23,
+   "items_run": 460
   },
   {
    "id": "hypebeast",
@@ -6940,9 +6986,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 2064,
-   "runs": 22,
-   "items_run": 435
+   "elapsed_ms": 1499,
+   "runs": 23,
+   "items_run": 455
   },
   {
    "id": "retaildive",
@@ -6950,9 +6996,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1074,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "wwd",
@@ -6960,13 +7006,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1037,
+   "runs": 23,
+   "items_run": 230
   }
  ],
  "stats": {
-  "items": 240,
+  "items": 242,
   "by_topic": {
    "fashion": 37,
    "retail": 35,
@@ -6976,14 +7022,14 @@
    "ai-video": 12
   },
   "by_kind": {
-   "news": 178,
+   "news": 180,
    "paper": 34,
    "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-07T22:07:09+00:00",
+ "updated_at": "2026-12-07T23:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
