@@ -3,6 +3,89 @@
  "date": "2026-12-07",
  "items": [
   {
+   "id": "fba02fed8a24d191",
+   "title": "4 Key Takeaways on the Running Market From TRE 2026, From the Next Hot Category to Emerging Brands",
+   "url": "https://wwd.com/footwear-news/sneaker-news/the-running-event-2026-product-trends-1239483593",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-07T21:07:08+00:00",
+   "summary": "Supercritical foams will continue to spread, and a new category is beginning to emerge.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T21:07:06+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9bea803dd87cce27",
+   "title": "The Chicest Gifts Come Courtesy of Coach This Holiday Season, From the Tabby to the Brooklyn",
+   "url": "https://wwd.com/shop/shop-fashion/best-coach-bags-holiday-gifts-christmas-2026-1239465506",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T21:00:00+00:00",
+   "summary": "A curated edit of the American fashion house’s most desirable handbags (self-gifting encouraged).",
+   "topics": [],
+   "retrieved_at": "2026-12-07T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "68c288f2b3dae412",
+   "title": "Wall Street Sees Positive Vibes at Steve Madden",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/steve-madden-brand-new-silhouettes-ffany-footwear-tariff-1239482992",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-07T20:56:39+00:00",
+   "summary": "Wall Street analysts were positive about the new silhouettes for the Steve Madden brand during FFANY market week, but cautious over tariff headwinds.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T21:07:06+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T21:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "e78f2cedcc59b0c6",
    "title": "The Best Sneaker Gifts for Christmas to Impress Fashion Insiders and Sneakerheads Alike",
    "url": "https://wwd.com/shop/shop-shoes/best-sneaker-gifts-ideas-christmas-2026-shop-buy-online-1239385495",
@@ -6667,9 +6750,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2441,
-   "runs": 20,
-   "items_run": 190
+   "elapsed_ms": 2076,
+   "runs": 21,
+   "items_run": 200
   },
   {
    "id": "arxiv_video",
@@ -6677,9 +6760,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3504,
-   "runs": 20,
-   "items_run": 285
+   "elapsed_ms": 3477,
+   "runs": 21,
+   "items_run": 300
   },
   {
    "id": "footwearnews",
@@ -6687,9 +6770,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2440,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2733,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -6697,9 +6780,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1689,
-   "runs": 20,
-   "items_run": 190
+   "elapsed_ms": 1639,
+   "runs": 21,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -6707,9 +6790,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6948,
-   "runs": 20,
-   "items_run": 190
+   "elapsed_ms": 7027,
+   "runs": 21,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -6717,9 +6800,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1089,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1049,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -6727,9 +6810,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1410,
-   "runs": 20,
-   "items_run": 395
+   "elapsed_ms": 1389,
+   "runs": 21,
+   "items_run": 415
   },
   {
    "id": "retaildive",
@@ -6737,9 +6820,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1079,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -6747,13 +6830,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2823,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 232,
+  "items": 235,
   "by_topic": {
    "fashion": 35,
    "retail": 34,
@@ -6763,14 +6846,14 @@
    "ai-video": 12
   },
   "by_kind": {
-   "news": 170,
+   "news": 173,
    "paper": 34,
    "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-07T20:07:12+00:00",
+ "updated_at": "2026-12-07T21:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
