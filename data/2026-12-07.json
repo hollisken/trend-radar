@@ -3,6 +3,62 @@
  "date": "2026-12-07",
  "items": [
   {
+   "id": "1857ff14cd23e7dd",
+   "title": "How Voice AI Will Empower Front-Line Retail Workers in 2027",
+   "url": "https://wwd.com/sourcing-journal/industry-news/how-voice-ai-will-empower-front-line-retail-workers-1239480827",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T15:00:25+00:00",
+   "summary": "VoCoVo executives and new industry research highlight a shift toward human-led, AI-assisted stores focused on worker safety, tool consolidation and customer support.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-07T15:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T15:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "04aecc6e3fdf760d",
+   "title": "Retailers Facing Risks to Earnings Estimates Due to New Tariffs",
+   "url": "https://wwd.com/sourcing-journal/industry-news/retailers-face-risks-to-eps-estimates-due-to-new-tariffs-1239481396",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T15:00:00+00:00",
+   "summary": "Bank of America analysts said Carter’s, American Eagle Outfitters and Gap Inc. could see EPS estimates impacted.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-07T15:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T15:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "b173a9d2403b85b3",
    "title": "Bernard James Reimagines His Brooklyn Flagship as Business Gains Momentum",
    "url": "https://wwd.com/accessories-news/jewelry/bernard-james-reimagine-brooklyn-flagship-business-momentum-1239482569",
@@ -22,6 +78,34 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-07T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "125e4813b0b17551",
+   "title": "The North Face x SKIMS Winter 2026 Goes Undercover in Custom Camo",
+   "url": "https://hypebeast.com/2026/12/the-north-face-skims-winter-2026-collaboration-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T14:00:10+00:00",
+   "summary": "Summary The North Face and SKIMS have reunited for their third limited-edition collection, built for winterA camouflage print made exclusively for the collaboration leads an expanded color palette and new silhouettesThe pieces are designed as a layering system, running from…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-07T15:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T15:07:11+00:00"
     }
    ]
   },
@@ -5554,9 +5638,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2077,
-   "runs": 15,
-   "items_run": 140
+   "elapsed_ms": 2472,
+   "runs": 16,
+   "items_run": 150
   },
   {
    "id": "arxiv_video",
@@ -5564,9 +5648,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3480,
-   "runs": 15,
-   "items_run": 210
+   "elapsed_ms": 3397,
+   "runs": 16,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -5574,9 +5658,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2094,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2082,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -5584,9 +5668,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1677,
-   "runs": 15,
-   "items_run": 140
+   "elapsed_ms": 2269,
+   "runs": 16,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -5594,9 +5678,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7370,
-   "runs": 15,
-   "items_run": 140
+   "elapsed_ms": 7170,
+   "runs": 16,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -5604,9 +5688,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1081,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1278,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -5614,9 +5698,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1416,
-   "runs": 15,
-   "items_run": 295
+   "elapsed_ms": 1395,
+   "runs": 16,
+   "items_run": 315
   },
   {
    "id": "retaildive",
@@ -5624,9 +5708,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1053,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -5634,30 +5718,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3471,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1040,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 190,
+  "items": 193,
   "by_topic": {
+   "retail": 28,
    "tooling": 28,
    "fashion": 27,
-   "retail": 25,
    "research": 20,
    "beauty": 13,
    "ai-video": 12
   },
   "by_kind": {
-   "news": 129,
+   "news": 132,
    "paper": 34,
    "repo": 27
   },
   "rules_version": "1",
-  "duplicates_in_run": 104,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-07T14:07:12+00:00",
+ "updated_at": "2026-12-07T15:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
