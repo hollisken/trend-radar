@@ -3,6 +3,52 @@
  "date": "2026-12-07",
  "items": [
   {
+   "id": "a0c134cea186dffe",
+   "title": "A Twisted 1950s Murder Mystery Unfolds in Official Trailer of 'The Boys' Prequel 'Vought Rising'",
+   "url": "https://hypebeast.com/2026/12/amazon-mgm-studios-prime-video-vought-rising-jensen-ackles-the-boys-prequel-official-trailer-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T01:50:00+00:00",
+   "summary": "Summary Amazon Prime Video has debuted the first full trailer for 'The Boys' prequel 'Vought Rising' during CCXP Brazil and scheduled its premiere for March 3, 2027Jensen Ackles and Aya Cash reprise their roles as Soldier Boy and Stormfront in a 1950s murder mystery exploring…",
+   "topics": [],
+   "retrieved_at": "2026-12-07T02:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T02:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "32c2e8b5bd908b46",
+   "title": "Olivia Cooke Plays a Devout Nun Consumed by Obsession in Official Trailer for 'Visitation'",
+   "url": "https://hypebeast.com/2026/12/nicolas-pesce-olivia-cooke-devout-nun-consumed-by-obsession-official-trailer-horror-visitation-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T01:12:36+00:00",
+   "summary": "Summary The first official trailer has arrived for Nicolas Pesce's upcoming religious horror film 'Visitation,' starring Olivia CookeSet inside a secluded Catholic convent for exiled girls, the story follows a devout nun whose protectiveness over a newly arrived teenager spirals…",
+   "topics": [],
+   "retrieved_at": "2026-12-07T02:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T02:07:14+00:00"
+    }
+   ]
+  },
+  {
    "id": "28920d6aa326d7d5",
    "title": "Relic-Studios/ComfyUI-DWD-UltraFrame",
    "url": "https://github.com/Relic-Studios/ComfyUI-DWD-UltraFrame",
@@ -1320,6 +1366,41 @@
    }
   },
   {
+   "id": "6eb50599a4f77c46",
+   "title": "SMORE: Scene Modeling Regularization for Zero-Shot Video Restoration",
+   "url": "http://arxiv.org/abs/2612.06916v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-04T05:59:02+00:00",
+   "summary": "The success of image generative models in restoring degraded images has led to heightened interest in the use of generative priors for video restoration. However, video generative models demand a significantly larger scale of data and compute than image models, and applying an…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T02:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-07T02:07:14+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yujin Ham",
+     "Abhinau K. Venkataramanan",
+     "Hamid R. Sheikh"
+    ]
+   }
+  },
+  {
    "id": "cc6223c052a0484c",
    "title": "Glossy Podcast: Is holiday 2026 the tipping point for smart glasses?",
    "url": "https://www.glossy.co/podcasts/glossy-podcast-is-holiday-2026-the-tipping-point-for-smart-glasses",
@@ -1405,6 +1486,43 @@
      "retrieved_at": "2026-12-07T00:07:12+00:00"
     }
    ]
+  },
+  {
+   "id": "9a9c9d1cd8e61911",
+   "title": "TrajPhysBench: Simulation-Grounded, Trajectory-Level Evaluation of Physical Realism in Video Generation",
+   "url": "http://arxiv.org/abs/2612.06538v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T21:07:53+00:00",
+   "summary": "Video generators render scenes that look real, but whether their motion obeys physics is hard to measure: human studies are slow and categorical, and multimodal-LLM critics miss most of the glitches viewers catch. TrajPhysBench authors every test case in a physics simulator…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T02:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-07T02:07:14+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zerui Wang"
+    ]
+   }
   },
   {
    "id": "b7fc2a6b5e76ce68",
@@ -3362,9 +3480,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2063,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 3783,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3372,9 +3490,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3489,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 8383,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3382,9 +3500,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2085,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2204,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3392,9 +3510,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1519,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1687,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3402,9 +3520,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7171,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6923,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3412,9 +3530,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1064,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3422,9 +3540,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 3520,
-   "runs": 2,
-   "items_run": 36
+   "elapsed_ms": 1558,
+   "runs": 3,
+   "items_run": 55
   },
   {
    "id": "retaildive",
@@ -3432,9 +3550,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1043,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1045,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3442,30 +3560,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1039,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 111,
+  "items": 115,
   "by_topic": {
    "tooling": 19,
    "fashion": 16,
+   "research": 15,
    "retail": 15,
-   "research": 14,
-   "ai-video": 9,
+   "ai-video": 10,
    "beauty": 8
   },
   "by_kind": {
-   "news": 66,
-   "paper": 25,
+   "news": 68,
+   "paper": 27,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-07T01:07:11+00:00",
+ "updated_at": "2026-12-07T02:07:14+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
