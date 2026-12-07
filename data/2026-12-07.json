@@ -3,6 +3,264 @@
  "date": "2026-12-07",
  "items": [
   {
+   "id": "b173a9d2403b85b3",
+   "title": "Bernard James Reimagines His Brooklyn Flagship as Business Gains Momentum",
+   "url": "https://wwd.com/accessories-news/jewelry/bernard-james-reimagine-brooklyn-flagship-business-momentum-1239482569",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T14:04:00+00:00",
+   "summary": "The independent fine jeweler has invested more than $200,000 in his Greenpoint boutique as he sees a burgeoning custom business and further international distribution.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dd8384a66f680174",
+   "title": "‘Saturday Night Live’ and the New York or Nowhere Brand Meet Again",
+   "url": "https://wwd.com/business-news/retail/saturday-night-live-new-york-or-nowhere-collaborate-again-1239482639",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T14:00:00+00:00",
+   "summary": "Kenan Thompson is the face of the new SNL-NYON collaboration.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c6eaf08992953e4d",
+   "title": "EXCLUSIVE: MGK and Dossier to Expand ‘Lost Americana’ Partnership With New Size and Scent Diffuser",
+   "url": "https://wwd.com/pop-culture/celebrity-news/mgk-dossier-expand-lost-americana-partnership-1239480635",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T14:00:00+00:00",
+   "summary": "The musician and fragrance band first co-created and launched the unisex scent in October 2025.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c6af3db0a286f56a",
+   "title": "Consumer spending beyond the holidays",
+   "url": "https://www.retaildive.com/news/consumer-discretionary-spending-behavior-beyond-holiday-season-inflation-budgets/875997",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-07T14:00:00+00:00",
+   "summary": "In 2027, retailers can expect more middle-income households to tighten their belts, as the cost of living rises without much economic momentum.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-07T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b843f687034b2b8a",
+   "title": "Brock, Fouquet’s Team on Collaborative Capsule",
+   "url": "https://wwd.com/fashion-news/designer-luxury/brock-fouquets-collaborative-capsule-pajamas-lingerie-1239481873",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T14:00:00+00:00",
+   "summary": "Kris Brock's new label has teamed with New York luxury hotel Fouquet's on a fun and flirty capsule collection.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-07T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9f0084507c4b4034",
+   "title": "On the Line: The Aftermath of Bangladesh’s Wage Protests",
+   "url": "https://wwd.com/sourcing-journal/sustainability/on-the-line-bangladesh-wage-protests-amazon-procurement-1239482377",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T14:00:00+00:00",
+   "summary": "Also in this edition: Next Level Apparel joins Anker Research Institute and union leaders from more than a dozen countries are urging governments to cut public procurement ties with Amazon.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9443b1f8b21b15eb",
+   "title": "Sally Beauty teams with Uber for value-focused holiday campaign",
+   "url": "https://www.retaildive.com/news/sally-beauty-teams-with-uber-for-value-focused-holiday-campaign/876403",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-07T14:00:00+00:00",
+   "summary": "The effort includes co-branded vehicles that will drive the streets of Los Angeles and a promotion offering $10 off a ride to one of the retailer’s stores.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8c0a5e73e69d0633",
+   "title": "Khaite Pre-Fall 2027: Transitional Tensions",
+   "url": "https://wwd.com/runway/pre-fall-2027/new-york/khaite/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T14:00:00+00:00",
+   "summary": "Khaite's Catherine Holstein's feminine baby-doll dressing, Victorian influences, sharp against fluid separates and slick accessories made for a standout pre-fall mix.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2d2b807f8005f120",
+   "title": "Swarovski Ups Luxury Ambitions With Lab-Grown Diamonds, Immersive Champs-Élysées Store",
+   "url": "https://wwd.com/business-news/retail/swarovski-champs-elysees-flagship-lab-grown-diamonds-1239483151",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T13:16:02+00:00",
+   "summary": "The Paris flagship opening is the latest move in the crystal maker's push into luxury, as it expands its jewelry offer and courts younger consumers.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "68bae4800521907c",
+   "title": "Galeries Lafayette Group Names Natacha Raab to Head Louis Pion and Royal Quartz",
+   "url": "https://wwd.com/business-news/human-resources/galeries-lafayette-natacha-raab-ceo-watch-jewelry-brands-1239483174",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T13:10:27+00:00",
+   "summary": "The company has tapped the longtime LVMH veteran to drive watch and jewelry growth.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T14:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "d36bcd04d7aecf91",
    "title": "How Popflex Is Applying Its Activewear Expertise to Denim",
    "url": "https://wwd.com/sourcing-journal/sj-denim/popflex-activewear-superstretch-denim-cassey-ho-1239482811",
@@ -98,6 +356,45 @@
      "retrieved_at": "2026-12-07T13:07:14+00:00"
     }
    ]
+  },
+  {
+   "id": "fe47cec2458d1176",
+   "title": "imagine-art/cli",
+   "url": "https://github.com/imagine-art/cli",
+   "publisher": "imagine-art",
+   "kind": "repo",
+   "published_at": "2026-12-07T12:04:08+00:00",
+   "summary": "Official ImagineArt CLI: AI image, video and music generation from your terminal, plus one-command MCP setup for Claude Code, Cursor and Codex.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-07T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-07T14:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 6,
+    "language": "Shell",
+    "topics": [
+     "ai",
+     "ai-art",
+     "ai-image-generator",
+     "ai-video-generator",
+     "claude-code"
+    ]
+   }
   },
   {
    "id": "c8bffd5e265bba1e",
@@ -5257,9 +5554,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6205,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 2077,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -5267,9 +5564,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 5376,
-   "runs": 14,
-   "items_run": 195
+   "elapsed_ms": 3480,
+   "runs": 15,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -5277,9 +5574,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2220,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2094,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -5287,9 +5584,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1647,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 1677,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -5297,9 +5594,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7124,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 7370,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -5307,9 +5604,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1081,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -5317,9 +5614,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1378,
-   "runs": 14,
-   "items_run": 275
+   "elapsed_ms": 1416,
+   "runs": 15,
+   "items_run": 295
   },
   {
    "id": "retaildive",
@@ -5327,9 +5624,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1072,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -5337,30 +5634,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 3471,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 179,
+  "items": 190,
   "by_topic": {
-   "tooling": 27,
-   "fashion": 25,
-   "retail": 24,
+   "tooling": 28,
+   "fashion": 27,
+   "retail": 25,
    "research": 20,
-   "ai-video": 12,
-   "beauty": 12
+   "beauty": 13,
+   "ai-video": 12
   },
   "by_kind": {
-   "news": 119,
+   "news": 129,
    "paper": 34,
-   "repo": 26
+   "repo": 27
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 104,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-07T13:07:14+00:00",
+ "updated_at": "2026-12-07T14:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
