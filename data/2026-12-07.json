@@ -3,6 +3,152 @@
  "date": "2026-12-07",
  "items": [
   {
+   "id": "e09c17a17468d587",
+   "title": "Why retail is positioned to win the flexible credential opportunity",
+   "url": "https://www.retaildive.com/spons/why-retail-is-positioned-to-win-the-flexible-credential-opportunity-2/876465",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-07T10:00:00+00:00",
+   "summary": "Shoppers juggle debit, credit and BNPL. Here’s why retail is poised to win with one flexible card.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-07T10:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T10:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7d21d5b044d6b1b2",
+   "title": "Memflation, AI and the slow death of BYOD: 5 mobility trends for 2027",
+   "url": "https://www.retaildive.com/spons/memflation-ai-and-the-slow-death-of-byod-5-mobility-trends-for-2027/875810",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-07T10:00:00+00:00",
+   "summary": "Memflation, AI and the end of BYOD: the 5 mobility trends reshaping device strategy in 2027.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T10:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T10:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2a6aa98b1d4c4758",
+   "title": "The permitting maze behind EV charging rollouts: What retailers need to know before breaking ground",
+   "url": "https://www.retaildive.com/spons/the-permitting-maze-behind-ev-charging-rollouts-what-retailers-need-to-kno/874159",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-07T10:00:00+00:00",
+   "summary": "Four property types are ready for EV chargers now. Utility capacity is where to start.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-07T10:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T10:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4f774eb2d2cbf7a8",
+   "title": "liveswap/awesome-live-face-swap",
+   "url": "https://github.com/liveswap/awesome-live-face-swap",
+   "publisher": "liveswap",
+   "kind": "repo",
+   "published_at": "2026-12-07T09:19:31+00:00",
+   "summary": "2026 curated directory of real-time webcam AI face swap tools (cloud no-GPU & local open-source), live anime filters, virtual try-on, virtual camera routing, OBS 16:9/9:16 templates & lip-sync calibration tools.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-07T10:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-07T10:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "HTML",
+    "topics": [
+     "ai-avatar",
+     "ai-face-swap",
+     "ai-webcam",
+     "anime-filter",
+     "awesome"
+    ]
+   }
+  },
+  {
+   "id": "cda3689ce2526050",
+   "title": "TOMYTEC Turns 1/64 Die-Cast Cars Into Endless Highway Cruisers",
+   "url": "https://hypebeast.com/2026/12/tomica-limited-vintage-desktop-cruise-01-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T09:13:51+00:00",
+   "summary": "Summary A motorized belt and overhead LEDs simulate endless tunnel driving.Controls on the front adjust belt speed, direction, and six LED colors.Pre-orders open December 10 for $67 USD before August 2027 Release. Japanese model and hobby manufacturer TOMYTEC is bringing motion…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-07T10:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T10:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "5115207f93ca4424",
    "title": "Marvel Armors Up the adidas Adizero Electric II \"Dr. Doom\"",
    "url": "https://hypebeast.com/2026/12/marvel-adidas-adizero-electric-ii-dr-doom-kh5536-release-info",
@@ -4958,9 +5104,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2405,
-   "runs": 10,
-   "items_run": 90
+   "elapsed_ms": 2076,
+   "runs": 11,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -4968,9 +5114,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3854,
-   "runs": 10,
-   "items_run": 135
+   "elapsed_ms": 3488,
+   "runs": 11,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -4978,9 +5124,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2200,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2082,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
@@ -4988,18 +5134,18 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1552,
-   "runs": 10,
-   "items_run": 90
+   "elapsed_ms": 1843,
+   "runs": 11,
+   "items_run": 100
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 7064,
-   "runs": 10,
+   "error": "http_403",
+   "elapsed_ms": 6199,
+   "runs": 11,
    "items_run": 100
   },
   {
@@ -5008,9 +5154,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1061,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -5018,9 +5164,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1587,
-   "runs": 10,
-   "items_run": 195
+   "elapsed_ms": 2675,
+   "runs": 11,
+   "items_run": 215
   },
   {
    "id": "retaildive",
@@ -5028,9 +5174,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1057,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -5038,30 +5184,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1053,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 168,
+  "items": 173,
   "by_topic": {
-   "tooling": 25,
+   "tooling": 26,
    "fashion": 24,
-   "retail": 21,
+   "retail": 24,
    "research": 20,
    "ai-video": 12,
    "beauty": 12
   },
   "by_kind": {
-   "news": 110,
+   "news": 114,
    "paper": 34,
-   "repo": 24
+   "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 105,
+  "duplicates_in_run": 100,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-07T09:07:11+00:00",
+ "updated_at": "2026-12-07T10:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
