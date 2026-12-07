@@ -3,6 +3,116 @@
  "date": "2026-12-07",
  "items": [
   {
+   "id": "92aa599c172a1c86",
+   "title": "Nike and Zellerfeld Revive the 3D-Printed AIRMAX 1000.3 in “Oat”",
+   "url": "https://hypebeast.com/2026/12/nike-zellerfeld-airmax-1000-3-oat-arctic-green-jv2916-002-collaboration-official-images-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T06:55:23+00:00",
+   "summary": "Name: Nike x Zellerfeld AIRMAX 1000.3 \"OatColorway: Oat/Arctic GreenSKU: JV2916-002MSRP: $180 USDRelease Date: December 10 (Zellerfeld), December 16 (SNKRS)Where to Buy: Zellerfeld, Nike SNKRSNike and Zellerfeld bring the evolution of the 3D-printed AIRMAX 1000 full circle with…",
+   "topics": [],
+   "retrieved_at": "2026-12-07T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T07:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "02dd94a4d9d22788",
+   "title": "Paint Meets Print on the New GALLERY DEPT. x OTW by Vans Collaboration",
+   "url": "https://hypebeast.com/2026/12/gallery-dept-otw-by-vans-authentic-44-checkerboard-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T06:42:10+00:00",
+   "summary": "Name: GALLERY DEPT x OTW by VANS AUTHENTIC 44 “Checkerboard”Colorway: Black/White CheckerboardSKU: TBCMSRP: TBCRelease Date: December 10Where to Buy: ABC-MARTGALLERY DEPT. and OTW by Vans are joining forces once again with a fresh take on the Authentic 44. Led by Josué Thomas…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-07T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T07:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2bc48f1ef1070793",
+   "title": "MAAP and UP THERE Celebrate Melbourne Cycling Culture With Second Collaborative Capsule",
+   "url": "https://hypebeast.com/2026/12/maap-up-there-celebrate-melbourne-cycling-culture-second-collaborative-capsule-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T06:35:55+00:00",
+   "summary": "Summary Melbourne-based cycling label MAAP and sneaker boutique UP THERE have reunited for their second collaborative capsule paying tribute to their shared home cityInspired by nine iconic local rides, climbs, and loops—including Kinglake, Mt Pleasant, Beach Rd, and Yarra…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.67
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-07T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T07:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6b3848d136f06f01",
+   "title": "KOWGA and ALPHA INDUSTRIES Reimagine the CWU-45/P With a Reversible Design",
+   "url": "https://hypebeast.com/2026/12/kowga-x-alpha-industries-cwu-45-p-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T06:10:08+00:00",
+   "summary": "KOWGA, the label helmed by Kasumi Kouga, and iconic American military brand ALPHA INDUSTRIES are teaming up to release a collaborative take on the CWU-45/P. Based on the US military flight jacket, the ALPHA x KOWGA CWU-45/P retains the rugged appeal of the original while adding…",
+   "topics": [],
+   "retrieved_at": "2026-12-07T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T07:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "fa7f9f80123a04ec",
    "title": "EXCLUSIVE: Lamborghini Teams With Sprayground on New Bag Collection",
    "url": "https://wwd.com/fashion-news/fashion-scoops/lamborghini-sprayground-bag-collection-launch-1239482152",
@@ -4331,22 +4441,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17077,
-   "runs": 7,
-   "items_run": 60
+   "error": "",
+   "elapsed_ms": 2409,
+   "runs": 8,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 2214,
-   "runs": 7,
-   "items_run": 90
+   "error": "",
+   "elapsed_ms": 3479,
+   "runs": 8,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -4354,9 +4464,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2081,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2080,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -4364,9 +4474,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1573,
-   "runs": 7,
-   "items_run": 60
+   "elapsed_ms": 1763,
+   "runs": 8,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -4374,9 +4484,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7239,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 6925,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -4384,9 +4494,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1051,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -4394,9 +4504,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 6146,
-   "runs": 7,
-   "items_run": 135
+   "elapsed_ms": 1371,
+   "runs": 8,
+   "items_run": 155
   },
   {
    "id": "retaildive",
@@ -4404,9 +4514,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1068,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -4414,30 +4524,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1037,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 144,
+  "items": 148,
   "by_topic": {
-   "tooling": 23,
+   "tooling": 24,
    "fashion": 21,
    "research": 20,
-   "retail": 15,
+   "retail": 16,
    "ai-video": 12,
    "beauty": 12
   },
   "by_kind": {
-   "news": 87,
+   "news": 91,
    "paper": 34,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 89,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-07T06:07:10+00:00",
+ "updated_at": "2026-12-07T07:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
