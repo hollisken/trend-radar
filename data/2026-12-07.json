@@ -3,6 +3,126 @@
  "date": "2026-12-07",
  "items": [
   {
+   "id": "e78f2cedcc59b0c6",
+   "title": "The Best Sneaker Gifts for Christmas to Impress Fashion Insiders and Sneakerheads Alike",
+   "url": "https://wwd.com/shop/shop-shoes/best-sneaker-gifts-ideas-christmas-2026-shop-buy-online-1239385495",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T19:55:50+00:00",
+   "summary": "From Nike Air Jordan to Bombas socks, here’s how to win over the sneakerhead in your life.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T20:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T20:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c4e55c3c465af208",
+   "title": "Bluestar Tasks O5 Group With Growing Hurley, Scotch & Soda",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/bluestar-o5group-hurley-scotch-soda-1239483566",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T19:31:35+00:00",
+   "summary": "The new licensing deal is expected to enhance the brands’ product offerings and retail growth.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T20:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T20:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0158e0a43086ddfa",
+   "title": "Kallmeyer Pre-Fall 2027: Instinctive Dress",
+   "url": "https://wwd.com/runway/pre-fall-2027/new-york/kallmeyer/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T19:15:45+00:00",
+   "summary": "Daniella Kallmeyer explored the virtues of spontaneous dressing, bringing a sense of personal history to even her most familiar wardrobe staples.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T20:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T20:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e1fe5e2b18e1c6d8",
+   "title": "Orlebar Brown Creates Special-Edition Bulldog Swim Shorts for 45 Park Lane Hotel in London",
+   "url": "https://wwd.com/menswear-news/mens-lifestyle/orlebar-brown-new-bulldog-swim-shorts-45-park-lane-hotel-1239483884",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T19:11:19+00:00",
+   "summary": "The shorts were inspired by the hotel's swimming pool and spa mosaic.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T20:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T20:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "75920c7e4b966263",
+   "title": "Simkhai Pre-Fall 2027: Merchant Instincts",
+   "url": "https://wwd.com/runway/pre-fall-2027/new-york/jonathan-simkhai/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T19:10:23+00:00",
+   "summary": "Jonathan Simkhai’s retail acumen and fascination with materiality informed a collection inspired by coastal living.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T20:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T20:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "3060bb5a7bde806a",
    "title": "Pharrell Williams’ Adidas Jellyfish Debuts Two New Brown Colorways Days After Miami Art Basel Activation",
    "url": "https://wwd.com/footwear-news/sneaker-news/pharrell-adidas-jellyfish-brown-green-yellow-release-date-1239483923",
@@ -6547,9 +6667,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 5555,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 2441,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -6557,9 +6677,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2675,
-   "runs": 19,
-   "items_run": 270
+   "elapsed_ms": 3504,
+   "runs": 20,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -6567,9 +6687,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2783,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2440,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -6577,9 +6697,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1685,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 1689,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "github_video",
@@ -6587,9 +6707,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7114,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 6948,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -6597,9 +6717,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1089,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -6607,9 +6727,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1384,
-   "runs": 19,
-   "items_run": 375
+   "elapsed_ms": 1410,
+   "runs": 20,
+   "items_run": 395
   },
   {
    "id": "retaildive",
@@ -6617,9 +6737,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1068,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -6627,15 +6747,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1038,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1040,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 227,
+  "items": 232,
   "by_topic": {
-   "fashion": 34,
+   "fashion": 35,
    "retail": 34,
    "tooling": 29,
    "research": 20,
@@ -6643,14 +6763,14 @@
    "ai-video": 12
   },
   "by_kind": {
-   "news": 165,
+   "news": 170,
    "paper": 34,
    "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 102,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-07T19:07:08+00:00",
+ "updated_at": "2026-12-07T20:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
