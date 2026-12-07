@@ -3,6 +3,172 @@
  "date": "2026-12-07",
  "items": [
   {
+   "id": "6b25c9b51e47bfdf",
+   "title": "Sabrina Carpenter Embraces Dior’s Mesh Hybrid Shoe Look at Pre-Fall 2027 Show",
+   "url": "https://wwd.com/footwear-news/shoe-trends/sabrina-carpenter-dior-shoes-pre-fall-2027-show-1239483216",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T16:02:28+00:00",
+   "summary": "Carpenter wore a unique footwear design straight from the runway at the house's recent show in Dublin.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T16:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T16:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4a44da3c9e9e62fd",
+   "title": "BPD Recreates Dolly Parton’s Iconic Denim Looks for Broadway Production",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/bpd-recreates-dolly-parton-acid-wash-denim-for-broadway-1239480654",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T16:00:00+00:00",
+   "summary": "The washhouse relied on “old school processes” to achieve the bold look.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T16:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T16:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7e887bc83f63e6ee",
+   "title": "Macy’s Redesigned Delivery Network Is Blunting Fuel Costs",
+   "url": "https://wwd.com/sourcing-journal/logistics/macys-delivery-network-fulfillment-fuel-costs-margins-q3-earnings-1239483358",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T15:55:33+00:00",
+   "summary": "Delivery and fulfillment savings drove much of Macy's 40-basis-point underlying Q3 gross margin gain, even as fuel costs ran millions above forecasts.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T16:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T16:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5117f8c341c970c4",
+   "title": "Zendaya Co-Signs Bleached Eyebrows at ‘Dune: Part Three’ Berlin Event",
+   "url": "https://wwd.com/pop-culture/celebrity-news/zendaya-bleached-nude-eyebrows-dune-part-three-berlin-1239483307",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T15:54:07+00:00",
+   "summary": "The 30-year-old actress was the latest star to sport lighter brows, applied with makeup rather than dye.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T16:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T16:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2b27bc8860ca1b32",
+   "title": "Cyber Week Was A Wake-Up Call For Agentic Commerce",
+   "url": "https://wwd.com/sourcing-journal/industry-news/cyber-week-agentic-commerce-black-friday-sales-1239480868",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T15:33:12+00:00",
+   "summary": "AI-led searches still represent a small share of overall activity.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T16:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T16:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bdb7e6d73b944fa3",
+   "title": "Hilary Duff, Raye, Cardi B and More Lead the Fashion Front on the Variety Hitmakers Red Carpet",
+   "url": "https://wwd.com/pop-culture/celebrity-news/variety-hitmakers-2026-celebrity-red-carpet-style-raye-1239483283",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T15:29:38+00:00",
+   "summary": "Rosalía, Slayyyter and other stars wore pieces by Torishéju, Morphew Atelier and more.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-07T16:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T16:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1fb40e9b7b1b16f0",
+   "title": "Taylor Swift, Michelle Pfeiffer, Olivia Wilde and Zendaya Could Mark Career Milestones at the 2027 Golden Globes",
+   "url": "https://wwd.com/pop-culture/celebrity-news/golden-globes-2027-nominations-1239483308",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T15:20:40+00:00",
+   "summary": "From Zendaya’s double nomination to the nine nods for Christopher Nolan’s “The Odyssey,” here’s a breakdown of the 2027 Golden Globe nominees across film, television and podcasting.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T16:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T16:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "1857ff14cd23e7dd",
    "title": "How Voice AI Will Empower Front-Line Retail Workers in 2027",
    "url": "https://wwd.com/sourcing-journal/industry-news/how-voice-ai-will-empower-front-line-retail-workers-1239480827",
@@ -5638,9 +5804,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2472,
-   "runs": 16,
-   "items_run": 150
+   "elapsed_ms": 2083,
+   "runs": 17,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -5648,9 +5814,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3397,
-   "runs": 16,
-   "items_run": 225
+   "elapsed_ms": 3474,
+   "runs": 17,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -5658,9 +5824,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2082,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2674,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -5668,9 +5834,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2269,
-   "runs": 16,
-   "items_run": 150
+   "elapsed_ms": 1580,
+   "runs": 17,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -5678,9 +5844,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7170,
-   "runs": 16,
-   "items_run": 150
+   "elapsed_ms": 7180,
+   "runs": 17,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -5688,9 +5854,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1278,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1050,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -5698,9 +5864,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1395,
-   "runs": 16,
-   "items_run": 315
+   "elapsed_ms": 1547,
+   "runs": 17,
+   "items_run": 335
   },
   {
    "id": "retaildive",
@@ -5708,9 +5874,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1058,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -5718,30 +5884,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2714,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 193,
+  "items": 200,
   "by_topic": {
+   "fashion": 28,
    "retail": 28,
    "tooling": 28,
-   "fashion": 27,
    "research": 20,
    "beauty": 13,
    "ai-video": 12
   },
   "by_kind": {
-   "news": 132,
+   "news": 139,
    "paper": 34,
    "repo": 27
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-07T15:07:11+00:00",
+ "updated_at": "2026-12-07T16:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
