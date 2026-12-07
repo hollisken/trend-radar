@@ -3,6 +3,103 @@
  "date": "2026-12-07",
  "items": [
   {
+   "id": "d36bcd04d7aecf91",
+   "title": "How Popflex Is Applying Its Activewear Expertise to Denim",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/popflex-activewear-superstretch-denim-cassey-ho-1239482811",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T13:00:00+00:00",
+   "summary": "Popflex built its business on activewear, but its next growth opportunity may be in denim.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T13:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T13:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bcb6c25364e27bc8",
+   "title": "Mexico Was Spared From New Section 301 Tariffs—For Now. Does That Give it a Leg Up on the Competition?",
+   "url": "https://wwd.com/sourcing-journal/trade/mexico-section-301-tariffs-excess-capacity-ustr-trade-1239482406",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-07T13:00:00+00:00",
+   "summary": "Mexico and Norway were the sole two economies out of 16 investigated by the USTR to avoid a proposal of new, double-digit duties.",
+   "topics": [],
+   "retrieved_at": "2026-12-07T13:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T13:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "062202d8b5d7f607",
+   "title": "Everything Dropping at Palace This Week",
+   "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-3-drop-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T12:30:16+00:00",
+   "summary": "Summary Palace Skateboards is back with another holiday drop built around cold-weather layersPolartec 200 fleece anchors a rugby crew and a zip hood, alongside a new Oval PufferA \"Dr Palace\" graphic runs across a trucker hat and a T-shirt offered in five colorways Palace…",
+   "topics": [],
+   "retrieved_at": "2026-12-07T13:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T13:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0f6e29418a850183",
+   "title": "Palace Skateboards and Carhartt WIP Reunite for Heavyweight Holiday '26 Capsule",
+   "url": "https://hypebeast.com/2026/12/palace-skateboards-carhartt-wip-reunite-holiday-26-capsule-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-07T12:15:22+00:00",
+   "summary": "Summary Palace Skateboards and Carhartt WIP have unveiled their second collaborative collection featuring heavyweight staples for Holiday '26Cut from classic denim and Dearborn Canvas with Cordura® reinforcements, the range includes the OG Chore Coat, Milter Jacket, Double Knee…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-07T13:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-07T13:07:14+00:00"
+    }
+   ]
+  },
+  {
    "id": "c8bffd5e265bba1e",
    "title": "A. Lange & Söhne Reveals a Fifth Odysseus Model, This Time in Platinum",
    "url": "https://hypebeast.com/2026/12/a-lange-sohne-odysseus-platinum-limited-edition-ref-363-025f-release-info",
@@ -5160,9 +5257,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2077,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 6205,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
@@ -5170,9 +5267,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3488,
-   "runs": 13,
-   "items_run": 180
+   "elapsed_ms": 5376,
+   "runs": 14,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -5180,9 +5277,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2246,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2220,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -5190,9 +5287,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2007,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 1647,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -5200,9 +5297,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6695,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 7124,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -5210,9 +5307,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1051,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -5220,9 +5317,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1259,
-   "runs": 13,
-   "items_run": 255
+   "elapsed_ms": 1378,
+   "runs": 14,
+   "items_run": 275
   },
   {
    "id": "retaildive",
@@ -5230,9 +5327,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1066,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1059,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -5240,30 +5337,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1041,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1039,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 175,
+  "items": 179,
   "by_topic": {
    "tooling": 27,
-   "fashion": 24,
+   "fashion": 25,
    "retail": 24,
    "research": 20,
    "ai-video": 12,
    "beauty": 12
   },
   "by_kind": {
-   "news": 115,
+   "news": 119,
    "paper": 34,
    "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 115,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-07T12:07:12+00:00",
+ "updated_at": "2026-12-07T13:07:14+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
