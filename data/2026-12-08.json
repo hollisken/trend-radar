@@ -3,6 +3,52 @@
  "date": "2026-12-08",
  "items": [
   {
+   "id": "cf79c1eb24bec2a2",
+   "title": "EXCLUSIVE: Chanel to Repeat Matthieu Blazy’s Métiers d’Art Show in Thailand",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/chanel-matthieu-blazy-metiers-dart-repeat-show-thailand-1239483242",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-08T06:00:00+00:00",
+   "summary": "The show reprising the Métiers d'Art 2027 collection will be held on May 25.",
+   "topics": [],
+   "retrieved_at": "2026-12-08T06:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T06:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ac167def79c034d8",
+   "title": "Hiroshi Fujiwara and CAREERING Expand \"HF\" Line With Pyramid Studs Ring",
+   "url": "https://hypebeast.com/2026/12/hiroshi-fujiwara-careering-hf010-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T05:37:15+00:00",
+   "summary": "Summary Hiroshi Fujiwara and CAREERING expand their \"HF\" series with the new HF010 ring.The accessory features sharp pyramid studs and a fragment design logo on the back.It officially released on December 7, 2026, through CAREERING. Hiroshi Fujiwara and Japanese jewelry label…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T06:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T06:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "df2885998d3e8900",
    "title": "EXCLUSIVE: Leather Brand Arma Acquires Kassl Editions, With First Collaboration to Launch in 2027",
    "url": "https://wwd.com/business-news/business-features/leather-brand-arma-buys-kassl-editions-collaboration-2027-1239483765",
@@ -4851,9 +4897,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2371,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2070,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -4861,9 +4907,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3590,
-   "runs": 6,
-   "items_run": 90
+   "elapsed_ms": 3483,
+   "runs": 7,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -4871,9 +4917,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2211,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2080,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -4881,9 +4927,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1670,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1680,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -4891,9 +4937,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6902,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 6932,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -4901,9 +4947,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1453,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1048,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -4911,9 +4957,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1296,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1377,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "retaildive",
@@ -4921,9 +4967,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1048,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -4931,13 +4977,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1037,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 158,
+  "items": 160,
   "by_topic": {
    "research": 27,
    "tooling": 20,
@@ -4947,14 +4993,14 @@
    "fashion": 14
   },
   "by_kind": {
-   "news": 89,
+   "news": 91,
    "paper": 48,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 93,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-08T05:07:09+00:00",
+ "updated_at": "2026-12-08T06:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
