@@ -3,6 +3,224 @@
  "date": "2026-12-08",
  "items": [
   {
+   "id": "fc2e6a195557baea",
+   "title": "Judi Dench, Emerald Fennell Win Big at ‘A Rabbit’s Foot’ Magazine’s Debut Awards Ceremony in London",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/judi-dench-emerald-fennell-win-rabbits-foot-awards-london-1239485372",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-08T18:03:27+00:00",
+   "summary": "The independent magazine brought together figures from fashion and film to mark the launch of its 17th issue and its first performance awards.",
+   "topics": [],
+   "retrieved_at": "2026-12-08T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e3f1550d7c351d00",
+   "title": "Taiwan Trade Gap Widens as US Deficit Climbs in October",
+   "url": "https://wwd.com/sourcing-journal/trade/taiwan-trade-gap-widens-as-u-s-deficit-rises-in-october-1239485303",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-08T17:35:52+00:00",
+   "summary": "The U.S. trade deficit in goods and services widened by 15 percent in October to $120.3 billion.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "78ca0e7cad324702",
+   "title": "DSW stumbles as consumers drag their feet",
+   "url": "https://www.retaildive.com/news/dsw-footwear-sales-stumble-consumers-drag-feet-Q3/876673",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-08T17:32:00+00:00",
+   "summary": "At the shoe retailer, a warm autumn cut into normally robust Q3 boot sales, while cautious discretionary spending undermined footwear in general.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9fa1b8fd5dabcbb4",
+   "title": "Best Buy’s new music, collectibles shops expand experiential strategy",
+   "url": "https://www.retaildive.com/news/best-buy-new-music-collectibles-shops-expand-experiential-strategy/876685",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-08T17:23:00+00:00",
+   "summary": "The retailer — focused on elevating experience under CEO Jason Bonfig — is growing its efforts in trading cards with a WeTheHobby partnership.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-08T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "883a8b7f8d24aa47",
+   "title": "Nike’s Classic Air Max Sneaker Is Getting New Premium Styles for Valentine’s Day",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-max-90-premium-valentines-day-2027-release-date-1239485432",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-08T17:19:12+00:00",
+   "summary": "The Air Max 90 gets covered in subtle candy heart patterns ahead of the holiday.",
+   "topics": [],
+   "retrieved_at": "2026-12-08T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T18:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "be241581911827e4",
+   "title": "The Best Diamond Tennis Necklaces, From Understated Strands to Future Heirlooms",
+   "url": "https://wwd.com/shop/shop-fashion/best-diamond-tennis-necklaces-buy-online-1239485324",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-08T17:17:01+00:00",
+   "summary": "A lesson in buying diamonds wisely, complete with the chicest styles to shop across carat weights, settings, and price points.",
+   "topics": [],
+   "retrieved_at": "2026-12-08T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "76c553220f9f53a1",
+   "title": "Famous Footwear to close 50 stores by the end of the year",
+   "url": "https://www.retaildive.com/news/famous-footwear-to-close-50-stores-caleres-q3/876680",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-08T17:11:00+00:00",
+   "summary": "Parent company Caleres has been working with an external partner to improve the brand’s financial performance, executives said on an earnings call.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "033c7a0b608819e6",
+   "title": "Adidas and Rick Owens Reissue the Mastodon Sneaker 10 Years After Its Debut",
+   "url": "https://wwd.com/footwear-news/sneaker-news/adidas-rick-owens-mstdn-pro-10y-release-date-1239485417",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-08T17:10:54+00:00",
+   "summary": "The shoe will be released in a limited run of only 1,000 and each pair will be numbered.",
+   "topics": [],
+   "retrieved_at": "2026-12-08T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T18:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T18:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "4ceffcaf2dd7dc97",
    "title": "New Initiative Seeks to Boost European Flax Linen and Hemp in Fashion",
    "url": "https://wwd.com/sourcing-journal/sj-denim/new-initiative-to-boost-european-flax-linen-hemp-1239483578",
@@ -6705,9 +6923,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2445,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2074,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
@@ -6715,9 +6933,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3706,
-   "runs": 11,
-   "items_run": 165
+   "elapsed_ms": 3497,
+   "runs": 12,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -6725,9 +6943,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2641,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2447,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -6735,9 +6953,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1682,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1708,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -6745,9 +6963,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7820,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 7040,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -6755,9 +6973,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1081,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1046,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -6765,9 +6983,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1408,
-   "runs": 11,
-   "items_run": 217
+   "elapsed_ms": 3546,
+   "runs": 12,
+   "items_run": 236
   },
   {
    "id": "retaildive",
@@ -6775,9 +6993,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1091,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1132,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -6785,31 +7003,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1038,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 223,
+  "items": 231,
   "by_topic": {
    "research": 34,
-   "tooling": 26,
+   "tooling": 27,
    "ai-video": 25,
    "fashion": 23,
+   "retail": 22,
    "beauty": 19,
-   "retail": 19,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 135,
+   "news": 143,
    "paper": 61,
    "repo": 27
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 104,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-08T17:07:08+00:00",
+ "updated_at": "2026-12-08T18:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
