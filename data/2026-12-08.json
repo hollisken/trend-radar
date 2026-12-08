@@ -3,6 +3,29 @@
  "date": "2026-12-08",
  "items": [
   {
+   "id": "1a348cb542b497a6",
+   "title": "Official Look at the Nike CPFM Air Flea 1 \"Black\"",
+   "url": "https://hypebeast.com/2026/12/cactus-plant-flea-market-nike-cpfm-flea-1-black-iu5238-001-official-images-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T02:21:03+00:00",
+   "summary": "Summary Official images have surfaced for the upcoming CPFM x Nike Air Flea 1 \"Black\" ahead of its Holiday 2026 returnOpting for a monochromatic black finish, the silhouette spotlights its signature oversized, irregularly shaped solePriced at $180 USD, the sneaker is expected to…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "d949027716fb64ba",
    "title": "Extremely Limited Virgil Abloh Archive x Nike Air Force 1 Low \"Desert Sand\" Drops via Ticket-Holder Raffle",
    "url": "https://hypebeast.com/2026/12/extremely-limited-virgil-abloh-archive-nike-air-force-1-low-desert-sand-drops-via-ticket-holder-raffle",
@@ -1641,6 +1664,88 @@
    }
   },
   {
+   "id": "09340814cdea456b",
+   "title": "TASC: Sparse Attention for Video Diffusion with User-Specified Speedup Targets",
+   "url": "http://arxiv.org/abs/2612.09221v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-05T22:34:58+00:00",
+   "summary": "Diffusion Transformers (DiTs) enable high-quality video generation but incur substantial computational costs due to quadratic spatiotemporal attention, particularly at high resolutions and long video durations. Existing sparse attention methods reduce these costs by selectively…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hossein Entezari Zarch",
+     "Lingyi Liu",
+     "Binh Tang"
+    ]
+   }
+  },
+  {
+   "id": "4adda75ab8850d6d",
+   "title": "Agent-Controlled Visual Memory for Video Generation",
+   "url": "http://arxiv.org/abs/2612.09161v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-05T20:31:03+00:00",
+   "summary": "Long-horizon video generation requires planning and reasoning across many steps, which current video generators do not provide. Given a text prompt, they generate a clip, but they cannot decide what should happen next or which earlier content should follow in terms of context…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Sungheon Jeong",
+     "Ryozo Masukawa",
+     "Sanggeon Yun"
+    ]
+   }
+  },
+  {
    "id": "43904c73ea7c6a39",
    "title": "robingg1/CodeV",
    "url": "https://github.com/robingg1/CodeV",
@@ -1671,6 +1776,84 @@
     "stars": 22,
     "language": "Python",
     "topics": []
+   }
+  },
+  {
+   "id": "99c930839992de22",
+   "title": "Draw Once, Tell the Story: Multi-Shot Video Generation from a Single Character Sketch",
+   "url": "http://arxiv.org/abs/2612.09101v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-05T18:24:01+00:00",
+   "summary": "A storyboard sketch does two jobs: it establishes who a character is, and it specifies where and how that character appears in one shot. Current sketch-guided multi-shot video generation asks for both from every shot: the same character is redrawn per shot, and every redraw can…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Arkaprabha Basu",
+     "Chaitat Utintu",
+     "Yi-Zhe Song"
+    ]
+   }
+  },
+  {
+   "id": "61a0a36d9617d7a5",
+   "title": "JELLO: Learning to Loop Diffusion Transformers for Reward Alignment",
+   "url": "http://arxiv.org/abs/2612.09015v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-05T16:35:28+00:00",
+   "summary": "Diffusion transformers (DiTs) generate images and videos by spending test-time compute on iterative denoising, yet execute each transformer block only once per denoising step. Recent work loops DiT blocks to increase effective depth without adding parameters, but relies on…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Leo Zhu",
+     "Abhinav Shrivastava",
+     "Anirud Aggarwal"
+    ]
    }
   },
   {
@@ -1713,6 +1896,119 @@
    }
   },
   {
+   "id": "7cd89826e455793e",
+   "title": "TASC: Trajectory-Aware Spatiotemporally Coherent Scene Evolution in Plan-Conditioned Driving World Models",
+   "url": "http://arxiv.org/abs/2612.08782v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-05T11:03:47+00:00",
+   "summary": "Unlike existing controllable video generation for autonomous driving, plan-conditioned driving world models must not only follow intended ego motion but also preserve the geometry and semantics of evolving scenes during generation. We revisit this problem in mainstream latent…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Tao An",
+     "Shuaiyan Liu",
+     "Wensheng Jin"
+    ]
+   }
+  },
+  {
+   "id": "20a1ef9897895455",
+   "title": "D-CMEG: Learning Deformable Cross-Modal Emotion Graphs for Talking Head Emotion Editing",
+   "url": "http://arxiv.org/abs/2612.08696v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-05T08:44:53+00:00",
+   "summary": "Talking head emotion editing aims to modify facial expressions toward a desired emotion while preserving the speaker's identity and speech-driven articulation. Existing cross-modal approaches lack explicit geometric organization of emotion categories and intensity levels…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Haijie Yang",
+     "indi Bao",
+     "Hongliang Zhang"
+    ]
+   }
+  },
+  {
+   "id": "2dcc0a9338a6ddac",
+   "title": "TeamEgoWAM: A Joint World-Action Model for Egocentric Teams",
+   "url": "http://arxiv.org/abs/2612.08637v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-05T07:11:50+00:00",
+   "summary": "Humans achieve coordinated group behavior by anticipating mutual movements and visual changes. However, developing a shared world action model with multi-agent perception and interaction remains an open problem. To this end, we propose TeamEgoWAM, a multi-agent egocentric world…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Junjue Liao",
+     "Jiuming Liu",
+     "Myron Mo"
+    ]
+   }
+  },
+  {
    "id": "924283811a41fd0d",
    "title": "SarihaAfreen/virtual-try-on-website",
    "url": "https://github.com/SarihaAfreen/virtual-try-on-website",
@@ -1743,6 +2039,336 @@
     "stars": 0,
     "language": null,
     "topics": []
+   }
+  },
+  {
+   "id": "411099220b6c16cf",
+   "title": "EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation",
+   "url": "http://arxiv.org/abs/2612.08581v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-05T05:13:52+00:00",
+   "summary": "World Action Models (WAMs) built on pretrained video generation models inherit strong physical priors, and usually outperform Vision-Language-Action (VLA) models on hard bimanual manipulation tasks. However, the full-depth video backbone occupies a large amount of memory, and…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Dake Zhong",
+     "Choo Sin Wai",
+     "Jingye Zhang"
+    ]
+   }
+  },
+  {
+   "id": "7b89939d0bedca4b",
+   "title": "Dynamic Airspace: A Benchmark for 4D Semantic Occupancy Generation for UAV",
+   "url": "http://arxiv.org/abs/2612.08574v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-05T04:55:56+00:00",
+   "summary": "World models are becoming important for UAV embodied intelligence, as they enable agents to anticipate future environmental states before taking actions. However, many existing UAV world models still formulate world prediction primarily as 2D video generation, which overlooks…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Wenli Nong",
+     "Mingkang Zhou",
+     "Wenzhuo Zhou"
+    ]
+   }
+  },
+  {
+   "id": "25e59b04061920b4",
+   "title": "PhySpark: Physics-Aligned Post-Training for Video World Models",
+   "url": "http://arxiv.org/abs/2612.08573v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-05T04:55:15+00:00",
+   "summary": "While modern video world models generate visually realistic videos, they often struggle to predict object motion and physical interactions accurately. To address this limitation, we propose PhySpark, a novel post-training framework that leverages simple, idealized rigid-body…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Deming Li",
+     "Shuang Wu",
+     "Yuke Zhu"
+    ]
+   }
+  },
+  {
+   "id": "c005d3bdf16c1e09",
+   "title": "EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation",
+   "url": "http://arxiv.org/abs/2612.08518v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-05T03:24:19+00:00",
+   "summary": "Agentic video generation systems can organize extended narratives, but sustaining a continuous long take requires their decisions to remain grounded in a shared, evolving world. The camera must traverse compatible spaces, revisits must preserve interaction outcomes, and…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zongli Ye",
+     "Youyu Chen",
+     "Mingyuan Zhang"
+    ]
+   }
+  },
+  {
+   "id": "2106a6ca0d7948bc",
+   "title": "CODaC: Controlling Objects, Dynamics and Cameras in Video Generation",
+   "url": "http://arxiv.org/abs/2612.08504v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-05T02:50:24+00:00",
+   "summary": "We present CODaC, a framework for video generation and editing with explicit 3D control over camera motion and the motion trajectories of objects. From a single image, a camera trajectory, and sparse 3D strokes for multiple objects, our method generates videos following the…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Mukund Varma T",
+     "Alex Trevithick",
+     "Liyuan Zhu"
+    ]
+   }
+  },
+  {
+   "id": "1bd3161f78783e7c",
+   "title": "World-P$^3$: Plan, Place, and Prompt for Entity-Consistent World Video Generation",
+   "url": "http://arxiv.org/abs/2612.08479v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-05T01:57:11+00:00",
+   "summary": "World model video generation has become increasingly important for embodied AI and interactive simulation, yet maintaining scene consistency when the camera moves away and later returns remains challenging. Recent methods address this by using an off-screen monitor to…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zaiwang Gu",
+     "Yingzhi Xia",
+     "Yanyu Xu"
+    ]
+   }
+  },
+  {
+   "id": "c65a403a9293586f",
+   "title": "RoomActor: Metric Human Motion from a Single Photograph and a Sentence",
+   "url": "http://arxiv.org/abs/2612.08348v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-04T21:52:45+00:00",
+   "summary": "Scene-aware motion models learn to generate instruction-following human motion from motion capture paired with a limited number of scanned rooms, typically require a room scan at test time, and generalize poorly beyond their training environments. Video generators are trained on…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jingong Chen",
+     "Sanghyeon Jun",
+     "Yunhao Cheng"
+    ]
+   }
+  },
+  {
+   "id": "4bcfd81c70b25306",
+   "title": "SFD: Scoring Fidelity to Detail in Modern VTONs",
+   "url": "http://arxiv.org/abs/2612.08249v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-04T19:49:38+00:00",
+   "summary": "Evaluating virtual try-on (VTON) is hard, because an evaluation must tell whether the garment in the ground truth is exactly the same garment as in the VTON image. SSIM and PSNR capture sharp local edges but regard changes in drape or lighting as errors. Perceptual metrics like…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Link Shao",
+     "David Forsyth"
+    ]
+   }
+  },
+  {
+   "id": "c0c32ca546d6d3e4",
+   "title": "AVANT: Agentic Audio-Video Editing with Attention Control",
+   "url": "http://arxiv.org/abs/2612.08199v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-04T19:00:04+00:00",
+   "summary": "Visual and auditory information are closely intertwined in videos, making joint audio-video editing essential for coherent multimodal content manipulation. However, existing research has largely focused on video-only editing, while joint editing methods often require costly…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T03:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Wen Zhang",
+     "Jiacong Xu",
+     "Dingqiang Ye"
+    ]
    }
   },
   {
@@ -3470,9 +4096,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2064,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2432,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3480,9 +4106,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3490,
-   "runs": 3,
-   "items_run": 45
+   "elapsed_ms": 3430,
+   "runs": 4,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3490,9 +4116,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2078,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2206,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3500,9 +4126,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1741,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1646,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3510,9 +4136,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6814,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 6977,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3520,9 +4146,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1092,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1047,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3530,9 +4156,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1387,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1393,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "retaildive",
@@ -3540,9 +4166,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1082,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1080,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3550,30 +4176,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1036,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1038,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 115,
+  "items": 132,
   "by_topic": {
+   "research": 24,
    "tooling": 19,
    "retail": 16,
-   "research": 15,
+   "ai-video": 15,
    "fashion": 14,
-   "beauty": 10,
-   "ai-video": 8
+   "beauty": 10
   },
   "by_kind": {
-   "news": 70,
-   "paper": 25,
+   "news": 71,
+   "paper": 41,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 96,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-08T02:07:08+00:00",
+ "updated_at": "2026-12-08T03:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
