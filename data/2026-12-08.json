@@ -3,6 +3,80 @@
  "date": "2026-12-08",
  "items": [
   {
+   "id": "4ceffcaf2dd7dc97",
+   "title": "New Initiative Seeks to Boost European Flax Linen and Hemp in Fashion",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/new-initiative-to-boost-european-flax-linen-hemp-1239483578",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-08T17:00:00+00:00",
+   "summary": "The research aims to understand the \"economic weight\" of flax-linen and hemp.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "275ba46d5c90f4d3",
+   "title": "Gen Z, millennials turn to AI shopping to lower holiday stress",
+   "url": "https://www.retaildive.com/news/gen-z-millennials-ai-shopping-lower-holiday-stress/876335",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-08T16:18:00+00:00",
+   "summary": "Around 40% of both generations are willing to let the technology handle all of their gift buying to avoid the stress of the seasonal gift hunt.",
+   "topics": [],
+   "retrieved_at": "2026-12-08T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "639daa6daaf08a03",
+   "title": "Anya Taylor-Joy Conjures the Bloodier Side of the ‘Dune’ Universe in Custom Robert Wun",
+   "url": "https://wwd.com/pop-culture/celebrity-news/anya-taylor-joy-robert-wun-dress-dune-part-three-paris-1239485039",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-08T16:12:02+00:00",
+   "summary": "The actress' gown and matching veil, styled by Law Roach, referenced a scene featuring her character, Alia Atreides.",
+   "topics": [],
+   "retrieved_at": "2026-12-08T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T17:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "5840a4c18580cee1",
    "title": "How the Rock & Roll Hall of Fame Class of 2026 Impacted Fashion",
    "url": "https://wwd.com/fashion-news/fashion-features/rock-and-roll-2026-inductees-fashion-impact-1239483599",
@@ -6631,9 +6705,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2082,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2445,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -6641,9 +6715,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3485,
-   "runs": 10,
-   "items_run": 150
+   "elapsed_ms": 3706,
+   "runs": 11,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -6651,9 +6725,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2212,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2641,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
@@ -6661,9 +6735,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1860,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1682,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -6671,9 +6745,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6945,
-   "runs": 10,
-   "items_run": 90
+   "elapsed_ms": 7820,
+   "runs": 11,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -6681,9 +6755,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1071,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1081,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -6691,9 +6765,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1379,
-   "runs": 10,
-   "items_run": 198
+   "elapsed_ms": 1408,
+   "runs": 11,
+   "items_run": 217
   },
   {
    "id": "retaildive",
@@ -6701,9 +6775,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1093,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1091,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -6711,31 +6785,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2899,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1050,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 220,
+  "items": 223,
   "by_topic": {
    "research": 34,
    "tooling": 26,
    "ai-video": 25,
-   "fashion": 22,
+   "fashion": 23,
    "beauty": 19,
    "retail": 19,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 132,
+   "news": 135,
    "paper": 61,
    "repo": 27
   },
   "rules_version": "1",
-  "duplicates_in_run": 103,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-08T16:07:08+00:00",
+ "updated_at": "2026-12-08T17:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
