@@ -3,6 +3,172 @@
  "date": "2026-12-08",
  "items": [
   {
+   "id": "254d1e8749dbe4bf",
+   "title": "Mexico City’s Antara Sets an Elevated Experience",
+   "url": "https://wwd.com/business-news/retail/mexico-city-antara-mixed-use-complex-expansion-1239478004",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-08T20:03:03+00:00",
+   "summary": "The shopping and lifestyle destination extends its reputation for design and merchandising innovation with a massive expansion bringing in additional retailers, luxury, office space, art and a giant slide.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-08T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T20:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "068675f150864702",
+   "title": "EXCLUSIVE: Selena Gomez’s Rare Beauty and Lola Blankets Team Up for Limited-Edition Collection",
+   "url": "https://wwd.com/pop-culture/celebrity-news/rare-beauty-lola-blankets-limited-edition-collection-1239469562",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-08T20:00:00+00:00",
+   "summary": "The popular beauty and homeware brands are maximizing their reach with a collaboration set to drop Dec. 11.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    },
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T20:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "38f3d69e10249cb7",
+   "title": "Everyone’s Talking About Princess Diana’s ‘Revenge Dress,’ Here’s the Striking Story About the Manolo Blahnik Pumps She Paired With It",
+   "url": "https://wwd.com/footwear-news/shoe-features/princess-diana-revenge-dress-manolo-blahnik-shoes-1239485692",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-08T19:34:13+00:00",
+   "summary": "The footwear legend opened up to FN about his relationship with the royal back in 2021.",
+   "topics": [],
+   "retrieved_at": "2026-12-08T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T20:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T20:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7154c33dead750f3",
+   "title": "Jeff Koons’ $1.2 Million Hublot Started With a Magic Trick",
+   "url": "https://hypebeast.com/2026/12/jeff-koons-1-2-million-hublot-mp-14-origin-interview",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T19:14:32+00:00",
+   "summary": "Before Hublot could make a watch with Jeff Koons, it had to learn how to speak his language. “This is too big. This is too straight, this is too yellow, this is too red,” says Sadry Keiser, Hublot’s Chief Product Officer, of the sort of feedback that comes with working with an…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T20:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b27ad968ca8baac3",
+   "title": "Dame Helen Mirren Blushes Pink While Being Honored at Windsor Castle",
+   "url": "https://wwd.com/pop-culture/celebrity-news/dame-helen-mirren-pink-makeup-honored-windsor-castle-1239485405",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-08T19:11:24+00:00",
+   "summary": "The 81-year-old actress was appointed a Companion of Honour of the British Empire for services to Drama on Monday.",
+   "topics": [],
+   "retrieved_at": "2026-12-08T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T20:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "997f96de30482ea5",
+   "title": "Virgil Abloh’s New Nike Air Force 1 Collaboration Is Finally Being Released — Here’s How to Get It",
+   "url": "https://wwd.com/footwear-news/sneaker-news/virgil-abloh-archive-nike-air-force-1-low-desert-sand-release-date-1239485776",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-08T19:09:42+00:00",
+   "summary": "The Desert Sand style will be released in tandem with the opening of the Virgil Abloh: The Codes exhibit.",
+   "topics": [],
+   "retrieved_at": "2026-12-08T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T20:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T20:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "763662017d6b4e59",
    "title": "Non-Runners Are Buying the Majority of Running Shoes — So How Can Specialty Run Stores Court Them?",
    "url": "https://wwd.com/footwear-news/sneaker-news/specialty-run-stores-non-running-store-consumer-tre-panel-1239485255",
@@ -557,6 +723,44 @@
      "retrieved_at": "2026-12-08T16:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "93f60221b5bdfbc9",
+   "title": "aisite209-dev/ai-model",
+   "url": "https://github.com/aisite209-dev/ai-model",
+   "publisher": "aisite209-dev",
+   "kind": "repo",
+   "published_at": "2026-12-08T16:05:58+00:00",
+   "summary": "Best Free AI Image And Realistic Video Generation: https://rssbandit.org/nsfw-ai-generator/",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-08T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T20:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 6,
+    "language": null,
+    "topics": [
+     "adult-api",
+     "ai-roleplay",
+     "spicy-ai-video-generator",
+     "uncensored-ai-image-video-generator"
+    ]
+   }
   },
   {
    "id": "09716dc369351502",
@@ -7159,9 +7363,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2401,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2428,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -7169,9 +7373,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3493,
-   "runs": 13,
-   "items_run": 195
+   "elapsed_ms": 3482,
+   "runs": 14,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -7179,9 +7383,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2798,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2751,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -7189,9 +7393,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1719,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1913,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -7199,9 +7403,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7075,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 6934,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -7209,9 +7413,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1048,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -7219,9 +7423,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1663,
-   "runs": 13,
-   "items_run": 255
+   "elapsed_ms": 1400,
+   "runs": 14,
+   "items_run": 274
   },
   {
    "id": "retaildive",
@@ -7229,9 +7433,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1065,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -7239,31 +7443,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1040,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 240,
+  "items": 247,
   "by_topic": {
    "research": 34,
-   "tooling": 27,
+   "tooling": 28,
    "ai-video": 25,
+   "retail": 25,
    "fashion": 24,
-   "retail": 24,
-   "beauty": 19,
+   "beauty": 20,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 152,
+   "news": 158,
    "paper": 61,
-   "repo": 27
+   "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 102,
+  "duplicates_in_run": 103,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-08T19:07:06+00:00",
+ "updated_at": "2026-12-08T20:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
