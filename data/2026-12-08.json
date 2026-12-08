@@ -3,6 +3,52 @@
  "date": "2026-12-08",
  "items": [
   {
+   "id": "d949027716fb64ba",
+   "title": "Extremely Limited Virgil Abloh Archive x Nike Air Force 1 Low \"Desert Sand\" Drops via Ticket-Holder Raffle",
+   "url": "https://hypebeast.com/2026/12/extremely-limited-virgil-abloh-archive-nike-air-force-1-low-desert-sand-drops-via-ticket-holder-raffle",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T01:37:45+00:00",
+   "summary": "Summary The online EQL raffle for the extremely limited Virgil Abloh Archive x Nike Air Force 1 Low \"Desert Sand\" is now open through December 20, 2026Entry requires a valid Standard or VIP ticket confirmation number for the 'Virgil Abloh: The Codes' exhibition at The Shed in…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T02:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5e8bd1931c8a0c14",
+   "title": "Official Trailer for 'Spider-Man: Beyond the Spider-Verse' Finds Miles Morales Trapped Across the Multiverse",
+   "url": "https://hypebeast.com/2026/12/marvel-spider-man-beyond-the-spider-verse-animated-series-official-trailer-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T01:22:50+00:00",
+   "summary": "Summary The first official trailer has arrived for 'Spider-Man: Beyond the Spider-Verse', marking the final installment in the animated film seriesHunted by Miguel O’Hara’s Spider Society, Miles Morales becomes trapped in an alternate universe where he faces a Prowler version of…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T02:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "c4473dc43da83d62",
    "title": "Florence Pugh in Aquazzura, Vanessa Kirby in Louboutin and More Standout Shoe Looks at the ‘Avengers: Doomsday’ U.K. Fan Event",
    "url": "https://wwd.com/footwear-news/shoe-trends/avengers-doomsday-fan-event-shoes-florence-pugh-aquazzura-1239484334",
@@ -3424,9 +3470,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3973,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2064,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3434,9 +3480,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2465,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 3490,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3444,9 +3490,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2813,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2078,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3454,9 +3500,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1746,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1741,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3464,9 +3510,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6843,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6814,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3474,9 +3520,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1092,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3484,9 +3530,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1419,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1387,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "retaildive",
@@ -3494,9 +3540,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1082,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3504,13 +3550,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1036,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 113,
+  "items": 115,
   "by_topic": {
    "tooling": 19,
    "retail": 16,
@@ -3520,14 +3566,14 @@
    "ai-video": 8
   },
   "by_kind": {
-   "news": 68,
+   "news": 70,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-08T01:07:13+00:00",
+ "updated_at": "2026-12-08T02:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
