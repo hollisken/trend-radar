@@ -3,6 +3,547 @@
  "date": "2026-12-08",
  "items": [
   {
+   "id": "b5544684acd28b62",
+   "title": "How Exactly Can Online Merchants Accept Payments From AI Agents?",
+   "url": "https://wwd.com/sourcing-journal/industry-news/ixopay-agentic-commerce-artificial-intelligence-1239484712",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-08T12:00:00+00:00",
+   "summary": "The typical online shop is not built for agentic commerce.",
+   "topics": [],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "82311ed005c6d732",
+   "title": "Shoppers have kept debt in check. Will the holidays break that?",
+   "url": "https://www.retaildive.com/news/us-consumers-debt-credit-holiday-season-bnpl/876206",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-08T12:00:00+00:00",
+   "summary": "Many consumers were intentional with credit cards and BNPL this year, but the rising cost of essentials is putting pressure on budgets.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4928824723693701",
+   "title": "adidas and Rick Owens Celebrate 10 Years of the Mastodon With Limited-Edition Reissue",
+   "url": "https://hypebeast.com/2026/12/adidas-by-rick-owens-mstdn-pro-10y-lm9662-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T10:07:43+00:00",
+   "summary": "Name: adidas by Rick Owens MSTDN PRO 10YColorway: Core Black/Cream White/Orbit GreySKU: LM9662MSRP: TBCRelease Date: December 10Where to Buy: adidas CONFIRMED, rickowens.euHaving officially restarted their creative partnership earlier this autumn with the introduction of the…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "07b5df11a52a453b",
+   "title": "Jake Gyllenhaal Enters an Underground Fighting Tournament in Official 'Road House 2' Teaser Trailer",
+   "url": "https://hypebeast.com/2026/12/amazon-prime-video-jake-gyllenhaal-road-house-2-teaser-trailer-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T09:44:35+00:00",
+   "summary": "Summary Prime Video has released the first official teaser trailer for 'Road House 2', starring Jake Gyllenhaal as DaltonThe sequel introduces new cast members including Dave Bautista, Leila George, Peter Sarsgaard, Aldis Hodge, and Iko Uwais alongside real-life MMA…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e6fae705610c616f",
+   "title": "Tesla and SpaceX Call Off Merger Talks Over Valuation Disagreements",
+   "url": "https://hypebeast.com/2026/12/elon-musk-tesla-spacex-call-off-merger-talks-over-valuation-disagreements",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T09:22:07+00:00",
+   "summary": "Summary Tesla and SpaceX have terminated discussions regarding a potential business combination after failing to agree on valuation termsTesla confirmed in a regulatory filing that it has dissolved the special committee established in October to oversee negotiationsThe proposed…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dd1bdea2b046f05e",
+   "title": "Mad Mike Turns a Vintage Formula One Car Into a Five-Rotor Drift Beast",
+   "url": "https://hypebeast.com/2026/12/mad-mike-redbull-form1dabul-rotary-f1-reveal-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T09:18:53+00:00",
+   "summary": "Summary Mad Mike rebuilt a 1986 F1 chassis into a five-rotor drift car.Extreme steering lock and safety upgrades prep the retro racer for sideways speed.Fans can follow the build on YouTube before its 2027 debut. New Zealand drift icon and Red Bull athlete \"Mad Mike\" Whiddett…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "346847782f8451ab",
+   "title": "Pokémon and Yoshida & Co.'s POTR Unveil 30th Anniversary Capsule",
+   "url": "https://hypebeast.com/2026/12/pokemon-yoshida-co-potr-unveil-30th-anniversary-capsule-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T09:00:02+00:00",
+   "summary": "Summary Pokémon and Yoshida & Co.’s POTR label have officially announced a collaborative collection celebrating Pokémon’s 30th anniversaryAnchored by themes of adventure and travel, the lineup features five outdoor vest-inspired bag silhouettes alongside Pikachu tail charms…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8c550d87b61904ad",
+   "title": "Salvaged Car Parts Become Collectible Art at Vehicles For Change",
+   "url": "https://hypebeast.com/2026/12/vehicles-for-change-london-charity-auction-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T08:35:14+00:00",
+   "summary": "Summary Over 30 artists turned reclaimed car parts into collectible art pieces.Two SLAWN art cars headline alongside works by Felipe Pantone and VHILS.Artsy bidding ends December 10, benefiting The King’s Trust and LCAT Foundation. Automotive heritage and contemporary art…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1b3394dbb4683618",
+   "title": "WILDTHINGS x nonnative Introduce the New MAKALU Jacket",
+   "url": "https://hypebeast.com/2026/12/wildthings-nonnative-windstopper-explorer-puff-jumper-makalu-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T08:12:25+00:00",
+   "summary": "American outdoor brand WILDTHINGS and Tokyo-based fashion label nonnative are launching the EXPLORER PUFF JUMPER \"MAKALU,\" an exclusive model based on the original MAKALU JACKET.The MAKALU JACKET is a down jacket originally released during the early days of WILDTHINGS…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3c9556d9c07a875b",
+   "title": "doublet Releases the MONSTER MOUTH SNEAKER, Inspired by Ferocious Beasts",
+   "url": "https://hypebeast.com/2026/12/doublet-monster-mouth-sneaker-releas-gr8-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T08:11:24+00:00",
+   "summary": "Masayuki Ino's label doublet is launching the MONSTER MOUTH SNEAKER, a bold new silhouette first unveiled on the Spring/Summer 2027 Paris runway. Taking cues from sharp-fanged predators like crocodiles and snakes, the design reimagines a classic low-tech sneaker by placing a…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8f5bd7e4f50d572d",
+   "title": "Marmot x DESCENDANT Unveil Their First Collab, Bringing Outdoor Functionality to Everyday Wear",
+   "url": "https://hypebeast.com/2026/12/marmot-descendant-8000-meter-parka-podge-down-jacket-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T08:11:09+00:00",
+   "summary": "Veteran American outdoor brand Marmot has announced its first collaborative collection with DESCENDANT, the label helmed by Tetsu and Mikiko Nishiyama. The collection is headlined by the PODGE DOWN JACKET, a reconstruction based on Marmot's archival 90s 8,000 Meter…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "78ad21ef570ff40e",
+   "title": "Here's the Full List of 2027 Golden Globe Award Nominations",
+   "url": "https://hypebeast.com/2026/12/2027-golden-globe-awards-nominations-full-list",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T08:10:45+00:00",
+   "summary": "Summary Christopher Nolan's Homer adaptation 'The Odyssey' leads the 2027 Golden Globes field with nine nominations, ahead of 'The Invite' and 'La Bola Negra' with seven eachOlivia Wilde is the first woman since Barbra Streisand in 1984 to be nominated for both directing and…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "addb41c7a10802b2",
+   "title": "NewJeans Will Return in 2027 as a Duo Featuring Haerin and Hyein",
+   "url": "https://hypebeast.com/2026/12/newjeans-will-return-2027-as-duo-featuring-haerin-hyein-go-solo-hanni-minji",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T08:10:31+00:00",
+   "summary": "Summary ADOR has released an official statement confirming that NewJeans will return in the first half of 2027 with a new album featuring Haerin and HyeinMinji is reviewing acting opportunities while Hanni develops solo music with the label, though all four members remain open…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1fbc8b78b55bd968",
+   "title": "The New York Times Is Acquiring Letterboxd for $330 Million USD",
+   "url": "https://hypebeast.com/2026/12/the-new-york-times-acquires-letterboxd-for-330m",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T08:09:00+00:00",
+   "summary": "Summary The New York Times is officially acquiring the movie-tracking platform Letterboxd for $330 millionThe application will retain its New Zealand headquarters, current leadership and existing free and premium subscription tiersThe buyout aligns with a broader strategy to…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5f8ed335daf07a5d",
+   "title": "Barry McGee's \"Untitled\" Head Figure Is a Scuffed Vinyl Ruin Finished in Automotive Primer",
+   "url": "https://hypebeast.com/2026/12/allrightsreserved-barry-mcgee-untitled-figure-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T08:08:58+00:00",
+   "summary": "Summary AllRightsReserved is releasing \"Untitled,\" the first head figure Barry McGee has ever made, cast in gray vinyl as a portrait of an ordinary, anonymous personThe surface is deliberately worn down to look like a piece broken off a marble statue and left behind on a vacant…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ac2750b9d4d71b9c",
+   "title": "Vacheron Constantin Marks 30 Years of Overseas With a Pink Gold Skeleton Perpetual Calendar",
+   "url": "https://hypebeast.com/2026/12/vacheron-constantin-overseas-perpetual-calendar-ultra-thin-skeleton-4300v-220r-h190-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T08:00:21+00:00",
+   "summary": "Summary Vacheron Constantin dresses its Overseas Perpetual Calendar Ultra-Thin Skeleton in pink gold and green.The fully skeletonized Calibre 1120 QPSQ/1 fits a case just 8.1mm thick.A gold bracelet and two green straps swap without tools. Vacheron Constantin has introduced a…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "87934d4649cb53a3",
+   "title": "Hong Kong Comic Con Is Back for 2027 and Moving Into HKCEC's Biggest Hall",
+   "url": "https://hypebeast.com/2026/12/hong-kong-comic-con-2027-dates-announcement",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T07:59:26+00:00",
+   "summary": "Summary Hong Kong Comic Con will return for its second edition from May 28 to 30, 2027, at the Hong Kong Convention and Exhibition CentreThe convention is moving from Hall 3 to Hall 1, the largest single exhibition hall at HKCEC, with 19,890 square meters of floor spaceThe 2026…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3b601b032d47626d",
+   "title": "Tenku's Pico 5 Is a Pocket-Sized Windows 11 PC With Its Own 5.5-Inch Touchscreen",
+   "url": "https://hypebeast.com/2026/12/tenku-pico-5-arrives-as-a-pocket-mini-windows-pc",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T07:57:40+00:00",
+   "summary": "Summary Tenku has officially announced the Pico 5, a pocket-sized mini Windows PC equipped with a built-in touchscreen and internal batteryThe compact machine is powered by an Intel Core i3-N300 processor, 16 GB of memory and dual external display supportPreorders are currently…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "280d256bc10751bb",
+   "title": "Jake Paul Puts His Boxing Career on the Line Against Cedric Doumbe",
+   "url": "https://hypebeast.com/2026/12/jake-paul-to-face-cedric-doumbe-in-christmas-eve-fight",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T07:57:10+00:00",
+   "summary": "Summary Jake Paul will face Cedric Doumbe in a Christmas Eve boxing match in DubaiA loss will force Paul to retire from the sport, while a win sets up a targeted rematch with Anthony JoshuaThe crossover event will be broadcast via a joint stream from Prime Video and DAZN Jake…",
+   "topics": [],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c9da961528dcf633",
+   "title": "Studio Ruei Turns Wan Chai's Macchina Into a Café-Gallery for Supercars",
+   "url": "https://hypebeast.com/2026/12/macchina-cafe-hong-kong-opening-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T07:43:56+00:00",
+   "summary": "Summary Studio Ruei, the Hong Kong studio founded by architect Yuisze Wong, has designed Macchina, a gallery café in Wan Chai built around one featured carThe Aston Martin Valkyrie is the opening exhibit, and people on the street can see it through a row of oversized glass…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "781de18878a6aced",
+   "title": "Kenz De Rasasi Builds Its Hawas APEX Fragrances Like Race Cars",
+   "url": "https://hypebeast.com/2026/12/kenz-de-rasasi-hawas-apex-collection-abu-dhabi-grand-prix-1-announcement-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T07:40:13+00:00",
+   "summary": "Summary Dubai fragrance house Kenz De Rasasi has launched Hawas APEX, a three-scent collection whose bottles borrow their materials and colors from high-performance carsDetailing inspired by technical fiber, a cap styled like machined metal and a handcrafted leather case turn…",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0322bf24d8052cea",
+   "title": "A 2,031-Horsepower Manual Finale Caps Hennessey’s Venom F5 Carbon Series",
+   "url": "https://hypebeast.com/2026/12/hennessey-venom-f5-carbon-series-final-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-08T07:32:13+00:00",
+   "summary": "Summary Hennessey completed its trio of $3 million exposed-carbon Venom F5 Roadsters.Michael Jordan and Rick Hendrick commissioned the first two bespoke builds.The 2,031-horsepower manual finale previews Hennessey’s analog Blackbird hypercar. Texas-based hypercar manufacturer…",
+   "topics": [
+    {
+     "name": "sustainability",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "cf79c1eb24bec2a2",
    "title": "EXCLUSIVE: Chanel to Repeat Matthieu Blazy’s Métiers d’Art Show in Thailand",
    "url": "https://wwd.com/fashion-news/fashion-scoops/chanel-matthieu-blazy-metiers-dart-repeat-show-thailand-1239483242",
@@ -529,6 +1070,39 @@
    ]
   },
   {
+   "id": "ecfdd080586a2ff2",
+   "title": "q75511/infinall-proxy",
+   "url": "https://github.com/q75511/infinall-proxy",
+   "publisher": "q75511",
+   "kind": "repo",
+   "published_at": "2026-12-08T02:05:23+00:00",
+   "summary": "OpenAI-compatible gateway for infinall.ai: chat, video generation, account pool, admin panel. Single Go binary.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 3,
+    "language": "Go",
+    "topics": []
+   }
+  },
+  {
    "id": "d949027716fb64ba",
    "title": "Extremely Limited Virgil Abloh Archive x Nike Air Force 1 Low \"Desert Sand\" Drops via Ticket-Holder Raffle",
    "url": "https://hypebeast.com/2026/12/extremely-limited-virgil-abloh-archive-nike-air-force-1-low-desert-sand-drops-via-ticket-holder-raffle",
@@ -862,6 +1436,80 @@
    ]
   },
   {
+   "id": "41ce73c4c9a1b13a",
+   "title": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
+   "url": "http://arxiv.org/abs/2612.11706v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-07T18:58:55+00:00",
+   "summary": "Generating visually appealing videos with plausible physical dynamics requires aligning distinct objectives under a limited inference budget. For conventional Best-of-N selection, one must fully generate every candidate, while reward guidance on decoded videos incurs repeated…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zixiang Zhao",
+     "Yanfei Gong",
+     "Hyojun Go"
+    ]
+   }
+  },
+  {
+   "id": "0bced4b40026515b",
+   "title": "UniWAVE: Unifying World as Video for Embodied Intelligence",
+   "url": "http://arxiv.org/abs/2612.11656v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-07T18:44:17+00:00",
+   "summary": "World Action Models (WAMs) have emerged as a promising paradigm for embodied intelligence by leveraging video models to capture physical dynamics and guide robot behavior. However, the representation gap between video and robot actions often requires additional inverse dynamics…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yikun Miao",
+     "Hongrui Yin",
+     "Zhiming Liu"
+    ]
+   }
+  },
+  {
    "id": "e81b0f8a1395ccce",
    "title": "Black Friday and Cyber Monday apparel spending driven by deep discounts",
    "url": "https://www.retaildive.com/news/black-friday-cyber-monday-apparel-retailers-deep-discounting-drives-sales/876491",
@@ -1031,6 +1679,41 @@
      "retrieved_at": "2026-12-08T00:07:11+00:00"
     }
    ]
+  },
+  {
+   "id": "a2aae87774e70266",
+   "title": "Inference-Time Self-Aligned Drift for Few-Step Flow Matching",
+   "url": "http://arxiv.org/abs/2612.11580v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-07T17:55:53+00:00",
+   "summary": "Flow Matching (FM) provides an efficient formulation for continuous-time generative modeling through deterministic transport. However, coarse ordinary differential equation (ODE) inference can suppress variation in the generated distribution when sampling is reduced to only a…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Shigui Li",
+     "Jian Xu",
+     "Wei Chen"
+    ]
+   }
   },
   {
    "id": "14defd39f98b0929",
@@ -1307,6 +1990,45 @@
    }
   },
   {
+   "id": "ecb15cd05def751d",
+   "title": "AVCache: Cross-Modal-Aware Diffusion Caching for Fast Audio-Video Generation",
+   "url": "http://arxiv.org/abs/2612.11383v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-07T16:13:36+00:00",
+   "summary": "Audio-video diffusion transformers (AV-DiTs) generate video with synchronized audio, but sampling takes dozens of costly dual-stream passes. Training-free caching assumes a single modality, whereas an AV-DiT's streams interact at every block: caching one feeds stale features…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jiahao Tian",
+     "Qingsong Xie",
+     "Zhifeng Li"
+    ]
+   }
+  },
+  {
    "id": "b6839e96a4acfdf7",
    "title": "2en1th2/video-hybrid-attention",
    "url": "https://github.com/2en1th2/video-hybrid-attention",
@@ -1337,6 +2059,76 @@
     "stars": 2,
     "language": "Python",
     "topics": []
+   }
+  },
+  {
+   "id": "fbdce030dca4c784",
+   "title": "VidPhysOracle: Benchmarking Video World Models Against Physically Grounded Futures",
+   "url": "http://arxiv.org/abs/2612.11319v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-07T15:36:42+00:00",
+   "summary": "Recent video generation and world models can synthesize visually compelling futures, yet their ability to capture real-world physics remains unclear. Existing physics evaluations largely rely on hand-crafted rules or learned judges, requiring the evaluator to infer what should…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yihan Su",
+     "Yuhao Quan",
+     "Xiaoyu Xiao"
+    ]
+   }
+  },
+  {
+   "id": "9adbb3eeee5499fb",
+   "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+   "url": "http://arxiv.org/abs/2612.11222v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-07T14:49:11+00:00",
+   "summary": "For world models of real cities, grounding has so far covered only appearance, by conditioning video generation on street-view images. Yet signal changes, traffic flows, and the reactions of drivers to one another never appear in a static street-view image, so these models…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hyunwook Choi",
+     "Jungho Lee",
+     "Hyunsung Kim"
+    ]
    }
   },
   {
@@ -1518,6 +2310,113 @@
    }
   },
   {
+   "id": "23078880266abba5",
+   "title": "ProxyEditor: Learning Task-Agnostic Video Editing via Edit-Local Executable 3D Proxies",
+   "url": "http://arxiv.org/abs/2612.10888v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-07T11:47:50+00:00",
+   "summary": "While modern video editors reliably handle conventional spatial and appearance edits, even frontier closed-source systems struggle on harder tasks requiring temporal choreography, causal reasoning, or reference-guided structural transfer. End-to-end text-to-pixel editors…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yuanhong Zheng"
+    ]
+   }
+  },
+  {
+   "id": "0ef9370487340428",
+   "title": "Noise Forcing: Noise-Aware Teacher Supervision for Few-Step Visual Generation",
+   "url": "http://arxiv.org/abs/2612.10879v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-07T11:42:26+00:00",
+   "summary": "Distribution Matching Distillation (DMD) enables efficient few-step visual generation by aligning student and target distributions. However, DMD suffers from a distribution mismatch between student-generated noisy states and the teacher's target noisy-state distribution. To…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yijing Cui",
+     "Conglang Zhang",
+     "Zihao Yang"
+    ]
+   }
+  },
+  {
+   "id": "1741cbbe96bdfe47",
+   "title": "UniScene: A Unified Generative Scene Model for Jointly Predicting Appearance, Geometry, and Semantics from Sparse Views",
+   "url": "http://arxiv.org/abs/2612.10796v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-07T10:32:48+00:00",
+   "summary": "Jointly generating novel-view appearance, geometry, and semantic maps from sparse calibrated RGB observations remains underexplored. We present UniScene, a unified generative framework that models these properties as visual modalities in a shared latent canvas. We use the frozen…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Tingjun Li",
+     "He Guan",
+     "Yuxi Wang"
+    ]
+   }
+  },
+  {
    "id": "c8bffd5e265bba1e",
    "title": "A. Lange & Söhne Reveals a Fifth Odysseus Model, This Time in Platinum",
    "url": "https://hypebeast.com/2026/12/a-lange-sohne-odysseus-platinum-limited-edition-ref-363-025f-release-info",
@@ -1685,6 +2584,45 @@
      "retrieved_at": "2026-12-08T00:07:11+00:00"
     }
    ]
+  },
+  {
+   "id": "9169f24969aa2dbd",
+   "title": "StudentProbe: What Survives Distillation in Training-Free Video Diffusion Acceleration",
+   "url": "http://arxiv.org/abs/2612.10628v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-07T08:53:29+00:00",
+   "summary": "Video generation is increasingly served by distilled students---few-step and autoregressive models that produce a clip in a handful of network calls---yet the training-free accelerators deployed on them, from feature caches to sparse attention, were designed and calibrated on…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Runguo Li",
+     "Zhixuan Liang",
+     "Xuhan Sheng"
+    ]
+   }
   },
   {
    "id": "5115207f93ca4424",
@@ -1930,6 +2868,127 @@
      "retrieved_at": "2026-12-08T00:07:11+00:00"
     }
    ]
+  },
+  {
+   "id": "784d760b42569f9c",
+   "title": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+   "url": "http://arxiv.org/abs/2612.10531v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-07T07:44:10+00:00",
+   "summary": "Image-to-video (I2V) generation predicts how a scene evolves from an image and a text prompt. Current I2V models often generate incorrect motion despite realistic frames. On PisaBench, objects generated by Wan2.2-I2V-A14B take a median of 1.60,s to fall half of the real drop…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Ruoliu Yang",
+     "Baiang Li",
+     "Xin Lin"
+    ]
+   }
+  },
+  {
+   "id": "65ed3a6eb7671b65",
+   "title": "EVFGen: Enhancing E-commerce Visual Effects in Video Generation via Reinforcement Learning",
+   "url": "http://arxiv.org/abs/2612.10496v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-07T07:25:44+00:00",
+   "summary": "Recent advances in video generation have achieved remarkable visual fidelity in open-domain scenarios. However, e-commerce visual effects (EVF) videos introduce commercial constraints beyond visual realism, requiring persistent product identity, stable text rendering, and…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "retail",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Run Ling",
+     "Jing Wang",
+     "Jian Lu"
+    ]
+   }
+  },
+  {
+   "id": "17c75a30f0591b96",
+   "title": "Coarse-to-Sparse Diffusion for Efficient Image and Video Generation",
+   "url": "http://arxiv.org/abs/2612.10446v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-07T06:46:34+00:00",
+   "summary": "Diffusion models have been widely used for visual content generation, but self-attention in diffusion transformers scales quadratically with the number of generated tokens, making it substantially more costly to scale to higher resolutions and longer videos. The power-law…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Howard Xiao",
+     "Weiwei Wu",
+     "Gordon Wetzstein"
+    ]
+   }
   },
   {
    "id": "73746b538e2bca9e",
@@ -3347,6 +4406,45 @@
    ]
   },
   {
+   "id": "91361c2fe0760fde",
+   "title": "LookPoseAI/lookpose-ai",
+   "url": "https://github.com/LookPoseAI/lookpose-ai",
+   "publisher": "LookPoseAI",
+   "kind": "repo",
+   "published_at": "2026-12-04T08:17:39+00:00",
+   "summary": "Official documentation, changelog, and support for LookPose AI — AI Fashion Pose Studio & Chrome Virtual Try-On Extension.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": null,
+    "topics": [
+     "ai-fashion",
+     "chrome-extension",
+     "fashion-ai",
+     "lookbook",
+     "outfit-try-on"
+    ]
+   }
+  },
+  {
    "id": "2783607a11e57da7",
    "title": "Code-As-Policy Towards Agentic Generative Intelligence",
    "url": "http://arxiv.org/abs/2612.06940v1",
@@ -4076,6 +5174,43 @@
    "meta": {
     "stars": 0,
     "language": "Jupyter Notebook",
+    "topics": []
+   }
+  },
+  {
+   "id": "99a142d379d11c39",
+   "title": "yangruoliu/MoPlan",
+   "url": "https://github.com/yangruoliu/MoPlan",
+   "publisher": "yangruoliu",
+   "kind": "repo",
+   "published_at": "2026-12-03T08:53:34+00:00",
+   "summary": "Decide Motion Before Pixels: Planning Object Motion for Image-to-Video Generation",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-08T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-08T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 22,
+    "language": "Python",
     "topics": []
    }
   },
@@ -4897,9 +6032,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2070,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 13614,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "arxiv_video",
@@ -4907,9 +6042,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3483,
-   "runs": 7,
-   "items_run": 105
+   "elapsed_ms": 11789,
+   "runs": 8,
+   "items_run": 120
   },
   {
    "id": "footwearnews",
@@ -4917,9 +6052,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2080,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2085,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -4927,9 +6062,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1680,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1614,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -4937,9 +6072,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6932,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 7288,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -4947,9 +6082,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1047,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -4957,9 +6092,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1377,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1387,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "retaildive",
@@ -4967,9 +6102,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1069,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -4977,30 +6112,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1038,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 160,
+  "items": 198,
   "by_topic": {
-   "research": 27,
-   "tooling": 20,
-   "ai-video": 19,
-   "beauty": 17,
-   "retail": 16,
-   "fashion": 14
+   "research": 34,
+   "ai-video": 25,
+   "tooling": 23,
+   "retail": 19,
+   "beauty": 18,
+   "fashion": 16,
+   "sustainability": 1
   },
   "by_kind": {
-   "news": 91,
-   "paper": 48,
-   "repo": 21
+   "news": 113,
+   "paper": 61,
+   "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 77,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-08T06:07:09+00:00",
+ "updated_at": "2026-12-08T12:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
