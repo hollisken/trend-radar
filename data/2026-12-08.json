@@ -3,6 +3,80 @@
  "date": "2026-12-08",
  "items": [
   {
+   "id": "53c645aadccabec9",
+   "title": "Junya Watanabe Gets Solo Show in Miami",
+   "url": "https://wwd.com/fashion-news/designer-luxury/junya-watanabe-solo-show-miami-1239486332",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-08T22:46:40+00:00",
+   "summary": "“Junya Watanabe: Matter, Mutation, Monozukuri\" premiered Tuesday at Parodi Costume Collection and runs through April 2.",
+   "topics": [],
+   "retrieved_at": "2026-12-08T23:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T23:07:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e13986d0a862edfb",
+   "title": "These Are the Understated Shoes Anya Taylor-Joy Wore Under That Blood-Splattered Robert Wun Dress",
+   "url": "https://wwd.com/footwear-news/shoe-trends/anya-taylor-joy-jimmy-choo-moza-heels-dune-part-three-paris-1239486187",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-08T22:27:11+00:00",
+   "summary": "The Jimmy Choo style is having a moment among Hollywood's biggest stars.",
+   "topics": [],
+   "retrieved_at": "2026-12-08T23:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T23:07:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c75a4f220b6276b4",
+   "title": "H&M Discloses 2.1M Garment Discards Before EU Destruction Ban",
+   "url": "https://wwd.com/sourcing-journal/industry-news/hm-unsold-clothing-espr-disclosure-1239485235",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-08T22:07:41+00:00",
+   "summary": "Damaged and faulty returns accounted for about 92 percent of the clothing in H&M’s first EU disclosure on discarded goods.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-08T23:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-08T23:07:18+00:00"
+    }
+   ]
+  },
+  {
    "id": "60bffaccd89c7cd0",
    "title": "Lil Yachty’s Next Nike Air Force 1 Collab Is Going Heavy on Stitching",
    "url": "https://wwd.com/footwear-news/sneaker-news/lil-yachty-nike-air-force-1-mid-iw9834-600-release-date-1239486161",
@@ -7687,9 +7761,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2372,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2421,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -7697,9 +7771,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3621,
-   "runs": 15,
-   "items_run": 225
+   "elapsed_ms": 3434,
+   "runs": 16,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -7707,9 +7781,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2860,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2566,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -7717,9 +7791,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1549,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1768,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -7727,9 +7801,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7016,
-   "runs": 15,
-   "items_run": 140
+   "elapsed_ms": 6795,
+   "runs": 16,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -7737,9 +7811,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1066,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1049,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -7747,9 +7821,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1982,
-   "runs": 15,
-   "items_run": 293
+   "elapsed_ms": 1809,
+   "runs": 16,
+   "items_run": 312
   },
   {
    "id": "retaildive",
@@ -7757,9 +7831,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1066,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1059,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -7767,31 +7841,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1038,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 259,
+  "items": 262,
   "by_topic": {
    "research": 34,
    "tooling": 28,
+   "fashion": 27,
    "retail": 27,
-   "fashion": 26,
    "ai-video": 25,
    "beauty": 20,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 170,
+   "news": 173,
    "paper": 61,
    "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 98,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-08T22:07:08+00:00",
+ "updated_at": "2026-12-08T23:07:18+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
