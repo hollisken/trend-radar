@@ -3,6 +3,57 @@
  "date": "2026-12-09",
  "items": [
   {
+   "id": "dc4cb3df6b85b440",
+   "title": "CEO Talks: Livy’s Lisa Chavy on Moving Beyond Lingerie, Prepping for U.S. Launch in 2027",
+   "url": "https://wwd.com/business-news/retail/livy-ceo-lisa-chavy-us-expansion-2027-luxury-lingerie-fashion-1239485313",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-09T06:00:00+00:00",
+   "summary": "Having grown the independent brand to 24 million euros in revenue in 2025, its founder is betting on physical retail, product diversification and a U.S. expansion to take it to the next level.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-09T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-09T06:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a0c06308e7b85a0d",
+   "title": "Sara Boustany on ‘The Body,’ Fan Edits — and the ‘Great One’",
+   "url": "https://wwd.com/eye/people/sara-boustany-the-body-netflix-1239485882",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-09T06:00:00+00:00",
+   "summary": "The 23-year-old on her breakout in \"The Body,\" manifesting her Hollywood career and her upcoming A24 movie.",
+   "topics": [],
+   "retrieved_at": "2026-12-09T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-09T06:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "e73730f7ae0e8182",
    "title": "Goyard Led Handbag Brands for Average Value Retention, Followed Closely by Hermès, According to Rebag’s Clair Report",
    "url": "https://wwd.com/business-news/retail/goyard-led-handbags-average-value-retention-followed-by-hermes-1239473186",
@@ -865,6 +916,115 @@
    ]
   },
   {
+   "id": "b7aa7266f4591f2d",
+   "title": "Twin-in-the-Loop: Digital Twins as Persistent Shared State for Multi-Agent Video World Models",
+   "url": "http://arxiv.org/abs/2612.13701v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T18:59:59+00:00",
+   "summary": "When several people act in a shared virtual world, a change made by one must persist after it leaves view and appear to everyone who looks later. Video generators can synthesize realistic interactions, but maintaining the resulting object states across views and over time…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T06:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Byungjun Kim",
+     "Hyunsoo Cha",
+     "Shengze Wang"
+    ]
+   }
+  },
+  {
+   "id": "1714a1d6d3873646",
+   "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+   "url": "http://arxiv.org/abs/2612.13700v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T18:59:55+00:00",
+   "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T06:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Mengting Chen",
+     "Zuan Gao",
+     "Taihang Hu"
+    ]
+   }
+  },
+  {
+   "id": "6017fa6b167e67ca",
+   "title": "Program2Video: Visual Programs as a Unified Vocabulary for Controllable Video Generation",
+   "url": "http://arxiv.org/abs/2612.13678v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T18:55:21+00:00",
+   "summary": "Precise spatiotemporal control is essential for creative video generation, yet text and image prompts leave layout, motion, and timing largely underspecified. Denser controls such as point tracks or 3D proxies over time are hard to author and edit predictably when several…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T06:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Niladri Shekhar Dutt",
+     "Hyeonho Jeong",
+     "Niloy J. Mitra"
+    ]
+   }
+  },
+  {
    "id": "763662017d6b4e59",
    "title": "Non-Runners Are Buying the Majority of Running Shoes — So How Can Specialty Run Stores Court Them?",
    "url": "https://wwd.com/footwear-news/sneaker-news/specialty-run-stores-non-running-store-consumer-tre-panel-1239485255",
@@ -919,6 +1079,45 @@
      "retrieved_at": "2026-12-09T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "5af76a1c194f3efa",
+   "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
+   "url": "http://arxiv.org/abs/2612.13637v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T18:24:07+00:00",
+   "summary": "Recent advances in text-image-to-video (TI2V) generation have transformed unrealistic outputs into visually convincing videos. Existing benchmarks primarily assess visual quality, temporal consistency, and physical plausibility. However, industrial task fidelity, structural…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T06:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Donggang Li",
+     "Yifan Zhou",
+     "Peiyuan Zhang"
+    ]
+   }
   },
   {
    "id": "20e2689512d209dd",
@@ -4475,9 +4674,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2073,
-   "runs": 6,
-   "items_run": 50
+   "elapsed_ms": 2416,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -4485,9 +4684,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3484,
-   "runs": 6,
-   "items_run": 75
+   "elapsed_ms": 3600,
+   "runs": 7,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -4495,9 +4694,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2081,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2085,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -4505,9 +4704,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1815,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1621,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -4515,9 +4714,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6793,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 6894,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -4525,9 +4724,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1691,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1046,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -4535,9 +4734,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1390,
-   "runs": 6,
-   "items_run": 114
+   "elapsed_ms": 1901,
+   "runs": 7,
+   "items_run": 133
   },
   {
    "id": "retaildive",
@@ -4545,9 +4744,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1078,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1083,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -4555,30 +4754,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1038,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1048,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 147,
+  "items": 153,
   "by_topic": {
+   "research": 23,
    "tooling": 22,
-   "research": 21,
-   "ai-video": 18,
+   "ai-video": 20,
    "fashion": 16,
-   "retail": 13,
+   "retail": 14,
    "beauty": 10
   },
   "by_kind": {
-   "news": 84,
-   "paper": 42,
+   "news": 86,
+   "paper": 46,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 103,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-09T05:07:06+00:00",
+ "updated_at": "2026-12-09T06:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
