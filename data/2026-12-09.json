@@ -3,6 +3,57 @@
  "date": "2026-12-09",
  "items": [
   {
+   "id": "f4003fb67f608d50",
+   "title": "Dr. Martens and Kiko Kostadinov Revive Two Styles From the “Dante” Collection",
+   "url": "https://hypebeast.com/2026/12/kiko-kostadinov-dr-martens-made-in-england-toe-box-black-oxblood-strap-black-suede-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-09T02:00:01+00:00",
+   "summary": "Name: Kiko Kostadinov x Dr. Martens TOE BOX Shoe, STRAP ShoeColorway: Black Suede, Black/OxbloodSKU: TBCMSRP: TBCRelease Date: December 10Where to Buy: Kiko KostadinovKiko Kostadinov and Dr. Martens reunite for the second installment of their Made in England collaboration…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-09T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-09T02:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a4d832fd82e5c086",
+   "title": "Crystalline Meteorites Turn Kong Rogue in the 'Godzilla x Kong: Supernova' Teaser Trailer",
+   "url": "https://hypebeast.com/2026/12/legendary-warner-bros-godzilla-x-kong-supernova-teaser-trailer-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-09T01:26:16+00:00",
+   "summary": "Summary Legendary and Warner Bros. Pictures have unveiled the first teaser trailer for 'Godzilla x Kong: Supernova', confirming the Monsterverse debut of SpaceGodzillaThe preview shows Kong infected by crystalline meteorites and embarking on a violent rampage while Godzilla…",
+   "topics": [],
+   "retrieved_at": "2026-12-09T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-09T02:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "04f52b045948f5a7",
    "title": "Children’s Place to Close All Stores and Alabama DC in Bankruptcy",
    "url": "https://wwd.com/sourcing-journal/industry-news/the-childrens-place-to-close-all-stores-alabama-dc-chapter-11-bankruptcy-1239486240",
@@ -1344,6 +1395,197 @@
      "retrieved_at": "2026-12-09T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "08f48e1136bec494",
+   "title": "StripeAttn: Continuous Temporal Stripes for Training-Free Sparse Attention in Joint Audio-Video Generation",
+   "url": "http://arxiv.org/abs/2612.12344v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T02:30:36+00:00",
+   "summary": "Joint audio-video diffusion transformers have achieved remarkable generation quality, but they suffer from high computational costs. In particular, attention consumes 66% of the denoising time in MiniMax-H3. Since video tokens form over 98% of the sequence, their computation…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T02:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Qirui Chen",
+     "Lunjie Zhu",
+     "Yumeng Zhang"
+    ]
+   }
+  },
+  {
+   "id": "d8b2fba4dfd4bdf1",
+   "title": "ARMem: Autoregressive Latent Memory for Streaming Video Generation",
+   "url": "http://arxiv.org/abs/2612.12341v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T02:27:39+00:00",
+   "summary": "Long-horizon autoregressive (AR) video generation requires compact memory that preserves persistent information while adapting to evolving content. Existing methods typically preserve history through post-hoc selection or compression of previously generated visual…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T02:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Ruoyu Wang",
+     "Qingdong He",
+     "Xu Peng"
+    ]
+   }
+  },
+  {
+   "id": "c41b4de0d1b13a71",
+   "title": "Plan2Stream: Real-Time Long Audio-Video Generation with Continuous Planning",
+   "url": "http://arxiv.org/abs/2612.12018v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-07T20:09:48+00:00",
+   "summary": "Streaming generation faces a trade-off: larger temporal chunks can improve temporal coherence, while smaller chunks reduce output latency. Plan-then-synthesis designs offer a way to ease this tension by using compact long-range plans to guide synthesis in shorter chunks…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T02:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Lin Zhao",
+     "Xinru Jiang",
+     "Zhengang Li"
+    ]
+   }
+  },
+  {
+   "id": "a18c37da11826bc2",
+   "title": "CoWorld: Expanding World Modeling to Diverse and Realistic Multi-Agent Environments",
+   "url": "http://arxiv.org/abs/2612.11927v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-07T19:01:35+00:00",
+   "summary": "Video world models hold strong promise for physical AI, interactive simulation, and human-AI collaboration, yet most existing frameworks assume a single agent and viewpoint. Extending world modeling to realistic multi-agent environments faces three challenges: data scarcity and…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T02:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Teng Hu",
+     "Songhang Shen",
+     "Mingchun Lu"
+    ]
+   }
+  },
+  {
+   "id": "688ba8e5d10ac803",
+   "title": "EdenLive: Real-Time Generative Rendering from Any Visual Reference",
+   "url": "http://arxiv.org/abs/2612.11880v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-07T18:59:42+00:00",
+   "summary": "We present EdenLive, a real-time generative video renderer for interactive applications in the Project Eden series. EdenLive continuously renders enhanced and stylized video from reference videos of different geometric granularities that range from proxy videos, namely…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-09T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T02:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zehuan Huang",
+     "Tian-Xing Xu",
+     "Chunli Peng"
+    ]
+   }
   },
   {
    "id": "41ce73c4c9a1b13a",
@@ -3371,22 +3613,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17075,
-   "runs": 2,
-   "items_run": 10
+   "error": "",
+   "elapsed_ms": 5194,
+   "runs": 3,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 2223,
-   "runs": 2,
-   "items_run": 15
+   "error": "",
+   "elapsed_ms": 2467,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3394,9 +3636,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2385,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2089,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3404,9 +3646,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1719,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1896,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3414,9 +3656,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6832,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6579,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3424,9 +3666,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1049,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3434,9 +3676,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1675,
-   "runs": 2,
-   "items_run": 38
+   "elapsed_ms": 1986,
+   "runs": 3,
+   "items_run": 57
   },
   {
    "id": "retaildive",
@@ -3444,9 +3686,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1065,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1046,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3454,30 +3696,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1038,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 112,
+  "items": 119,
   "by_topic": {
    "tooling": 20,
-   "research": 14,
-   "fashion": 12,
+   "research": 16,
+   "fashion": 13,
+   "ai-video": 12,
    "retail": 11,
-   "beauty": 10,
-   "ai-video": 9
+   "beauty": 10
   },
   "by_kind": {
-   "news": 67,
-   "paper": 25,
+   "news": 69,
+   "paper": 30,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 85,
+  "duplicates_in_run": 104,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-09T01:07:08+00:00",
+ "updated_at": "2026-12-09T02:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
