@@ -3,6 +3,75 @@
  "date": "2026-12-09",
  "items": [
   {
+   "id": "5938e9d4fe3fc92e",
+   "title": "Banksy Pays Tribute to Sir Michael Caine With New London Mural",
+   "url": "https://hypebeast.com/2026/12/banksy-pays-tribute-sir-michael-caine-new-london-mural",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-09T03:23:17+00:00",
+   "summary": "Banksy has unveiled a new street artwork in central London paying tribute to Sir Michael Caine, the Oscar-winning British actor who died on December 1 at the age of 93. Confirmed by the elusive artist via an Instagram post captioned \"R.I.P. Michael Caine,\" the tribute appeared…",
+   "topics": [],
+   "retrieved_at": "2026-12-09T04:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-09T04:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f38f211d3f5bd668",
+   "title": "Corteiz and Nike Confirm Christmas Day Release for the Shox R419 \"Black Widow\"",
+   "url": "https://hypebeast.com/2026/12/corteiz-nike-confirm-christmas-day-release-shox-r419-black-widow-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-09T03:00:53+00:00",
+   "summary": "Summary Corteiz and Nike have officially confirmed a December 25, 2026 release date for the Corteiz x Nike Shox R419 \"Black Widow\"Serving as the third and final installment in the series after \"Mystique\" and \"Silver Surfer,\" the sneaker pairs a black ribbed carbon-fiber upper…",
+   "topics": [],
+   "retrieved_at": "2026-12-09T04:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-09T04:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ec85cc386d9a8271",
+   "title": "Taylor Swift, Maggie Gyllenhaal and More Attend Chanel’s Academy Women’s Luncheon",
+   "url": "https://wwd.com/eye/parties/taylor-swift-maggie-gyllenhaal-chanel-academy-luncheon-2026-1239486679",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-09T02:49:33+00:00",
+   "summary": "The annual gathering honored emerging filmmakers Tatti Ribeiro and Noora Niasari.",
+   "topics": [],
+   "retrieved_at": "2026-12-09T04:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-09T04:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "937fe9ec511f06a9",
    "title": "Hulu Drops the Brutal Official Trailer for Action Thriller 'Painter' Starring Amber Midthunder",
    "url": "https://hypebeast.com/2026/12/hulu-painter-official-trailer-walton-goggins-amber-midthunder-release-info",
@@ -812,6 +881,45 @@
    }
   },
   {
+   "id": "5898d6bf36834898",
+   "title": "Improving Hybrid Attention for Efficient Autoregressive Video Generation",
+   "url": "http://arxiv.org/abs/2612.13428v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T16:05:38+00:00",
+   "summary": "Hybrid attention bounds the growing key-value cache in autoregressive video generation, yet adapting pretrained models without training from scratch hinges on two challenges: (\\textbf{i}) aligning compact memory updates with chunk-wise generation, and (\\textbf{ii}) selecting…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T04:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T04:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Liuzhou Zhang",
+     "Disen Lan",
+     "Harold Haodong Chen"
+    ]
+   }
+  },
+  {
    "id": "2b2e70c837d9923a",
    "title": "Malbon and UNDEFEATED Reunite for Their Third Collaborative Collection",
    "url": "https://hypebeast.com/2026/12/malbon-undefeated-third-collaborative-collection-release-info",
@@ -838,6 +946,45 @@
      "retrieved_at": "2026-12-09T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "832e307a5963f417",
+   "title": "Sparsity for Streaming: Towards Real-Time Video Editing on Minimax-H3",
+   "url": "http://arxiv.org/abs/2612.13358v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T15:22:21+00:00",
+   "summary": "Modern video generators built on multimodal diffusion transformers (MMDiTs), such as H3, rely on multimodal attention to flexibly handle text-to-video, image-to-video, and video-to-video generation within a single model. In video editing, however, such full bidirectional…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T04:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T04:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhonghao Dai",
+     "Yunfeng Wu",
+     "Songhua Liu"
+    ]
+   }
   },
   {
    "id": "fe896c11ccc4c696",
@@ -919,6 +1066,45 @@
    }
   },
   {
+   "id": "c6b13df302f7e219",
+   "title": "WorldAA: A Unified Framework for World Model Evaluation and Capability Analysis",
+   "url": "http://arxiv.org/abs/2612.13258v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T14:19:46+00:00",
+   "summary": "World modeling is increasingly pursued across diverse model paradigms, including general world models, world action models, vision-language-action policies, video generation models, and foundation models. However, heterogeneity in evaluation protocols, model interfaces, and…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T04:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T04:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Junshu Pan",
+     "Zhixiang Zhou",
+     "Xingyu Hu"
+    ]
+   }
+  },
+  {
    "id": "f281c9439c1ec7e9",
    "title": "Deepanshu-tech7/Glamax_virtual_try_on_platform",
    "url": "https://github.com/Deepanshu-tech7/Glamax_virtual_try_on_platform",
@@ -985,6 +1171,45 @@
    }
   },
   {
+   "id": "ee9bc908aee381be",
+   "title": "ExoRoute: Activity-Aware Exocentric Conditioning for Exocentric-to-Egocentric Video Generation",
+   "url": "http://arxiv.org/abs/2612.13049v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T12:17:14+00:00",
+   "summary": "Exocentric-to-egocentric video generation aims to synthesize first-person videos from corresponding third-person videos, potentially supporting world models and robotics that require first-person perception. This task remains challenging because the two views differ drastically…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T04:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T04:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xingyue Wang",
+     "Jiun Tian Hoe",
+     "Ping Hu"
+    ]
+   }
+  },
+  {
    "id": "82311ed005c6d732",
    "title": "Shoppers have kept debt in check. Will the holidays break that?",
    "url": "https://www.retaildive.com/news/us-consumers-debt-credit-holiday-season-bnpl/876206",
@@ -1011,6 +1236,41 @@
      "retrieved_at": "2026-12-09T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "45883f154bf1dc01",
+   "title": "MoBridge: Learning Transferable Latent Actions for Cross-Embodiment World Modeling",
+   "url": "http://arxiv.org/abs/2612.13011v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T11:51:03+00:00",
+   "summary": "Transferring manipulation motion between human hands and robot arms requires preserving movement while adapting its appearance and articulation to a new scene and embodiment. Latent actions offer a unified interface, but video self-reconstruction alone can entangle body motion…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T04:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T04:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Henglei Lv",
+     "Bailin Deng",
+     "Xiaoqiang Liu"
+    ]
+   }
   },
   {
    "id": "6e5025cebcd33a61",
@@ -1069,6 +1329,41 @@
    ]
   },
   {
+   "id": "fefa71f408349bdf",
+   "title": "Truth from Dreams: Reconciling Generated and Real Views for Monocular Dynamic Gaussian Splatting",
+   "url": "http://arxiv.org/abs/2612.12859v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T10:06:07+00:00",
+   "summary": "Monocular dynamic reconstruction is severely ill-posed, as each dynamic region is observed from a single viewpoint per time step. Camera-controlled video generation can fill in missing views, but its hallucinations can corrupt reconstruction. Therefore, we present Truth from…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T04:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T04:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zijia Dai",
+     "Yongqi Mao",
+     "Zhishuo Liu"
+    ]
+   }
+  },
+  {
    "id": "07b5df11a52a453b",
    "title": "Jake Gyllenhaal Enters an Underground Fighting Tournament in Official 'Road House 2' Teaser Trailer",
    "url": "https://hypebeast.com/2026/12/amazon-prime-video-jake-gyllenhaal-road-house-2-teaser-trailer-release-info",
@@ -1113,6 +1408,45 @@
      "retrieved_at": "2026-12-09T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "9e63f403afc9ace1",
+   "title": "Unifying Trajectory and Distribution Supervision for Efficient Two-Step Diffusion Generation",
+   "url": "http://arxiv.org/abs/2612.12794v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T09:19:43+00:00",
+   "summary": "Compressing video generation into just two steps requires a student model to learn coherent generation trajectories while preserving the quality of the output distribution under a severely limited sampling budget. However, a multi-step teacher provides rich trajectory…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T04:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T04:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhijun Song",
+     "Yinbo Liu",
+     "Peng Zhang"
+    ]
+   }
   },
   {
    "id": "dd1bdea2b046f05e",
@@ -1187,6 +1521,41 @@
      "retrieved_at": "2026-12-09T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "f5178ce6e9f43b8d",
+   "title": "Journey Dataset: Connecting Scenes and Motion Along a 400km Walk",
+   "url": "http://arxiv.org/abs/2612.12714v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T08:19:01+00:00",
+   "summary": "Understanding and modeling the real world from the perspective of a moving observer is a key aspect of spatial intelligence. These capabilities enable intelligent systems to locate themselves, navigate their surroundings, and predict the consequences of actions. Three dataset…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-09T04:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T04:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Nedko Savov",
+     "Sombit Dey",
+     "Lorenzo Venturoli"
+    ]
+   }
   },
   {
    "id": "1b3394dbb4683618",
@@ -1383,6 +1752,84 @@
    ]
   },
   {
+   "id": "dc920188a5d16706",
+   "title": "Vibrics: Evaluating, Diagnosing, and Refining Video Generation Pipelines",
+   "url": "http://arxiv.org/abs/2612.12662v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T07:48:41+00:00",
+   "summary": "Evaluating video generation pipelines requires assessing both the quality of generated videos and how user requirements are preserved and realized across pipeline stages. Existing evaluators focus largely on final outputs, often overlooking fine-grained requirements and offering…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T04:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T04:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Haowen Gao",
+     "Haoran Chen",
+     "Yuexiang Xie"
+    ]
+   }
+  },
+  {
+   "id": "f19450ca2595a3ad",
+   "title": "WaDi: Weight Direction-aware Distillation for Few-step Visual Generation",
+   "url": "http://arxiv.org/abs/2612.12549v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T06:28:46+00:00",
+   "summary": "Despite the impressive performance of diffusion models in image and video generation, their slow inference limits practical deployment. Recent works accelerate inference by distilling multi-step diffusion into one- or few-step generators. To better understand the distillation…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-09T04:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T04:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Lei Wang",
+     "Dong Xiang",
+     "Senmao Li"
+    ]
+   }
+  },
+  {
    "id": "c20a5acd418d4570",
    "title": "Beauty Briefing: Athletes are the new face of fragrance",
    "url": "https://www.glossy.co/beauty/beauty-briefing-athletes-are-the-new-face-of-fragrance",
@@ -1441,6 +1888,80 @@
      "retrieved_at": "2026-12-09T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "2fd80dea2c76781a",
+   "title": "Hybrid3D-RL: Hybrid-Space Reinforcement Learning for High-Fidelity 3D Generation",
+   "url": "http://arxiv.org/abs/2612.12430v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T03:54:22+00:00",
+   "summary": "Reinforcement-learning post-training has become a standard approach for improving image and video generation, yet its extension to high-fidelity 3D generation remains challenging. Reward signals computed only from rendered images cannot fully characterize geometric quality…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T04:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T04:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jiaye Fu",
+     "Youtian Lin",
+     "Shuang Wu"
+    ]
+   }
+  },
+  {
+   "id": "261aa6b6925909b8",
+   "title": "MotionID: Motion-Aware Identity Anchoring for Identity-Preserving Video Generation",
+   "url": "http://arxiv.org/abs/2612.12409v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T03:36:00+00:00",
+   "summary": "Identity-preserving video generation (IPVG) requires synthesizing prompt-aligned videos while maintaining a recognizable reference identity across complex temporal variations. Existing methods usually inject identity as a global condition during generation, leaving the temporal…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-09T04:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-09T04:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yiming Zhong",
+     "Haoming Shen",
+     "Jianjie Luo"
+    ]
+   }
   },
   {
    "id": "08f48e1136bec494",
@@ -3695,9 +4216,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2456,
-   "runs": 4,
-   "items_run": 30
+   "elapsed_ms": 2465,
+   "runs": 5,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3705,9 +4226,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3096,
-   "runs": 4,
-   "items_run": 45
+   "elapsed_ms": 4801,
+   "runs": 5,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3715,9 +4236,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2080,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2099,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3725,9 +4246,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1553,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1572,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3735,9 +4256,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7267,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 7063,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3746,8 +4267,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1051,
-   "runs": 4,
-   "items_run": 80
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3755,9 +4276,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1441,
-   "runs": 4,
-   "items_run": 76
+   "elapsed_ms": 1669,
+   "runs": 5,
+   "items_run": 95
   },
   {
    "id": "retaildive",
@@ -3765,9 +4286,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1043,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1052,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3775,30 +4296,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1483,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1039,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 122,
+  "items": 137,
   "by_topic": {
-   "tooling": 21,
-   "research": 16,
+   "tooling": 22,
+   "research": 21,
+   "ai-video": 18,
    "fashion": 13,
-   "ai-video": 12,
    "retail": 11,
    "beauty": 10
   },
   "by_kind": {
-   "news": 71,
-   "paper": 30,
+   "news": 74,
+   "paper": 42,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 96,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-09T03:07:06+00:00",
+ "updated_at": "2026-12-09T04:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
