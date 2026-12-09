@@ -3,6 +3,34 @@
  "date": "2026-12-09",
  "items": [
   {
+   "id": "04f52b045948f5a7",
+   "title": "Children’s Place to Close All Stores and Alabama DC in Bankruptcy",
+   "url": "https://wwd.com/sourcing-journal/industry-news/the-childrens-place-to-close-all-stores-alabama-dc-chapter-11-bankruptcy-1239486240",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-09T00:31:16+00:00",
+   "summary": "The retailer will close its only owned distribution center on Jan. 5, laying off 593 workers. Bids for company's assets are due Wednesday.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-09T01:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-09T01:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "d98c25a2f28ee6be",
    "title": "Lululemon CEO Heidi O’Neill Sets Course for the Future",
    "url": "https://wwd.com/business-news/financial/lululemon-q3-2026-ceo-heidi-oneill-1239485926",
@@ -3343,21 +3371,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2068,
-   "runs": 1,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17075,
+   "runs": 2,
    "items_run": 10
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3483,
-   "runs": 1,
+   "error": "http_429",
+   "elapsed_ms": 2223,
+   "runs": 2,
    "items_run": 15
   },
   {
@@ -3366,9 +3394,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2333,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2385,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_tryon",
@@ -3376,9 +3404,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1554,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1719,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_video",
@@ -3386,9 +3414,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7018,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 6832,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "glossy",
@@ -3396,9 +3424,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1052,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "hypebeast",
@@ -3406,9 +3434,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1421,
-   "runs": 1,
-   "items_run": 19
+   "elapsed_ms": 1675,
+   "runs": 2,
+   "items_run": 38
   },
   {
    "id": "retaildive",
@@ -3416,9 +3444,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1065,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "wwd",
@@ -3426,30 +3454,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1039,
+   "runs": 2,
+   "items_run": 20
   }
  ],
  "stats": {
-  "items": 111,
+  "items": 112,
   "by_topic": {
    "tooling": 20,
    "research": 14,
    "fashion": 12,
+   "retail": 11,
    "beauty": 10,
-   "retail": 10,
    "ai-video": 9
   },
   "by_kind": {
-   "news": 66,
+   "news": 67,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 0,
+  "duplicates_in_run": 85,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-09T00:07:08+00:00",
+ "updated_at": "2026-12-09T01:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
