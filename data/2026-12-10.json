@@ -3,6 +3,138 @@
  "date": "2026-12-10",
  "items": [
   {
+   "id": "db44d0411534375b",
+   "title": "Depop Forecasts Intellectual Suburbia, Everyday Pageantry, Ironic Charm and Rehearsed Ease for 2027",
+   "url": "https://wwd.com/fashion-news/fashion-trends/depop-2027-fashion-trends-intellectual-suburbia-pageantry-1239490163",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T22:47:51+00:00",
+   "summary": "The secondhand marketplace released its four trends in a new report, with commentary from Gabriella Karefa-Johnson.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T23:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T23:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "256fdea6951dbfc3",
+   "title": "CFDA and OpenAI Debut Innovation Hub, Showcasing AI’s Creative Potential in Fashion",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/cfda-open-ai-debut-innovation-hub-showcasing-ais-creative-potential-fashion-1239490890",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T22:43:30+00:00",
+   "summary": "Seven CFDA member brands and AI developers presented projects spanning design, product development, personal styling and sustainability.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-10T23:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T23:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "721b30e31ac184a8",
+   "title": "Liisi LaFontaine Makes Her Broadway Debut in ‘Wanted’",
+   "url": "https://wwd.com/eye/people/liisi-lafontaine-broadway-debut-in-wanted-1239485980",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T22:25:51+00:00",
+   "summary": "The musical actress on playing a “badass woman,” finding her soul sister and generational stories of healing in the historic screenplay.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T23:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T23:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "63aeb01ed223ca12",
+   "title": "EU Stops Short of Fur Farming Ban, Opting for Voluntary Phase-Out by 2033",
+   "url": "https://wwd.com/sourcing-journal/sustainability/eu-fur-ban-phase-out-animal-rights-1239490695",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T22:22:22+00:00",
+   "summary": "While the European Commission's decision has drawn fire from animal rights groups, it also hands fashion a chance to \"move faster than legislation.\"",
+   "topics": [],
+   "retrieved_at": "2026-12-10T23:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T23:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "88416f359a755a24",
+   "title": "Ferg on Why He Released a Slate of Hand-painted Nike Air Force 1s at Fat Joe’s Uptown Store",
+   "url": "https://wwd.com/footwear-news/shoe-features/ferg-nike-air-force-1-up-nyc-release-event-interview-1239490898",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-10T22:12:31+00:00",
+   "summary": "The rapper dropped 50 hand-painted Nike Air Force 1s alongside an exclusive T-shirt and sweatshirt at an event on Wednesday.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-10T23:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T23:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T23:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "2bc51f4908171a99",
    "title": "Michelle Yeoh Proves There’s No Age Limit on Head-to-Toe Leather in Balmain and Louis Vuitton",
    "url": "https://wwd.com/pop-culture/celebrity-news/michelle-yeoh-leather-style-louis-vuitton-balmain-1239490789",
@@ -4488,9 +4620,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2470,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2117,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -4498,9 +4630,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3462,
-   "runs": 8,
-   "items_run": 120
+   "elapsed_ms": 3443,
+   "runs": 9,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -4508,9 +4640,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2924,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2799,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -4518,9 +4650,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1602,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1525,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -4528,9 +4660,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6897,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 7040,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -4539,8 +4671,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1049,
-   "runs": 8,
-   "items_run": 160
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -4548,9 +4680,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1673,
-   "runs": 8,
-   "items_run": 143
+   "elapsed_ms": 1365,
+   "runs": 9,
+   "items_run": 160
   },
   {
    "id": "retaildive",
@@ -4558,9 +4690,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1063,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -4568,30 +4700,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1038,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1040,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 155,
+  "items": 160,
   "by_topic": {
+   "fashion": 21,
    "tooling": 21,
-   "fashion": 20,
-   "retail": 18,
+   "retail": 19,
    "research": 13,
    "ai-video": 9,
    "beauty": 7
   },
   "by_kind": {
-   "news": 110,
+   "news": 115,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 105,
+  "duplicates_in_run": 104,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-10T22:07:07+00:00",
+ "updated_at": "2026-12-10T23:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
