@@ -3,6 +3,75 @@
  "date": "2026-12-10",
  "items": [
   {
+   "id": "b084c6f58de94269",
+   "title": "Virgil Abloh’s Humanity and Design Prowess Celebrated in New ‘Codes’ Exhibit",
+   "url": "https://wwd.com/fashion-news/designer-luxury/virgil-abloh-codes-exhibit-miami-art-basel-l-ab-off-white-1239489508",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T19:56:12+00:00",
+   "summary": "Friends and admirers continue to honor the legacy of the late designer of Off-White and Louis Vuitton’s menswear.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T20:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T20:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f5f710fb68a1750c",
+   "title": "Jewelry Grows 20% in H1 at Watches of Switzerland, Fueled by U.S. Women Buying for Themselves",
+   "url": "https://wwd.com/accessories-news/jewelry/jewelry-grows-20-percent-first-half-watches-of-switzerland-1239489198",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T19:40:28+00:00",
+   "summary": "Jewelry sales rose 20 percent to 123 million pounds, outpacing watch growth in the six months to Nov. 1.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T20:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T20:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a1a0dc592561d665",
+   "title": "Richard Burbridge and Franziska Bachofen-Echt on Their Portrait Series “Frontal”",
+   "url": "https://wwd.com/eye/lifestyle/richard-burbridge-franziska-bachofen-echt-photography-project-frontal-1239489848",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T19:35:49+00:00",
+   "summary": "The photographer and casting director on their portrait series.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T20:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T20:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "644e91308053da8f",
    "title": "Miu Miu’s First Wrangler Jeans Are Here, With More to Come",
    "url": "https://wwd.com/sourcing-journal/sj-denim/miu-miu-upcycled-first-wrangler-jeans-available-now-1239488258",
@@ -4144,9 +4213,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2362,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2470,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -4154,9 +4223,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3697,
-   "runs": 5,
-   "items_run": 75
+   "elapsed_ms": 3469,
+   "runs": 6,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -4164,9 +4233,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2816,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2703,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -4174,9 +4243,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1658,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1599,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -4184,9 +4253,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6945,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 6934,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -4194,9 +4263,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1071,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1084,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -4204,9 +4273,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1532,
-   "runs": 5,
-   "items_run": 91
+   "elapsed_ms": 1306,
+   "runs": 6,
+   "items_run": 109
   },
   {
    "id": "retaildive",
@@ -4214,9 +4283,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1080,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1068,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -4224,13 +4293,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3072,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1047,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 142,
+  "items": 145,
   "by_topic": {
    "tooling": 21,
    "fashion": 19,
@@ -4240,14 +4309,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 97,
+   "news": 100,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 103,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-10T19:07:06+00:00",
+ "updated_at": "2026-12-10T20:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
