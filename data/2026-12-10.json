@@ -3,6 +3,117 @@
  "date": "2026-12-10",
  "items": [
   {
+   "id": "df7ba84cc671962d",
+   "title": "Nike Is Doing Up Foamposites in Phoenix Suns Colors for NBA All-Star Weekend",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-foamposite-phoenix-suns-release-date-iq0159-500-1239489488",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-10T17:05:51+00:00",
+   "summary": "The colorway gets its first revival since debuting in 2013.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T17:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T17:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7e785cf294f69d82",
+   "title": "Birkenstock Shares Down After Warning of Slower Growth Ahead as U.S. Business Slows",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/birkenstock-birk-q4-2026-earnings-us-market-slower-growth-1239489315",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-10T16:40:16+00:00",
+   "summary": "Birkenstock's fourth quarter report included an outlook for fiscal year 2027 that was below Wall Street's current estimates.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T17:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T17:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b35dec24c512f9a5",
+   "title": "Petco has been barking up the wrong tree",
+   "url": "https://www.retaildive.com/news/petco-q3-earnings-sales-decline-cat-growth/876938",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-10T16:27:00+00:00",
+   "summary": "As Q3 dog adoptions slowed CEO Joel Anderson said the retailer is planning on “really leaning into cat.”",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-10T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T17:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "597d9b0b0849455c",
+   "title": "Lisa Bonet Sports Glowing Gold Third Eye at ‘Dune: Part Three’ U.K. Premiere",
+   "url": "https://wwd.com/pop-culture/celebrity-news/lisa-bonet-gold-third-eye-dune-part-three-uk-premiere-1239489396",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T16:10:49+00:00",
+   "summary": "The 59-year-old actress attended the film event in support of her son and ex-husband Jason Momoa.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T17:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "baddefc830f7cc43",
    "title": "Northwestern Researchers Target Cost Barrier to Nylon Recycling",
    "url": "https://wwd.com/sourcing-journal/sustainability/northwestern-nylanova-nylon-chemical-textile-recycling-1239488830",
@@ -203,6 +314,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-10T15:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "885b4ff242c2ed85",
+   "title": "Flaunt to Publish Spanish-Language Edition Beginning Next Year",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/flaunt-spanish-language-edition-1239489368",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T14:58:24+00:00",
+   "summary": "The magazine and website will be produced in partnership with Business Luxury Media.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T17:07:09+00:00"
     }
    ]
   },
@@ -3533,9 +3667,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2079,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2470,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3543,9 +3677,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3492,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 3423,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3553,9 +3687,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2651,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2985,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3563,9 +3697,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1602,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1639,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3573,9 +3707,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7019,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6946,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3583,9 +3717,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1519,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3593,9 +3727,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1404,
-   "runs": 2,
-   "items_run": 37
+   "elapsed_ms": 1408,
+   "runs": 3,
+   "items_run": 55
   },
   {
    "id": "retaildive",
@@ -3603,9 +3737,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1094,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1126,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3613,23 +3747,23 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1044,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1040,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 119,
+  "items": 124,
   "by_topic": {
    "tooling": 21,
    "fashion": 17,
    "research": 13,
+   "retail": 10,
    "ai-video": 9,
-   "retail": 9,
    "beauty": 7
   },
   "by_kind": {
-   "news": 74,
+   "news": 79,
    "paper": 25,
    "repo": 20
   },
@@ -3637,6 +3771,6 @@
   "duplicates_in_run": 106,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-10T16:07:09+00:00",
+ "updated_at": "2026-12-10T17:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
