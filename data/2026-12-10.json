@@ -3,6 +3,170 @@
  "date": "2026-12-10",
  "items": [
   {
+   "id": "2636f04a93868d6e",
+   "title": "Stitch Fix Sales Per Client Rise 5.2% Off Smaller Base",
+   "url": "https://wwd.com/business-news/financial/stitch-fix-q1-2026-earnings-customer-decline-1239490673",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T21:05:00+00:00",
+   "summary": "CEO Matt Baer said he was “really happy” with the results.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    },
+    {
+     "name": "tooling",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-10T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "aad3dc8bec62be00",
+   "title": "Adam Lippes Pre-Fall 2027: Living in Luxury",
+   "url": "https://wwd.com/runway/pre-fall-2027/new-york/adam-lippes/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T20:42:19+00:00",
+   "summary": "Adam Lippes' pre-fall collection continued to push forward his dedication to everyday luxury.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-10T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2c23342a5180b6f6",
+   "title": "Wolf & Badger Launches AI-Powered Storefront with Swap Commerce to Spotlight Independent Brands",
+   "url": "https://wwd.com/sourcing-journal/industry-news/wolf-badger-launches-ai-powered-storefront-with-swap-1239490319",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T20:27:24+00:00",
+   "summary": "The new conversational platform, wolfandbadger.ai, lets U.S. shoppers browse over 2,000 independent labels in their own words.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-10T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "49457382b85ef9fe",
+   "title": "Birkenstock CEO Warns Against Relying too Much on the Brand’s Hit Boston Clog",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/birkenstock-boston-clog-demand-strategy-1239489845",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-10T20:27:08+00:00",
+   "summary": "Birkenstock CEO Oliver Reichert said U.S. shoppers are using AI for price comparison checks before buying, which held back demand for full-price brands.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T21:07:06+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c9a041d23e438ee3",
+   "title": "USATD Announces $16M Deal for Denim Made in Lesotho",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/usatd-announces-16-million-deal-denim-made-in-lesotho-1239488063",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T20:23:47+00:00",
+   "summary": "Two new investments have the potential to boost Africa’s profile in the denim sector.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c97ae8bf6da96d7b",
+   "title": "Brian Reyes Opens Archival and Made-to-Order Trunk Show",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/brian-reyes-archival-made-to-order-trunk-show-shopping-1239489779",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T20:22:24+00:00",
+   "summary": "The designer has opened the doors to his first New York City trunk show of his revamped namesake label’s made-to-order styles alongside an archive sale of his 2007 to 2011 designs.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T21:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "b084c6f58de94269",
    "title": "Virgil Abloh’s Humanity and Design Prowess Celebrated in New ‘Codes’ Exhibit",
    "url": "https://wwd.com/fashion-news/designer-luxury/virgil-abloh-codes-exhibit-miami-art-basel-l-ab-off-white-1239489508",
@@ -4213,9 +4377,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2470,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2085,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -4223,9 +4387,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3469,
-   "runs": 6,
-   "items_run": 90
+   "elapsed_ms": 3482,
+   "runs": 7,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -4233,9 +4397,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2703,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2693,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -4243,9 +4407,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1599,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1614,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -4253,9 +4417,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6934,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 7063,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -4263,9 +4427,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1084,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1055,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -4273,9 +4437,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1306,
-   "runs": 6,
-   "items_run": 109
+   "elapsed_ms": 1388,
+   "runs": 7,
+   "items_run": 126
   },
   {
    "id": "retaildive",
@@ -4283,9 +4447,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1089,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -4293,30 +4457,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 3275,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 145,
+  "items": 151,
   "by_topic": {
    "tooling": 21,
-   "fashion": 19,
-   "retail": 15,
+   "fashion": 20,
+   "retail": 17,
    "research": 13,
    "ai-video": 9,
    "beauty": 7
   },
   "by_kind": {
-   "news": 100,
+   "news": 106,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 105,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-10T20:07:07+00:00",
+ "updated_at": "2026-12-10T21:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
