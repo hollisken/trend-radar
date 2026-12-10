@@ -3,6 +3,247 @@
  "date": "2026-12-10",
  "items": [
   {
+   "id": "7fd1b5f4f7aaeb03",
+   "title": "EXCLUSIVE: Poliform Expands Its NYC Showroom on Growing Demand",
+   "url": "https://wwd.com/home-design/furniture/poliform-nyc-flagship-expansion-luxury-furniture-1239489358",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T18:07:01+00:00",
+   "summary": "An early pioneer in attracting the U.S. with contemporary Italian design, the family-run company is cutting the ribbon on a newly renovated and larger space at the heart of the NoMad design district.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "769a8ebd95507a9b",
+   "title": "GreyOrange’s AI-Based ‘Loss Intelligence’ Tackles Retail Theft With Current Store Equipment",
+   "url": "https://wwd.com/sourcing-journal/industry-news/greyorange-introduces-ai-based-loss-prevention-tech-1239489434",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T18:03:42+00:00",
+   "summary": "The platform aims to minimize unnecessary alarms and also aid law enforcement with more organized access to valuable evidence.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-10T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7044ca4550af4c1a",
+   "title": "The PAISABOYS x P-Rod 1 by Nike SB is For the Community",
+   "url": "https://hypebeast.com/2026/12/paisaboys-p-rod-1-nike-sb-collaboration-interview-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-10T17:44:47+00:00",
+   "summary": "For their first union, Paul Rodriguez and PAISABOYS made a collaborative Nike SB P-Rod 1 into the star of its own Mexican telenovela. The Mexican-American skateboarder tapped PAISABOYS to transform his first original silhouette with the loudest possible construction, as glossy…",
+   "topics": [],
+   "retrieved_at": "2026-12-10T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "38c62de6d5cee727",
+   "title": "Lowe’s to sell appliances on Walmart’s marketplace",
+   "url": "https://www.retaildive.com/news/lowes-walmart-marketplace-appliances-strategy/876972",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-10T17:29:00+00:00",
+   "summary": "The move is part of what the home improvement retailer calls “fulfillment as a service,” which executives believe can provide an additional revenue stream.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-10T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d0e66ee219ff0e6c",
+   "title": "The Best Affordable Mattresses of 2026 (That Rival Those Found at Luxury Hotels)",
+   "url": "https://wwd.com/shop/shop-home/best-affordable-mattresses-1235944198",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T17:26:28+00:00",
+   "summary": "No longer is \"budget\" synonymous with \"back pain.\"",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-10T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e96e48b5b10b70e3",
+   "title": "Retail crime bill advances as part of military spending authorization",
+   "url": "https://www.retaildive.com/news/retail-crime-bill-advances-as-part-of-military-spending-authorization/876966",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-10T17:24:00+00:00",
+   "summary": "Including the retail-related legislation in the annual defense bill smooths its chances, though critics say it wouldn’t pass on its own.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-10T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5ff3d9d06103447d",
+   "title": "FN’s Collab of the Year Between Celine and Reebok Just Got Two New Colorways",
+   "url": "https://wwd.com/footwear-news/sneaker-news/celine-reebok-freestyle-lo-oxblood-red-beige-december-2026-1239489860",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-10T17:18:08+00:00",
+   "summary": "The shoes are now available in oxblood red and beige versions.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T18:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bf620b9726100e9c",
+   "title": "Nike Already Has New Air Force 1s Ready for Valentine’s Day — Here’s a First Look",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-force-1-low-valentines-day-release-date-iu2702-601-1239489831",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-10T17:16:19+00:00",
+   "summary": "The classic sneakers get covered in both subtle and overt heart details.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T18:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "45d9553ec66c0def",
+   "title": "Classic Birkenstock clog is a ‘monster’ holding back the US business, CEO says",
+   "url": "https://www.retaildive.com/news/birkenstock-boston-clog-monster-us-business-q4-earnings-sales-growth/876937",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-10T17:08:00+00:00",
+   "summary": "The Boston Taupe is crowding out newer styles that are successful elsewhere, plus American consumers are extra cautious, CEO Oliver Reichert said.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T18:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "df7ba84cc671962d",
    "title": "Nike Is Doing Up Foamposites in Phoenix Suns Colors for NBA All-Star Weekend",
    "url": "https://wwd.com/footwear-news/sneaker-news/nike-foamposite-phoenix-suns-release-date-iq0159-500-1239489488",
@@ -29,6 +270,34 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-10T17:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "84aecce51db6a248",
+   "title": "Lovesac ignites turnaround plan aiming to restore competitive value",
+   "url": "https://www.retaildive.com/news/lovesac-turnaround-plan-restore-competitive-value-q3/876968",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-10T17:02:00+00:00",
+   "summary": "The DTC brand’s Q3 earnings missed expectations as demand softened and transportation costs hit results.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-10T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T18:07:08+00:00"
     }
    ]
   },
@@ -3667,9 +3936,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2470,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2097,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3677,9 +3946,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3423,
-   "runs": 3,
-   "items_run": 45
+   "elapsed_ms": 3465,
+   "runs": 4,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3687,9 +3956,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2985,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2666,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3697,9 +3966,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1639,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1650,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3707,9 +3976,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6946,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 6929,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3717,9 +3986,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1519,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1081,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3727,9 +3996,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1408,
-   "runs": 3,
-   "items_run": 55
+   "elapsed_ms": 1426,
+   "runs": 4,
+   "items_run": 73
   },
   {
    "id": "retaildive",
@@ -3737,9 +4006,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1126,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1050,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3747,30 +4016,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 3118,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 124,
+  "items": 134,
   "by_topic": {
    "tooling": 21,
-   "fashion": 17,
+   "fashion": 18,
+   "retail": 14,
    "research": 13,
-   "retail": 10,
    "ai-video": 9,
    "beauty": 7
   },
   "by_kind": {
-   "news": 79,
+   "news": 89,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 106,
+  "duplicates_in_run": 99,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-10T17:07:09+00:00",
+ "updated_at": "2026-12-10T18:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
