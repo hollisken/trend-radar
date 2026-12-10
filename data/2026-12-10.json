@@ -3,6 +3,87 @@
  "date": "2026-12-10",
  "items": [
   {
+   "id": "2bc51f4908171a99",
+   "title": "Michelle Yeoh Proves There’s No Age Limit on Head-to-Toe Leather in Balmain and Louis Vuitton",
+   "url": "https://wwd.com/pop-culture/celebrity-news/michelle-yeoh-leather-style-louis-vuitton-balmain-1239490789",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T21:54:04+00:00",
+   "summary": "Fresh off a streak of thigh-high boots, the Oscar winner put two spins on all-black leather dressing this week.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T22:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T22:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "42cbfe4010096fcb",
+   "title": "Retail Shoe Prices in 2026 Are Experiencing Fastest Gains Since 1980s",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/shoe-prices-us-rose-november-2026-inflation-tariffs-1239490769",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-10T21:53:08+00:00",
+   "summary": "Shoe prices in the U.S. rose year-over-year again in November, setting the stage for a record rise in 2026.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-10T22:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T22:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T22:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a3e7ac03e8882394",
+   "title": "NYC Mayor Mamdani Outlines a More Bike-Friendly Future for Fifth Avenue",
+   "url": "https://wwd.com/business-news/retail/fifth-avenue-transformation-mayor-mamdani-bicycles-1239490232",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T21:35:45+00:00",
+   "summary": "The change is part of the ambitious $400 million-plus plan to transform the ritzy, internationally renowned thoroughfare.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T22:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T22:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "2636f04a93868d6e",
    "title": "Stitch Fix Sales Per Client Rise 5.2% Off Smaller Base",
    "url": "https://wwd.com/business-news/financial/stitch-fix-q1-2026-earnings-customer-decline-1239490673",
@@ -31,6 +112,36 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-10T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a81329d07ea6f53b",
+   "title": "Nike’s Air Max 95 OG Big Bubble Is Coming Out in a New Spin on the Original ‘Neon’ Colorway",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-max-95-og-big-bubble-black-neon-release-date-ja7439-001-1239490744",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-10T21:02:12+00:00",
+   "summary": "One of the brand's most iconic styles gets a new update.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T22:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T22:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T22:07:07+00:00"
     }
    ]
   },
@@ -4377,9 +4488,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2085,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2470,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "arxiv_video",
@@ -4387,9 +4498,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3482,
-   "runs": 7,
-   "items_run": 105
+   "elapsed_ms": 3462,
+   "runs": 8,
+   "items_run": 120
   },
   {
    "id": "footwearnews",
@@ -4397,9 +4508,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2693,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2924,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -4407,9 +4518,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1614,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1602,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -4417,9 +4528,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7063,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 6897,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -4427,9 +4538,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1049,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -4437,9 +4548,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1388,
-   "runs": 7,
-   "items_run": 126
+   "elapsed_ms": 1673,
+   "runs": 8,
+   "items_run": 143
   },
   {
    "id": "retaildive",
@@ -4447,9 +4558,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1089,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1049,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -4457,23 +4568,23 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3275,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1038,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 151,
+  "items": 155,
   "by_topic": {
    "tooling": 21,
    "fashion": 20,
-   "retail": 17,
+   "retail": 18,
    "research": 13,
    "ai-video": 9,
    "beauty": 7
   },
   "by_kind": {
-   "news": 106,
+   "news": 110,
    "paper": 25,
    "repo": 20
   },
@@ -4481,6 +4592,6 @@
   "duplicates_in_run": 105,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-10T21:07:06+00:00",
+ "updated_at": "2026-12-10T22:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
