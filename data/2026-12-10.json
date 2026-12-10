@@ -3,6 +3,182 @@
  "date": "2026-12-10",
  "items": [
   {
+   "id": "baddefc830f7cc43",
+   "title": "Northwestern Researchers Target Cost Barrier to Nylon Recycling",
+   "url": "https://wwd.com/sourcing-journal/sustainability/northwestern-nylanova-nylon-chemical-textile-recycling-1239488830",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T16:00:00+00:00",
+   "summary": "Commercially available catalysts could make it easier to recover nylon from discarded textiles, including elastane-blended fabrics.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-10T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T16:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ee3b48d562d2c213",
+   "title": "EXCLUSIVE: F.P.Journe and Lang Lang Team on Young Artist Awards",
+   "url": "https://wwd.com/accessories-news/watches/f-p-journe-lang-lang-young-artist-awards-1239485023",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T15:45:00+00:00",
+   "summary": "Recognizing artists under 30 in visual arts, architecture and literature, every laureate will receive a version of F.P.Journe’s élégante watch designed specifically for the prize.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T16:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9a8bd452c82bcee9",
+   "title": "Zendaya Helped Design Her Own Holographic Fishnet Glam",
+   "url": "https://wwd.com/pop-culture/celebrity-news/zendaya-designed-holographic-fishnet-glam-dune-part-three-1239489357",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T15:42:48+00:00",
+   "summary": "The 30-year-old actress wore myriad metallic shadows at the “Dune: Part Three\" U.K. premiere.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T16:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5f8f0b56635f5994",
+   "title": "Melissa McCarthy Gives Coordinated Dressing a Maximalist Twist With Leopard-Print Pumps and Tonal Boots",
+   "url": "https://wwd.com/footwear-news/shoe-trends/melissa-mccarthy-jonbenet-ramsey-press-tour-shoes-1239489385",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T15:39:57+00:00",
+   "summary": "The newly named 2027 Carol Burnett Award honoree played with animal prints, neon green accents and rich winter hues while promoting Netflix’s “The Murder of JonBenét Ramsey” in New York.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T16:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "82d8a7168cc82b00",
+   "title": "EXCLUSIVE: Fred Taps Suzy Bae as Latest Brand Ambassador",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/fred-jeweler-suzy-brand-ambassador-exclusive-1239489371",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T15:33:50+00:00",
+   "summary": "The French jeweler said it chose the South Korean actress for her “natural elegance, sophisticated style, positive energy and audacious spirit.”",
+   "topics": [],
+   "retrieved_at": "2026-12-10T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T16:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "807957909f14ed72",
+   "title": "Jacob Elordi, Margot Robbie, Audra McDonald, and Magic Johnson to Co-Chair the 2027 Met Gala",
+   "url": "https://hypebeast.com/2026/12/jacob-elordi-margot-robbie-audra-mcdonald-magic-johnson-co-chairs-2027-met-gala",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-10T15:16:10+00:00",
+   "summary": "Summary Jacob Elordi, Margot Robbie, Audra McDonald, and Magic Johnson will co-chair the 2027 Met Gala alongside Anna WintourTaking place on May 3, 2027, at New York’s Metropolitan Museum of Art, the event features a \"Simply Extraordinary\" dress codeThe fundraiser celebrates The…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-10T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T16:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6d8085ea9bc1cae4",
+   "title": "Levi’s® and L’Art de L’Automobile Tune Up Heritage Denim for Their First Drop",
+   "url": "https://hypebeast.com/2026/12/lart-de-lautomobile-levis-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-10T15:00:29+00:00",
+   "summary": "Summary Skid-marked indigo Type 3 Jackets and 555 Jeans lead the drop.Garment-dyed Black Canvas Jackets and Flare Jeans add relaxed workshop utility.Exclusive Ecru styles, a Coverall, and a VW Jacket debuted in LA. Levi's and Paris-based automotive label L’Art de L’Automobile…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-10T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T16:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "e8829cf74cbbd6e4",
    "title": "Harlem’s Fashion Row to Debut Fash Fest at Carnegie Hall, Kicking Off 20th Anniversary Celebration",
    "url": "https://wwd.com/fashion-news/fashion-features/harlem-fashion-row-fash-fest-carnegie-hall-20th-anniversary-celebration-1239487846",
@@ -3357,9 +3533,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2443,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2079,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
@@ -3367,9 +3543,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3822,
-   "runs": 1,
-   "items_run": 15
+   "elapsed_ms": 3492,
+   "runs": 2,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3377,9 +3553,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2229,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2651,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_tryon",
@@ -3387,9 +3563,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1901,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1602,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_video",
@@ -3397,9 +3573,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6662,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 7019,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "glossy",
@@ -3407,9 +3583,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1085,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "hypebeast",
@@ -3417,9 +3593,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1394,
-   "runs": 1,
-   "items_run": 19
+   "elapsed_ms": 1404,
+   "runs": 2,
+   "items_run": 37
   },
   {
    "id": "retaildive",
@@ -3427,9 +3603,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1087,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1094,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "wwd",
@@ -3437,30 +3613,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2788,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1044,
+   "runs": 2,
+   "items_run": 20
   }
  ],
  "stats": {
-  "items": 112,
+  "items": 119,
   "by_topic": {
-   "tooling": 20,
-   "fashion": 15,
+   "tooling": 21,
+   "fashion": 17,
    "research": 13,
    "ai-video": 9,
    "retail": 9,
    "beauty": 7
   },
   "by_kind": {
-   "news": 67,
+   "news": 74,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 0,
+  "duplicates_in_run": 106,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-10T15:07:08+00:00",
+ "updated_at": "2026-12-10T16:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
