@@ -3,6 +3,168 @@
  "date": "2026-12-10",
  "items": [
   {
+   "id": "644e91308053da8f",
+   "title": "Miu Miu’s First Wrangler Jeans Are Here, With More to Come",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/miu-miu-upcycled-first-wrangler-jeans-available-now-1239488258",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T19:00:00+00:00",
+   "summary": "The jean is available now in select Miu Miu stores.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T19:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T19:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "22c2e8b26503e076",
+   "title": "Gigi Hadid, Tamron Hall and More Share the Stories Behind Their Virgil Abloh Sneakers",
+   "url": "https://wwd.com/footwear-news/shoe-features/virgil-abloh-the-codes-celebration-gigi-hadid-tamron-hall-1239488828",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-10T18:53:50+00:00",
+   "summary": "Personalized Air Jordans, a $100,000 pair of Louis Vuitton Air Force 1s and more came with personal memories at the opening of “Virgil Abloh: The Codes” in New York City.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T19:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T19:07:06+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T19:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "980e5ed4a7e0ce6c",
+   "title": "The Art of Gifting Well: 25 Luxury Christmas Gifts for Men Who Appreciate the Finer Things",
+   "url": "https://wwd.com/shop/shop-fashion/best-luxury-christmas-gifts-for-men-online-1239393411",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T18:46:04+00:00",
+   "summary": "Consider this your shortcut to gifting the impossible-to-shop-for man, with designer finds, timeless classics, and a few unexpected luxuries.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-10T19:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T19:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c28e548593f896ba",
+   "title": "First Look: Michael Jordan’s Most Popular Sneaker Is Getting a New Colorway Inspired by an Old Rival",
+   "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-4-retro-og-georgetown-fv5029-004-1239489936",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-10T18:42:47+00:00",
+   "summary": "An in-hand look at the upcoming Georgetown-themed Air Jordan 4 Retro.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T19:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T19:07:06+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T19:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0c66c1006f631f16",
+   "title": "Louis Vuitton Brings Retailtainment to Hong Kong With K11 Musea Flagship",
+   "url": "https://wwd.com/business-news/retail/louis-vuitton-flagship-hong-kong-k11-musea-1239489582",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T18:22:14+00:00",
+   "summary": "Chairman and CEO Pietro Beccari expects the waterfront flagship, which combines retail, exhibition-making and hospitality, to rank among Louis Vuitton’s top stores worldwide, with all four of its Visionary Journeys exhibitions attracting over 3 million visitors next year.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-10T19:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T19:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "79e59ab375998e07",
+   "title": "Amended Version of Mamdani-Backed NYC Delivery Legislation Heads to Dec 17 Vote",
+   "url": "https://wwd.com/sourcing-journal/logistics/amended-nyc-new-york-delivery-protection-act-amazon-dec-17-vote-mamdani-1239489879",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T18:09:10+00:00",
+   "summary": "If the updated bill passes, Amazon and other couriers would have to directly hire drivers, partner with established carriers or give third-party partners full control of their operations.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T19:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T19:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "7fd1b5f4f7aaeb03",
    "title": "EXCLUSIVE: Poliform Expands Its NYC Showroom on Growing Demand",
    "url": "https://wwd.com/home-design/furniture/poliform-nyc-flagship-expansion-luxury-furniture-1239489358",
@@ -50,6 +212,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-10T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cb881e56de92310c",
+   "title": "Meta Lab opens Mall of America experience",
+   "url": "https://www.retaildive.com/news/meta-lab-opens-mall-of-america-experience/876964",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-10T18:03:00+00:00",
+   "summary": "The boutique kiosk features Meta’s full lineup of AI glasses, and adds to the tech company’s retail presence.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T19:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T19:07:06+00:00"
     }
    ]
   },
@@ -129,6 +314,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-10T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d8dd1fb27339ddf5",
+   "title": "Oprah Winfrey, Jennifer Lopez, More Toast Brunello Cucinelli at Chateau Marmont",
+   "url": "https://wwd.com/eye/parties/oprah-jennifer-lopez-brunello-cucinelli-chateau-marmont-1239489876",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-10T17:25:49+00:00",
+   "summary": "Sisters Carolina and Camilla Cucinelli hosted a holiday dinner in Los Angeles, marking a year of the “Brunello: The Gracious Visionary” film and the relocation of the Italian luxury house’s Rodeo Drive flagship.",
+   "topics": [],
+   "retrieved_at": "2026-12-10T19:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-10T19:07:06+00:00"
     }
    ]
   },
@@ -3936,9 +4144,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2097,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2362,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
@@ -3946,9 +4154,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3465,
-   "runs": 4,
-   "items_run": 60
+   "elapsed_ms": 3697,
+   "runs": 5,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3956,9 +4164,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2666,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2816,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3966,9 +4174,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1650,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1658,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3976,9 +4184,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6929,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 6945,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3986,9 +4194,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1081,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1071,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3996,9 +4204,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1426,
-   "runs": 4,
-   "items_run": 73
+   "elapsed_ms": 1532,
+   "runs": 5,
+   "items_run": 91
   },
   {
    "id": "retaildive",
@@ -4006,9 +4214,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1080,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -4016,30 +4224,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3118,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 3072,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 134,
+  "items": 142,
   "by_topic": {
    "tooling": 21,
-   "fashion": 18,
-   "retail": 14,
+   "fashion": 19,
+   "retail": 15,
    "research": 13,
    "ai-video": 9,
    "beauty": 7
   },
   "by_kind": {
-   "news": 89,
+   "news": 97,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 99,
+  "duplicates_in_run": 103,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-10T18:07:08+00:00",
+ "updated_at": "2026-12-10T19:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
