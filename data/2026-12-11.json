@@ -3,6 +3,45 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "df6da9e416f081c2",
+   "title": "LightningTruss/Uncensored-AI-Generation",
+   "url": "https://github.com/LightningTruss/Uncensored-AI-Generation",
+   "publisher": "LightningTruss",
+   "kind": "repo",
+   "published_at": "2026-12-11T10:28:51+00:00",
+   "summary": "AI tool for generating uncensored images and videos! Get For Free - https://top-nsfw-ai.pages.dev/",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-11T11:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T11:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 132,
+    "language": null,
+    "topics": [
+     "ai-roleplay",
+     "ai-roleplay-chat",
+     "gpt-uncensored",
+     "hanime1",
+     "henta"
+    ]
+   }
+  },
+  {
    "id": "e4505b21163e4e31",
    "title": "Ayo Edebiri’s Golden Globes Red Carpet Journey: From Rosie Assoulin to Her Chanel Girl Era and More",
    "url": "https://wwd.com/pop-culture/celebrity-news/ayo-edebiri-golden-globes-style-through-the-years-1239485238",
@@ -22,6 +61,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-11T10:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7fd5ed7c08dce303",
+   "title": "Maserati Charts Its Next Era With the Tridente Concept and a Resurrected Levante",
+   "url": "https://hypebeast.com/2026/12/maserati-tridente-concept-emotional-modernity-levante-2028",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-11T09:51:06+00:00",
+   "summary": "Summary Maserati unveils the Tridente gull-wing concept alongside a revived 2028 Levante SUV.Both models showcase tactile “Emotional Modernity” styling and Nettuno V6 power.Italian craftsmanship anchors the lineup alongside Chinese EV partnerships. Unveiled in Modena to…",
+   "topics": [],
+   "retrieved_at": "2026-12-11T11:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T11:07:09+00:00"
     }
    ]
   },
@@ -5095,9 +5157,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2528,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2095,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
@@ -5105,9 +5167,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3604,
-   "runs": 11,
-   "items_run": 165
+   "elapsed_ms": 3485,
+   "runs": 12,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -5115,9 +5177,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2231,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2166,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -5125,9 +5187,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1632,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1548,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -5135,9 +5197,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6931,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 6997,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -5145,9 +5207,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1066,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -5155,9 +5217,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1405,
-   "runs": 11,
-   "items_run": 197
+   "elapsed_ms": 1715,
+   "runs": 12,
+   "items_run": 217
   },
   {
    "id": "retaildive",
@@ -5165,9 +5227,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1070,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -5175,30 +5237,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1052,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 172,
+  "items": 174,
   "by_topic": {
    "research": 25,
    "fashion": 24,
-   "tooling": 22,
+   "tooling": 23,
    "ai-video": 15,
    "retail": 14,
    "beauty": 7
   },
   "by_kind": {
-   "news": 107,
+   "news": 108,
    "paper": 43,
-   "repo": 22
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T10:07:09+00:00",
+ "updated_at": "2026-12-11T11:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
