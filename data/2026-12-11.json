@@ -3,6 +3,161 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "10182d02be4e64e7",
+   "title": "Textile Mills May Already Have the Tools to Track Microfiber Pollution",
+   "url": "https://wwd.com/sourcing-journal/industry-news/textile-wastewater-microfiber-pollution-tmc-zdhc-1239489418",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T19:00:00+00:00",
+   "summary": "Research from The Microfibre Consortium and ZDHC identifies an existing wastewater test as a proxy for fiber fragment concentrations.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "339bd61646f6c4f3",
+   "title": "Rhea Norwood Wants You to Understand Lydia Bennet",
+   "url": "https://wwd.com/eye/people/rhea-norwood-pride-and-prejudice-netflix-1239491766",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T18:39:10+00:00",
+   "summary": "Fresh off “Heartstopper,” the 25-year-old actress takes on one of Jane Austen’s most misunderstood characters in Netflix’s new “Pride and Prejudice” adaptation, all while appearing onstage in Tom Stoppard’s “Jumpers.”",
+   "topics": [],
+   "retrieved_at": "2026-12-11T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "56c14bdb218d1a7c",
+   "title": "OTB’s Andrea Rosso Named Vice President of EPR-Aimed Consortium Re.Crea",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/otb-group-andrea-rosso-vice-president-re-crea-consortium-1239491760",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T18:38:59+00:00",
+   "summary": "The OTB Group’s sustainability ambassador is joining the board of the consortium launched in 2022 to tackle and manage post-consumer fashion waste.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5abdfe303ee8e7ac",
+   "title": "Meghan Markle Turns to Her Royal Wedding Dress Designer for an Elevated Winter Look at Invictus Games Event",
+   "url": "https://wwd.com/pop-culture/celebrity-news/meghan-markle-tove-coat-uniqlo-dress-invictus-games-1239491747",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T18:22:13+00:00",
+   "summary": "The Duchess of Sussex paired a Uniqlo dress by Clare Waight Keller with a Tove coat to celebrate Team UK alongside Prince Harry.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "83d5d039a7b1aca7",
+   "title": "Shuffle Board: Depop CEO Peter Semple Is Leaving After 8 Years",
+   "url": "https://wwd.com/sourcing-journal/industry-news/shuffle-board-depop-peter-semple-fortna-vera-bradley-1239491640",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T18:19:13+00:00",
+   "summary": "Fortna names Mohamed Ali Vaid CEO, Vera Bradley adds Molly Langenstein to its board and Cotton Heritage names Kari Kramer VP of sales.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "67f4e041e77b2c91",
+   "title": "After Two Years of Tariff Upheaval, Shoe Brands Are Increasingly Concerned Over Speed-to-market",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/shoe-brands-speed-to-market-tariffs-concerns-1239491474",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-11T18:17:49+00:00",
+   "summary": "With tariff fatigue mounting, fashion and footwear companies are looking more holistically at their return on investment.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T19:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T19:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "8626c652e5c1d3c3",
    "title": "Talk to My Agent: Small Wins for Agentic Commerce",
    "url": "https://wwd.com/sourcing-journal/industry-news/talk-to-my-agent-small-wins-gap-meta-threedium-1239491001",
@@ -22,6 +177,64 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-11T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7d27ef7d2b90a280",
+   "title": "After Miami Art Basel Debut, Vans and Andrew Skate’s Era 59 Gets Wider Release",
+   "url": "https://wwd.com/footwear-news/sneaker-news/vans-andrew-skate-era-59-release-date-1239491868",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-11T18:02:04+00:00",
+   "summary": "The do-it-yourself-inspired collaborative sneaker is now available.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T19:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d4a1068757c4b005",
+   "title": "Come Along With Me: All Your Favorite Artists’ Favorite Inspirations Linked at Instagram’s ‘Saved By’ Gallery",
+   "url": "https://hypebeast.com/2026/12/come-along-with-me-all-your-favorite-artists-favorite-inspirations-linked-at-instagrams-saved-by-gallery",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-11T18:00:51+00:00",
+   "summary": "Doing something “for the gram” has come to be a kind of proverbial shorthand. Even more so when in Miami. If you’ve ever hit South Beach in December, when the art world makes its annual pilgrimage to Florida, you’re likely no stranger to the installations and larger-than-life…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T19:07:08+00:00"
     }
    ]
   },
@@ -4655,6 +4868,39 @@
    }
   },
   {
+   "id": "353a7945a27effac",
+   "title": "facebookresearch/surround",
+   "url": "https://github.com/facebookresearch/surround",
+   "publisher": "facebookresearch",
+   "kind": "repo",
+   "published_at": "2026-12-09T02:43:21+00:00",
+   "summary": "Camera-Controllable 360° Video Generation from Sparse Views via Persistent 3D Conditioning",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-11T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T19:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 17,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "c798c4cc3414ca9d",
    "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
    "url": "http://arxiv.org/abs/2612.14021v1",
@@ -6110,9 +6356,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2115,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 2473,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -6120,9 +6366,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3470,
-   "runs": 19,
-   "items_run": 270
+   "elapsed_ms": 3462,
+   "runs": 20,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -6130,9 +6376,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2930,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2940,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -6140,9 +6386,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1523,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1505,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -6150,9 +6396,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7034,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 7088,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -6160,9 +6406,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1073,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -6170,9 +6416,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1289,
-   "runs": 19,
-   "items_run": 357
+   "elapsed_ms": 1545,
+   "runs": 20,
+   "items_run": 377
   },
   {
    "id": "retaildive",
@@ -6180,9 +6426,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1084,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1099,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -6190,30 +6436,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2962,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1046,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 210,
+  "items": 219,
   "by_topic": {
-   "fashion": 30,
-   "tooling": 27,
+   "fashion": 33,
+   "tooling": 28,
    "research": 25,
    "retail": 17,
    "ai-video": 15,
    "beauty": 8
   },
   "by_kind": {
-   "news": 141,
+   "news": 149,
    "paper": 43,
-   "repo": 26
+   "repo": 27
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 104,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T18:07:09+00:00",
+ "updated_at": "2026-12-11T19:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
