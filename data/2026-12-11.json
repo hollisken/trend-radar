@@ -3,6 +3,322 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "1f0daf73b1e9fabf",
+   "title": "Beauty, apparel set to win with last-minute holiday shoppers",
+   "url": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-11T17:04:00+00:00",
+   "summary": "Consumers feeling economic pressures may give these categories a boost in the final weeks of seasonal shopping, according to a new report.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.5
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T17:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d912d63e6f49b840",
+   "title": "This is What Women Want in the Denim vs. Leggings Debate",
+   "url": "https://wwd.com/sourcing-journal/lifestyle-monitor/denim-vs-leggings-what-women-want-trends-1239486349",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T17:00:00+00:00",
+   "summary": "Casual is here to stay, but leggings are sharing the bottoms space with denim, as each has come to own its own purposeful silo.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T17:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7bf959c6ebe327dd",
+   "title": "The Chicest Flower to Gift This Holiday Season Is Already Tipped to Trend in 2027",
+   "url": "https://wwd.com/shop/shop-home/1-800-flower-of-the-year-gifts-calla-lilies-tablescapes-buy-1239491672",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T16:59:17+00:00",
+   "summary": "The secret to an impeccably styled table may lie in a few artfully arranged stems of the calla lily, 1-800-Flowers’ botanical of choice for 2027.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T17:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8ddd44f310546c4a",
+   "title": "RH blames low demand on housing market. Analysts are skeptical.",
+   "url": "https://www.retaildive.com/news/rh-blames-low-demand-on-housing-market-analysts-are-skeptical/877091",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-11T16:53:00+00:00",
+   "summary": "The luxury home furnishings company reported a Q3 earnings miss and lowered guidance more than expected by industry experts.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T17:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d4ea35cb497f9c13",
+   "title": "Latin Artist Ryan Castro Helps Agua Bendita Expand Menswear",
+   "url": "https://wwd.com/menswear-news/mens-sportswear/latin-artist-ryan-castro-agua-bendita-menswear-1239491602",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T16:45:22+00:00",
+   "summary": "The 46-piece collection of swimwear and resortwear blends Colombian artisan techniques with musical influences.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T17:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ca4fc5ac340b141b",
+   "title": "Reshoring Initiative Launches Free AI-Enabled Tool to Curb Hidden Offshoring Costs",
+   "url": "https://wwd.com/sourcing-journal/trade/reshoring-initiative-launches-free-ai-enabled-tool-1239491548",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T16:38:10+00:00",
+   "summary": "The tool is a free, AI-enabled solution designed to fill the gap between growing interest in onshoring U.S. manufacturing.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T17:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "473095ceb43388e6",
+   "title": "Culture Corner: NFL Fashion to Be Highlighted in New Kent State University Exhibit",
+   "url": "https://wwd.com/menswear-news/mens-lifestyle/nfl-fashion-kent-state-university-exhibit-sara-hume-kyle-smith-1239491440",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T16:34:08+00:00",
+   "summary": "The museum worked with the league to highlight some of the trendiest, and personally meaningful looks of players and coaches.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T17:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "07acdbf01291e11f",
+   "title": "Ja Morant’s Nike Sneaker Is Taking on a Pony Hair Upper for Lunar New Year",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-ja-4-year-goat-release-date-ir4074-200-1239491484",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-11T16:32:02+00:00",
+   "summary": "The shaggy sneaker features a roan pattern befitting of the Year of the Goat.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T17:07:12+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T17:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "78ce3a005e4cf579",
+   "title": "Rent the Runway adds another Nordstrom alum to its C-suite",
+   "url": "https://www.retaildive.com/news/rent-the-runway-adds-another-nordstrom-alum-c-suite-chief-technology-officer/877060",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-11T16:28:00+00:00",
+   "summary": "The company appointed Chris Teufel as its new technology chief, filling a role that has been in transition since 2023.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T17:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "81d8098ef4933a1f",
+   "title": "Goldie Hawn and Kate Hudson Bring Matching Mother-Daughter Glam to NBC100 Celebration",
+   "url": "https://wwd.com/pop-culture/celebrity-news/goldie-hawn-kate-hudson-mother-daughter-glam-nbc100-1239491463",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T16:25:31+00:00",
+   "summary": "Hawn, 81, and Hudson, 47, arrived at the Dolby Theatre event to honor Hawn's career on Thursday.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T17:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "83e8fde641874ec4",
+   "title": "EXCLUSIVE: Louis Vuitton Further Girds Management Ranks",
+   "url": "https://wwd.com/business-news/human-resources/louis-vuitton-hire-women-shoes-management-pucci-1239491378",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T16:18:40+00:00",
+   "summary": "Saar Debrouwere, currently CEO of Pucci, is to become Vuitton's senior vice president, women's ready-to-wear and shoes, effective Jan. 1.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T17:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5dbf622172a13605",
+   "title": "MazenMohamed20/Virtual-TryOn-AI",
+   "url": "https://github.com/MazenMohamed20/Virtual-TryOn-AI",
+   "publisher": "MazenMohamed20",
+   "kind": "repo",
+   "published_at": "2026-12-11T16:18:29+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-11T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T17:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "b9aa94770727cd93",
    "title": "Sixone Secures Funding to Scale Blended Textile Recycling",
    "url": "https://wwd.com/sourcing-journal/fashion-features/sixone-textile-recycling-northx-funding-demo-plant-1239490765",
@@ -128,6 +444,34 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-11T16:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e62df85e78a7ddaa",
+   "title": "L.L. Bean exits Japan and Vera Bradley raises outlook",
+   "url": "https://www.retaildive.com/news/ll-bean-exits-japan-and-vera-bradley-raises-outlook/877020",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-11T15:23:00+00:00",
+   "summary": "The apparel retailer is closing its stores and website across the country by early next year. Meanwhile, Vera Bradley is “pleased with the progress” it has made on its turnaround.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T17:07:12+00:00"
     }
    ]
   },
@@ -4328,6 +4672,39 @@
    }
   },
   {
+   "id": "9c12437b3e98c2c9",
+   "title": "Goya-ye/Everworld_main",
+   "url": "https://github.com/Goya-ye/Everworld_main",
+   "publisher": "Goya-ye",
+   "kind": "repo",
+   "published_at": "2026-12-08T17:16:27+00:00",
+   "summary": "EverWorld: Explore, Interact, and Revisit a Persistent World in Long-Horizon Video Generation",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-11T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T17:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 13,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "93f60221b5bdfbc9",
    "title": "aisite209-dev/ai-model",
    "url": "https://github.com/aisite209-dev/ai-model",
@@ -5606,9 +5983,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2103,
-   "runs": 17,
-   "items_run": 160
+   "elapsed_ms": 2460,
+   "runs": 18,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -5616,9 +5993,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3472,
-   "runs": 17,
-   "items_run": 240
+   "elapsed_ms": 3463,
+   "runs": 18,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -5626,9 +6003,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2659,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2921,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -5636,9 +6013,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1565,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1611,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -5646,9 +6023,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6956,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 6985,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -5656,9 +6033,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1119,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -5666,9 +6043,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1286,
-   "runs": 17,
-   "items_run": 317
+   "elapsed_ms": 1432,
+   "runs": 18,
+   "items_run": 337
   },
   {
    "id": "retaildive",
@@ -5676,9 +6053,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1082,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -5686,30 +6063,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1057,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 191,
+  "items": 205,
   "by_topic": {
-   "fashion": 27,
+   "fashion": 29,
+   "tooling": 27,
    "research": 25,
-   "tooling": 25,
-   "retail": 16,
+   "retail": 17,
    "ai-video": 15,
-   "beauty": 7
+   "beauty": 8
   },
   "by_kind": {
-   "news": 124,
+   "news": 136,
    "paper": 43,
-   "repo": 24
+   "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 100,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T16:07:09+00:00",
+ "updated_at": "2026-12-11T17:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
