@@ -3,6 +3,29 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "6d98678e7816f3ba",
+   "title": "Balzac Paris Sets Its Sights on the U.K. With First London Flagship",
+   "url": "https://wwd.com/business-news/retail/balzac-paris-london-flagship-uk-retail-expansion-1239489180",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T06:00:00+00:00",
+   "summary": "Already the digital-native brand’s second-largest market, the French womenswear label is opening its first brick-and-mortar location in Marylebone.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T06:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "f25a7819085e7d7e",
    "title": "EXCLUSIVE: Pierre-Louis Mascia Opens First Paris Store at Palais-Royal",
    "url": "https://wwd.com/fashion-news/designer-luxury/pierre-louis-mascia-opens-first-paris-store-palais-royal-1239490721",
@@ -96,6 +119,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-11T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5a1a8e0049cdd9c6",
+   "title": "Justice's 'Grand Theft Auto VI: Original Score' Arrives in Full Featuring Collabs With The Weeknd and Djo",
+   "url": "https://hypebeast.com/2026/12/justice-grand-theft-auto-vi-original-score-album-stream-djo-the-weekend-new-collaboration",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-11T05:00:57+00:00",
+   "summary": "Summary Justice has released 'Grand Theft Auto VI: Original Score' via Because Music, Ed Banger and Rockstar GamesThe Weeknd features on new single \"My Only Vice,\" while Djo joins the duo on the synthwave track \"The Night's Coming\"The Weeknd debuted \"My Only Vice\" live at The…",
+   "topics": [],
+   "retrieved_at": "2026-12-11T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T06:07:08+00:00"
     }
    ]
   },
@@ -782,6 +828,80 @@
     "stars": 0,
     "language": "TypeScript",
     "topics": []
+   }
+  },
+  {
+   "id": "d2545a65c84e0ed6",
+   "title": "SoPhy: Physically Plausible Video Generation via Self-Distillation",
+   "url": "http://arxiv.org/abs/2612.17344v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T18:59:55+00:00",
+   "summary": "Video diffusion models can synthesize visually realistic scenes but often struggle to generate physically plausible motion and interactions. Recent approaches address this limitation by transferring knowledge from separately pretrained video understanding models. We investigate…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T06:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Md Haider Zama",
+     "David Romero",
+     "Salman Khan"
+    ]
+   }
+  },
+  {
+   "id": "84a93030361237d9",
+   "title": "Agentic Video Motion Editing with Point Tracks",
+   "url": "http://arxiv.org/abs/2612.17336v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T18:59:33+00:00",
+   "summary": "Many video edits change what happens rather than how things look: a pass should reach another player, or a ball should knock down all ten pins. Such motion edits must change the actions and the events they cause while keeping the rest of the video intact. Yet existing…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T06:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Cheng-De Fan",
+     "Mian-Heng Shan",
+     "Ming-Lun Lee"
+    ]
    }
   },
   {
@@ -4316,9 +4436,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2107,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2407,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -4326,9 +4446,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3466,
-   "runs": 6,
-   "items_run": 90
+   "elapsed_ms": 3688,
+   "runs": 7,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -4336,9 +4456,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2096,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2094,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -4346,9 +4466,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1547,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1552,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -4356,9 +4476,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7116,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 7088,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -4366,9 +4486,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1602,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1052,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -4376,9 +4496,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1277,
-   "runs": 6,
-   "items_run": 102
+   "elapsed_ms": 1639,
+   "runs": 7,
+   "items_run": 119
   },
   {
    "id": "retaildive",
@@ -4387,8 +4507,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1050,
-   "runs": 6,
-   "items_run": 60
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -4397,29 +4517,29 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1040,
-   "runs": 6,
-   "items_run": 60
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 142,
+  "items": 146,
   "by_topic": {
-   "research": 24,
+   "research": 25,
    "tooling": 20,
    "fashion": 19,
-   "ai-video": 14,
+   "ai-video": 15,
    "retail": 13,
    "beauty": 7
   },
   "by_kind": {
-   "news": 81,
-   "paper": 41,
+   "news": 83,
+   "paper": 43,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 103,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T05:07:08+00:00",
+ "updated_at": "2026-12-11T06:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
