@@ -3,6 +3,29 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "f28aea1340c5cb2f",
+   "title": "Brooks Nader Gets Sharp in Versace Slice Pumps for ‘Baywatch’ Premiere",
+   "url": "https://wwd.com/footwear-news/shoe-trends/brooks-nader-versace-pumps-baywatch-premiere-1239491706",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T22:36:16+00:00",
+   "summary": "The model and actress' shoes stood out against a black dress at the Los Angeles event.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T23:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T23:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "9108f9189ee31078",
    "title": "Parfums de Marly Unveils Hot-Air Balloon Installation",
    "url": "https://wwd.com/fashion-news/fashion-scoops/parfums-de-marly-unveils-hot-air-balloon-installation-paris-1239492425",
@@ -6866,9 +6889,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2401,
-   "runs": 23,
-   "items_run": 220
+   "elapsed_ms": 2135,
+   "runs": 24,
+   "items_run": 230
   },
   {
    "id": "arxiv_video",
@@ -6876,9 +6899,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3479,
-   "runs": 23,
-   "items_run": 330
+   "elapsed_ms": 3441,
+   "runs": 24,
+   "items_run": 345
   },
   {
    "id": "footwearnews",
@@ -6886,9 +6909,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3028,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 2774,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "github_tryon",
@@ -6896,9 +6919,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1504,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 1579,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "github_video",
@@ -6906,9 +6929,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6954,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 7279,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "glossy",
@@ -6916,9 +6939,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 23,
-   "items_run": 460
+   "elapsed_ms": 1071,
+   "runs": 24,
+   "items_run": 480
   },
   {
    "id": "hypebeast",
@@ -6926,9 +6949,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1684,
-   "runs": 23,
-   "items_run": 437
+   "elapsed_ms": 1521,
+   "runs": 24,
+   "items_run": 457
   },
   {
    "id": "retaildive",
@@ -6936,9 +6959,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1088,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 1097,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "wwd",
@@ -6946,13 +6969,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3089,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 1049,
+   "runs": 24,
+   "items_run": 240
   }
  ],
  "stats": {
-  "items": 239,
+  "items": 240,
   "by_topic": {
    "fashion": 36,
    "tooling": 28,
@@ -6962,14 +6985,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 169,
+   "news": 170,
    "paper": 43,
    "repo": 27
   },
   "rules_version": "1",
-  "duplicates_in_run": 103,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T22:07:20+00:00",
+ "updated_at": "2026-12-11T23:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
