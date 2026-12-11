@@ -3,6 +3,237 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "f25a7819085e7d7e",
+   "title": "EXCLUSIVE: Pierre-Louis Mascia Opens First Paris Store at Palais-Royal",
+   "url": "https://wwd.com/fashion-news/designer-luxury/pierre-louis-mascia-opens-first-paris-store-palais-royal-1239490721",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T05:01:00+00:00",
+   "summary": "The boutique marks the latest chapter in the brand’s rapid expansion under its Italian owner Achille Pinto.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c4ab1b75cf77524c",
+   "title": "Field of Study by Pacsun Creates First Collab With Dickies",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/field-of-study-by-pacsun-collaboration-dickies-1239490580",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T05:01:00+00:00",
+   "summary": "The collection of updated men's workwear brings together the aesthetics of both brands.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "91d6a01cef45d550",
+   "title": "Tiffany & Co. Writes Itself Into HBO’s ‘The Gilded Age’",
+   "url": "https://wwd.com/accessories-news/jewelry/tiffany-co-jewelry-hbos-gilded-age-costume-diamonds-1239489391",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T05:01:00+00:00",
+   "summary": "Following last year’s collaboration on Guillermo del Toro’s “Frankenstein,” the jeweler brings its founder, archival treasures and contemporary high jewelry to the small screen.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2f10981f0f6bf6a1",
+   "title": "Malo Returns to Aspen With Experiential Pop-up Space",
+   "url": "https://wwd.com/business-news/retail/malo-returns-aspen-experiential-pop-up-space-1239485117",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T05:01:00+00:00",
+   "summary": "The Italian luxury cashmere brand reintroduces itself to the Aspen market with a Milan-inspired boutique offering exclusive pieces, retro ski sweaters and signature cashmere essentials.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b5c16957af93d964",
+   "title": "Luxury Briefing: Luxury fashion’s new buyers are betting on a market in crisis",
+   "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-luxury-fashion-new-owners-frasers-marc-jacobs",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-11T05:00:00+00:00",
+   "summary": "Retailers and licensing specialists are capitalizing on acquisition opportunities created by the luxury downturn. But their plans for growth could test the desirability of the brands they acquire.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-11T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b374e26f832444de",
+   "title": "Lola Blankets have made $300 blankets into a coveted accessory. But are they worth it?",
+   "url": "https://www.glossy.co/pop/lola-blankets-have-made-300-blankets-into-a-coveted-accessory-but-are-they-worth-it",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-11T05:00:00+00:00",
+   "summary": "On Friday, Rare Beauty gave its official endorsement to Lola Blankets with a limited-edition collab. But the blanket brand isn’t lacking for hype. Like Stanley cups before them, Lola Blankets have refashioned an everyday item into a coveted status symbol akin to a designer bag —…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-11T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "50f25155da60f08b",
+   "title": "What Grand Theft Auto VI’s sexy Miami clothes say about the fashion trends today",
+   "url": "https://www.glossy.co/podcasts/what-grand-theft-auto-vis-sexy-miami-clothes-say-about-the-fashion-trends-today",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-11T05:00:00+00:00",
+   "summary": "On the Glossy Podcast this week, senior fashion reporter Danny Parisi, international reporter Zofia Zwieglinska and editor-in-chief Jill Manoff discuss why GTA VI's clothing is capturing so many people's attention and what it says about where fashion is headed now.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-11T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "49ffb2e091ab4e08",
+   "title": "Snoh Aalegra Announces 2027 Arena Shows 'With Love, Two Evenings with Snoh Aalegra'",
+   "url": "https://hypebeast.com/2026/12/with-love-two-evenings-with-snoh-aalegra-2027-arena-shows-announcement",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-11T04:23:58+00:00",
+   "summary": "Summary Snoh Aalegra has announced 'With Love, Two Evenings with Snoh Aalegra', a pair of arena concerts set for Los Angeles and Brooklyn in May 2027Promoted by Live Nation, the shows follow her sold-out El Rey Theatre performance and celebrate her first full-length album in…",
+   "topics": [],
+   "retrieved_at": "2026-12-11T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c85df5578d138221",
+   "title": "Callum Turner Plunges Into Cyberspace in New Teaser for Apple TV’s 'Neuromancer'",
+   "url": "https://hypebeast.com/2026/12/apple-tv-callum-turner-neuromancer-teaser-trailer-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-11T04:13:02+00:00",
+   "summary": "Summary Apple TV has released a new teaser trailer for 'Neuromancer', its upcoming series adaptation of William Gibson’s influential 1984 cyberpunk novelStarring Callum Turner as super-hacker Case and Briana Middleton as assassin Molly, the footage showcases sleek visuals and…",
+   "topics": [],
+   "retrieved_at": "2026-12-11T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T05:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "8f7c757749c4f972",
    "title": "Nvidia Cuts CEO Jensen Huang's Salary to $1 USD",
    "url": "https://hypebeast.com/2026/12/nvidia-cuts-ceo-jensen-huangs-salary-to-1-usd",
@@ -4085,9 +4316,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2368,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2107,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -4095,9 +4326,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3460,
-   "runs": 5,
-   "items_run": 75
+   "elapsed_ms": 3466,
+   "runs": 6,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -4105,9 +4336,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2085,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2096,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -4115,9 +4346,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1528,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1547,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -4125,9 +4356,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6961,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 7116,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -4135,9 +4366,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1602,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -4145,9 +4376,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1949,
-   "runs": 5,
-   "items_run": 85
+   "elapsed_ms": 1277,
+   "runs": 6,
+   "items_run": 102
   },
   {
    "id": "retaildive",
@@ -4155,9 +4386,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1050,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -4165,30 +4396,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1040,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 133,
+  "items": 142,
   "by_topic": {
    "research": 24,
    "tooling": 20,
-   "fashion": 16,
+   "fashion": 19,
    "ai-video": 14,
-   "retail": 12,
+   "retail": 13,
    "beauty": 7
   },
   "by_kind": {
-   "news": 72,
+   "news": 81,
    "paper": 41,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 102,
+  "duplicates_in_run": 103,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T04:07:10+00:00",
+ "updated_at": "2026-12-11T05:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
