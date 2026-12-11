@@ -3,6 +3,29 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "dd92e377388afea7",
+   "title": "Candiani Denim Uses Wool to Create Its First Ready-to-Wear Jeans",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/candiani-denim-introduces-wool-blend-primo-jean-woolmark-1239490907",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T13:00:00+00:00",
+   "summary": "Candiani partnered with The Woolmark Company to create the fabric for the jean.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T13:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T13:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "be7e7de4dd241574",
    "title": "Huishan Zhang Pre-Fall 2027: Romance on the Go",
    "url": "https://wwd.com/runway/pre-fall-2027/london/huishan-zhang/review",
@@ -22,6 +45,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-11T12:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ae2ea37481ab8971",
+   "title": "EU Stops Short of Fur Ban Despite 1.5 Million Signatures",
+   "url": "https://wwd.com/sustainability/business/eu-voluntary-fur-farming-phase-out-2033-1239491328",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T11:20:40+00:00",
+   "summary": "The Commission has proposed a voluntary phase-out by 2033, while an Ombudsman inquiry examines complaints over the industry's access to EU policymakers.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T13:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T13:07:08+00:00"
     }
    ]
   },
@@ -5223,9 +5269,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7672,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2157,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -5233,9 +5279,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3786,
-   "runs": 13,
-   "items_run": 195
+   "elapsed_ms": 3497,
+   "runs": 14,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -5243,9 +5289,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2244,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2292,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -5253,9 +5299,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1534,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1608,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -5263,9 +5309,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6993,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 6901,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -5273,9 +5319,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1124,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -5283,9 +5329,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1406,
-   "runs": 13,
-   "items_run": 237
+   "elapsed_ms": 1432,
+   "runs": 14,
+   "items_run": 257
   },
   {
    "id": "retaildive",
@@ -5293,9 +5339,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1104,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -5303,13 +5349,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1047,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 176,
+  "items": 178,
   "by_topic": {
    "research": 25,
    "fashion": 24,
@@ -5319,7 +5365,7 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 109,
+   "news": 111,
    "paper": 43,
    "repo": 24
   },
@@ -5327,6 +5373,6 @@
   "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T12:07:14+00:00",
+ "updated_at": "2026-12-11T13:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
