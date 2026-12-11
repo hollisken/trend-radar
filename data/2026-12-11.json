@@ -3,6 +3,80 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "45d836f08eeeabf2",
+   "title": "New Study Raises Questions About How Quickly Cotton Microfibers Break Down",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/new-study-raises-questions-about-cotton-microfibers-1239490112",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T15:00:00+00:00",
+   "summary": "The study examined how seven differently processed cotton fabrics biodegraded after exposure to freshwater and saltwater environments.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T15:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T15:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "aff485c0486ad8b6",
+   "title": "British Fashion Council, Pandora Launch Jewelry Fund for Emerging Talent in the U.K.",
+   "url": "https://wwd.com/accessories-news/jewelry/british-fashion-council-pandora-new-jewelry-fund-talent-uk-1239491361",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T14:51:10+00:00",
+   "summary": "The partners will champion emerging U.K. talent and provide access to industry expertise and mentoring as part of the new jewelry fund.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T15:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T15:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e15da9073ccff37d",
+   "title": "Bentley Unveils the TORCAL and Limited-Edition TORCAL FRGMT COMMISSION in Japan",
+   "url": "https://hypebeast.com/2026/12/bentley-hiroshi-fujiwara-torcal-interview",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-11T14:37:40+00:00",
+   "summary": "Last month, British luxury automaker Bentley unveiled its first-ever all-electric vehicle, the TORCAL. At the launch event in Tokyo, Japan, the brand also premiered footage of the TORCAL FRGMT COMMISSION, a bespoke model designed by newly appointed Global Brand Ambassador…",
+   "topics": [],
+   "retrieved_at": "2026-12-11T15:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T15:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "9c0f8695a7d55441",
    "title": "NYON’s Quincy Moore Talks Retailing, Rockefeller Center and Collaborations",
    "url": "https://wwd.com/business-news/retail/new-york-or-nowhere-brand-ceo-quincy-moore-interview-1239487888",
@@ -5340,22 +5414,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_429",
-   "elapsed_ms": 2235,
-   "runs": 15,
-   "items_run": 140
+   "error": "",
+   "elapsed_ms": 4635,
+   "runs": 16,
+   "items_run": 150
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 3490,
-   "runs": 15,
-   "items_run": 210
+   "error": "",
+   "elapsed_ms": 2788,
+   "runs": 16,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -5363,9 +5437,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2120,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2099,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -5373,9 +5447,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1513,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1592,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -5383,9 +5457,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7004,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 6933,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -5393,9 +5467,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1059,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -5403,9 +5477,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1293,
-   "runs": 15,
-   "items_run": 277
+   "elapsed_ms": 1274,
+   "runs": 16,
+   "items_run": 297
   },
   {
    "id": "retaildive",
@@ -5413,9 +5487,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1076,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1099,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -5423,30 +5497,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1044,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1052,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 181,
+  "items": 184,
   "by_topic": {
+   "fashion": 25,
    "research": 25,
-   "fashion": 24,
    "tooling": 24,
    "ai-video": 15,
    "retail": 15,
    "beauty": 7
   },
   "by_kind": {
-   "news": 114,
+   "news": 117,
    "paper": 43,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 87,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T14:07:07+00:00",
+ "updated_at": "2026-12-11T15:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
