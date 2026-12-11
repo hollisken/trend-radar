@@ -3,6 +3,29 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "be7e7de4dd241574",
+   "title": "Huishan Zhang Pre-Fall 2027: Romance on the Go",
+   "url": "https://wwd.com/runway/pre-fall-2027/london/huishan-zhang/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T12:01:00+00:00",
+   "summary": "The designer deconstructed occasionwear with detachable details, intricate embroidery and a lighter approach to dressing up for the modern jet-setters.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T12:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T12:07:14+00:00"
+    }
+   ]
+  },
+  {
    "id": "df6da9e416f081c2",
    "title": "LightningTruss/Uncensored-AI-Generation",
    "url": "https://github.com/LightningTruss/Uncensored-AI-Generation",
@@ -4059,6 +4082,49 @@
    }
   },
   {
+   "id": "6334486fa0e43886",
+   "title": "vipeak/vipeak-ai-intro",
+   "url": "https://github.com/vipeak/vipeak-ai-intro",
+   "publisher": "vipeak",
+   "kind": "repo",
+   "published_at": "2026-12-08T12:17:23+00:00",
+   "summary": "123vips.com product and API guide: 18+ AI character video and companion platform with AI image generation, text-to-video, image-to-video, character templates, chat, workflows, credits and API integration docs.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-11T12:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T12:07:14+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 35,
+    "language": null,
+    "topics": [
+     "123vips",
+     "ai-character",
+     "ai-character-chat",
+     "ai-companion",
+     "ai-image-generator"
+    ]
+   }
+  },
+  {
    "id": "6e5025cebcd33a61",
    "title": "syedmuhammadabid/virtual-try-on",
    "url": "https://github.com/syedmuhammadabid/virtual-try-on",
@@ -5157,9 +5223,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2095,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 7672,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
@@ -5167,9 +5233,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3485,
-   "runs": 12,
-   "items_run": 180
+   "elapsed_ms": 3786,
+   "runs": 13,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -5177,9 +5243,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2166,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2244,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_tryon",
@@ -5187,9 +5253,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1548,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1534,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -5197,9 +5263,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6997,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 6993,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -5207,9 +5273,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1066,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1063,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "hypebeast",
@@ -5217,9 +5283,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1715,
-   "runs": 12,
-   "items_run": 217
+   "elapsed_ms": 1406,
+   "runs": 13,
+   "items_run": 237
   },
   {
    "id": "retaildive",
@@ -5227,9 +5293,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1074,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "wwd",
@@ -5237,30 +5303,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1051,
+   "runs": 13,
+   "items_run": 130
   }
  ],
  "stats": {
-  "items": 174,
+  "items": 176,
   "by_topic": {
    "research": 25,
    "fashion": 24,
-   "tooling": 23,
+   "tooling": 24,
    "ai-video": 15,
    "retail": 14,
    "beauty": 7
   },
   "by_kind": {
-   "news": 108,
+   "news": 109,
    "paper": 43,
-   "repo": 23
+   "repo": 24
   },
   "rules_version": "1",
   "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T11:07:09+00:00",
+ "updated_at": "2026-12-11T12:07:14+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
