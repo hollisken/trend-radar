@@ -3,6 +3,98 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "7c9278b0575a2781",
+   "title": "Air Cargo Demand Growth to Slow to 3.1% in 2027, IATA Forecasts",
+   "url": "https://wwd.com/sourcing-journal/logistics/air-cargo-demand-growth-slows-iata-2027-outlook-jet-fuel-costs-1239491935",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T20:05:56+00:00",
+   "summary": "Global growth should moderate as maritime congestion eases and capacity outpaces demand, although jet fuel costs remain elevated.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T20:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "272eaaa0ea7698bd",
+   "title": "Jaime Duràn Is the Agent Aiming to Bring Spanish Talent to the World",
+   "url": "https://wwd.com/business-news/business-features/jaime-duran-bringing-spanish-talent-to-the-world-1239489430",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T19:25:49+00:00",
+   "summary": "Post-rebrand, the Archive founder finds himself at the center of an important moment for Spain. Here, he tells WWD about it.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T20:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cdc90450656e20ac",
+   "title": "RH Shares Plunge to 9-Year Low as Analysts Downgrade Following Q3",
+   "url": "https://wwd.com/home-design/furniture/rh-shares-plunge-nine-year-low-analysts-downgrade-after-q3-1239491496",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T19:12:41+00:00",
+   "summary": "Shares of the California-based interiors and furniture firm plunged over 18 percent after disappointing results and significantly lower guidance.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T20:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fe49fd7bf607a505",
+   "title": "Kate Middleton Makes Her 2026 ‘Together at Christmas’ Carol Service a Festive Royal Family Affair",
+   "url": "https://wwd.com/pop-culture/celebrity-news/kate-middleton-emilia-wickstead-together-at-christmas-2026-1239491865",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T19:08:51+00:00",
+   "summary": "The Princess of Wales wore a plaid coat courtesy of Emilia Wickstead.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T20:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "10182d02be4e64e7",
    "title": "Textile Mills May Already Have the Tools to Track Microfiber Pollution",
    "url": "https://wwd.com/sourcing-journal/industry-news/textile-wastewater-microfiber-pollution-tmc-zdhc-1239489418",
@@ -6356,9 +6448,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2473,
-   "runs": 20,
-   "items_run": 190
+   "elapsed_ms": 2429,
+   "runs": 21,
+   "items_run": 200
   },
   {
    "id": "arxiv_video",
@@ -6366,9 +6458,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3462,
-   "runs": 20,
-   "items_run": 285
+   "elapsed_ms": 3501,
+   "runs": 21,
+   "items_run": 300
   },
   {
    "id": "footwearnews",
@@ -6376,9 +6468,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2940,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2288,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -6386,9 +6478,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1505,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1564,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_video",
@@ -6396,9 +6488,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7088,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 6909,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "glossy",
@@ -6406,9 +6498,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1094,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -6416,9 +6508,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1545,
-   "runs": 20,
-   "items_run": 377
+   "elapsed_ms": 1430,
+   "runs": 21,
+   "items_run": 397
   },
   {
    "id": "retaildive",
@@ -6426,9 +6518,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1099,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1116,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -6436,13 +6528,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1107,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 219,
+  "items": 223,
   "by_topic": {
    "fashion": 33,
    "tooling": 28,
@@ -6452,14 +6544,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 149,
+   "news": 153,
    "paper": 43,
    "repo": 27
   },
   "rules_version": "1",
-  "duplicates_in_run": 104,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T19:07:08+00:00",
+ "updated_at": "2026-12-11T20:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
