@@ -3,6 +3,52 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "826ef7b813c142be",
+   "title": "Aisling Camps Wins 2026 Empowered Vision Award, Receives $100,000 Financial Grant and Mentoring",
+   "url": "https://wwd.com/fashion-news/designer-luxury/aisling-camps-wins-2026-empowered-vision-award-100000-financial-grant-and-mentoring-1239490094",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T00:30:00+00:00",
+   "summary": "The Trinidad-born Brooklyn-based knitwear designer was recognized for her innovative designs, entrepreneurial vision and dedication to building a sustainable brand.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T01:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T01:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bee29a41dbc961b9",
+   "title": "Labor Costs Loom Over UPS in 2027 Ahead of Teamsters Contract Talks",
+   "url": "https://wwd.com/sourcing-journal/logistics/ups-teamsters-union-contract-negotiations-2028-jpmorgan-contentious-1239490916",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T00:17:12+00:00",
+   "summary": "\"Contentious\" rhetoric ahead of the talks evokes similarities to 2023's contract negotiations, JPMorgan analyst Brian Ossenbeck wrote in a note to clients.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T01:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T01:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "ada8d24dffea9a1f",
    "title": "Sky Ferreira’s ‘Werwulf’ Premiere Appearance Is One for the Tumblr Generation",
    "url": "https://wwd.com/pop-culture/celebrity-news/sky-ferreira-werwulf-premiere-tumblr-fashion-1239491057",
@@ -3319,9 +3365,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2409,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 4589,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
@@ -3329,9 +3375,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3431,
-   "runs": 1,
-   "items_run": 15
+   "elapsed_ms": 2409,
+   "runs": 2,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3339,9 +3385,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2828,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2086,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_tryon",
@@ -3349,9 +3395,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1546,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1591,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_video",
@@ -3359,9 +3405,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6954,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 6992,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "glossy",
@@ -3369,9 +3415,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1069,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "hypebeast",
@@ -3379,9 +3425,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1390,
-   "runs": 1,
-   "items_run": 17
+   "elapsed_ms": 1398,
+   "runs": 2,
+   "items_run": 34
   },
   {
    "id": "retaildive",
@@ -3389,9 +3435,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1071,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1067,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "wwd",
@@ -3399,13 +3445,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1043,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1044,
+   "runs": 2,
+   "items_run": 20
   }
  ],
  "stats": {
-  "items": 110,
+  "items": 112,
   "by_topic": {
    "tooling": 20,
    "fashion": 15,
@@ -3415,14 +3461,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 65,
+   "news": 67,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 0,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T00:07:08+00:00",
+ "updated_at": "2026-12-11T01:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
