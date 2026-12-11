@@ -3,6 +3,29 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "faa71747417948cb",
+   "title": "Nike Splits the Air Force 1 in Half for a \"Knicks Scarface\" Colorway",
+   "url": "https://hypebeast.com/2026/12/nike-air-force-1-low-knicks-scarface-first-look",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-11T07:18:18+00:00",
+   "summary": "Summary Nike has previewed a new Air Force 1 \"Knicks Scarface\" colorway split down the middle in New York Knicks blue and orangeDeparting from championship pairs stamped with Nike NYC branding, the sneaker features classic Nike Air tongue tags, black laces, and a black sole…",
+   "topics": [],
+   "retrieved_at": "2026-12-11T08:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T08:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "53db53484a8b4a37",
    "title": "Kevin Parker’s Telepathic Instruments Hands Don Toliver the Keys to a Purple Orchid “Nitrous”",
    "url": "https://hypebeast.com/2026/12/don-toliver-kevin-parker-telepathic-orchid-nitrous-release-info",
@@ -821,6 +844,45 @@
      "retrieved_at": "2026-12-11T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "e01e5bbb2317f7f0",
+   "title": "jqtangust/Awesome-Code2Video",
+   "url": "https://github.com/jqtangust/Awesome-Code2Video",
+   "publisher": "jqtangust",
+   "kind": "repo",
+   "published_at": "2026-12-10T21:56:04+00:00",
+   "summary": "🎬 Official Repository of Code-to-Video Generation: Paradigms, Agents, Systems, and Evaluation",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-11T08:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T08:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 9,
+    "language": "TeX",
+    "topics": [
+     "awesome-list",
+     "code-to-video",
+     "code2video",
+     "multimodal-agents",
+     "programmatic-video"
+    ]
+   }
   },
   {
    "id": "2bc51f4908171a99",
@@ -4653,9 +4715,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2108,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2538,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -4663,9 +4725,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3463,
-   "runs": 8,
-   "items_run": 120
+   "elapsed_ms": 3882,
+   "runs": 9,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -4673,9 +4735,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2280,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2148,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -4683,9 +4745,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1610,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1539,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -4693,9 +4755,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6876,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 7148,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -4703,9 +4765,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1522,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -4713,9 +4775,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1399,
-   "runs": 8,
-   "items_run": 138
+   "elapsed_ms": 1364,
+   "runs": 9,
+   "items_run": 157
   },
   {
    "id": "retaildive",
@@ -4723,9 +4785,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1079,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -4733,30 +4795,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1051,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 155,
+  "items": 157,
   "by_topic": {
    "research": 25,
    "fashion": 21,
-   "tooling": 20,
+   "tooling": 21,
    "ai-video": 15,
    "retail": 13,
    "beauty": 7
   },
   "by_kind": {
-   "news": 92,
+   "news": 93,
    "paper": 43,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 105,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T07:07:06+00:00",
+ "updated_at": "2026-12-11T08:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
