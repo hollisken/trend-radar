@@ -3,6 +3,29 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "474bac7bdcb653e8",
+   "title": "Hugh Laurie Plots a Prison Escape in Official Trailer for Apple TV’s 'The Wanted Man'",
+   "url": "https://hypebeast.com/2026/12/hugh-laurie-apple-tv-the-wanted-man-series-official-trailer-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-11T02:45:57+00:00",
+   "summary": "Summary Apple TV has released the first trailer for 'The Wanted Man', a UK thriller series created by George Kay and starring Hugh LaurieLaurie portrays organized crime boss Felix Carmichael, who resolves to break out of Staplehurt prison after being betrayed by someone inside…",
+   "topics": [],
+   "retrieved_at": "2026-12-11T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T03:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "0ac7a89ece8fa40f",
    "title": "'Spaceballs: The New One' Teaser Trailer Sees Parodies of 'Star Wars', 'Dune', and 'Avatar'",
    "url": "https://hypebeast.com/2026/12/spaceballs-the-new-one-teaser-trailer-parodies-star-wars-dune-avatar-release-info",
@@ -901,6 +924,83 @@
    ]
   },
   {
+   "id": "f61c69d2ee37db8b",
+   "title": "Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance",
+   "url": "http://arxiv.org/abs/2612.16660v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T12:36:09+00:00",
+   "summary": "Recent advances in Image-to-Video (I2V) models have expanded their applicability beyond general video generation, including agent-object interactions directly from a single image. Using learned motion priors, these models can infer how an embodied agent approaches and…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jaehyun Lee",
+     "Nojun Kwak"
+    ]
+   }
+  },
+  {
+   "id": "46e1f082f7b6faae",
+   "title": "TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video",
+   "url": "http://arxiv.org/abs/2612.16588v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T11:43:50+00:00",
+   "summary": "Judging a garment means seeing it on a moving person from every side. Current virtual try-on (VTON) delivers only part of this: video VTON is tied to the camera that filmed the person, multi-view VTON is frozen in time, and chaining the two lets the errors of the first stage…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-11T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xiangyu Sai",
+     "Loc-Phat Truong",
+     "Hugo Bertiche"
+    ]
+   }
+  },
+  {
    "id": "e1cfa5eb5e878277",
    "title": "Fit Check: Zendaya, Anya Taylor-Joy, and Florence Pugh Channel the Cosmos at the 'Dune: Part Three' London Premiere",
    "url": "https://hypebeast.com/2026/12/fit-check-zendaya-anya-taylor-joy-florence-pugh-jean-louis-scherrer-mcqueen-robert-wun-dune-part-three-london-premiere",
@@ -1033,6 +1133,41 @@
      "retrieved_at": "2026-12-11T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "cfe550b2e9cf5099",
+   "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+   "url": "http://arxiv.org/abs/2612.16424v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T09:32:09+00:00",
+   "summary": "Generating a first-person video from a casual third-person recording requires showing the same activity from a very different viewpoint. This task becomes especially challenging when the recording camera moves. To address this challenge, we introduce Casual Exo2Ego, a framework…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Meng-Li Shih",
+     "Yu-Hsuan Yeh",
+     "Yu-Lun Liu"
+    ]
+   }
   },
   {
    "id": "d867bb6186ec3806",
@@ -1221,6 +1356,115 @@
    ]
   },
   {
+   "id": "3f19e9002df05558",
+   "title": "Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences",
+   "url": "http://arxiv.org/abs/2612.16259v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T07:25:51+00:00",
+   "summary": "Despite advances in human-centric video generation, fine-grained alignment between facial expressions and textual emotions remains challenging. While RLHF offers a promising approach, existing video reward models primarily target general visual, motion, and text--video quality…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Haoyuan Xia",
+     "Hui Li",
+     "Chunyu Li"
+    ]
+   }
+  },
+  {
+   "id": "617216e0b5ccd59a",
+   "title": "Do Motion Representations Actually Capture Motion?",
+   "url": "http://arxiv.org/abs/2612.16199v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T06:17:28+00:00",
+   "summary": "Motion transfer extracts a subject's movement from a source video and applies it to a new subject in a different scene. However, raw video captures apparent motion, superimposing subject kinematics onto camera ego-motion and scene geometry. Existing methods derive driving…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Rajeev Goel",
+     "Utkarsh Nath",
+     "Utkrisht Nath"
+    ]
+   }
+  },
+  {
+   "id": "ba9362acf2062718",
+   "title": "AudioMixdown: Specialize with Multi-Reward RL, Then Distill into One Video-to-Audio Generative Model",
+   "url": "http://arxiv.org/abs/2612.16135v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T05:08:06+00:00",
+   "summary": "Reinforcement learning (RL) with reward models improves pretrained image and video generative models, but a general-purpose video-to-audio (V2A) generative model must serve various audio domains that may disagree on what to reward. Some rewards apply to only one audio domain. A…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Sichen Zhu",
+     "Leslie Famularo",
+     "Andrea Fanelli"
+    ]
+   }
+  },
+  {
    "id": "ddfcc40149fd40c3",
    "title": "Inside Westfield Century City’s bid to win holiday in Los Angeles",
    "url": "https://www.glossy.co/shop/inside-westfield-century-citys-bid-to-win-holiday-in-los-angeles",
@@ -1270,6 +1514,197 @@
      "retrieved_at": "2026-12-11T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "257eb57ceb450f28",
+   "title": "ShotFix: Agentic Tree Search for Multi-Shot Video Generation",
+   "url": "http://arxiv.org/abs/2612.16083v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T04:12:21+00:00",
+   "summary": "Video generation agents decompose a script into shots and generate each shot with off-the-shelf image and video models, yet a single pass often fails to follow the script: requested objects are omitted, actions are left incomplete, and characters drift from their reference…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-11T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hyomin Kim",
+     "Seohwan Yun",
+     "Ye Rin Kim"
+    ]
+   }
+  },
+  {
+   "id": "75660bbc71f3bcb8",
+   "title": "CultureSim: Diverse Cultural Visual Generation via Perspective Simulation",
+   "url": "http://arxiv.org/abs/2612.16032v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T03:18:23+00:00",
+   "summary": "Cultural visual generation aims to generate images and videos that faithfully depict social activities in a target culture. Existing methods mainly focus on cultural faithfulness and tend to generate only the most typical form of an activity. However, the same activity often…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Tianci Wu",
+     "Xiaolin Chen",
+     "Jinxin Guo"
+    ]
+   }
+  },
+  {
+   "id": "2c4cbdc19e497523",
+   "title": "Recurrent Vision in Parallel: Spectral Convolutional State Space Models",
+   "url": "http://arxiv.org/abs/2612.15938v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T00:41:57+00:00",
+   "summary": "Brains and deep neural networks share the goal of building rich and robust visual representations but pursue it through different means. Cortical circuits route sensory signals through re-entrant feedback, refining their representations iteratively over time. Deep neural…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Drew Linsley",
+     "Grégoire Dhimoïla",
+     "Alekh Karkada Ashok"
+    ]
+   }
+  },
+  {
+   "id": "ae7ad108a69307d5",
+   "title": "EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation",
+   "url": "http://arxiv.org/abs/2612.15791v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-09T21:07:49+00:00",
+   "summary": "Everyday procedural activities require humans to move between multiple fixtures while manipulating objects, posing two challenges for egocentric video generation: maintaining spatial consistency under camera motion and modeling interactions that alter the environment. Existing…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-11T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Bikram Boote",
+     "Ozgur Kara",
+     "Junho Kim"
+    ]
+   }
+  },
+  {
+   "id": "795dc7360ca84e53",
+   "title": "SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation",
+   "url": "http://arxiv.org/abs/2612.15740v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-09T19:54:52+00:00",
+   "summary": "Autoregressive video generation relies on a growing key-value (KV) cache to retain information from previous frames, which raises a memory challenge as video length increases. However, retaining the full KV cache at high precision becomes impractical under limited GPU memory…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Bowen Lin",
+     "Zhenghui Guo",
+     "Fanjiang Ye"
+    ]
+   }
   },
   {
    "id": "fe4b1fc5ea8b6367",
@@ -3388,9 +3823,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2076,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2363,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3398,9 +3833,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3484,
-   "runs": 3,
-   "items_run": 45
+   "elapsed_ms": 3525,
+   "runs": 4,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3408,9 +3843,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2688,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 3019,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3418,9 +3853,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1711,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1558,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3428,9 +3863,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6949,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 7187,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3438,9 +3873,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1547,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1051,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3448,9 +3883,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1461,
-   "runs": 3,
-   "items_run": 51
+   "elapsed_ms": 2369,
+   "runs": 4,
+   "items_run": 68
   },
   {
    "id": "retaildive",
@@ -3458,9 +3893,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1057,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3468,30 +3903,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1041,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1038,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 113,
+  "items": 125,
   "by_topic": {
+   "research": 20,
    "tooling": 20,
    "fashion": 15,
-   "research": 13,
+   "ai-video": 13,
    "retail": 11,
-   "ai-video": 9,
    "beauty": 7
   },
   "by_kind": {
-   "news": 68,
-   "paper": 25,
+   "news": 69,
+   "paper": 36,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 98,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T02:07:08+00:00",
+ "updated_at": "2026-12-11T03:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
