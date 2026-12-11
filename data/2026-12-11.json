@@ -3,6 +3,80 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "9c0f8695a7d55441",
+   "title": "NYON’s Quincy Moore Talks Retailing, Rockefeller Center and Collaborations",
+   "url": "https://wwd.com/business-news/retail/new-york-or-nowhere-brand-ceo-quincy-moore-interview-1239487888",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T14:00:00+00:00",
+   "summary": "The founder and chief executive officer of New York or Nowhere said \"fandom\" is at the core of his brand.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T14:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T14:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "661e371c0733372e",
+   "title": "Bestseller’s Renewable Energy Project Expands in Bangladesh",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/bestseller-renewable-energy-project-expands-bangladesh-1239490872",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T14:00:00+00:00",
+   "summary": "Bangladesh is one of Bestseller’s key sourcing countries.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T14:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T14:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0ec14b6e1cd7783f",
+   "title": "Paris Museum Details 2027 Exhibition Around Diana’s ‘Revenge Dress’",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/revenge-dress-diana-paris-exhibition-1239491292",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T13:24:56+00:00",
+   "summary": "The Musée des Arts Décoratifs will assemble 20 outfits, accessories and Mario Testino portraits for the show, slated to open June 29, 2027.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T14:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T14:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "dd92e377388afea7",
    "title": "Candiani Denim Uses Wool to Create Its First Ready-to-Wear Jeans",
    "url": "https://wwd.com/sourcing-journal/sj-denim/candiani-denim-introduces-wool-blend-primo-jean-woolmark-1239490907",
@@ -5266,21 +5340,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2157,
-   "runs": 14,
+   "error": "http_429",
+   "elapsed_ms": 2235,
+   "runs": 15,
    "items_run": 140
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3497,
-   "runs": 14,
+   "error": "http_429",
+   "elapsed_ms": 3490,
+   "runs": 15,
    "items_run": 210
   },
   {
@@ -5289,9 +5363,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2292,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2120,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -5299,9 +5373,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1608,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1513,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -5309,9 +5383,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6901,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 7004,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -5319,9 +5393,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1124,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1073,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -5329,9 +5403,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1432,
-   "runs": 14,
-   "items_run": 257
+   "elapsed_ms": 1293,
+   "runs": 15,
+   "items_run": 277
   },
   {
    "id": "retaildive",
@@ -5339,9 +5413,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1104,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1076,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -5349,30 +5423,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1044,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 178,
+  "items": 181,
   "by_topic": {
    "research": 25,
    "fashion": 24,
    "tooling": 24,
    "ai-video": 15,
-   "retail": 14,
+   "retail": 15,
    "beauty": 7
   },
   "by_kind": {
-   "news": 111,
+   "news": 114,
    "paper": 43,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 87,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T13:07:08+00:00",
+ "updated_at": "2026-12-11T14:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
