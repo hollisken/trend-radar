@@ -3,6 +3,163 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "b9aa94770727cd93",
+   "title": "Sixone Secures Funding to Scale Blended Textile Recycling",
+   "url": "https://wwd.com/sourcing-journal/fashion-features/sixone-textile-recycling-northx-funding-demo-plant-1239490765",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T16:00:00+00:00",
+   "summary": "The Canadian recycler’s fully funded demonstration facility will have an annual recycled polyester production capacity of 700 metric tons.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    },
+    {
+     "name": "tooling",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T16:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "81c4fc49b45a4ccf",
+   "title": "Matt Damon, Taylor Swift and More Return as Golden Globes Nominees",
+   "url": "https://wwd.com/pop-culture/celebrity-news/matt-damon-taylor-swift-returning-golden-globes-nominees-1239491188",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T16:00:00+00:00",
+   "summary": "While some of the 2027 Golden Globe Award nominees are attending for the first time, others are returning after two, three or even 30 years.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T16:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f3d576b0738e4139",
+   "title": "Creators drive $1B in sales on TikTok Shop during Black Friday campaign",
+   "url": "https://www.retaildive.com/news/creators-drive-sales-tiktok-shop-black-friday-campaign/877053",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-11T15:53:00+00:00",
+   "summary": "Multiple new brands and retailers have flocked to the app this year, including Sephora, Birkenstock and Stanley 1913.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-11T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T16:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ad8d352cda51ccba",
+   "title": "Livvy Dunne Gives the Festive Disco Dress a ‘Baywatch’ Spin",
+   "url": "https://wwd.com/pop-culture/celebrity-news/livvy-dunne-pamella-roland-dress-baywatch-premiere-1239491454",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T15:51:35+00:00",
+   "summary": "The social media influencer wore a look from Pamella Roland's resort 2027 collection.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T16:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "96a991e879940db4",
+   "title": "Billie Lourd Keeps Her Red Carpet Pregnancy Reveal Tradition Alive in a Backless Black Gown With Shimmering Details",
+   "url": "https://wwd.com/pop-culture/celebrity-news/billie-lourd-pregnancy-reveal-artificial-premiere-1239491499",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T15:47:02+00:00",
+   "summary": "Four years after announcing her second pregnancy in Rodarte, the actress revealed she is expecting her third child at the “Artificial” premiere.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T16:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ee020e42153955cd",
+   "title": "Princess Diana’s ‘Revenge Dress’ Reveals Uneven Demand for Royal Fashion",
+   "url": "https://wwd.com/fashion-news/fashion-features/princess-diana-auction-results-uneven-market-royal-fashion-1239491330",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T15:11:42+00:00",
+   "summary": "After the record-breaking \"revenge dress\" sale, her Royal Ascot suit fetched a six-figure price in London, and pieces linked to her landmine-awareness work fetched higher prices in Abu Dhabi.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T16:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "45d836f08eeeabf2",
    "title": "New Study Raises Questions About How Quickly Cotton Microfibers Break Down",
    "url": "https://wwd.com/sourcing-journal/sj-denim/new-study-raises-questions-about-cotton-microfibers-1239490112",
@@ -22,6 +179,38 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-11T15:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d31e52e29012bc62",
+   "title": "British Rapper JD Cliffe on What It Takes to Be Unpredictable in Music",
+   "url": "https://hypebeast.com/2026/12/end-salomon-acs-pro-jd-cliffe-interview",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-11T14:58:29+00:00",
+   "summary": "There aren’t many artists capable of blending indie rock with grime. JD Cliffe, however, is making it his musical identity. Heralded as the UK’s first “grindie” artist, JD Cliffe has pioneered the newly coined genre through singles like “BUSS YOUR HEAD,” “Bad Company” and one of…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T16:07:09+00:00"
     }
    ]
   },
@@ -5417,9 +5606,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 4635,
-   "runs": 16,
-   "items_run": 150
+   "elapsed_ms": 2103,
+   "runs": 17,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -5427,9 +5616,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2788,
-   "runs": 16,
-   "items_run": 225
+   "elapsed_ms": 3472,
+   "runs": 17,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -5437,9 +5626,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2099,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2659,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -5447,9 +5636,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1592,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1565,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -5457,9 +5646,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6933,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 6956,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -5468,8 +5657,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1059,
-   "runs": 16,
-   "items_run": 320
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -5477,9 +5666,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1274,
-   "runs": 16,
-   "items_run": 297
+   "elapsed_ms": 1286,
+   "runs": 17,
+   "items_run": 317
   },
   {
    "id": "retaildive",
@@ -5487,9 +5676,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1099,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1072,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -5497,30 +5686,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1046,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 184,
+  "items": 191,
   "by_topic": {
-   "fashion": 25,
+   "fashion": 27,
    "research": 25,
-   "tooling": 24,
+   "tooling": 25,
+   "retail": 16,
    "ai-video": 15,
-   "retail": 15,
    "beauty": 7
   },
   "by_kind": {
-   "news": 117,
+   "news": 124,
    "paper": 43,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T15:07:09+00:00",
+ "updated_at": "2026-12-11T16:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
