@@ -3,6 +3,133 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "8626c652e5c1d3c3",
+   "title": "Talk to My Agent: Small Wins for Agentic Commerce",
+   "url": "https://wwd.com/sourcing-journal/industry-news/talk-to-my-agent-small-wins-gap-meta-threedium-1239491001",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T18:02:45+00:00",
+   "summary": "A new technology can underdeliver and still show potential.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "36ff6f9d44a9ebec",
+   "title": "Meghan Markle Put Her Best Fall Footwear Forward for the Team UK Announcement Ahead of the Invictus Games Event",
+   "url": "https://wwd.com/footwear-news/shoe-trends/meghan-markle-bobbie-boots-invictus-games-birmingham-2027-1239491605",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T17:46:15+00:00",
+   "summary": "The Duchess of Sussex paired leather knee-high boots with a camel-brown coat.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b9528b3e2c0829ef",
+   "title": "Hunter Schafer Sports Pretty in Pink Glam at the 2026 Game Awards",
+   "url": "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-pink-glam-2026-game-awards-1239491622",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T17:43:09+00:00",
+   "summary": "The 27-year-old actress sported Barbie shades of blush and eye shadow at the event on Thursday.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0c4f051f1c1fdb9a",
+   "title": "Maison de Sabré Gives Its Leather Goods a Hard Luxury Luster",
+   "url": "https://wwd.com/accessories-news/handbags/maison-de-sabre-gemset-edition-launch-sesame-street-1239491701",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T17:27:34+00:00",
+   "summary": "The Australian brand is releasing four unique gem-set versions of its Mini Palais purse, all priced at $15,900 and sold by invitation only.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "57ad548f8ff09483",
+   "title": "Two of Timberland’s Most Iconic Shoes Get a Premium Upgrade in New Fragment Collab",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/timberland-fragment-6-inch-boot-boat-shoe-release-date-1239491769",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-11T17:14:58+00:00",
+   "summary": "The collection releases on Dec. 14.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T18:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T18:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "1f0daf73b1e9fabf",
    "title": "Beauty, apparel set to win with last-minute holiday shoppers",
    "url": "https://www.retaildive.com/news/beauty-apparel-set-to-win-with-last-minute-holiday-shoppers/876897",
@@ -292,7 +419,7 @@
    "publisher": "MazenMohamed20",
    "kind": "repo",
    "published_at": "2026-12-11T16:18:29+00:00",
-   "summary": "",
+   "summary": "Virtual try-on project aimed at IDM-VTON, at the plumbing stage: input validation and checkpoint checks, no model yet.",
    "topics": [
     {
      "name": "tooling",
@@ -5983,9 +6110,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2460,
-   "runs": 18,
-   "items_run": 170
+   "elapsed_ms": 2115,
+   "runs": 19,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -5993,9 +6120,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3463,
-   "runs": 18,
-   "items_run": 255
+   "elapsed_ms": 3470,
+   "runs": 19,
+   "items_run": 270
   },
   {
    "id": "footwearnews",
@@ -6003,9 +6130,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2921,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2930,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -6013,9 +6140,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1611,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1523,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_video",
@@ -6023,9 +6150,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6985,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 7034,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -6033,9 +6160,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1119,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1068,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -6043,9 +6170,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1432,
-   "runs": 18,
-   "items_run": 337
+   "elapsed_ms": 1289,
+   "runs": 19,
+   "items_run": 357
   },
   {
    "id": "retaildive",
@@ -6053,9 +6180,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1082,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1084,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -6063,15 +6190,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2962,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 205,
+  "items": 210,
   "by_topic": {
-   "fashion": 29,
+   "fashion": 30,
    "tooling": 27,
    "research": 25,
    "retail": 17,
@@ -6079,14 +6206,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 136,
+   "news": 141,
    "paper": 43,
    "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 100,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T17:07:12+00:00",
+ "updated_at": "2026-12-11T18:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
