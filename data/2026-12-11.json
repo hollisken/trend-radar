@@ -3,6 +3,177 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "3e034d56b2e97fc3",
+   "title": "After Deadly Blasts in Bangladesh, German Retailer Under Pressure to Sign Safety Accord",
+   "url": "https://wwd.com/sourcing-journal/sustainability/gas-cylinder-explosions-bangladesh-worker-death-new-yorker-1239492149",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T21:06:25+00:00",
+   "summary": "Labor groups say New Yorker has a \"deadly track record\" with suppliers hit by explosions that killed 10 people in under three months.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-11T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "afec473fd95c0df4",
+   "title": "Nearly $1 Million in Goods Purchased Through Compromised Amazon Accounts",
+   "url": "https://wwd.com/sourcing-journal/industry-news/amazon-whole-foods-organized-retail-crime-macys-1239492034",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T21:03:18+00:00",
+   "summary": "The investigation recovered approximately $80,000 in Macy's gift cards.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "740e8c6627110409",
+   "title": "Brad Pitt Talks Missouri Roots and His Bass Pro Shops Collaboration",
+   "url": "https://wwd.com/fashion-news/fashion-features/brad-pitt-bass-pro-shops-gods-true-cashmere-interview-1239492190",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T20:59:08+00:00",
+   "summary": "The actor reflects on childhood fishing trips and his comfort-first approach to personal style while discussing the making of the collection alongside his God’s True Cashmere cofounder, Sat Hari.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7d595a16bb89a8a1",
+   "title": "Todd Snyder Reopens Georgetown Store After Three Years",
+   "url": "https://wwd.com/menswear-news/mens-designer-luxury/tod-snyder-reopens-georgetown-store-fire-1239492114",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T20:26:07+00:00",
+   "summary": "A fire forced the closure of the unit, which has undergone extensive renovation.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "59e29d6c741372cb",
+   "title": "Lily Collins Pops in Ilkyaz Ozel Polka Dots",
+   "url": "https://wwd.com/pop-culture/celebrity-news/lily-collins-ilkya-ozel-dress-emily-in-paris-paley-museum-1239492023",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T20:20:25+00:00",
+   "summary": "The actress attended a celebration for the final season of \"Emily in Paris.\"",
+   "topics": [],
+   "retrieved_at": "2026-12-11T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "94b70d46b20ebd0a",
+   "title": "Amal Clooney Revisits Her Vatican Style 10 Years Later in Custom Gucci by Demna",
+   "url": "https://wwd.com/pop-culture/celebrity-news/amal-clooney-gucci-vatican-pope-leo-style-1239492025",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T20:15:07+00:00",
+   "summary": "The human rights lawyer's skirt suit for her meeting with Pope Leo XIV showed another side of Demna's Gucci, two months after her gold-sequined gown at the Albies.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "531b2b95c7f930ed",
+   "title": "Maddie Ziegler, Avantika and Sofia Wylie Join Jimmy Choo and Cultured for a Holiday Dinner",
+   "url": "https://wwd.com/eye/scoops/maddie-ziegler-avantika-sofia-wylie-jimmy-choo-dinner-1239492038",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T20:12:24+00:00",
+   "summary": "Sarah Harrelson and Sandra Choi gathered the fashion, art and Hollywood crowds at Chateau Marmont, with guests including Janelle James, Rebecca Black and Lauren Halsey.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T21:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "7c9278b0575a2781",
    "title": "Air Cargo Demand Growth to Slow to 3.1% in 2027, IATA Forecasts",
    "url": "https://wwd.com/sourcing-journal/logistics/air-cargo-demand-growth-slows-iata-2027-outlook-jet-fuel-costs-1239491935",
@@ -6448,9 +6619,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2429,
-   "runs": 21,
-   "items_run": 200
+   "elapsed_ms": 2150,
+   "runs": 22,
+   "items_run": 210
   },
   {
    "id": "arxiv_video",
@@ -6458,9 +6629,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3501,
-   "runs": 21,
-   "items_run": 300
+   "elapsed_ms": 3448,
+   "runs": 22,
+   "items_run": 315
   },
   {
    "id": "footwearnews",
@@ -6468,9 +6639,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2288,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2112,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -6478,9 +6649,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1564,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1495,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -6488,9 +6659,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6909,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 7188,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "glossy",
@@ -6498,9 +6669,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1094,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1085,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -6508,9 +6679,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1430,
-   "runs": 21,
-   "items_run": 397
+   "elapsed_ms": 1727,
+   "runs": 22,
+   "items_run": 417
   },
   {
    "id": "retaildive",
@@ -6518,9 +6689,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1116,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1074,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -6528,30 +6699,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1107,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 3171,
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 223,
+  "items": 230,
   "by_topic": {
    "fashion": 33,
    "tooling": 28,
    "research": 25,
-   "retail": 17,
+   "retail": 19,
    "ai-video": 15,
    "beauty": 8
   },
   "by_kind": {
-   "news": 153,
+   "news": 160,
    "paper": 43,
    "repo": 27
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T20:07:08+00:00",
+ "updated_at": "2026-12-11T21:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
