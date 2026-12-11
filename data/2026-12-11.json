@@ -3,6 +3,253 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "9108f9189ee31078",
+   "title": "Parfums de Marly Unveils Hot-Air Balloon Installation",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/parfums-de-marly-unveils-hot-air-balloon-installation-paris-1239492425",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T22:02:06+00:00",
+   "summary": "The ornate balloon towers above the central basin in Paris’ Palais-Royal garden through Jan. 3.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T22:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T22:07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8ce854161fa935f0",
+   "title": "Aisling Camps Reflects on Winning the 2026 Empowered Vision Award and the Impact of Support for Black Designers",
+   "url": "https://wwd.com/fashion-news/designer-luxury/aisling-camps-winning-the-2026-empowered-vision-award-impact-of-support-black-designers-1239492017",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T21:56:38+00:00",
+   "summary": "She will receive $100,000 and yearlong mentorship to grow her business, joining previous winners Rachel Scott and Daveed Baptiste.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T22:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T22:07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3c8294dc9920efcd",
+   "title": "Your Holiday Outfits, Sorted: What To Wear for Christmas, New Year’s Eve, and Everything in Between",
+   "url": "https://wwd.com/shop/shop-fashion/best-new-years-eve-christmas-outfit-ideas-shop-online-1239492013",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T21:55:54+00:00",
+   "summary": "A toast to impeccable party dressing, from the first festive invitation to the final Champagne pour of 2026.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T22:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T22:07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "06a554c5808787c5",
+   "title": "Dior Stages Fall 2027 in Dublin & Virgil Abloh NYC Exhibition Opens in This Week's Top Fashion News",
+   "url": "https://hypebeast.com/2026/12/dior-stages-fall-2027-in-dublin-virgil-abloh-nyc-exhibition-opens-in-this-weeks-top-fashion-news",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-11T21:51:52+00:00",
+   "summary": "SummaryLouis Vuitton opened its largest store in Hong Kong and BEAMS PLUS debuted a permanent LA shop.Virgil Abloh: The Codes opened in New York, and the 2027 Met Gala named its co-chairs.Dior highlights Irish craft in Dublin, while Princess Diana’s “Revenge Dress” hits $7.2M at…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-11T22:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T22:07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b781beb82add81e0",
+   "title": "Journeys Parent Genesco Gives Nearly 300 Nashville Elementary School Students New Shoes at Annual Event",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/genesco-cold-feet-warm-shoes-charity-event-2026-details-1239492789",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-11T21:51:33+00:00",
+   "summary": "Each student received a fresh pair of Adidas or New Balance shoes, socks and a backpack.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T22:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T22:07:20+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T22:07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "557e604b7e0f939f",
+   "title": "Raye, Mariska Hargitay and More Lead the Style Showcase at the NBC100 Celebration",
+   "url": "https://wwd.com/pop-culture/celebrity-news/raye-mariska-hargitay-nbc100-celebration-celebrity-style-1239492675",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T21:45:47+00:00",
+   "summary": "Queen Latifah, Kate Hudson and more hit the arrival carpet on Thursday night in Los Angeles.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T22:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T22:07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "688ee3630281bfdc",
+   "title": "Can Birkenstock Get Back on Track? Analysts Weigh In",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/birkenstock-wall-street-analyst-reactions-innovation-risks-1239492032",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-11T21:26:17+00:00",
+   "summary": "Wall Street is mixed about Birkenstock, agreeing that product innovation will be key but disagreeing on execution risks.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T22:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T22:07:20+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T22:07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "03a33802a8f06154",
+   "title": "LA-Long Beach Port Watchmen Ratify Four-Year Deal",
+   "url": "https://wwd.com/sourcing-journal/logistics/los-angeles-la-long-beach-port-watchmen-ratify-four-year-contract-pma-ilwu-1239492658",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-11T21:14:16+00:00",
+   "summary": "The agreement brings labor peace to six terminals handling more than half of the San Pedro Bay ports' cargo, though full terms have not been released.",
+   "topics": [],
+   "retrieved_at": "2026-12-11T22:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T22:07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "58eebfc25d472e1a",
+   "title": "Stuart Weitzman Teams Up With Sabrina Carpenter’s Stylist Jared Ellner on Shoe Collection",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/stuart-weitzman-jared-ellner-shoe-collection-details-1239492698",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-11T21:08:21+00:00",
+   "summary": "Ellner has also worked with Emma Chamberlain, Maddie Ziegler, Phoebe Bridgers, Molly Gordon and more.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T22:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T22:07:20+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T22:07:20+00:00"
+    }
+   ]
+  },
+  {
    "id": "3e034d56b2e97fc3",
    "title": "After Deadly Blasts in Bangladesh, German Retailer Under Pressure to Sign Safety Accord",
    "url": "https://wwd.com/sourcing-journal/sustainability/gas-cylinder-explosions-bangladesh-worker-death-new-yorker-1239492149",
@@ -6619,9 +6866,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2150,
-   "runs": 22,
-   "items_run": 210
+   "elapsed_ms": 2401,
+   "runs": 23,
+   "items_run": 220
   },
   {
    "id": "arxiv_video",
@@ -6629,9 +6876,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3448,
-   "runs": 22,
-   "items_run": 315
+   "elapsed_ms": 3479,
+   "runs": 23,
+   "items_run": 330
   },
   {
    "id": "footwearnews",
@@ -6639,9 +6886,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2112,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 3028,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_tryon",
@@ -6649,9 +6896,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1495,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1504,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_video",
@@ -6659,9 +6906,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7188,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 6954,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "glossy",
@@ -6669,9 +6916,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 22,
-   "items_run": 440
+   "elapsed_ms": 1073,
+   "runs": 23,
+   "items_run": 460
   },
   {
    "id": "hypebeast",
@@ -6679,9 +6926,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1727,
-   "runs": 22,
-   "items_run": 417
+   "elapsed_ms": 1684,
+   "runs": 23,
+   "items_run": 437
   },
   {
    "id": "retaildive",
@@ -6689,9 +6936,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1088,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "wwd",
@@ -6699,15 +6946,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3171,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 3089,
+   "runs": 23,
+   "items_run": 230
   }
  ],
  "stats": {
-  "items": 230,
+  "items": 239,
   "by_topic": {
-   "fashion": 33,
+   "fashion": 36,
    "tooling": 28,
    "research": 25,
    "retail": 19,
@@ -6715,14 +6962,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 160,
+   "news": 169,
    "paper": 43,
    "repo": 27
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 103,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T21:07:06+00:00",
+ "updated_at": "2026-12-11T22:07:20+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
