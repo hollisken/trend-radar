@@ -3,6 +3,85 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "8f7c757749c4f972",
+   "title": "Nvidia Cuts CEO Jensen Huang's Salary to $1 USD",
+   "url": "https://hypebeast.com/2026/12/nvidia-cuts-ceo-jensen-huangs-salary-to-1-usd",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-11T03:35:07+00:00",
+   "summary": "Summary Nvidia has slashed reinstated CEO Jensen Huang’s base salary to $1 USD and frozen his bonuses and equity awards through 2028 following an alleged espionage scandalNew SEC filings reveal the chip giant is investigating potential US export law violations in Taiwan and…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-11T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T04:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8e0a6f9b96800ec7",
+   "title": "Here's the Full List of Winners From The Game Awards 2026",
+   "url": "https://hypebeast.com/2026/12/the-game-awards-2026-full-list-winners",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-11T03:20:33+00:00",
+   "summary": "The Game Awards 2026 is underway tonight in Los Angeles, and Rockstar Games' GTA VI is living up to its billing as the frontrunner. The record-breaking release came in with a leading nine nominations and has already won four of them: Best Narrative, Best Score and Music, Best…",
+   "topics": [],
+   "retrieved_at": "2026-12-11T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T04:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f245486957d03050",
+   "title": "Drake's OVO and the NFL Unveil Collaborative Capsule for Eight Teams",
+   "url": "https://hypebeast.com/2026/12/drake-ovo-nfl-collaborative-capsule-eight-teams-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-11T03:06:12+00:00",
+   "summary": "Summary October’s Very Own has unveiled a new collaborative NFL capsule celebrating eight franchises as the football season enters its final stretchThe lineup spans graphic tees, crewnecks, hoodies, jackets, puffers, and vests detailed with team-specific graphics, studs…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-11T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T04:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "474bac7bdcb653e8",
    "title": "Hugh Laurie Plots a Prison Escape in Official Trailer for Apple TV’s 'The Wanted Man'",
    "url": "https://hypebeast.com/2026/12/hugh-laurie-apple-tv-the-wanted-man-series-official-trailer-release-info",
@@ -498,6 +577,41 @@
    ]
   },
   {
+   "id": "3a0b0b61b52b227d",
+   "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+   "url": "http://arxiv.org/abs/2612.17285v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T18:46:30+00:00",
+   "summary": "Image and video generators are increasingly tested as visual reasoners: given a problem as an image, they must generate the answer. When they succeed, it is unclear whether the reasoning happened in pixels or in words, and when they fail, whether they lacked the answer or the…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T04:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Qianqi Yan",
+     "Jinru Han",
+     "Kaizhi Zheng"
+    ]
+   }
+  },
+  {
    "id": "c28e548593f896ba",
    "title": "First Look: Michael Jordan’s Most Popular Sneaker Is Getting a New Colorway Inspired by an Old Rival",
    "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-4-retro-og-georgetown-fv5029-004-1239489936",
@@ -565,6 +679,45 @@
      "retrieved_at": "2026-12-11T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "44fb8527aa1fb3b1",
+   "title": "DONK: Multiplayer World Models with Generative World State",
+   "url": "http://arxiv.org/abs/2612.17162v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T17:31:12+00:00",
+   "summary": "Multiplayer world models must synthesize consistent views of a shared environment while preserving the consequences of each player's actions. Existing approaches either leave physical state implicit in visual features or separate its evolution from video generation through an…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-11T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T04:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Guian Fang",
+     "Dongyue Lu",
+     "Shengju Qian"
+    ]
+   }
   },
   {
    "id": "38c62de6d5cee727",
@@ -667,6 +820,41 @@
      "retrieved_at": "2026-12-11T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "31dea7e6d9645811",
+   "title": "Boosting Driving World Models with LiDAR Supervision",
+   "url": "http://arxiv.org/abs/2612.17126v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T17:10:44+00:00",
+   "summary": "Driving world models have made significant progress in generating realistic future frames conditioned on ego vehicle actions. Effective approaches rely on image-derived geometric supervision, however, overlook accurate $360^\\circ$ LiDAR measurements available in many autonomous…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T04:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Stéphane Eilles-Chan Way",
+     "Nicolas Sereyjol-Garros",
+     "Renaud Marlet"
+    ]
+   }
   },
   {
    "id": "45d9553ec66c0def",
@@ -794,6 +982,41 @@
    ]
   },
   {
+   "id": "86fe0249fa73c22d",
+   "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
+   "url": "http://arxiv.org/abs/2612.16990v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T16:02:38+00:00",
+   "summary": "Video world models predict future states through video generation conditioned on scene history and interactive controls.Maintaining spatial consistency remains challenging over long-horizons, particularly when revisiting previously established scenes. Recent advances in memory…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T04:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jiaxing Yu",
+     "Dongyang Ren",
+     "Yishuo Xu"
+    ]
+   }
+  },
+  {
    "id": "807957909f14ed72",
    "title": "Jacob Elordi, Margot Robbie, Audra McDonald, and Magic Johnson to Co-Chair the 2027 Met Gala",
    "url": "https://hypebeast.com/2026/12/jacob-elordi-margot-robbie-audra-mcdonald-magic-johnson-co-chairs-2027-met-gala",
@@ -848,6 +1071,45 @@
      "retrieved_at": "2026-12-11T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "30015ba8e8f968f7",
+   "title": "Self-Rendered Conditioning: Video Diffusion Models Predict the Depth to Control Their Own Camera",
+   "url": "http://arxiv.org/abs/2612.16863v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T14:50:12+00:00",
+   "summary": "Camera-controlled image-to-video generation must follow a target camera trajectory while the objects in the scene keep moving. The most accurate methods render the first frame along the trajectory with depth from an external estimator. This depth is not in the units of the…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-11T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-11T04:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Ahmed Bourouis",
+     "Savas Ozkan",
+     "Sinan Mutlu"
+    ]
+   }
   },
   {
    "id": "e027115a73b60d9f",
@@ -3823,9 +4085,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2363,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2368,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
@@ -3833,9 +4095,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3525,
-   "runs": 4,
-   "items_run": 60
+   "elapsed_ms": 3460,
+   "runs": 5,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3843,9 +4105,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3019,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2085,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3853,9 +4115,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1558,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1528,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3863,9 +4125,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7187,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 6961,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3873,9 +4135,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1062,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3883,9 +4145,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 2369,
-   "runs": 4,
-   "items_run": 68
+   "elapsed_ms": 1949,
+   "runs": 5,
+   "items_run": 85
   },
   {
    "id": "retaildive",
@@ -3893,9 +4155,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1058,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3903,30 +4165,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1038,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1058,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 125,
+  "items": 133,
   "by_topic": {
-   "research": 20,
+   "research": 24,
    "tooling": 20,
-   "fashion": 15,
-   "ai-video": 13,
-   "retail": 11,
+   "fashion": 16,
+   "ai-video": 14,
+   "retail": 12,
    "beauty": 7
   },
   "by_kind": {
-   "news": 69,
-   "paper": 36,
+   "news": 72,
+   "paper": 41,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 98,
+  "duplicates_in_run": 102,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T03:07:06+00:00",
+ "updated_at": "2026-12-11T04:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
