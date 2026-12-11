@@ -3,6 +3,29 @@
  "date": "2026-12-11",
  "items": [
   {
+   "id": "0ac7a89ece8fa40f",
+   "title": "'Spaceballs: The New One' Teaser Trailer Sees Parodies of 'Star Wars', 'Dune', and 'Avatar'",
+   "url": "https://hypebeast.com/2026/12/spaceballs-the-new-one-teaser-trailer-parodies-star-wars-dune-avatar-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-11T01:29:44+00:00",
+   "summary": "Summary Amazon MGM Studios has released the first official teaser trailer for 'Spaceballs: The New One', poking fun at 'Star Wars', 'Dune', and 'Avatar'Directed by Josh Greenbaum, the comedy sequel brings back original cast members Rick Moranis, Bill Pullman, and Mel Brooks…",
+   "topics": [],
+   "retrieved_at": "2026-12-11T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-11T02:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "826ef7b813c142be",
    "title": "Aisling Camps Wins 2026 Empowered Vision Award, Receives $100,000 Financial Grant and Mentoring",
    "url": "https://wwd.com/fashion-news/designer-luxury/aisling-camps-wins-2026-empowered-vision-award-100000-financial-grant-and-mentoring-1239490094",
@@ -3365,9 +3388,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 4589,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2076,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3375,9 +3398,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2409,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 3484,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3385,9 +3408,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2086,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2688,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3395,9 +3418,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1591,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1711,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3405,9 +3428,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6992,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6949,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3415,9 +3438,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1547,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3425,9 +3448,9 @@
    "status": "ok",
    "items": 17,
    "error": "",
-   "elapsed_ms": 1398,
-   "runs": 2,
-   "items_run": 34
+   "elapsed_ms": 1461,
+   "runs": 3,
+   "items_run": 51
   },
   {
    "id": "retaildive",
@@ -3435,9 +3458,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1067,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1069,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3445,13 +3468,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1044,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1041,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 112,
+  "items": 113,
   "by_topic": {
    "tooling": 20,
    "fashion": 15,
@@ -3461,14 +3484,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 67,
+   "news": 68,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-11T01:07:09+00:00",
+ "updated_at": "2026-12-11T02:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
