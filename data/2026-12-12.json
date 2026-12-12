@@ -3,6 +3,29 @@
  "date": "2026-12-12",
  "items": [
   {
+   "id": "429a5e99d1701b07",
+   "title": "Breguet Welcomes the Year of the Goat With a Jade and Mother-of-Pearl Classique 7155",
+   "url": "https://hypebeast.com/2026/12/breguet-classique-7155-year-of-the-goat-edition-lunar-new-year-chinese-new-year-2027-7155bh-55-996-08release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-12T02:00:19+00:00",
+   "summary": "Summary Breguet unveils the 28-piece Classique 7155 Chinese New Year 2027 in 18K Breguet gold.Features a green jade and mother-of-pearl marquetry dial with a hand-engraved gold goat.Powered by the ultra-thin 2.4mm Calibre 502.3 with a customizable rotor. Ahead of the 2027 Lunar…",
+   "topics": [],
+   "retrieved_at": "2026-12-12T03:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-12T03:07:18+00:00"
+    }
+   ]
+  },
+  {
    "id": "a9ded099121ccff7",
    "title": "Vivienne Westwood Took Over Mexico City With Its First Latin American Runway",
    "url": "https://hypebeast.com/2026/12/vivienne-westwood-mexico-city-spring-summer-2027-runway",
@@ -3406,9 +3429,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3410,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2608,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3416,9 +3439,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2587,
-   "runs": 3,
-   "items_run": 45
+   "elapsed_ms": 3493,
+   "runs": 4,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3426,9 +3449,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2502,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2105,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3436,9 +3459,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1474,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1471,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3446,9 +3469,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6965,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 7060,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3456,9 +3479,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1056,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3466,9 +3489,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1439,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1404,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "retaildive",
@@ -3476,9 +3499,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1063,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3486,13 +3509,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1045,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1048,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 112,
+  "items": 113,
   "by_topic": {
    "tooling": 21,
    "fashion": 18,
@@ -3502,14 +3525,14 @@
    "ai-video": 6
   },
   "by_kind": {
-   "news": 67,
+   "news": 68,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-12T02:07:09+00:00",
+ "updated_at": "2026-12-12T03:07:18+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
