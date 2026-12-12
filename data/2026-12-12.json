@@ -3,6 +3,64 @@
  "date": "2026-12-12",
  "items": [
   {
+   "id": "9ba0524d42e9594f",
+   "title": "Michelle Pfeiffer’s 2026 Style Has Included Romantic Dresses, Sharp Jackets, Classic Heels and More",
+   "url": "https://wwd.com/footwear-news/fashion-features/michelle-pfeiffer-fashion-shoe-style-2026-1239490236",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-12T07:00:00+00:00",
+   "summary": "Pfeiffer is nominated for two Golden Globes for \"The Madison\" and \"Margo's Got Money Troubles.\"",
+   "topics": [],
+   "retrieved_at": "2026-12-12T07:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-12T07:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-12T07:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1a3b5bcf423f61c8",
+   "title": "Nike Celebrates Lunar New Year 2027 With \"Year of the Goat\" Moon Shoe",
+   "url": "https://hypebeast.com/2026/12/nike-celebrates-lunar-new-year-2027-with-year-of-the-goat-moon-shoe",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-12T06:00:10+00:00",
+   "summary": "Name: Nike Moon Shoe “Year of the Goat/Chinese New Year/CNY”Colorway: Multi-colorSKU: JF1981-112, JF1980-660MSRP: TBCRelease Date: February 2027Where to Buy: NikeNike is reaching back to its earliest archives for the 2027 Lunar New Year, prepping a two-piece Nike Moon Shoe…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-12T07:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-12T07:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "bd0b0e501bfeb3fd",
    "title": "UNIQLO and Pokémon Link up for a Pokécology-Inspired UT Capsule Collection",
    "url": "https://hypebeast.com/2026/12/uniqlo-and-pokemon-link-up-for-a-pokecology-inspired-ut-capsule-collection",
@@ -3461,9 +3519,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2785,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2101,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "arxiv_video",
@@ -3471,9 +3529,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3797,
-   "runs": 7,
-   "items_run": 105
+   "elapsed_ms": 3468,
+   "runs": 8,
+   "items_run": 120
   },
   {
    "id": "footwearnews",
@@ -3481,9 +3539,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2238,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2777,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -3491,9 +3549,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1508,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1542,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -3501,9 +3559,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6935,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 7070,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -3511,9 +3569,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1063,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -3521,9 +3579,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 2001,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1610,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "retaildive",
@@ -3531,9 +3589,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1078,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1068,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -3541,30 +3599,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1605,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1045,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 114,
+  "items": 116,
   "by_topic": {
    "tooling": 21,
    "fashion": 19,
    "research": 16,
-   "retail": 10,
+   "retail": 11,
    "beauty": 8,
    "ai-video": 6
   },
   "by_kind": {
-   "news": 69,
+   "news": 71,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-12T06:07:10+00:00",
+ "updated_at": "2026-12-12T07:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
