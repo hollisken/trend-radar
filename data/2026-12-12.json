@@ -3,6 +3,29 @@
  "date": "2026-12-12",
  "items": [
   {
+   "id": "f1902407aa9d102e",
+   "title": "Anthony Joshua Defeats Tyson Fury by Majority Decision to Become a Three-Time Heavyweight World Champion",
+   "url": "https://hypebeast.com/2026/12/anthony-joshua-defeats-tyson-fury-by-majority-decision-become-three-time-heavyweight-boxing-world-champion",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-12T08:00:46+00:00",
+   "summary": "Summary Anthony Joshua defeated longtime rival Tyson Fury by majority decision after 12 rounds at Cardiff’s Principality StadiumScored 114-114 by Michael Alexander and 116-112 by both John Latham and Steve Gray, the victory secures the vacant WBA 'super' world titleBecoming a…",
+   "topics": [],
+   "retrieved_at": "2026-12-12T09:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-12T09:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "9ba0524d42e9594f",
    "title": "Michelle Pfeiffer’s 2026 Style Has Included Romantic Dresses, Sharp Jackets, Classic Heels and More",
    "url": "https://wwd.com/footwear-news/fashion-features/michelle-pfeiffer-fashion-shoe-style-2026-1239490236",
@@ -3519,9 +3542,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2408,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2601,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -3529,9 +3552,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3578,
-   "runs": 9,
-   "items_run": 135
+   "elapsed_ms": 3316,
+   "runs": 10,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -3539,9 +3562,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2149,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2241,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
@@ -3549,9 +3572,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1514,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1478,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -3559,9 +3582,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7025,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 7014,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -3569,9 +3592,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1078,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -3579,9 +3602,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1433,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1724,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "retaildive",
@@ -3589,9 +3612,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1087,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -3599,13 +3622,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1052,
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 116,
+  "items": 117,
   "by_topic": {
    "tooling": 21,
    "fashion": 19,
@@ -3615,14 +3638,14 @@
    "ai-video": 6
   },
   "by_kind": {
-   "news": 71,
+   "news": 72,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-12T08:07:08+00:00",
+ "updated_at": "2026-12-12T09:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
