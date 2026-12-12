@@ -3,6 +3,38 @@
  "date": "2026-12-12",
  "items": [
   {
+   "id": "bd0b0e501bfeb3fd",
+   "title": "UNIQLO and Pokémon Link up for a Pokécology-Inspired UT Capsule Collection",
+   "url": "https://hypebeast.com/2026/12/uniqlo-and-pokemon-link-up-for-a-pokecology-inspired-ut-capsule-collection",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-12T04:00:47+00:00",
+   "summary": "Summary UNIQLO UT and Pokémon reconnect for a 10-piece graphic T-shirt collection for SS27.Designs feature Pikachu, Gengar, Ditto, Eevee evolutions, Dragonite and Mega Lucario Z in a \"Pokécology\" aesthetic.Releasing in Japan in late April 2027. UNIQLO has unveiled an early…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-12T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-12T05:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "429a5e99d1701b07",
    "title": "Breguet Welcomes the Year of the Goat With a Jade and Mother-of-Pearl Classique 7155",
    "url": "https://hypebeast.com/2026/12/breguet-classique-7155-year-of-the-goat-edition-lunar-new-year-chinese-new-year-2027-7155bh-55-996-08release-info",
@@ -3429,9 +3461,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2090,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2647,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -3439,9 +3471,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3473,
-   "runs": 5,
-   "items_run": 75
+   "elapsed_ms": 3190,
+   "runs": 6,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -3449,9 +3481,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2231,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2096,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3459,9 +3491,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1442,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1539,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3469,9 +3501,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7032,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 7187,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3479,9 +3511,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1059,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3489,9 +3521,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1415,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1526,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "retaildive",
@@ -3499,9 +3531,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1058,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3509,30 +3541,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1064,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 113,
+  "items": 114,
   "by_topic": {
    "tooling": 21,
-   "fashion": 18,
+   "fashion": 19,
    "research": 16,
    "retail": 10,
    "beauty": 8,
    "ai-video": 6
   },
   "by_kind": {
-   "news": 68,
+   "news": 69,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-12T04:07:07+00:00",
+ "updated_at": "2026-12-12T05:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
