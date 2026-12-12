@@ -3429,9 +3429,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2608,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2090,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
@@ -3439,9 +3439,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3493,
-   "runs": 4,
-   "items_run": 60
+   "elapsed_ms": 3473,
+   "runs": 5,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3449,9 +3449,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2105,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2231,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3459,9 +3459,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1471,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1442,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3469,9 +3469,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7060,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 7032,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3479,9 +3479,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1058,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3489,9 +3489,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1404,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1415,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "retaildive",
@@ -3499,9 +3499,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1064,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3509,9 +3509,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1046,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
@@ -3530,9 +3530,9 @@
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-12T03:07:18+00:00",
+ "updated_at": "2026-12-12T04:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
