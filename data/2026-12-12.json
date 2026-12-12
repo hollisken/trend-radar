@@ -3,6 +3,57 @@
  "date": "2026-12-12",
  "items": [
   {
+   "id": "a32db886d0446cf1",
+   "title": "How Taylor Swift’s Boot Style Evolved From Western to Urban Glamour",
+   "url": "https://wwd.com/footwear-news/shoe-trends/taylor-swift-boot-style-cowboy-country-christian-louboutin-1239491705",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-12T11:00:00+00:00",
+   "summary": "FN looks back at Taylor Swift's boot style evolution on and off the stage, ranging from cowboy boots to custom Louboutins, ahead of her Dec. 13 birthday.",
+   "topics": [],
+   "retrieved_at": "2026-12-12T11:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-12T11:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "65d46fc07d3433ed",
+   "title": "Engineered Garments and Paraboot’s \"William\" Silhouette Merges a Double Monk Strap and a Wingtip Derby",
+   "url": "https://hypebeast.com/2026/12/engineered-garments-paraboot-william-fall-winter-fw-2026-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-12T10:00:13+00:00",
+   "summary": "Name: Engineered Garments x Paraboot William “Bril Noir Leather,” Engineered Garments x Paraboot William “Vel Congo Suede”Colorway: Bril Noir Leather, Marron – Vel Congo SuedeSKU: TBCMSRP: $740 USDRelease Date: Available nowWhere to Buy: Nepenthes, ParabootParaboot and…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-12T11:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-12T11:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "f1902407aa9d102e",
    "title": "Anthony Joshua Defeats Tyson Fury by Majority Decision to Become a Three-Time Heavyweight World Champion",
    "url": "https://hypebeast.com/2026/12/anthony-joshua-defeats-tyson-fury-by-majority-decision-become-three-time-heavyweight-boxing-world-champion",
@@ -3542,9 +3593,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2083,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2483,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
@@ -3552,9 +3603,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3486,
-   "runs": 11,
-   "items_run": 165
+   "elapsed_ms": 3442,
+   "runs": 12,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -3562,9 +3613,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2236,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2788,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -3572,9 +3623,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1496,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1477,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -3582,9 +3633,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6904,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 6953,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -3592,9 +3643,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1071,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1064,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -3602,9 +3653,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1431,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1450,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "retaildive",
@@ -3612,9 +3663,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1086,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -3622,30 +3673,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1069,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 117,
+  "items": 119,
   "by_topic": {
    "tooling": 21,
-   "fashion": 19,
+   "fashion": 20,
    "research": 16,
    "retail": 11,
    "beauty": 8,
    "ai-video": 6
   },
   "by_kind": {
-   "news": 72,
+   "news": 74,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-12T10:07:11+00:00",
+ "updated_at": "2026-12-12T11:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
