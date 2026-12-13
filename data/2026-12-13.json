@@ -3,6 +3,29 @@
  "date": "2026-12-13",
  "items": [
   {
+   "id": "8a4cd0163271f107",
+   "title": "Lil Yachty and Nike Reunite for the Us Force 1 Mid \"Forever I Love Atlanta\"",
+   "url": "https://hypebeast.com/2026/12/lil-yachty-nike-us-force-1-mid-forever-i-love-atlanta-iw9834-600-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-13T06:18:42+00:00",
+   "summary": "Summary Lil Yachty and Nike are releasing the collaborative US Force 1 Mid \"Concrete Boys/Blue/Red\" on December 16, 2026Unveiled at NBA All-Star 2026, the patent leather sneaker marks the Grammy Award-winning rapper's third Air Force 1 collaborationThe Atlanta-inspired design…",
+   "topics": [],
+   "retrieved_at": "2026-12-13T07:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-13T07:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "ddfd5aca212a4ce6",
    "title": "How Elle Fanning Grew Up on the Red Carpet, One Pair of Shoes at a Time",
    "url": "https://wwd.com/footwear-news/shoe-trends/elle-fanning-red-carpet-shoe-style-evolution-1239491469",
@@ -3572,9 +3595,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2414,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2108,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "arxiv_video",
@@ -3582,9 +3605,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3503,
-   "runs": 7,
-   "items_run": 105
+   "elapsed_ms": 3459,
+   "runs": 8,
+   "items_run": 120
   },
   {
    "id": "footwearnews",
@@ -3592,9 +3615,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2838,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2496,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -3602,9 +3625,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1487,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1442,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -3612,9 +3635,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6919,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 7110,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -3622,9 +3645,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1079,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1073,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -3632,9 +3655,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1416,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1608,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "retaildive",
@@ -3642,9 +3665,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1086,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1049,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -3652,13 +3675,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1047,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 118,
+  "items": 119,
   "by_topic": {
    "tooling": 22,
    "fashion": 19,
@@ -3668,14 +3691,14 @@
    "ai-video": 6
   },
   "by_kind": {
-   "news": 72,
+   "news": 73,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-13T06:07:15+00:00",
+ "updated_at": "2026-12-13T07:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
