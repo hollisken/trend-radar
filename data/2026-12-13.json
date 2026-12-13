@@ -3,6 +3,57 @@
  "date": "2026-12-13",
  "items": [
   {
+   "id": "1743dac0beb03094",
+   "title": "Wes Anderson Brings His Whimsical Film World to Life Inside the Kulm Hotel St. Moritz",
+   "url": "https://hypebeast.com/2026/12/wes-anderson-the-kulm-hotel-st-moritz-designs-salons-inside-look",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-13T07:22:51+00:00",
+   "summary": "Summary American filmmaker Wes Anderson has designed the 'Kulm Salon' across two historic rooms at the Kulm Hotel St. MoritzRealized with St. Moritz-based Modiste Studio, the freestanding interior features bespoke yellow wool textiles by Holland & Sherry and custom lamps by…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-13T08:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-13T08:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "281adb851fb4375b",
+   "title": "Saber Interactive and Lucasfilm Games Unveil 'Star Wars: Knights of the Old Republic Remake'",
+   "url": "https://hypebeast.com/2026/12/saber-interactive-lucasfilm-games-unveil-star-wars-knights-of-the-old-republic-remake-first-look-trailer",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-13T07:00:26+00:00",
+   "summary": "Summary Saber Interactive and Lucasfilm Games have unveiled the first trailer for 'Star Wars: Knights of the Old Republic Remake' at The Game Awards 2026Ben Starr and Alex Wilton Regan voice the player character alongside returning original cast members including Jennifer Hale…",
+   "topics": [],
+   "retrieved_at": "2026-12-13T08:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-13T08:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "8a4cd0163271f107",
    "title": "Lil Yachty and Nike Reunite for the Us Force 1 Mid \"Forever I Love Atlanta\"",
    "url": "https://hypebeast.com/2026/12/lil-yachty-nike-us-force-1-mid-forever-i-love-atlanta-iw9834-600-release-info",
@@ -3595,9 +3646,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2108,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 5607,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -3605,9 +3656,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3459,
-   "runs": 8,
-   "items_run": 120
+   "elapsed_ms": 2481,
+   "runs": 9,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -3615,9 +3666,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2496,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2113,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -3625,9 +3676,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1442,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1469,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -3635,9 +3686,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7110,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 6903,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -3645,9 +3696,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1074,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -3655,9 +3706,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1608,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1407,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "retaildive",
@@ -3665,9 +3716,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1079,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -3676,29 +3727,29 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1047,
-   "runs": 8,
-   "items_run": 80
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 119,
+  "items": 121,
   "by_topic": {
    "tooling": 22,
-   "fashion": 19,
+   "fashion": 20,
    "research": 16,
    "retail": 11,
    "beauty": 8,
    "ai-video": 6
   },
   "by_kind": {
-   "news": 73,
+   "news": 75,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-13T07:07:07+00:00",
+ "updated_at": "2026-12-13T08:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
