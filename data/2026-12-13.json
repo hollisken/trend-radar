@@ -3,6 +3,29 @@
  "date": "2026-12-13",
  "items": [
   {
+   "id": "a4b1107f14c8b44b",
+   "title": "Cate Blanchett Joins Mason Thames to Battle a Dragon Army in 'How to Train Your Dragon 2' Trailer",
+   "url": "https://hypebeast.com/2026/12/universal-cate-blanchett-how-to-train-your-dragon-2-official-trailer-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-13T04:22:37+00:00",
+   "summary": "Summary Universal has released the official trailer for the live-action 'How to Train Your Dragon 2', offering a first look at Cate Blanchett as ValkaReturning stars Mason Thames, Nico Parker, and Gerard Butler reunite with director Dean Deblois for a story set five years after…",
+   "topics": [],
+   "retrieved_at": "2026-12-13T05:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-13T05:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "f1c8b9cecf84c4a2",
    "title": "NOCTA and Nike Revive the Air Max BW in \"Black\" for Spring 2027",
    "url": "https://hypebeast.com/2026/12/drake-nocta-nike-air-max-bw-black-iw7854-001-first-look-release-info",
@@ -3493,9 +3516,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2392,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2091,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -3503,9 +3526,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3550,
-   "runs": 5,
-   "items_run": 75
+   "elapsed_ms": 3479,
+   "runs": 6,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -3513,9 +3536,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2382,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2128,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3523,9 +3546,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1449,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1500,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3533,9 +3556,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7042,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 7016,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3543,9 +3566,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1090,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1074,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3553,9 +3576,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1937,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1946,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "retaildive",
@@ -3563,9 +3586,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1089,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3574,12 +3597,12 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1047,
-   "runs": 5,
-   "items_run": 50
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 115,
+  "items": 116,
   "by_topic": {
    "tooling": 21,
    "fashion": 19,
@@ -3589,7 +3612,7 @@
    "ai-video": 6
   },
   "by_kind": {
-   "news": 70,
+   "news": 71,
    "paper": 25,
    "repo": 20
   },
@@ -3597,6 +3620,6 @@
   "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-13T04:07:10+00:00",
+ "updated_at": "2026-12-13T05:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
