@@ -3,6 +3,52 @@
  "date": "2026-12-13",
  "items": [
   {
+   "id": "2aeac89668657f96",
+   "title": "Jean Bousquet, Founder of Cacharel, Dies at 94",
+   "url": "https://wwd.com/fashion-news/fashion-features/jean-bousquet-cacharel-founder-dies-at-94-1239493411",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-13T20:45:41+00:00",
+   "summary": "A pioneer of French ready-to-wear, Bousquet spent his later years trying to revive the fashion house, while the brand's fragrance business under L'Oréal continued to be successful.",
+   "topics": [],
+   "retrieved_at": "2026-12-13T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-13T21:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dc2de13e28b84b5b",
+   "title": "Shanghai’s INS Land Takes China’s Nightlife Culture Global With The Mall Group Partnership",
+   "url": "https://wwd.com/business-news/retail/shanghais-ins-land-the-mall-group-partnership-1239491171",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-13T20:29:02+00:00",
+   "summary": "As the Shanghai-based nightlife entertainment company's first overseas project, it will take over a soaring tower called Emsphere within The Mall Group’s EM District retail project that stretches along downtown Bangkok.",
+   "topics": [],
+   "retrieved_at": "2026-12-13T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-13T21:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "25371bb017783055",
    "title": "First Look: Michael Jordan’s Air Jordan 15 Comeback Continues With a New Luxury-Leaning Style",
    "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-15-retro-hyper-blue-release-date-iv7643-400-1239493367",
@@ -4010,21 +4056,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2091,
-   "runs": 20,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17101,
+   "runs": 21,
    "items_run": 190
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3485,
-   "runs": 20,
+   "error": "http_429",
+   "elapsed_ms": 2226,
+   "runs": 21,
    "items_run": 270
   },
   {
@@ -4033,9 +4079,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2112,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2989,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -4043,9 +4089,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1453,
-   "runs": 20,
-   "items_run": 190
+   "elapsed_ms": 1548,
+   "runs": 21,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -4053,9 +4099,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6996,
-   "runs": 20,
-   "items_run": 190
+   "elapsed_ms": 6937,
+   "runs": 21,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -4063,9 +4109,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1074,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -4073,9 +4119,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1746,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1790,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "retaildive",
@@ -4083,9 +4129,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1109,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -4093,13 +4139,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1047,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 135,
+  "items": 137,
   "by_topic": {
    "tooling": 23,
    "fashion": 22,
@@ -4109,14 +4155,14 @@
    "ai-video": 6
   },
   "by_kind": {
-   "news": 88,
+   "news": 90,
    "paper": 25,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 86,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-13T20:07:12+00:00",
+ "updated_at": "2026-12-13T21:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
