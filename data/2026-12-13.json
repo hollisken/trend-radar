@@ -3,6 +3,29 @@
  "date": "2026-12-13",
  "items": [
   {
+   "id": "a98351bea031e503",
+   "title": "Alexandra Daddario Gets Into the Christmas Spirit in Valentino Red Velvet Mules at Moët & Chandon Icon of Celebration in New York",
+   "url": "https://wwd.com/footwear-news/shoe-trends/alexandra-daddario-valentino-mules-moet-chandon-new-york-1239493313",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-13T17:49:05+00:00",
+   "summary": "Daddario's chosen mules featured gilded sculptural accents that caught the eye as she walked.",
+   "topics": [],
+   "retrieved_at": "2026-12-13T18:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-13T18:07:18+00:00"
+    }
+   ]
+  },
+  {
    "id": "0314c5fcee31bc9d",
    "title": "Andrew Garfield Plays With Color in Eggplant Ami Paris Sweater at SiriusXM’s Front Row for ‘Artificial’ in Los Angeles",
    "url": "https://wwd.com/pop-culture/celebrity-news/andrew-garfield-ami-paris-levis-siriusxms-artificial-1239493278",
@@ -3932,9 +3955,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 12456,
-   "runs": 17,
-   "items_run": 160
+   "elapsed_ms": 2082,
+   "runs": 18,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -3942,9 +3965,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 11238,
-   "runs": 17,
-   "items_run": 225
+   "elapsed_ms": 3500,
+   "runs": 18,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -3952,9 +3975,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2947,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2940,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -3962,9 +3985,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1553,
-   "runs": 17,
-   "items_run": 160
+   "elapsed_ms": 1538,
+   "runs": 18,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -3972,9 +3995,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7129,
-   "runs": 17,
-   "items_run": 160
+   "elapsed_ms": 6975,
+   "runs": 18,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -3982,9 +4005,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1091,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1120,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -3992,9 +4015,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1685,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 4416,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "retaildive",
@@ -4002,9 +4025,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1095,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1114,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -4012,13 +4035,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1045,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 132,
+  "items": 133,
   "by_topic": {
    "tooling": 23,
    "fashion": 21,
@@ -4028,14 +4051,14 @@
    "ai-video": 6
   },
   "by_kind": {
-   "news": 85,
+   "news": 86,
    "paper": 25,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-13T17:07:12+00:00",
+ "updated_at": "2026-12-13T18:07:18+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
