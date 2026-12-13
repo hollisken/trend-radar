@@ -3,6 +3,29 @@
  "date": "2026-12-13",
  "items": [
   {
+   "id": "ddfd5aca212a4ce6",
+   "title": "How Elle Fanning Grew Up on the Red Carpet, One Pair of Shoes at a Time",
+   "url": "https://wwd.com/footwear-news/shoe-trends/elle-fanning-red-carpet-shoe-style-evolution-1239491469",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-13T06:00:00+00:00",
+   "summary": "The Golden Globes nominee went from bold silhouettes to more refined styles.",
+   "topics": [],
+   "retrieved_at": "2026-12-13T06:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-13T06:07:15+00:00"
+    }
+   ]
+  },
+  {
    "id": "a4b1107f14c8b44b",
    "title": "Cate Blanchett Joins Mason Thames to Battle a Dragon Army in 'How to Train Your Dragon 2' Trailer",
    "url": "https://hypebeast.com/2026/12/universal-cate-blanchett-how-to-train-your-dragon-2-official-trailer-release-info",
@@ -2004,6 +2027,39 @@
    }
   },
   {
+   "id": "02317f6188d9ceed",
+   "title": "Bayu-Pasifik/virtual-try-on",
+   "url": "https://github.com/Bayu-Pasifik/virtual-try-on",
+   "publisher": "Bayu-Pasifik",
+   "kind": "repo",
+   "published_at": "2026-12-10T08:34:54+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-13T06:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-13T06:07:15+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "3f19e9002df05558",
    "title": "Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences",
    "url": "http://arxiv.org/abs/2612.16259v1",
@@ -3516,9 +3572,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2091,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2414,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -3526,9 +3582,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3479,
-   "runs": 6,
-   "items_run": 90
+   "elapsed_ms": 3503,
+   "runs": 7,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -3536,9 +3592,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2128,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2838,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -3546,9 +3602,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1500,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1487,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -3556,9 +3612,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7016,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 6919,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -3566,9 +3622,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1079,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -3576,9 +3632,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1946,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1416,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "retaildive",
@@ -3586,9 +3642,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1089,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1086,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -3596,15 +3652,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1046,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 116,
+  "items": 118,
   "by_topic": {
-   "tooling": 21,
+   "tooling": 22,
    "fashion": 19,
    "research": 16,
    "retail": 11,
@@ -3612,14 +3668,14 @@
    "ai-video": 6
   },
   "by_kind": {
-   "news": 71,
+   "news": 72,
    "paper": 25,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-13T05:07:09+00:00",
+ "updated_at": "2026-12-13T06:07:15+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
