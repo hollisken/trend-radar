@@ -3,6 +3,45 @@
  "date": "2026-12-13",
  "items": [
   {
+   "id": "91367cff70b89f90",
+   "title": "aliahamme45678-jpg/skillpx-visual-skills",
+   "url": "https://github.com/aliahamme45678-jpg/skillpx-visual-skills",
+   "publisher": "aliahamme45678-jpg",
+   "kind": "repo",
+   "published_at": "2026-12-13T11:35:09+00:00",
+   "summary": "27 AI visual workflows for Claude Code, Cursor, Codex & Antigravity. Product photography, virtual try-on, social graphics and image editing with SkillPX, MCP or your own model.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-13T12:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-13T12:07:20+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "Python",
+    "topics": [
+     "agent-skills",
+     "ai-image-generation",
+     "claude-code-skills",
+     "cursor-skills",
+     "ecommerce-design"
+    ]
+   }
+  },
+  {
    "id": "d5e177c5337a961e",
    "title": "Best Red Carpet Beauty Moments of 2026: Stars Over 40",
    "url": "https://wwd.com/pop-culture/celebrity-news/best-red-carpet-beauty-moments-stars-over-40-2026-1239491724",
@@ -3814,21 +3853,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17133,
-   "runs": 12,
-   "items_run": 110
+   "error": "",
+   "elapsed_ms": 2089,
+   "runs": 13,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
    "status": "error",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 2208,
-   "runs": 12,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 18490,
+   "runs": 13,
    "items_run": 165
   },
   {
@@ -3837,9 +3876,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2262,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2241,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_tryon",
@@ -3847,9 +3886,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1473,
-   "runs": 12,
-   "items_run": 110
+   "elapsed_ms": 1469,
+   "runs": 13,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -3857,9 +3896,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7056,
-   "runs": 12,
-   "items_run": 110
+   "elapsed_ms": 7007,
+   "runs": 13,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -3867,9 +3906,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1062,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "hypebeast",
@@ -3877,9 +3916,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1395,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1407,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "retaildive",
@@ -3887,9 +3926,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1061,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "wwd",
@@ -3897,15 +3936,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1059,
+   "runs": 13,
+   "items_run": 130
   }
  ],
  "stats": {
-  "items": 128,
+  "items": 129,
   "by_topic": {
-   "tooling": 22,
+   "tooling": 23,
    "fashion": 21,
    "research": 16,
    "retail": 11,
@@ -3915,12 +3954,12 @@
   "by_kind": {
    "news": 82,
    "paper": 25,
-   "repo": 21
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 87,
+  "duplicates_in_run": 97,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-13T11:07:10+00:00",
+ "updated_at": "2026-12-13T12:07:20+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
