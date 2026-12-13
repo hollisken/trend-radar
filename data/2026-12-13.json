@@ -3,6 +3,34 @@
  "date": "2026-12-13",
  "items": [
   {
+   "id": "d5e177c5337a961e",
+   "title": "Best Red Carpet Beauty Moments of 2026: Stars Over 40",
+   "url": "https://wwd.com/pop-culture/celebrity-news/best-red-carpet-beauty-moments-stars-over-40-2026-1239491724",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-13T11:00:00+00:00",
+   "summary": "From Beyoncé-Knowles Carter's mesmerizing mermaid waves at the Met Gala to Pamela Anderson's ode to Marilyn Monroe at the Fashion Awards in London, a look at the top 10 standout looks.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-13T11:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-13T11:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "3fdf40293af37826",
    "title": "Warner Bros. Games and NetherRealm Studios Announce 'Injustice 3'",
    "url": "https://hypebeast.com/2026/12/warner-bros-games-netherrealm-studios-announce-injustice-3-trailer-first-look-release-info",
@@ -3786,21 +3814,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2810,
-   "runs": 11,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17133,
+   "runs": 12,
    "items_run": 110
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3069,
-   "runs": 11,
+   "error": "http_429",
+   "elapsed_ms": 2208,
+   "runs": 12,
    "items_run": 165
   },
   {
@@ -3809,9 +3837,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2101,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2262,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -3819,9 +3847,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1491,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 1473,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -3829,9 +3857,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6991,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 7056,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -3839,9 +3867,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1075,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -3849,9 +3877,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1690,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1395,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "retaildive",
@@ -3859,9 +3887,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1089,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1051,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -3869,30 +3897,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1047,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 127,
+  "items": 128,
   "by_topic": {
    "tooling": 22,
    "fashion": 21,
    "research": 16,
    "retail": 11,
-   "beauty": 8,
+   "beauty": 9,
    "ai-video": 6
   },
   "by_kind": {
-   "news": 81,
+   "news": 82,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 87,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-13T10:07:09+00:00",
+ "updated_at": "2026-12-13T11:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
