@@ -3,6 +3,29 @@
  "date": "2026-12-13",
  "items": [
   {
+   "id": "f1c8b9cecf84c4a2",
+   "title": "NOCTA and Nike Revive the Air Max BW in \"Black\" for Spring 2027",
+   "url": "https://hypebeast.com/2026/12/drake-nocta-nike-air-max-bw-black-iw7854-001-first-look-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-13T03:19:28+00:00",
+   "summary": "Summary Drake’s NOCTA imprint and Nike are teaming up to revive the 1991 Air Max BW silhouette in a \"Black\" colorwayConstructed with a black leather upper and contrasting White Swooshes, the pair swaps standard Air Max heel lettering for NOCTA branding alongside Metallic Silver…",
+   "topics": [],
+   "retrieved_at": "2026-12-13T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-13T04:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "b69fde5c68c51804",
    "title": "Claire Danes and Ewan McGregor Confront Hit-and-Run Suspicions in Hulu and A24's 'The Spot' Trailer",
    "url": "https://hypebeast.com/2026/12/claire-danes-ewan-mcgregor-hulu-a24-the-spot-trailer-release-info",
@@ -3470,9 +3493,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2662,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2392,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
@@ -3480,9 +3503,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3301,
-   "runs": 4,
-   "items_run": 60
+   "elapsed_ms": 3550,
+   "runs": 5,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3490,9 +3513,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2340,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2382,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3500,9 +3523,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1623,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1449,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3510,9 +3533,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6887,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 7042,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3520,9 +3543,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1102,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1090,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3530,9 +3553,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1597,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1937,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "retaildive",
@@ -3540,9 +3563,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1078,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1053,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3550,13 +3573,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1047,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 114,
+  "items": 115,
   "by_topic": {
    "tooling": 21,
    "fashion": 19,
@@ -3566,7 +3589,7 @@
    "ai-video": 6
   },
   "by_kind": {
-   "news": 69,
+   "news": 70,
    "paper": 25,
    "repo": 20
   },
@@ -3574,6 +3597,6 @@
   "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-13T03:07:09+00:00",
+ "updated_at": "2026-12-13T04:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
