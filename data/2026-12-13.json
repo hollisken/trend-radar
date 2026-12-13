@@ -3,6 +3,38 @@
  "date": "2026-12-13",
  "items": [
   {
+   "id": "a2c487b56942895f",
+   "title": "Willo Perron Designs sacai's Relocated LANDMARK Store in Hong Kong",
+   "url": "https://hypebeast.com/2026/12/willo-perron-designs-sacai-relocated-landmark-store-hong-kong",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-13T01:39:28+00:00",
+   "summary": "Summary Willo Perron of Perron Studios has designed the relocated sacai Landmark store in Hong Kong, which opened on December 9Building on his work for sacai’s Beijing and Selfridges locations, Perron transforms exterior construction hardware into sculptural interior fixturesThe…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-13T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-13T02:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "a32db886d0446cf1",
    "title": "How Taylor Swift’s Boot Style Evolved From Western to Urban Glamour",
    "url": "https://wwd.com/footwear-news/shoe-trends/taylor-swift-boot-style-cowboy-country-christian-louboutin-1239491705",
@@ -3415,9 +3447,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 4674,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2091,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3425,9 +3457,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2505,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 3478,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3435,9 +3467,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2137,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2113,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3445,9 +3477,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1543,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1535,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3455,9 +3487,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6965,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 7677,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3465,9 +3497,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1100,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1106,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3475,9 +3507,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 2015,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1428,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "retaildive",
@@ -3485,9 +3517,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1087,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1055,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3495,30 +3527,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1049,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 112,
+  "items": 113,
   "by_topic": {
    "tooling": 21,
    "fashion": 19,
    "research": 16,
-   "retail": 10,
+   "retail": 11,
    "beauty": 8,
    "ai-video": 6
   },
   "by_kind": {
-   "news": 67,
+   "news": 68,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-13T01:07:11+00:00",
+ "updated_at": "2026-12-13T02:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
