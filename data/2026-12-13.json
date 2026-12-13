@@ -3,6 +3,80 @@
  "date": "2026-12-13",
  "items": [
   {
+   "id": "3fdf40293af37826",
+   "title": "Warner Bros. Games and NetherRealm Studios Announce 'Injustice 3'",
+   "url": "https://hypebeast.com/2026/12/warner-bros-games-netherrealm-studios-announce-injustice-3-trailer-first-look-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-13T09:45:13+00:00",
+   "summary": "Summary Warner Bros. Games and NetherRealm Studios have officially announced 'Injustice 3' for PlayStation 5, Xbox Series X|S, Nintendo Switch 2, and PCLaunching on April 27, 2027, the fighting game adds franchise-first characters like Beast Boy, Constantine, Static, Killer…",
+   "topics": [],
+   "retrieved_at": "2026-12-13T10:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-13T10:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "469edf5f33ca68c5",
+   "title": "Bag Charms Are Having a Moment. But What If Yours Had an Attitude?",
+   "url": "https://hypebeast.com/2026/12/bag-charms-are-having-a-moment-but-what-if-yours-had-an-attitude",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-13T09:14:21+00:00",
+   "summary": "Long before bag charms became a street-style staple, Jane Birkin was already making her namesake Hermès bag her own. Covered in stickers, trinkets and keepsakes, her famously worn-in Birkin read less like a pristine luxury object and more like a scrapbook of her life.Decades…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-13T10:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-13T10:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f27bd37a280736ff",
+   "title": "SATISFY Unveils Western-Inspired Road Runner, TheROADIE",
+   "url": "https://hypebeast.com/2026/12/satisfy-unveils-western-inspired-road-runner-theroadie-launch",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-13T09:12:44+00:00",
+   "summary": "Summary SATISFY has introduced TheROADIE, a new road-running silhouette inspired by Western cowboy bootsWeighing 190 grams in a US 10 with a 10mm drop, the shoe features an open midfoot stabilized by the RODEOPLY carbon system and EUFORIA supercritical foamsBuilt for everything…",
+   "topics": [],
+   "retrieved_at": "2026-12-13T10:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-13T10:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "487246e949759b3b",
    "title": "Prime Video Unveils Official Trailer for Norse Historical Drama 'Bloodaxe'",
    "url": "https://hypebeast.com/2026/12/prime-video-bloodaxe-official-trailer-release-info",
@@ -3715,9 +3789,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2080,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2810,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -3725,9 +3799,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3487,
-   "runs": 10,
-   "items_run": 150
+   "elapsed_ms": 3069,
+   "runs": 11,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -3735,29 +3809,29 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2107,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2101,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 1048,
-   "runs": 10,
-   "items_run": 90
+   "error": "",
+   "elapsed_ms": 1491,
+   "runs": 11,
+   "items_run": 100
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 6983,
-   "runs": 10,
-   "items_run": 90
+   "error": "",
+   "elapsed_ms": 6991,
+   "runs": 11,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -3765,9 +3839,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1073,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -3775,9 +3849,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1772,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1690,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "retaildive",
@@ -3785,9 +3859,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1089,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -3795,30 +3869,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1049,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 124,
+  "items": 127,
   "by_topic": {
    "tooling": 22,
-   "fashion": 20,
+   "fashion": 21,
    "research": 16,
    "retail": 11,
    "beauty": 8,
    "ai-video": 6
   },
   "by_kind": {
-   "news": 78,
+   "news": 81,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 89,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-13T09:07:09+00:00",
+ "updated_at": "2026-12-13T10:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
