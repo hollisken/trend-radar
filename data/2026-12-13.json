@@ -3,6 +3,29 @@
  "date": "2026-12-13",
  "items": [
   {
+   "id": "b69fde5c68c51804",
+   "title": "Claire Danes and Ewan McGregor Confront Hit-and-Run Suspicions in Hulu and A24's 'The Spot' Trailer",
+   "url": "https://hypebeast.com/2026/12/claire-danes-ewan-mcgregor-hulu-a24-the-spot-trailer-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-13T02:24:47+00:00",
+   "summary": "Summary Hulu has released the official trailer for its upcoming drama series 'The Spot', starring Claire Danes and Ewan McGregorProduced by A24 and 20th Television with Ed Solomon as showrunner and Ariel Kleiman directing, the story centers on a surgeon and her husband…",
+   "topics": [],
+   "retrieved_at": "2026-12-13T03:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-13T03:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "a2c487b56942895f",
    "title": "Willo Perron Designs sacai's Relocated LANDMARK Store in Hong Kong",
    "url": "https://hypebeast.com/2026/12/willo-perron-designs-sacai-relocated-landmark-store-hong-kong",
@@ -3447,9 +3470,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2091,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2662,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3457,9 +3480,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3478,
-   "runs": 3,
-   "items_run": 45
+   "elapsed_ms": 3301,
+   "runs": 4,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3467,9 +3490,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2113,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2340,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3477,9 +3500,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1535,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1623,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3487,9 +3510,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7677,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 6887,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3497,9 +3520,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1106,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1102,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3507,9 +3530,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1428,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1597,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "retaildive",
@@ -3517,9 +3540,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1078,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3527,13 +3550,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1085,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 113,
+  "items": 114,
   "by_topic": {
    "tooling": 21,
    "fashion": 19,
@@ -3543,7 +3566,7 @@
    "ai-video": 6
   },
   "by_kind": {
-   "news": 68,
+   "news": 69,
    "paper": 25,
    "repo": 20
   },
@@ -3551,6 +3574,6 @@
   "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-13T02:07:08+00:00",
+ "updated_at": "2026-12-13T03:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
