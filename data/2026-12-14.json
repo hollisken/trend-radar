@@ -3,6 +3,52 @@
  "date": "2026-12-14",
  "items": [
   {
+   "id": "9afe23e8826f5377",
+   "title": "Keanu Reeves Returns as Johnny Silverhand in ‘Cyberpunk: Night City Stories'",
+   "url": "https://hypebeast.com/2026/12/cd-projekt-red-cyberpunk-night-city-stories-brand-new-animated-anthology-netflix-2027-release",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T02:43:29+00:00",
+   "summary": "Summary CD Projekt Red announces Cyberpunk: Night City Stories , a brand-new animated anthology premiering in 2027 on Netflix.Seven studios animate eight standalone episodes, with Keanu Reeves returning as Johnny Silverhand. At The Game Awards 2026, CD Projekt Red revealed…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T03:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "00d08fbf6e91019c",
+   "title": "Guggenheim Abu Dhabi Officially Opens in the Saadiyat Cultural District",
+   "url": "https://hypebeast.com/2026/12/guggenheim-abu-dhabi-officially-opens-in-saadiyat-cultural-district",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T02:17:12+00:00",
+   "summary": "Summary Guggenheim Abu Dhabi officially opened on December 11, 2026, in the Saadiyat Cultural District alongside Louvre Abu Dhabi and Zayed National MuseumSpanning 28 galleries and 10 sculptural cones across four levels, the museum presents works from the 1960s to the present…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T03:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "610646c576105ecd",
    "title": "James Blake Spotlights Stone Island's Hand-Decoloured Leather Jacket for SS27",
    "url": "https://hypebeast.com/2026/12/james-blake-spotlights-stone-island-hand-decoloured-leather-jacket-ss27",
@@ -1182,6 +1228,49 @@
    ]
   },
   {
+   "id": "cfce13cd816bc6bf",
+   "title": "ArchaeoRestore: 3D Archaeological Restoration via Text-Guided Video Generation",
+   "url": "http://arxiv.org/abs/2612.18421v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-11T12:28:13+00:00",
+   "summary": "Digital restoration of archaeological artifacts is important for cultural heritage preservation. However, under multi-type degradation, reconstructing fine texture and complete 3D geometry while preserving the intact surface remains challenging. 2D inpainting often introduces…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    },
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-14T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-14T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yiming Du",
+     "Xuqin Wang",
+     "Yang Bai"
+    ]
+   }
+  },
+  {
    "id": "df6da9e416f081c2",
    "title": "LightningTruss/Uncensored-AI-Generation",
    "url": "https://github.com/LightningTruss/Uncensored-AI-Generation",
@@ -1766,6 +1855,44 @@
      "Yishuo Xu"
     ]
    }
+  },
+  {
+   "id": "5430c375ab64094e",
+   "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
+   "url": "http://arxiv.org/abs/2612.16990v2",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T16:02:38+00:00",
+   "summary": "Video world models predict future states through video generation conditioned on scene history and interactive controls. Maintaining spatial consistency remains challenging over long-horizons, particularly when revisiting previously established scenes. Recent advances in memory…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-14T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-14T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jiaxing Yu",
+     "Dongyang Ren",
+     "Yishuo Xu"
+    ]
+   },
+   "flags": [
+    "duplicate_title"
+   ]
   },
   {
    "id": "30015ba8e8f968f7",
@@ -3410,22 +3537,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_429",
-   "elapsed_ms": 12618,
-   "runs": 3,
-   "items_run": 10
+   "error": "",
+   "elapsed_ms": 7010,
+   "runs": 4,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 2241,
-   "runs": 3,
-   "items_run": 15
+   "error": "",
+   "elapsed_ms": 9983,
+   "runs": 4,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3433,9 +3560,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2256,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2242,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3443,9 +3570,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1511,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1481,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3453,9 +3580,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6999,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 6987,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3463,9 +3590,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1078,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1068,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3473,9 +3600,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1283,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1398,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "retaildive",
@@ -3483,9 +3610,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1061,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1065,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3493,31 +3620,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1049,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 113,
+  "items": 117,
   "by_topic": {
    "tooling": 20,
    "fashion": 17,
-   "research": 16,
+   "research": 17,
    "beauty": 9,
-   "retail": 8,
+   "retail": 9,
    "ai-video": 6,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 68,
-   "paper": 25,
+   "news": 70,
+   "paper": 27,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 86,
-  "title_duplicates": 0
+  "duplicates_in_run": 108,
+  "title_duplicates": 1
  },
- "updated_at": "2026-12-14T02:07:08+00:00",
+ "updated_at": "2026-12-14T03:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
