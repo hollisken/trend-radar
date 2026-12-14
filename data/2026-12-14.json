@@ -3,6 +3,87 @@
  "date": "2026-12-14",
  "items": [
   {
+   "id": "0f65d1d93be2f758",
+   "title": "10 Fine China Sets You Can Buy Online to Elevate Your Entertaining Style",
+   "url": "https://wwd.com/shop/shop-home/best-fine-china-porcelain-bone-dishware-sets-buy-online-1239497926",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T22:34:10+00:00",
+   "summary": "Whether you’re hosting for the holidays, cooking a special meal for a special someone, or just give weeknight dinners a pop, these sets will inspire you to bring your A-game to the kitchen",
+   "topics": [],
+   "retrieved_at": "2026-12-14T23:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T23:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "915dd401bfa667b2",
+   "title": "Space Jam 11s Are Still Available — It’s Another Big Red Flag for Air Jordans",
+   "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-11-space-jam-release-jordan-brand-problems-1239497623",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-14T22:33:54+00:00",
+   "summary": "Other Air Jordan releases haven't sold old quickly like the days of old, but this one may be the most troubling sign yet.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T23:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T23:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T23:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "50dc81b056c4710c",
+   "title": "From Japanese-Inspired Frames to Designer Specs, 7 Best Places to Order Glasses Online Before Your Benefits Expire",
+   "url": "https://wwd.com/shop/shop-fashion/best-places-to-buy-prescription-glasses-order-frames-online-1239410292",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T22:26:28+00:00",
+   "summary": "From endless fits to virtual try-on opportunities, these sites deliver the best online eyewear shopping experience.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-14T23:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T23:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "c02ba7f6ef591d80",
    "title": "How Brands Can Turn Circularity From a Regulatory Requirement to a Value Driver",
    "url": "https://wwd.com/sustainability/business/driving-value-from-circularity-kearney-1239491064",
@@ -6369,9 +6450,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2637,
-   "runs": 22,
-   "items_run": 150
+   "elapsed_ms": 2101,
+   "runs": 23,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -6379,9 +6460,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3252,
-   "runs": 22,
-   "items_run": 270
+   "elapsed_ms": 3472,
+   "runs": 23,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -6389,9 +6470,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2514,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 2119,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_tryon",
@@ -6399,9 +6480,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1569,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1612,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_video",
@@ -6409,9 +6490,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6995,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 6847,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "glossy",
@@ -6419,9 +6500,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 22,
-   "items_run": 440
+   "elapsed_ms": 1075,
+   "runs": 23,
+   "items_run": 460
   },
   {
    "id": "hypebeast",
@@ -6429,9 +6510,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1450,
-   "runs": 22,
-   "items_run": 433
+   "elapsed_ms": 1420,
+   "runs": 23,
+   "items_run": 452
   },
   {
    "id": "retaildive",
@@ -6439,9 +6520,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1083,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1088,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "wwd",
@@ -6449,15 +6530,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1051,
+   "runs": 23,
+   "items_run": 230
   }
  ],
  "stats": {
-  "items": 227,
+  "items": 230,
   "by_topic": {
-   "fashion": 33,
+   "fashion": 34,
    "retail": 23,
    "tooling": 23,
    "research": 18,
@@ -6466,14 +6547,14 @@
    "sustainability": 2
   },
   "by_kind": {
-   "news": 176,
+   "news": 179,
    "paper": 29,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-14T22:07:08+00:00",
+ "updated_at": "2026-12-14T23:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
