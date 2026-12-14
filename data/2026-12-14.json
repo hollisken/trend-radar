@@ -3,6 +3,149 @@
  "date": "2026-12-14",
  "items": [
   {
+   "id": "555a124185151cc0",
+   "title": "Nicholas Daley Marks 10th Anniversary With Capsule for Goat",
+   "url": "https://wwd.com/menswear-news/mens-fashion/nicholas-daley-10th-anniversary-goat-capsule-1239483211",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T18:01:00+00:00",
+   "summary": "The designer looks back at a decade of work shaped by Scottish craftsmanship, his Jamaican heritage and creative community.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1130dbcfb9012ba1",
+   "title": "Chrissy Teigen Sports Fresh-Faced Glam at Baby2Baby Holiday Event",
+   "url": "https://wwd.com/pop-culture/celebrity-news/chrissy-teigen-fresh-glam-baby2baby-holiday-event-1239496800",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T17:55:20+00:00",
+   "summary": "The 41-year-old model helped wrap presents days after posting about plastic surgery on Instagram.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "98fdc5a0ccf1d0ba",
+   "title": "Amal Clooney’s Red Sequined Armani Gown Gives Festive Dressing the Formal Treatment",
+   "url": "https://wwd.com/pop-culture/celebrity-news/amal-clooney-giorgio-armani-dress-vatican-christmas-concert-1239496801",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T17:52:31+00:00",
+   "summary": "The international human rights lawyer paired her gown with diamond jewelry for the 34th annual Vatican Christmas Concert, which she attended with husband George Clooney.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "42faa470ee380cbd",
+   "title": "Holiday spending is up, thanks to lower-income shoppers",
+   "url": "https://www.retaildive.com/news/holiday-retail-spending-grows-lower-income-shoppers/877219",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-14T17:28:00+00:00",
+   "summary": "That cohort, along with Gen Z, is driving sales this season. But, average transaction sizes are under pressure, per a new report.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-14T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2dea53f2760285c2",
+   "title": "Depop CEO is out",
+   "url": "https://www.retaildive.com/news/depop-ceo-peter-semple-out-ebay/877205",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-14T17:15:00+00:00",
+   "summary": "Peter Semple spent about eight years at the U.K.-based resale marketplace, most recently as CEO. In July, eBay bought Depop from Etsy for $1.4 billion.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "16e5855a9a8dcfc4",
+   "title": "Hilary Duff Shines in Bright Glam at Jingle Ball",
+   "url": "https://wwd.com/pop-culture/celebrity-news/hilary-duff-bright-glowy-makeup-z100-jingle-ball-1239496674",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T17:10:17+00:00",
+   "summary": "The 39-year-old singer performed hits from her discography at the Madison Square Garden event on Friday.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T18:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "b6a1c92908c12929",
    "title": "‘Super Saturday’ Sales to Outpace Last Year, Says NRF",
    "url": "https://wwd.com/sourcing-journal/industry-news/nrf-says-super-saturday-sales-to-outpace-last-year-1239496974",
@@ -5575,9 +5718,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2510,
-   "runs": 17,
-   "items_run": 100
+   "elapsed_ms": 2452,
+   "runs": 18,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -5585,9 +5728,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3388,
-   "runs": 17,
-   "items_run": 195
+   "elapsed_ms": 3588,
+   "runs": 18,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -5595,9 +5738,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2963,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2950,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -5605,9 +5748,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1599,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1625,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -5615,9 +5758,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7022,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 7046,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -5625,9 +5768,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1078,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1095,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -5635,9 +5778,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1948,
-   "runs": 17,
-   "items_run": 338
+   "elapsed_ms": 1983,
+   "runs": 18,
+   "items_run": 357
   },
   {
    "id": "retaildive",
@@ -5645,9 +5788,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1082,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1064,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -5655,31 +5798,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1073,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 196,
+  "items": 202,
   "by_topic": {
    "fashion": 30,
    "tooling": 23,
-   "retail": 21,
+   "retail": 22,
    "research": 18,
    "beauty": 10,
    "ai-video": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 145,
+   "news": 151,
    "paper": 29,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-14T17:07:06+00:00",
+ "updated_at": "2026-12-14T18:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
