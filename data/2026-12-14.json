@@ -3,6 +3,177 @@
  "date": "2026-12-14",
  "items": [
   {
+   "id": "b6a1c92908c12929",
+   "title": "‘Super Saturday’ Sales to Outpace Last Year, Says NRF",
+   "url": "https://wwd.com/sourcing-journal/industry-news/nrf-says-super-saturday-sales-to-outpace-last-year-1239496974",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T16:54:57+00:00",
+   "summary": "A record 173.8 million shoppers are expected to shop in-store and online on Dec. 19.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-14T17:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T17:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d1ea4ce071a28bfa",
+   "title": "NRF increases focus on agentic commerce public policy",
+   "url": "https://www.retaildive.com/news/nrf-increases-focus-agentic-commerce-public-policy/877218",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-14T16:53:00+00:00",
+   "summary": "The trade organization created a new initiative to convene retail executives on the topic and develop public policy recommendations.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T17:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T17:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "60819af3cde1bf38",
+   "title": "The PUMA Suede Had a Big Year in 2026...",
+   "url": "https://hypebeast.com/2026/12/top-puma-suede-drops-and-collaborations-2026",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T16:49:25+00:00",
+   "summary": "Today, the PUMA Suede is an icon of the sneaker category, instantly recognizable with its classic, versatile look that has stayed intact for more than 50 years. In 2026, the silhouette has seen no shortage of variants and collaborative editions, reimagining what the Suede can be…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T17:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T17:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "16a9455f36f50c16",
+   "title": "These Last-Minute Nike Gifts Will Make You Look Like You Planned Your Holiday Shopping Months Ago",
+   "url": "https://wwd.com/shop/shop-fashion/last-minute-nike-holiday-gifts-2026-online-fast-shipping-1239496726",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T16:46:10+00:00",
+   "summary": "A little something for the sneaker collector, the Pilates devotee, and the friend who considers athleisure a dress code.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T17:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T17:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7b6f521ca43b6058",
+   "title": "A Dancing Dynasty’s Van Cleef & Arpels Ballerina Goes to Christie’s",
+   "url": "https://wwd.com/accessories-news/jewelry/christies-jewelry-van-cleef-arpels-ballerina-sandrini-1239496389",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T16:45:37+00:00",
+   "summary": "The \"Paillettes\" brooch was acquired in 1946 by Pierre Sandrini, who reinvented the French cancan, as a present for his wife to celebrate their three children’s births.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T17:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T17:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6b9bb205bb459d8b",
+   "title": "Anya Taylor-Joy Abandons Method Dressing for Statement Style in Elisabetta Franchi and Nour Hammour",
+   "url": "https://wwd.com/pop-culture/celebrity-news/anya-taylor-joy-elisabetta-franchi-dress-dune-part-three-1239496664",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T16:24:50+00:00",
+   "summary": "The actress continued her \"Dune: Part Three\" press tour with a Q&A in New York City.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T17:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T17:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "48321d77b948ad41",
+   "title": "Stitch Fix gains from weight-loss boom, but is it enough?",
+   "url": "https://www.retaildive.com/news/stitch-fix-gains-sales-glp-1-weight-loss-boom/877077",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-14T16:12:00+00:00",
+   "summary": "CEO Matt Baer thinks the retailer is taking an outsize share of apparel sales driven by GLP-1 use. “We believe Stitch Fix was built for this moment.”",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-14T17:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T17:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "ef5856ad187a312f",
    "title": "Mavi Places Orders with New Manufacturers as Turkish Costs Climb",
    "url": "https://wwd.com/sourcing-journal/sj-denim/mavi-denim-sourcing-turkey-manufacturing-costs-1239491814",
@@ -5404,9 +5575,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2198,
-   "runs": 16,
-   "items_run": 90
+   "elapsed_ms": 2510,
+   "runs": 17,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -5414,9 +5585,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3438,
-   "runs": 16,
-   "items_run": 180
+   "elapsed_ms": 3388,
+   "runs": 17,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -5424,9 +5595,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2728,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2963,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -5434,9 +5605,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1570,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1599,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -5444,9 +5615,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7076,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 7022,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -5454,9 +5625,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1115,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1078,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -5464,9 +5635,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1453,
-   "runs": 16,
-   "items_run": 319
+   "elapsed_ms": 1948,
+   "runs": 17,
+   "items_run": 338
   },
   {
    "id": "retaildive",
@@ -5474,9 +5645,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1144,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1082,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -5484,24 +5655,24 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1095,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1064,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 189,
+  "items": 196,
   "by_topic": {
    "fashion": 30,
    "tooling": 23,
-   "retail": 19,
+   "retail": 21,
    "research": 18,
    "beauty": 10,
    "ai-video": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 138,
+   "news": 145,
    "paper": 29,
    "repo": 22
   },
@@ -5509,6 +5680,6 @@
   "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-14T16:07:09+00:00",
+ "updated_at": "2026-12-14T17:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
