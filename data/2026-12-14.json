@@ -3,6 +3,75 @@
  "date": "2026-12-14",
  "items": [
   {
+   "id": "5f38358c690bd3b3",
+   "title": "Capcom’s ‘Resident Evil Veronica’ Remake Locks in a Fall 2027 Release",
+   "url": "https://hypebeast.com/2026/12/resident-evil-veronica-remake-game-second-official-trailer-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T03:47:03+00:00",
+   "summary": "Summary Capcom unveiled the second Resident Evil Veronica trailer at The Game Awards 2026.Claire Redfield faces Alfred Ashford and zombie hordes on Rockfort Island.The RE Engine remake launches Autumn 2027 on PS5, Xbox, Switch 2, and PC. Six months after Capcom announced its…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T04:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T04:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ed66d2c0dddb0408",
+   "title": "Marvel Studios Releases 'Avengers: Doomsday' Official Score Featuring 15-Minute \"Doctor Doom\" Track",
+   "url": "https://hypebeast.com/2026/12/marvel-studios-avengers-doomsday-soundtrack-streaming-release",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T03:44:07+00:00",
+   "summary": "Summary Marvel Studios has officially released the 'Avengers: Doomsday' soundtrack composed by Alan Silvestri across streaming platformsThe score features a 15-minute \"Doctor Doom\" cue alongside an exclusive cover of Skeeter Davis’s \"The End of the World\" by Sienna SpiroDirected…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T04:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T04:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "94c74624f27ee15e",
+   "title": "Gotye Sues Doechii for $10 Million USD Over 'Somebody That I Used to Know' Sample in 'Anxiety'",
+   "url": "https://hypebeast.com/2026/12/gotye-sues-doechii-for-10-million-usd-over-somebody-that-i-used-to-know-sample-in-anxiety",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T03:00:31+00:00",
+   "summary": "Summary Singer-songwriter Gotye has filed a $10 million USD copyright infringement lawsuit against rapper Doechii over the sample of \"Somebody That I Used to Know\" in \"Anxiety\"Also naming Capitol Records, Universal Music Group, and Top Dawg Entertainment, the suit alleges the…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T04:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T04:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "9afe23e8826f5377",
    "title": "Keanu Reeves Returns as Johnny Silverhand in ‘Cyberpunk: Night City Stories'",
    "url": "https://hypebeast.com/2026/12/cd-projekt-red-cyberpunk-night-city-stories-brand-new-animated-anthology-netflix-2027-release",
@@ -3540,9 +3609,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7010,
-   "runs": 4,
-   "items_run": 20
+   "elapsed_ms": 2101,
+   "runs": 5,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3550,9 +3619,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 9983,
-   "runs": 4,
-   "items_run": 30
+   "elapsed_ms": 3475,
+   "runs": 5,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3560,9 +3629,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2242,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2161,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3570,9 +3639,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1481,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1491,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3580,9 +3649,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6987,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 6950,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3590,9 +3659,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1066,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3600,9 +3669,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1398,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1469,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "retaildive",
@@ -3610,9 +3679,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1065,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1086,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3620,13 +3689,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1073,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 117,
+  "items": 120,
   "by_topic": {
    "tooling": 20,
    "fashion": 17,
@@ -3637,14 +3706,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 70,
+   "news": 73,
    "paper": 27,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
-  "title_duplicates": 1
+  "duplicates_in_run": 109,
+  "title_duplicates": 0
  },
- "updated_at": "2026-12-14T03:07:08+00:00",
+ "updated_at": "2026-12-14T04:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
