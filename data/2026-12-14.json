@@ -3,6 +3,135 @@
  "date": "2026-12-14",
  "items": [
   {
+   "id": "b93d4bb5806f99ec",
+   "title": "Sheinbaum Says Mexico and US Couldn’t Reach a Deal Before G20",
+   "url": "https://wwd.com/sourcing-journal/trade/sheinbaum-mexico-us-trade-deal-trump-g20-miami-1239497790",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T20:50:01+00:00",
+   "summary": "The country’s government had been unable to come to an interim trade deal with Washington ahead of the long-awaited meeting of world leaders.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T21:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8bd7014845a98301",
+   "title": "Lil Uzi Vert’s Debut Vans Capsule Brings His Love of Pink to Two Classic Sneakers",
+   "url": "https://wwd.com/footwear-news/sneaker-news/lil-uzi-vert-vans-authentic-old-skool-release-date-1239497221",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-14T20:20:40+00:00",
+   "summary": "A woven upper and cowhide accents come to the Authentic and Old Skool, respectively.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T21:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T21:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f82c08347342b6ad",
+   "title": "How Urban Outfitters Is Attracting New Footwear Fans With Adidas Originals Relaunch and More Gen Z-centric Moves",
+   "url": "https://wwd.com/footwear-news/shoe-features/urban-outfitters-adidas-originals-relaunch-interview-1239497732",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-14T20:19:31+00:00",
+   "summary": "The Samba OG, Handball Spezial, Tokyo and Taekwondo models are all performing well.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T21:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T21:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "96e5919f3d187fe8",
+   "title": "Alexandra Daddario Celebrates the Holidays With Moët & Chandon",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/alexandra-daddario-moet-chandon-holiday-celebration-1239497086",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T20:19:17+00:00",
+   "summary": "The actress attended the Champagne’s holiday pop-up at Columbus Circle and chatted about her favorite holiday spots in New York and celebrating with her 2-year-old son.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T21:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6450d88c6fc888a9",
+   "title": "Lily Collins Styles Vivaia Loafers With Silky Jacket Amid ‘Emily in Paris’ Press",
+   "url": "https://wwd.com/footwear-news/shoe-trends/lily-collins-vivaia-loafers-shoes-1239497433",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T20:14:53+00:00",
+   "summary": "The slim, minimalist footwear style aims to blend style and com fort.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T21:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "839db37b1a29a7a2",
    "title": "Monse Pre-Fall 2027: Little Pomodoros and Big Fringes",
    "url": "https://wwd.com/runway/pre-fall-2027/new-york/monse/review",
@@ -6154,9 +6283,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2501,
-   "runs": 20,
-   "items_run": 130
+   "elapsed_ms": 2148,
+   "runs": 21,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -6164,9 +6293,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3482,
-   "runs": 20,
-   "items_run": 240
+   "elapsed_ms": 3429,
+   "runs": 21,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -6174,9 +6303,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3095,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2988,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -6184,9 +6313,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1534,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1559,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_video",
@@ -6194,9 +6323,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7050,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 6941,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "glossy",
@@ -6204,9 +6333,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1057,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -6214,9 +6343,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1680,
-   "runs": 20,
-   "items_run": 395
+   "elapsed_ms": 1446,
+   "runs": 21,
+   "items_run": 414
   },
   {
    "id": "retaildive",
@@ -6224,9 +6353,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1061,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1067,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -6234,13 +6363,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1050,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 219,
+  "items": 224,
   "by_topic": {
    "fashion": 33,
    "tooling": 23,
@@ -6251,14 +6380,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 168,
+   "news": 173,
    "paper": 29,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 105,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-14T20:07:08+00:00",
+ "updated_at": "2026-12-14T21:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
