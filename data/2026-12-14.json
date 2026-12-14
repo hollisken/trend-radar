@@ -3,6 +3,117 @@
  "date": "2026-12-14",
  "items": [
   {
+   "id": "8f3a78d213dbe3ed",
+   "title": "Closer Look at the Custom FFFPOSTALSERVICE Biker Zip Jacket for The Weeknd's 'Grand Theft Auto VI' Performance",
+   "url": "https://hypebeast.com/2026/12/closer-look-custom-fffpostalservice-biker-zip-jacket-for-the-weeknds-grand-theft-auto-vi-performance",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T08:00:43+00:00",
+   "summary": "Summary FFFPOSTALSERVICE has designed a custom Biker Zip Jacket for The Weeknd in collaboration with Rockstar GamesThe bespoke piece was created specifically for the artist's live performance of \"My Only Vice\" at The Game AwardsAlongside its physical stage debut, the…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T08:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T08:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fe678f9e881ef4f1",
+   "title": "Doctor Doom Takes Over Kith’s New 'Avengers: Doomsday' Collection",
+   "url": "https://hypebeast.com/2026/12/kith-marvel-avengers-doomsday-collab-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T07:44:51+00:00",
+   "summary": "Summary Kith and Marvel unveil a Doctor Doom-led Avengers: Doomsday collection.Archival Doom, Fantastic Four, and Silver Surfer graphics span apparel and home goods.Launches December 14 via Kith flagships and the official Kith online store. Ahead of the theatrical debut of…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-14T08:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T08:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d3ed98ead8826dc7",
+   "title": "HUMAN MADE Celebrates Nagoya Store Opening With Rooster-Themed Capsule",
+   "url": "https://hypebeast.com/2026/12/nigo-human-made-nagoya-store-capsule-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T07:41:26+00:00",
+   "summary": "Summary HUMAN MADE opens its first Nagoya flagship store on December 19.The Sakae Minami space introduces a rooster mascot and an exclusive eight-piece capsule.A collaborative Yamamotoya Sohonten donabe set rounds out the release. NIGO’s HUMAN MADE is officially expanding…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-14T08:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T08:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0a6325d4f51312b0",
+   "title": "Malbon and POTR Unite for Swirl Quilting Golf Bag and Accessory Collection",
+   "url": "https://hypebeast.com/2026/12/malbon-potr-swirl-quilting-golf-bag-accessories-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T07:30:21+00:00",
+   "summary": "Summary Malbon and POTR have teamed up on a six-piece collaborative collection of golf bags and accessories built for long-term useDetailed with swirling quilted embroidery inspired by Malbon's \"Buckets\" character, the lineup features a cart bag, 2-way tote bag, club case…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-14T08:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T08:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "d97154b1c1c28e96",
    "title": "Slam City Skates and New Balance Celebrate 40 Years With Collaborative Numeric 440",
    "url": "https://hypebeast.com/2026/12/slam-city-skates-new-balance-numeric-440-white-royal-blue-un440cty-release-info",
@@ -2656,6 +2767,48 @@
    }
   },
   {
+   "id": "54b2272cc97a0218",
+   "title": "TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video",
+   "url": "http://arxiv.org/abs/2612.16588v2",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T11:43:50+00:00",
+   "summary": "Judging a garment means seeing it on a moving person from every side. Current virtual try-on (VTON) delivers only part of this: video VTON is tied to the camera that filmed the person, multi-view VTON is frozen in time, and chaining the two lets the errors of the first stage…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-14T08:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-14T08:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xiangyu Sai",
+     "Loc-Phat Truong",
+     "Hugo Bertiche"
+    ]
+   },
+   "flags": [
+    "duplicate_title"
+   ]
+  },
+  {
    "id": "46e1f082f7b6faae",
    "title": "TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video",
    "url": "http://arxiv.org/abs/2612.16588v1",
@@ -4221,12 +4374,12 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_429",
-   "elapsed_ms": 2262,
-   "runs": 8,
-   "items_run": 30
+   "error": "",
+   "elapsed_ms": 2396,
+   "runs": 9,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -4234,9 +4387,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 16104,
-   "runs": 8,
-   "items_run": 75
+   "elapsed_ms": 3202,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -4244,9 +4397,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2292,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2441,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -4254,9 +4407,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1594,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1645,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -4264,9 +4417,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6981,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 6816,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -4274,9 +4427,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1087,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1081,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -4284,9 +4437,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1407,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1434,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "retaildive",
@@ -4294,9 +4447,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1074,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -4304,31 +4457,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1072,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 144,
+  "items": 149,
   "by_topic": {
-   "fashion": 24,
+   "fashion": 26,
    "tooling": 20,
-   "research": 17,
-   "retail": 10,
+   "research": 18,
+   "retail": 11,
    "beauty": 9,
    "ai-video": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 96,
-   "paper": 28,
+   "news": 100,
+   "paper": 29,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 102,
-  "title_duplicates": 0
+  "duplicates_in_run": 110,
+  "title_duplicates": 1
  },
- "updated_at": "2026-12-14T07:07:17+00:00",
+ "updated_at": "2026-12-14T08:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
