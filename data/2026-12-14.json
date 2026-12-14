@@ -3,6 +3,92 @@
  "date": "2026-12-14",
  "items": [
   {
+   "id": "c02ba7f6ef591d80",
+   "title": "How Brands Can Turn Circularity From a Regulatory Requirement to a Value Driver",
+   "url": "https://wwd.com/sustainability/business/driving-value-from-circularity-kearney-1239491064",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T22:01:26+00:00",
+   "summary": "Kearney’s Circular Fashion Index shows slight upward momentum as regulations make circularity a necessity.",
+   "topics": [
+    {
+     "name": "sustainability",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-14T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b25dfce1df0fce1d",
+   "title": "Anya Taylor-Joy Shows Off New Louboutin Peep Toes Inspired by Old Glamour for ‘Dune’ Press",
+   "url": "https://wwd.com/footwear-news/shoe-trends/anya-taylor-joy-christian-louboutin-pigapeep-heels-1239497585",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T21:43:24+00:00",
+   "summary": "The shoes are from the spring 2027 collection.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ff1fcd954b703b7a",
+   "title": "As Consumers Demand Value, Retailers Are Resorting to More Promotions This Holiday Season",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/boot-sales-consumer-spending-retailers-promotions-sales-1239496706",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-14T21:23:21+00:00",
+   "summary": "Weather impacted boot sales, inflation's pressures resulted in cautious consumer spending, and retailers pushed through promotions to capture sales.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-14T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T22:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T22:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "b93d4bb5806f99ec",
    "title": "Sheinbaum Says Mexico and US Couldn’t Reach a Deal Before G20",
    "url": "https://wwd.com/sourcing-journal/trade/sheinbaum-mexico-us-trade-deal-trump-g20-miami-1239497790",
@@ -6283,9 +6369,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2148,
-   "runs": 21,
-   "items_run": 140
+   "elapsed_ms": 2637,
+   "runs": 22,
+   "items_run": 150
   },
   {
    "id": "arxiv_video",
@@ -6293,9 +6379,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3429,
-   "runs": 21,
-   "items_run": 255
+   "elapsed_ms": 3252,
+   "runs": 22,
+   "items_run": 270
   },
   {
    "id": "footwearnews",
@@ -6303,9 +6389,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2988,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2514,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -6313,9 +6399,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1559,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1569,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -6323,9 +6409,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6941,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 6995,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "glossy",
@@ -6333,9 +6419,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1068,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -6343,9 +6429,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1446,
-   "runs": 21,
-   "items_run": 414
+   "elapsed_ms": 1450,
+   "runs": 22,
+   "items_run": 433
   },
   {
    "id": "retaildive",
@@ -6353,9 +6439,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1067,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1083,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -6364,30 +6450,30 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1050,
-   "runs": 21,
-   "items_run": 210
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 224,
+  "items": 227,
   "by_topic": {
    "fashion": 33,
+   "retail": 23,
    "tooling": 23,
-   "retail": 22,
    "research": 18,
    "beauty": 11,
    "ai-video": 7,
-   "sustainability": 1
+   "sustainability": 2
   },
   "by_kind": {
-   "news": 173,
+   "news": 176,
    "paper": 29,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-14T21:07:08+00:00",
+ "updated_at": "2026-12-14T22:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
