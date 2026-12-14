@@ -3,6 +3,29 @@
  "date": "2026-12-14",
  "items": [
   {
+   "id": "610646c576105ecd",
+   "title": "James Blake Spotlights Stone Island's Hand-Decoloured Leather Jacket for SS27",
+   "url": "https://hypebeast.com/2026/12/james-blake-spotlights-stone-island-hand-decoloured-leather-jacket-ss27",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T01:19:45+00:00",
+   "summary": "Stone Island has unveiled its new Hand-Decoloured Leather pilot jacket for Spring/Summer 2027, worn by musician James Blake as part of the brand’s ongoing Community as a Form of Research project. Continuing the Italian label’s seasonal exploration of “landscape” from nature to…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T02:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "5603ee224871ee27",
    "title": "Crocs Says Its Clogs Contain 25% ‘Bio-Circular’ Material. A Lab Disagrees.",
    "url": "https://wwd.com/footwear-news/shoe-industry-news/crocs-bio-circular-green-claims-mass-balance-1239492854",
@@ -3389,9 +3412,9 @@
    "kind": "arxiv",
    "status": "error",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17105,
-   "runs": 2,
+   "error": "http_429",
+   "elapsed_ms": 12618,
+   "runs": 3,
    "items_run": 10
   },
   {
@@ -3399,9 +3422,9 @@
    "kind": "arxiv",
    "status": "error",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17089,
-   "runs": 2,
+   "error": "http_429",
+   "elapsed_ms": 2241,
+   "runs": 3,
    "items_run": 15
   },
   {
@@ -3410,9 +3433,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2569,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2256,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3420,9 +3443,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1494,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1511,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3430,9 +3453,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7023,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6999,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3440,9 +3463,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1098,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1078,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3450,9 +3473,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1413,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1283,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "retaildive",
@@ -3460,9 +3483,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1065,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1061,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3470,13 +3493,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1048,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 112,
+  "items": 113,
   "by_topic": {
    "tooling": 20,
    "fashion": 17,
@@ -3487,14 +3510,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 67,
+   "news": 68,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 87,
+  "duplicates_in_run": 86,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-14T01:07:11+00:00",
+ "updated_at": "2026-12-14T02:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
