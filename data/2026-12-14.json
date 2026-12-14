@@ -3,6 +3,112 @@
  "date": "2026-12-14",
  "items": [
   {
+   "id": "fb74db2a6eca71da",
+   "title": "Holiday Shoppers Are Spending—Just Not Where Brands Expect",
+   "url": "https://wwd.com/sourcing-journal/industry-news/ccia-shoppers-are-spending-just-not-where-brands-expect-1239492021",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T13:00:00+00:00",
+   "summary": "New data shows inflation-weary consumers ditching retail loyalty, blending in-store and online price-hunting, and flocking to thrift and resale platforms.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-14T13:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T13:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "64be95e009662cf3",
+   "title": "Comfort Jeans, Jacquard and Straight Fits Lead 2027 Denim Trends",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/trendalytics-comfort-jeans-jacquard-color-2027-denim-trends-1239487992",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T13:00:00+00:00",
+   "summary": "Trendalytics’ data-backed 2027 Denim Deep Dive identifies the trends set to shape the category in the year ahead.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T13:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T13:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "90c489f6de74f3e4",
+   "title": "Glossy 50 2026: The people who shaped fashion and beauty this year",
+   "url": "https://www.glossy.co/announcement/glossy-50-2026-the-people-who-shaped-fashion-and-beauty-this-year",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-14T12:38:07+00:00",
+   "summary": "Marking a decade of the Glossy 50 list, our 10th annual edition honors the entertainers, innovators, disruptors and pop culture whisperers who redefined brand marketing, reshaped luxury and made shopping inspiring again in 2026.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-14T13:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T13:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "79bb78168bccaee1",
+   "title": "Everything Dropping at Palace This Week",
+   "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T12:30:40+00:00",
+   "summary": "Summary Palace leads its Holiday 2026 release with a matching jacket and jogger set built with WINDSTOPPER by GORE-TEX LABS and 3MThe outerwear set and a waffle-knit longsleeve share an Army Olive, Black Crypt and Lunar Rock paletteA Tri Tone Hood comes in six colorways, from…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T13:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T13:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "90475bb86bbc20cc",
    "title": "Nicolas Houzé Re-Elected as IADS President, Olivier Bron Named Vice President",
    "url": "https://wwd.com/business-news/human-resources/nicolas-houze-re-elected-iads-president-olivier-bron-vp-1239496398",
@@ -528,6 +634,41 @@
      "retrieved_at": "2026-12-14T08:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "b769b8a5e21ef0d9",
+   "title": "IA-pour-adultes/ai-best-video-tool",
+   "url": "https://github.com/IA-pour-adultes/ai-best-video-tool",
+   "publisher": "IA-pour-adultes",
+   "kind": "repo",
+   "published_at": "2026-12-14T07:54:36+00:00",
+   "summary": "Create hot AI photos and videos without all the annoying limits. Realistic results, fast generation, and millions already using it daily. Try now and grab your free credits - https://tinyurl.com/ai-hot-git",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-14T13:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-14T13:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 17,
+    "language": null,
+    "topics": [
+     "uncensored-ai-image-video-generator"
+    ]
+   }
   },
   {
    "id": "fe678f9e881ef4f1",
@@ -4880,20 +5021,20 @@
    "kind": "arxiv",
    "status": "error",
    "items": 10,
-   "error": "http_429",
-   "elapsed_ms": 2239,
-   "runs": 12,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17135,
+   "runs": 13,
    "items_run": 60
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 3495,
-   "runs": 12,
-   "items_run": 120
+   "error": "",
+   "elapsed_ms": 14830,
+   "runs": 13,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -4901,9 +5042,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2245,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2367,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_tryon",
@@ -4911,9 +5052,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1542,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1573,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -4921,9 +5062,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6553,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 6997,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -4931,9 +5072,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1106,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "hypebeast",
@@ -4941,9 +5082,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1124,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1477,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "retaildive",
@@ -4951,9 +5092,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1082,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1063,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "wwd",
@@ -4961,31 +5102,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1051,
+   "runs": 13,
+   "items_run": 130
   }
  ],
  "stats": {
-  "items": 169,
+  "items": 174,
   "by_topic": {
-   "fashion": 28,
-   "tooling": 20,
+   "fashion": 29,
+   "tooling": 21,
    "research": 18,
-   "retail": 16,
+   "retail": 17,
    "beauty": 10,
    "ai-video": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 120,
+   "news": 124,
    "paper": 29,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 84,
+  "duplicates_in_run": 100,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-14T12:07:10+00:00",
+ "updated_at": "2026-12-14T13:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
