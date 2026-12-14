@@ -3,6 +3,327 @@
  "date": "2026-12-14",
  "items": [
   {
+   "id": "cc4422ccd6462619",
+   "title": "Tariff Turmoil Persisted Throughout 2026",
+   "url": "https://wwd.com/sourcing-journal/trade/tariff-turmoil-2026-trump-china-canada-india-duties-trade-government-1239491093",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T05:05:00+00:00",
+   "summary": "Tariff chaos continued throughout the year in the form of new duties, refund drama and legal challenges to executive authority.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eec6fb4f5b8592db",
+   "title": "Progress Made and Challenges Ahead for the Exemplar Luxury Group",
+   "url": "https://wwd.com/business-news/retail/exemplar-luxury-group-progress-challenges-ceo-interview-1239491374",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T05:01:00+00:00",
+   "summary": "CEO Geoffroy van Raemdonck says ELG is in \"stable\" condition and looks to build more momentum in the year ahead.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-14T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e3dc7af8796c8169",
+   "title": "Coniglio Palm Beach and Petite Plume Team on Island-Inspired Holiday Sleepwear Capsule",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/coniglio-palm-beach-petite-plume-team-sland-inspired-holiday-sleepwear-capsule-1239489758",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T05:01:00+00:00",
+   "summary": "The collection blends Coniglio’s vibrant playful prints with Petite Plume’s expertise in luxurious sleepwear.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c75074f749f5a104",
+   "title": "Fendi CEO Ramon Ros on Crafting a Cultural Legacy",
+   "url": "https://wwd.com/business-news/business-features/fendi-ceo-ramon-ros-maria-grazia-chiuri-cultural-legacy-1239491601",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T05:01:00+00:00",
+   "summary": "The executive touted the brand’s creative evolution led by Maria Grazia Chiuri and outlined the steps taken so far and future projects.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "997d5cd71e5cdeb3",
+   "title": "Newsmaker of the Year 2026: Luca de Meo, CEO of Kering",
+   "url": "https://wwd.com/business-news/business-features/luca-de-meo-interview-kering-2026-1239472962",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T05:01:00+00:00",
+   "summary": "\"I'm convinced that what we're doing, the groundwork that we're laying, will pay off,\" he told WWD.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "96948dc82bcc913e",
+   "title": "Short Takes: Perry Partners With DoorDash, Madhappy Puts Down Roots in Aspen and More",
+   "url": "https://wwd.com/menswear-news/mens-retail-business/perry-ellis-doordash-madhappy-thomas-pink-carl-friedrik-1239491952",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T05:01:00+00:00",
+   "summary": "Quick hits from the menswear world.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "883891308974a64c",
+   "title": "Fine Jewelry Sparkled While Fashion Remained Stuck in Luxury’s Slow Lane in 2026",
+   "url": "https://wwd.com/business-news/business-features/fine-jewelry-sparkled-2026-fashion-stuck-luxury-slow-lane-1239486918",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T05:01:00+00:00",
+   "summary": "Tepid demand in China, geopolitical trouble in the Middle East, and the growing resale market all weighed on luxury growth in 2026, and the only bright spot was fine jewelry.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-14T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "83770014b443f93c",
+   "title": "The Swoosh’s Stumble: Can Nike Find Its Stride Again After a Turbulent 2026?",
+   "url": "https://wwd.com/footwear-news/shoe-features/nike-year-review-milestone-moments-2026-1239490141",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-14T05:01:00+00:00",
+   "summary": "Nike’s year was capped off by an eventful investor day, its first in nine years, which was met by mixed reactions from Wall Street.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T05:07:06+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4e51ec4850364f0e",
+   "title": "The Fashion Winners Keep Winning",
+   "url": "https://wwd.com/business-news/business-features/fashion-winning-ceos-consistency-growth-success-1239488971",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T05:01:00+00:00",
+   "summary": "How Tapestry, Ralph Lauren and Abercrombie & Fitch have turned steady, predictable business plans into big gains.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-14T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2cedbe02d8fc78b7",
+   "title": "AI Everywhere All the Time",
+   "url": "https://wwd.com/business-news/business-features/ai-fashion-retail-transformation-2026-1239483352",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T05:01:00+00:00",
+   "summary": "Fashion and retail moved beyond AI pilot programs in 2026 and started to put the new technology to work.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "aa3e576b8bed5c0f",
+   "title": "New York or Nowhere moves into Rockefeller Center, aiming to win over locals and visitors",
+   "url": "https://www.glossy.co/fashion/new-york-or-nowhere-moves-into-rockefeller-center-aiming-to-win-over-locals-and-visitors",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-14T05:00:00+00:00",
+   "summary": "New York or Nowhere started in 2016 as a way for founder and CEO Quincy Moore to sell his homemade New York-inspired prints, designs and unofficial merchandise before it became a full brand in 2020. Now, the company has grown into a New York institution that Moore hopes will…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ea72419eebdb61d1",
+   "title": "'Forza Horizon 6' Heads to Okinawa in New 'Racers Paradise' Expansion",
+   "url": "https://hypebeast.com/2026/12/forza-horizon-6-racers-paradise-expansion-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T04:42:26+00:00",
+   "summary": "Summary Playground Games unveils the Forza Horizon 6: Racers Paradise Okinawa expansion.Featuring Sung Kang, four racing scenes, and 10 new cars.Launching January 21, 2027, it arrives alongside a free customizable underglow update. Playground Games is officially expanding Forza…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1bdbefda7073da72",
+   "title": "New Balance Unveils the Snakeskin-Clad 1890A \"Pink Eraser\"",
+   "url": "https://hypebeast.com/2026/12/new-balance-1890a-snakeskin-pink-eraser-official-look-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T04:20:28+00:00",
+   "summary": "Summary New Balance is releasing a bold new \"Pink Eraser\" colorway of its unconventional 1890A silhouetteThe Wallabee-inspired moc-toe upper pairs snakeskin leather overlays with a plain leather base atop an all-black ABZORB midsolePriced at $200 USD in men's sizes, the pair…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T05:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "5f38358c690bd3b3",
    "title": "Capcom’s ‘Resident Evil Veronica’ Remake Locks in a Fall 2027 Release",
    "url": "https://hypebeast.com/2026/12/resident-evil-veronica-remake-game-second-official-trailer-release-info",
@@ -3606,21 +3927,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2101,
-   "runs": 5,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17090,
+   "runs": 6,
    "items_run": 30
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3475,
-   "runs": 5,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17083,
+   "runs": 6,
    "items_run": 45
   },
   {
@@ -3629,9 +3950,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2161,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2898,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3639,9 +3960,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1491,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1446,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3649,9 +3970,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6950,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 7018,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3659,9 +3980,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1066,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1735,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3669,9 +3990,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1469,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1855,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "retaildive",
@@ -3679,9 +4000,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1086,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1050,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3689,16 +4010,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1043,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 120,
+  "items": 133,
   "by_topic": {
+   "fashion": 20,
    "tooling": 20,
-   "fashion": 17,
    "research": 17,
    "beauty": 9,
    "retail": 9,
@@ -3706,14 +4027,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 73,
+   "news": 86,
    "paper": 27,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 76,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-14T04:07:09+00:00",
+ "updated_at": "2026-12-14T05:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
