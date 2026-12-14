@@ -3,6 +3,187 @@
  "date": "2026-12-14",
  "items": [
   {
+   "id": "7ef20bb4ad3fe5da",
+   "title": "Emily Blunt’s Red Carpet Style Evolution: From Her First Golden Globe Awards to 2026 ‘Devil Wears Prada 2’ Premieres",
+   "url": "https://wwd.com/pop-culture/celebrity-news/emily-blunt-style-through-the-years-1239492759",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T06:00:00+00:00",
+   "summary": "The actress earned another Golden Globe nomination for her leading performance in the 2026 film \"Disclosure Day.\"",
+   "topics": [],
+   "retrieved_at": "2026-12-14T06:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T06:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6a094f3d647f1779",
+   "title": "The Red Carpet Ruled Fashion in 2026",
+   "url": "https://wwd.com/pop-culture/celebrity-news/state-of-the-red-carpet-2026-1239493319",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T06:00:00+00:00",
+   "summary": "WWD style director Alex Badia looks back at some of the most directional moments of the year as the red carpet becomes a focal point for fashion brands — and celebrities.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-14T06:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T06:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "447b1d94a9efd36e",
+   "title": "Yuki Kawamura's First Player Edition Arrives from adidas — The Crazy Energy Japan PE in His High School Team Colors",
+   "url": "https://hypebeast.com/2026/12/adidas-basketball-yuki-kawamura-crazy-energy-japan-pe-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T05:59:16+00:00",
+   "summary": "adidas Basketball has unveiled Yuki Kawamura's first-ever player edition sneaker, the Crazy Energy Japan PE. This release is the first of three parts focusing on the cities, teams, and experiences that have shaped Kawamura's basketball journey.The base model, the Crazy Energy…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-14T06:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T06:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f9d10d6ddea51b05",
+   "title": "LINKIN PARK and Dickies Announce First Collaborative Collection: A Wardrobe Staple Since the 'Hybrid Theory' Era",
+   "url": "https://hypebeast.com/2026/12/linkin-park-dickies-collaboration-hybrid-theory",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T05:58:44+00:00",
+   "summary": "Global rock band LINKIN PARK and iconic American workwear brand Dickies are launching a collaborative collection.The collection fuses Dickies' time-honored workwear staples with designs inspired by LINKIN PARK's music, artwork, graphics, and symbols. The extensive lineup…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-14T06:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T06:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "941954d12f4575e4",
+   "title": "Palace Skateboards and Winmau Debut Collaborative Holiday 2026 Collection",
+   "url": "https://hypebeast.com/2026/12/palace-skateboards-winmau-debut-collaboration-final-holiday-2026-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T05:33:46+00:00",
+   "summary": "Summary Palace Skateboards and darts brand Winmau have unveiled a collaborative collection for the final delivery of Holiday ‘26Anchored by a high-contrast black and vivid green palette, the lineup spans tournament-inspired apparel alongside co-branded dartboards, darts, and…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-14T06:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T06:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "93bc57590a9b629e",
+   "title": "Capcom Announces ‘Resident Evil Requiem’ Prequel DLC “Echoes of Spencer”",
+   "url": "https://hypebeast.com/2026/12/capcom-resident-evil-requiem-echoes-of-spencer-game-dlc-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T05:29:12+00:00",
+   "summary": "Summary Capcom unveiled Resident Evil Requiem 's \"Echoes of Spencer\" prequel story DLC.The story explores Spencer's legacy and revives Chris Redfield's Hound Wolf Squad.The expansion launches March 19, 2027, alongside an Anniversary Edition Capcom took the stage at The Game…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T06:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T06:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "186acd3073867113",
+   "title": "Watch the Explosive Announcement Trailer for FromSoftware’s ‘Armored Core Prisoner’s Vigil’",
+   "url": "https://hypebeast.com/2026/12/fromsoftware-armored-core-prisoners-vigil-game-trailer-2027-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T05:24:50+00:00",
+   "summary": "Summary FromSoftware reveals Armored Core: Prisoner's Vigil for PS5, Xbox Series and PC in 2027.Players become prison-unit pilots in a walled nation's civil war over an artificial sun.The Remote Wingmate System adds co-op and cross-play. FromSoftware and Bandai Namco…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T06:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T06:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "cc4422ccd6462619",
    "title": "Tariff Turmoil Persisted Throughout 2026",
    "url": "https://wwd.com/sourcing-journal/trade/tariff-turmoil-2026-trump-china-canada-india-duties-trade-government-1239491093",
@@ -1616,6 +1797,45 @@
      "retrieved_at": "2026-12-14T00:07:09+00:00"
     }
    ]
+  },
+  {
+   "id": "4d3bf189db0f1e90",
+   "title": "DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation",
+   "url": "http://arxiv.org/abs/2612.18615v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-11T14:50:20+00:00",
+   "summary": "Autoregressive (AR) video generation, with its streaming and interactive nature, has become a key building block for world models, game engines, and virtual companions, but suffers from severe drift as errors accumulate over long rollouts. Recently, methods based on on-policy…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-14T06:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-14T06:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xiaoxi Liang",
+     "Yishan Huang",
+     "Jiasheng Zhang"
+    ]
+   }
   },
   {
    "id": "cfce13cd816bc6bf",
@@ -3930,19 +4150,19 @@
    "status": "error",
    "items": 10,
    "error": "transport_TimeoutError",
-   "elapsed_ms": 17090,
-   "runs": 6,
+   "elapsed_ms": 17093,
+   "runs": 7,
    "items_run": 30
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17083,
-   "runs": 6,
-   "items_run": 45
+   "error": "",
+   "elapsed_ms": 2077,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3950,9 +4170,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2898,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2132,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -3960,9 +4180,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1446,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1523,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -3970,9 +4190,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7018,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 7012,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -3980,9 +4200,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1735,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1094,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -3990,9 +4210,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1855,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1438,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "retaildive",
@@ -4000,9 +4220,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1064,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -4010,31 +4230,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1043,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1046,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 133,
+  "items": 141,
   "by_topic": {
-   "fashion": 20,
+   "fashion": 23,
    "tooling": 20,
    "research": 17,
+   "retail": 10,
    "beauty": 9,
-   "retail": 9,
-   "ai-video": 6,
+   "ai-video": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 86,
-   "paper": 27,
+   "news": 93,
+   "paper": 28,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 76,
+  "duplicates_in_run": 97,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-14T05:07:06+00:00",
+ "updated_at": "2026-12-14T06:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
