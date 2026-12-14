@@ -3,6 +3,80 @@
  "date": "2026-12-14",
  "items": [
   {
+   "id": "d97154b1c1c28e96",
+   "title": "Slam City Skates and New Balance Celebrate 40 Years With Collaborative Numeric 440",
+   "url": "https://hypebeast.com/2026/12/slam-city-skates-new-balance-numeric-440-white-royal-blue-un440cty-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T07:00:19+00:00",
+   "summary": "Summary London skate institution Slam City Skates is celebrating its 40th anniversary with its first-ever New Balance Numeric 440 collaborationThe white-and-blue silhouette features an interior lining inspired by London Tube seat upholstery alongside custom \"Four Forty for…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T07:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T07:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8cd6a08fb9711330",
+   "title": "LISA Turns BAPE’s Iconic Camo Pink for Her ‘Alter Ego’ Persona Kiki",
+   "url": "https://hypebeast.com/2026/12/bape-a-bathing-ape-lisa-alter-ego-collaboration-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T06:29:50+00:00",
+   "summary": "Summary The capsule is built around Kiki, one of the five characters on LISA's 2025 debut solo album 'Alter Ego'An exclusive pink BAPE x LISA CAMO runs through the apparel and accessories, paired with joint branding and artworkBAPE's BABY LISA character takes on Kiki's look…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-14T07:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T07:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "208ee9ff15fc0e81",
+   "title": "Xbox Unveils Custom Doctor Doom \"DOOMBOX\" Console for 'Avengers: Doomsday'",
+   "url": "https://hypebeast.com/2026/12/xbox-custom-doctor-doom-doombox-console-for-avengers-doomsday",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T06:18:48+00:00",
+   "summary": "Summary Xbox has revealed the DOOMBOX, a one-of-a-kind custom Xbox Series X celebrating Marvel Studios' 'Avengers: Doomsday'Clad in Doctor Doom's sculpted armor, green cape, and silver mask, the console conceals a custom controller with ABXY buttons spelling DOOMFans can enter…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T07:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T07:07:17+00:00"
+    }
+   ]
+  },
+  {
    "id": "7ef20bb4ad3fe5da",
    "title": "Emily Blunt’s Red Carpet Style Evolution: From Her First Golden Globe Awards to 2026 ‘Devil Wears Prada 2’ Premieres",
    "url": "https://wwd.com/pop-culture/celebrity-news/emily-blunt-style-through-the-years-1239492759",
@@ -4149,9 +4223,9 @@
    "kind": "arxiv",
    "status": "error",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17093,
-   "runs": 7,
+   "error": "http_429",
+   "elapsed_ms": 2262,
+   "runs": 8,
    "items_run": 30
   },
   {
@@ -4160,9 +4234,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2077,
-   "runs": 7,
-   "items_run": 60
+   "elapsed_ms": 16104,
+   "runs": 8,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -4170,9 +4244,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2132,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2292,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -4180,9 +4254,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1523,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1594,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -4190,9 +4264,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7012,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 6981,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -4200,9 +4274,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1094,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1087,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -4210,9 +4284,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1438,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1407,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "retaildive",
@@ -4220,9 +4294,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1085,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -4230,15 +4304,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1056,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 141,
+  "items": 144,
   "by_topic": {
-   "fashion": 23,
+   "fashion": 24,
    "tooling": 20,
    "research": 17,
    "retail": 10,
@@ -4247,14 +4321,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 93,
+   "news": 96,
    "paper": 28,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 97,
+  "duplicates_in_run": 102,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-14T06:07:07+00:00",
+ "updated_at": "2026-12-14T07:07:17+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
