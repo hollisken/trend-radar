@@ -3,6 +3,103 @@
  "date": "2026-12-14",
  "items": [
   {
+   "id": "1adfa1ecec3a4c49",
+   "title": "Zendaya Leans on Louboutins to Complete Two Lustrous Leather Looks for ‘Dune’ Press",
+   "url": "https://wwd.com/footwear-news/shoe-trends/zendaya-louboutins-so-kate-pumps-leather-looks-dune-press-1239496597",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T15:01:05+00:00",
+   "summary": "The actress showed how to make a classic shoe look fresh.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T15:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T15:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b12ecf742205254f",
+   "title": "Op-Ed: An Aligned Approach to Heat Stress—Stop Coordinating, Start Negotiating",
+   "url": "https://wwd.com/sourcing-journal/industry-news/op-ed-an-aligned-approach-to-heat-stress-fpc-iaf-1239491022",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T15:00:00+00:00",
+   "summary": "A joint proposal from IAF and the Fashion Producer Collective for building a heat stress coalition that actually works.",
+   "topics": [],
+   "retrieved_at": "2026-12-14T15:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T15:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "825f260295ce65f1",
+   "title": "CDLP Launches First London Store",
+   "url": "https://wwd.com/business-news/retail/cdlp-first-london-store-1239493485",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-14T15:00:00+00:00",
+   "summary": "The Swedish clothing brand opens its first retail location on Wednesday in the Seven Dials neighborhood with an underwear campaign modeled by Luke Jefferson Day, editor in chief of Man About Town.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-14T15:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T15:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "28145e475278aae5",
+   "title": "beyerdynamic’s AVENTHO Y Makes Sound Part of Your Signature Style",
+   "url": "https://hypebeast.com/2026/12/beyerdynamic-aventho-y-headphones-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-14T14:45:22+00:00",
+   "summary": "Personal style has become more about the things we connect to than fleeting trends. Headphones, in particular, are proving to be a key part of expression, reflecting individual taste in music and aesthetics. With roots in professional sound, German audio specialist beyerdynamic…",
+   "topics": [],
+   "retrieved_at": "2026-12-14T15:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-14T15:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "e3cccab83ebd1823",
    "title": "Kizik to Outfit MrBeast and all 196 ‘Beast Games: World Champions’ Contestants in Upcoming Season",
    "url": "https://wwd.com/footwear-news/shoe-industry-news/mrbeast-beast-games-world-champions-kizik-shoes-1239493555",
@@ -5126,9 +5223,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2106,
-   "runs": 14,
-   "items_run": 70
+   "elapsed_ms": 2530,
+   "runs": 15,
+   "items_run": 80
   },
   {
    "id": "arxiv_video",
@@ -5136,9 +5233,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3492,
-   "runs": 14,
-   "items_run": 150
+   "elapsed_ms": 3464,
+   "runs": 15,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -5146,9 +5243,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3009,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 3158,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -5156,9 +5253,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1527,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1613,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -5166,9 +5263,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6976,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 7135,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -5176,9 +5273,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1118,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -5186,9 +5283,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1281,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1466,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "retaildive",
@@ -5196,9 +5293,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1071,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1358,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -5206,24 +5303,24 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1079,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 178,
+  "items": 182,
   "by_topic": {
    "fashion": 29,
    "tooling": 21,
+   "retail": 19,
    "research": 18,
-   "retail": 18,
    "beauty": 10,
    "ai-video": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 128,
+   "news": 132,
    "paper": 29,
    "repo": 21
   },
@@ -5231,6 +5328,6 @@
   "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-14T14:07:11+00:00",
+ "updated_at": "2026-12-14T15:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
