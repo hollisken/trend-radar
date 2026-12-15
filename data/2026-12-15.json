@@ -3,6 +3,57 @@
  "date": "2026-12-15",
  "items": [
   {
+   "id": "2740b8f252aca31b",
+   "title": "\"DunesDay\" Advance Ticket Sales for 'Avengers: Doomsday' and 'Dune: Part Three' Surpass $100 Million USD at AMC",
+   "url": "https://hypebeast.com/2026/12/dunesday-advance-ticket-sales-avengers-doomsday-dune-part-three-surpass-100-million-usd-amc",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-15T02:38:22+00:00",
+   "summary": "Summary Combined advance ticket sales for 'Avengers: Doomsday' and 'Dune: Part Three' have surpassed $100 million USD globally at AMC Theatres ahead of their December 18 releaseNearly 250,000 AMC Stubs members have secured opening-weekend seats for both films, prompting the…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-15T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T03:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ec6ba70d4a58db05",
+   "title": "Stüssy and Dr. Martens Rework a '90s Safety Boot for the 7735 ST Collaboration",
+   "url": "https://hypebeast.com/2026/12/stussy-dr-martens-7735-st-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-15T02:17:51+00:00",
+   "summary": "Summary Stüssy and Dr. Martens have collaborated on the 7735 ST, a steel-toe lace-up boot that revamps a British-made safety boot from the '90sAvailable in black Wanama leather, Umber Brown Mayhem leather, and Desert Brown suede, each pair features an embossed tongue logo…",
+   "topics": [],
+   "retrieved_at": "2026-12-15T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T03:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "e2b16be0d8f498e5",
    "title": "Olivia Dean Breaks NPR Tiny Desk First-Day Viewership Record With Soulful Debut",
    "url": "https://hypebeast.com/2026/12/olivia-dean-breaks-npr-tiny-desk-first-day-viewership-record-with-soulful-debut",
@@ -733,6 +784,39 @@
    ]
   },
   {
+   "id": "97a4215621425cdd",
+   "title": "shawksliang/DECODE",
+   "url": "https://github.com/shawksliang/DECODE",
+   "publisher": "shawksliang",
+   "kind": "repo",
+   "published_at": "2026-12-14T11:08:08+00:00",
+   "summary": "DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-15T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 6,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "ad61ca66cd950f6e",
    "title": "Bodega and KEEN's UNEEK Moc Mule Is an All-Leather Slip-On Built for Long Days",
    "url": "https://hypebeast.com/2026/12/bodega-keen-uneek-moc-mule-1033926-release-info",
@@ -1221,6 +1305,39 @@
    }
   },
   {
+   "id": "ffa752a7f188bf82",
+   "title": "vanch007/mlx-wearact",
+   "url": "https://github.com/vanch007/mlx-wearact",
+   "publisher": "vanch007",
+   "kind": "repo",
+   "published_at": "2026-12-14T05:21:46+00:00",
+   "summary": "Pure Apple Silicon MLX port of WearAct-480p (Wan2.2-TI2V-5B streaming causal video virtual try-on)",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-15T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "83770014b443f93c",
    "title": "The Swoosh’s Stumble: Can Nike Find Its Stride Again After a Turbulent 2026?",
    "url": "https://wwd.com/footwear-news/shoe-features/nike-year-review-milestone-moments-2026-1239490141",
@@ -1372,6 +1489,123 @@
    }
   },
   {
+   "id": "d5af5ca040d6486f",
+   "title": "RingMo-World: A World Modeling Framework for Dynamic Remote Sensing Perception, Understanding, Prediction, and Generation",
+   "url": "http://arxiv.org/abs/2612.20098v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-12T16:26:46+00:00",
+   "summary": "Remote sensing (RS) captures the dynamic world at large spatial scales with fine-grained details, and supports a broad spectrum of tasks spanning perception, understanding, prediction, and generation. However, existing RS foundation models each cover only a subset of these…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yingyan Hou",
+     "Yi Jiang",
+     "Wanxuan Lu"
+    ]
+   }
+  },
+  {
+   "id": "cd1b90ddcb602b7f",
+   "title": "Can Video Generation Models Really Learn to Reason?",
+   "url": "http://arxiv.org/abs/2612.19990v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-12T14:21:14+00:00",
+   "summary": "Recent studies suggest that pretrained video generation models already have visual reasoning potential, and apply post-training to develop generalizable reasoning. Yet a core question remains: can video generation models really learn to reason through post-training, or do they…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hongji Chen",
+     "Jingqi Tong",
+     "Hangcheng Li"
+    ]
+   }
+  },
+  {
+   "id": "f46f4dcbc4c3afb1",
+   "title": "LatentCycle: Multi-Step Correspondence Guidance for Coherent Video Generation",
+   "url": "http://arxiv.org/abs/2612.19919v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-12T12:39:37+00:00",
+   "summary": "Text-to-video diffusion models achieve impressive visual quality, yet often struggle to maintain coherent motion over time. Recent training-free methods improve temporal quality using motion statistics or temporal attention. In contrast, we explore whether long-range…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Silpa Vadakkeeveetil Sreelatha",
+     "Shravan Nayak",
+     "Serge Belongie"
+    ]
+   }
+  },
+  {
    "id": "10cd6e8a53c45422",
    "title": "realyoking/Better-Muse-Video-Generate-Skill",
    "url": "https://github.com/realyoking/Better-Muse-Video-Generate-Skill",
@@ -1402,6 +1636,45 @@
     "stars": 26,
     "language": "Shell",
     "topics": []
+   }
+  },
+  {
+   "id": "b396239af56f6e6d",
+   "title": "DuoCache: Sparse Evaluation Grid Caching for Accelerating Diffusion Models",
+   "url": "http://arxiv.org/abs/2612.19733v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-12T07:39:46+00:00",
+   "summary": "Diffusion models achieve high-quality image and video generation, but their sequential denoising process requires repeated neural network evaluations, resulting in high inference latency. Training-free caching methods exploit redundancy between sampling steps by skipping part of…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zongze Li",
+     "Xiang Tang",
+     "Feiyu Shi"
+    ]
    }
   },
   {
@@ -3481,22 +3754,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17087,
-   "runs": 2,
-   "items_run": 10
+   "error": "",
+   "elapsed_ms": 2487,
+   "runs": 3,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17076,
-   "runs": 2,
-   "items_run": 15
+   "error": "",
+   "elapsed_ms": 3371,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3504,9 +3777,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2648,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2234,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3514,9 +3787,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3783,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1565,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3524,9 +3797,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6334,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6997,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3535,8 +3808,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1063,
-   "runs": 2,
-   "items_run": 40
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3545,8 +3818,8 @@
    "items": 19,
    "error": "",
    "elapsed_ms": 1601,
-   "runs": 2,
-   "items_run": 38
+   "runs": 3,
+   "items_run": 57
   },
   {
    "id": "retaildive",
@@ -3554,9 +3827,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1072,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3564,31 +3837,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1436,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 116,
+  "items": 124,
   "by_topic": {
-   "tooling": 21,
+   "tooling": 24,
    "fashion": 16,
    "research": 14,
-   "retail": 9,
+   "ai-video": 10,
+   "retail": 10,
    "beauty": 8,
-   "ai-video": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 70,
-   "paper": 25,
-   "repo": 21
+   "news": 72,
+   "paper": 29,
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 83,
+  "duplicates_in_run": 104,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-15T02:07:07+00:00",
+ "updated_at": "2026-12-15T03:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
