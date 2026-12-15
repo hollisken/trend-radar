@@ -3,6 +3,164 @@
  "date": "2026-12-15",
  "items": [
   {
+   "id": "f67fd3167ea126c8",
+   "title": "Euratex Report Highlights Need for Fair Competition With China",
+   "url": "https://wwd.com/sourcing-journal/industry-news/euratex-report-fair-competition-with-china-1239497892",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T15:00:00+00:00",
+   "summary": "A new analysis reveals growing disparity between EU textile and apparel import markets and Chinese import volumes.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-15T15:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T15:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eee5050903eb81ce",
+   "title": "WGSN Unveils Top Trends for 2027: Sensory Maximalism and EveryWear Lead the Way",
+   "url": "https://wwd.com/business-news/business-features/wgsn-op-trends-for-2027-sensory-maximalism-everywear-lead-the-way-1239488841",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T15:00:00+00:00",
+   "summary": "The latest report highlights six key trends set to shape consumer behavior, product development and business strategies for 2027.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T15:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T15:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c5744b4aa7b1199f",
+   "title": "Carol Burnett, Al Pacino and Samuel L. Jackson Join the 2027 Golden Globes’ ‘Golden Eve’ Lineup",
+   "url": "https://wwd.com/pop-culture/celebrity-news/golden-globes-2027-golden-eve-presenters-1239498166",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T15:00:00+00:00",
+   "summary": "The primetime special honoring Melissa McCarthy and Sylvester Stallone will also feature appearances by Talia Shire, Octavia Spencer, Henry Winkler and more.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T15:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T15:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "81e1c6bec8cf7adf",
+   "title": "Op-Ed: Germany’s Textile Law is Late. Its Suppliers Can’t Afford to Be.",
+   "url": "https://wwd.com/sourcing-journal/sustainability/op-ed-germany-textile-producer-responsibility-law-suppliers-eu-1239491056",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T15:00:00+00:00",
+   "summary": "The bill that will turn the EU's textile producer responsibility rules into German law is delayed, but suppliers need to prepare anyway.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-15T15:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T15:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bbe9b1044b269805",
+   "title": "Rebecca Romijn Turns the ‘Avengers: Doomsday’ Premiere Into a Fashionable Family Affair",
+   "url": "https://wwd.com/pop-culture/celebrity-news/rebecca-romijn-twin-daughters-avengers-doomsday-jolleson-1239498542",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T14:36:42+00:00",
+   "summary": "The actress, who wore a feathery Jolleson dress, was joined by her husband and twin daughters on Monday night.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T15:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T15:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7ed8d4cbf3836fd5",
+   "title": "French Fashion Federation and 29 Brands File Criminal Complaint Against Former BHV Operator",
+   "url": "https://wwd.com/business-news/retail/french-fashion-federation-brands-complaint-bhv-operator-1239498527",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T14:14:23+00:00",
+   "summary": "Frédéric Merlin's decision to open a Shein shop in shop is still having financial fallout.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T15:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T15:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "c1d31afff525ea5a",
    "title": "SuperCircle Takes Aim at Footwear’s Recycling Disassembly Problem",
    "url": "https://wwd.com/sourcing-journal/industry-news/supercircle-supergrind-footwear-recycling-automation-1239497875",
@@ -5541,9 +5699,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2083,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 2465,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
@@ -5551,9 +5709,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3493,
-   "runs": 13,
-   "items_run": 180
+   "elapsed_ms": 3515,
+   "runs": 14,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -5561,9 +5719,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2230,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2094,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -5571,9 +5729,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1561,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1666,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -5581,9 +5739,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6993,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 6819,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -5591,9 +5749,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1074,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -5601,9 +5759,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1922,
-   "runs": 13,
-   "items_run": 252
+   "elapsed_ms": 1414,
+   "runs": 14,
+   "items_run": 271
   },
   {
    "id": "retaildive",
@@ -5611,9 +5769,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1058,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -5621,16 +5779,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1050,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 186,
+  "items": 192,
   "by_topic": {
+   "fashion": 29,
    "tooling": 26,
-   "fashion": 25,
    "research": 23,
    "ai-video": 18,
    "retail": 15,
@@ -5638,14 +5796,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 116,
+   "news": 122,
    "paper": 46,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-15T14:07:12+00:00",
+ "updated_at": "2026-12-15T15:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
