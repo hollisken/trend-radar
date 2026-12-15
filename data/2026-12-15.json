@@ -3,6 +3,103 @@
  "date": "2026-12-15",
  "items": [
   {
+   "id": "c1dc6a419df0ca61",
+   "title": "20,000 People Waited for These Viral Cakes Nipple Covers, and Holiday Party Season Is the Perfect Time to See Why",
+   "url": "https://wwd.com/shop/shop-fashion/viral-cakes-nipple-covers-holiday-party-dresses-promo-code-1239498666",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T15:45:56+00:00",
+   "summary": "Bare shoulders, plunging necklines, and dramatic cutouts are all on the agenda this festive season, sans the visible bra straps.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T16:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T16:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9856c281f8f9a432",
+   "title": "How Mattel is evolving from toymaker to entertainment company via fandom",
+   "url": "https://www.retaildive.com/news/mattel-evolution-toymaker-entertainment-company-fandoms/877246",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-15T15:30:58+00:00",
+   "summary": "A brand-centric strategy seeks to better position the company as commerce and content converge, says Chief Commercial Officer Sanjay Luthra.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T16:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T16:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "af1d3bef47bc185c",
+   "title": "Experimental Group Takes the Keys to Christian Louboutin’s Vermelho Hotels",
+   "url": "https://wwd.com/eye/scoops/experimental-group-christian-louboutins-vermelho-hotels-1239496589",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T15:24:36+00:00",
+   "summary": "The Paris hospitality group, in which Louboutin is a shareholder, is now running Vermelho Melides and will open its sister property, Vermelho Lagoa, in 2027. Cofounder Pierre-Charles Cros talks Portugal, fashion's appetite for detail and why Experimental will never be a…",
+   "topics": [],
+   "retrieved_at": "2026-12-15T16:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T16:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f82d6d67755654ce",
+   "title": "Victoria’s Secret freight costs rise as some logistics go in-house",
+   "url": "https://www.retaildive.com/news/victorias-secret-freight-costs-rise-q3/877201",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-15T15:22:00+00:00",
+   "summary": "The retailer was forced to handle freight for stores after the end of a service agreement, compounding other logistics hurdles.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T16:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T16:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "f67fd3167ea126c8",
    "title": "Euratex Report Highlights Need for Fair Competition With China",
    "url": "https://wwd.com/sourcing-journal/industry-news/euratex-report-fair-competition-with-china-1239497892",
@@ -5699,9 +5796,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2465,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 12503,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -5709,9 +5806,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3515,
-   "runs": 14,
-   "items_run": 195
+   "elapsed_ms": 11827,
+   "runs": 15,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -5719,9 +5816,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2094,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 3019,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -5729,9 +5826,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1666,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1618,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -5739,9 +5836,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6819,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 6963,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -5749,9 +5846,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1076,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -5759,9 +5856,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1414,
-   "runs": 14,
-   "items_run": 271
+   "elapsed_ms": 1452,
+   "runs": 15,
+   "items_run": 290
   },
   {
    "id": "retaildive",
@@ -5769,9 +5866,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1101,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -5779,31 +5876,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1052,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 192,
+  "items": 196,
   "by_topic": {
    "fashion": 29,
    "tooling": 26,
    "research": 23,
    "ai-video": 18,
-   "retail": 15,
+   "retail": 16,
    "beauty": 13,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 122,
+   "news": 126,
    "paper": 46,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-15T15:07:09+00:00",
+ "updated_at": "2026-12-15T16:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
