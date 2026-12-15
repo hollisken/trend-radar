@@ -3,6 +3,261 @@
  "date": "2026-12-15",
  "items": [
   {
+   "id": "46b74eec88a3680a",
+   "title": "Dior Beauty Tops November Engagement — Who’s Next?",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/top-10-beauty-brands-media-impact-value-1239485038",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T05:05:00+00:00",
+   "summary": "Here, the top 10 brands by Media Impact Value last month, according to Launchmetrics.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f4e2a7f47ebf85a4",
+   "title": "Max Mara to Hold Resort 2028 Show in Vienna",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/max-mara-resort-2028-show-vienna-austria-1239496495",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T05:01:00+00:00",
+   "summary": "Creative director Ian Griffiths will unveil the collection for the brand on June 1 in a still undisclosed location in the Austrian capital.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f46d8aa3ccc2d870",
+   "title": "Paul Smith Designs Christmas Tree for Sotheby’s Global Headquarters",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/paul-smith-designs-christmas-tree-sothebys-global-headquarters-1239496870",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T05:01:00+00:00",
+   "summary": "The whimsically designed 12-foot tree is located a block away from the designer's new flagship on Madison Avenue.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9548693664004149",
+   "title": "EXCLUSIVE: The Quality Group Acquires Kourtney Kardashian Barker’s Lemme in $1 Billion Deal",
+   "url": "https://wwd.com/beauty-industry-news/wellness/quality-group-acquires-kourtney-kardashian-barkers-lemme-1239487996",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T05:01:00+00:00",
+   "summary": "The German-based consumer platform is adding the celebrity-backed wellness brand to its portfolio, marking a significant milestone in its global expansion strategy.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "61bef61bf10b79ca",
+   "title": "Tom Ford Beauty Taps Rising Film Star Emmanuel Macchia for Global Fragrance Spotlight",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/tom-ford-fragrance-emmanuel-macchia-1239487968",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T05:01:00+00:00",
+   "summary": "The campaign centers around the brand’s latest scent, Noir Extreme L’Eau, launching Jan. 1 in the U.S.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-15T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a01cbc64f8a316f7",
+   "title": "EXCLUSIVE: Snif Teams Up With Ulta Beauty for Wellness Category Debut",
+   "url": "https://wwd.com/beauty-industry-news/wellness/snif-ulta-movement-mists-launch-1239485667",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T05:00:00+00:00",
+   "summary": "The cult-favorite fragrance brand is launching Movement Mists, a trio of musk-based scents designed to be spritzed mid-workout.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-15T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "49e00fda66498fa9",
+   "title": "USA Fencing is courting luxury brands ahead of the 2028 Olympics",
+   "url": "https://www.glossy.co/fashion/usa-fencing-luxury-brands-2028-olympics",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-15T05:00:00+00:00",
+   "summary": "With Brittny and Jenson Button as global ambassadors, USA Fencing is betting on luxury hospitality, an affluent audience, and athlete-led marketing to attract brand partners ahead of LA28.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-15T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "29152a5c580b61de",
+   "title": "Beauty Briefing: The divisive beauty of Jane Austen",
+   "url": "https://www.glossy.co/beauty/beauty-briefing-the-divisive-beauty-of-jane-austen",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-15T05:00:00+00:00",
+   "summary": "This week, I checked in on how the new era of Jane Austen adaptations are adding to the beauty discourse. Additionally, another niche fragrance boutique opens in New York City, and Glossy names the most influential names in fashion and beauty in its 2026 Glossy 50 list.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-15T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "babb60f47293246d",
+   "title": "Nike Readies the LeBron 24 \"Purple Aura\" Following LeBron James' Philadelphia 76ers Debut",
+   "url": "https://hypebeast.com/2026/12/nike-lebron-24-purple-aura-io8201-500-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-15T04:39:29+00:00",
+   "summary": "Summary Nike is releasing the LeBron 24 \"Purple Aura\" colorway on December 14, 2026First debuted on court during LeBron James’ regular-season opener with the Philadelphia 76ers, the sneaker features a purple knitted upper with white branding accentsAdult sizing will retail for…",
+   "topics": [],
+   "retrieved_at": "2026-12-15T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5c53f2dd71dd50c8",
+   "title": "'Twin Peaks' Video Game in Development at PM Studios and Paramount With David Lynch Estate",
+   "url": "https://hypebeast.com/2026/12/twin-peaks-video-game-in-development-pm-studios-paramount-david-lynch-estate-announcement",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-15T04:20:55+00:00",
+   "summary": "Summary PM Studios, Paramount Games Studio, and the David Lynch estate are developing 'Twin Peaks The Game' alongside Observer Interactive and Radical ForgeSet between the original 1990–1991 ABC series and 'Twin Peaks: The Return,' the retro-inspired isometric detective game…",
+   "topics": [],
+   "retrieved_at": "2026-12-15T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T05:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "67be850a5836ab86",
    "title": "LeBron James Sinks First-Ever Golf Hole-in-One From 170 Yards Out",
    "url": "https://hypebeast.com/2026/12/lebron-james-first-ever-golf-hole-in-one-leace-video",
@@ -1460,6 +1715,152 @@
     "stars": 7,
     "language": null,
     "topics": []
+   }
+  },
+  {
+   "id": "0993de2e0f6d4c55",
+   "title": "SurgForecast: Motion-Aware Adaptation of Video Priors for 3D Surgical Instrument Forecasting",
+   "url": "http://arxiv.org/abs/2612.21190v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-13T21:49:52+00:00",
+   "summary": "Surgical decision-making is a process in which surgeons make several judgments driven by their intended objectives for a specific patient during surgery. Such judgments involve predicting which action follows and where each instrument will move. Existing surgical anticipation…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T05:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Adway Kanhere",
+     "S. Swaroop Vedula",
+     "Shameema Sikder"
+    ]
+   }
+  },
+  {
+   "id": "1420bfe770c5b92f",
+   "title": "Spatially-Grounded Long Video Generation with Self Geometry Forcing",
+   "url": "http://arxiv.org/abs/2612.21014v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-13T17:53:58+00:00",
+   "summary": "Recent video generative models can produce photorealistic short clips, but struggle with long-horizon generation under dynamic camera control, often suffering from viewpoint drift, geometric inconsistency, and error accumulation. We propose Joint Appearance-Geometry Diffusion…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T05:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Chenguo Lin",
+     "Panwang Pan",
+     "Bowen Xue"
+    ]
+   }
+  },
+  {
+   "id": "2dd3ef19c6de454d",
+   "title": "Minimax H3 Restyle: Taming 33B Video Generation Models for Content-Preserving Style Transfer",
+   "url": "http://arxiv.org/abs/2612.20806v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-13T14:24:44+00:00",
+   "summary": "Minimax H3 is the state-of-the-art video generation model. Meanwhile, it could also be used as an image generation model with some simple training-free modifications, which is not the same with recently released Minimax H3 Image model. Yet we found that H3 video models could not…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T05:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Shiwen Zhang"
+    ]
+   }
+  },
+  {
+   "id": "a835bfbecfc8f055",
+   "title": "EvolveWM: Sustaining Continuous World State Evolution in World Models",
+   "url": "http://arxiv.org/abs/2612.20739v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-13T13:11:38+00:00",
+   "summary": "Generative world models should sustain continuous world state evolution even when the world is unobserved. However, existing video world models often produce stalled or inconsistent states after observation interruptions. We propose EvolveWM, a world model that separates…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T05:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Junjie Yang",
+     "Yixuan Ding",
+     "Ruijie Quan"
+    ]
    }
   },
   {
@@ -3803,9 +4204,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2092,
-   "runs": 4,
-   "items_run": 30
+   "elapsed_ms": 2587,
+   "runs": 5,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3813,9 +4214,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3475,
-   "runs": 4,
-   "items_run": 45
+   "elapsed_ms": 3272,
+   "runs": 5,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3823,9 +4224,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2102,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2226,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3833,9 +4234,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2559,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1530,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3843,9 +4244,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 5949,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 7085,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3853,9 +4254,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1062,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3864,8 +4265,8 @@
    "items": 19,
    "error": "",
    "elapsed_ms": 1958,
-   "runs": 4,
-   "items_run": 76
+   "runs": 5,
+   "items_run": 95
   },
   {
    "id": "retaildive",
@@ -3873,9 +4274,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1060,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3883,31 +4284,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1464,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 126,
+  "items": 140,
   "by_topic": {
    "tooling": 24,
-   "fashion": 16,
-   "research": 14,
-   "ai-video": 10,
+   "fashion": 17,
+   "research": 16,
+   "ai-video": 12,
+   "beauty": 12,
    "retail": 10,
-   "beauty": 8,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 74,
-   "paper": 29,
+   "news": 84,
+   "paper": 33,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 99,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-15T04:07:08+00:00",
+ "updated_at": "2026-12-15T05:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
