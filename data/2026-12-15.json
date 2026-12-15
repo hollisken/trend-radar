@@ -3,6 +3,147 @@
  "date": "2026-12-15",
  "items": [
   {
+   "id": "2644a2ddc503da59",
+   "title": "Michael Jordan’s Air Jordan 6 Is Getting a New Batman-Themed Style Referencing an Obscure Piece of Sneaker Lore",
+   "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-6-retro-batman-2027-release-date-1239500142",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-15T21:34:06+00:00",
+   "summary": "The basketball legend's first championship sneaker gets a fitting makeover.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T22:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "006ba40f40f67b5e",
+   "title": "Glance Partners With Refibuy to Include More Brands In AI Outfit Recommendations",
+   "url": "https://wwd.com/sourcing-journal/industry-news/glance-refibuy-artificial-intelligence-shopping-1239500528",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T21:33:51+00:00",
+   "summary": "The Glance partnership adds another useful tool for merchants who use Refibuy.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a8f69ac69aec29e4",
+   "title": "Here Are Some Surprising Shoe Brands That Are Attracting Gen Z Now",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/gen-z-demographics-fashion-footwear-sneakers-1239493370",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-15T21:32:37+00:00",
+   "summary": "While mainstays like Steve Madden continue to rank high, Target's private label sneaker brand and Mou boots are on the radar.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T22:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e6edc2fa57bde039",
+   "title": "Hoka to Expand to India as More Athletic Brands Set Their Sights on the Massive Market",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/hoka-india-expansion-agilitas-sports-details-1239500544",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-15T21:22:41+00:00",
+   "summary": "The athletic brand will open 15 to 20 stores stores the country over the next two to three years.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T22:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c0de82bbc93dde50",
+   "title": "United Legwear & Apparel Seen Under Financial Strain",
+   "url": "https://wwd.com/business-news/financial/united-legwear-apparel-difficulties-brands-1239499221",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T21:16:25+00:00",
+   "summary": "Industry sources raise the possibility of a restructuring soon, in the wake of an inability to meet payments owed brand partners.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T22:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "0ee67291bcc50d79",
    "title": "Fashion’s Textile Waste Obligations are Multiplying. So Are the Rules.",
    "url": "https://wwd.com/sourcing-journal/industry-news/global-fashion-agenda-textile-epr-waste-regulations-1239498956",
@@ -6736,9 +6877,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2087,
-   "runs": 19,
-   "items_run": 170
+   "elapsed_ms": 2434,
+   "runs": 20,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -6746,9 +6887,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3989,
-   "runs": 19,
-   "items_run": 255
+   "elapsed_ms": 3609,
+   "runs": 20,
+   "items_run": 270
   },
   {
    "id": "footwearnews",
@@ -6756,9 +6897,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2933,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 3097,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -6766,9 +6907,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1562,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1507,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -6776,9 +6917,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6961,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 7042,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -6786,9 +6927,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1073,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -6796,9 +6937,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1417,
-   "runs": 19,
-   "items_run": 362
+   "elapsed_ms": 1267,
+   "runs": 20,
+   "items_run": 380
   },
   {
    "id": "retaildive",
@@ -6806,9 +6947,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1106,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1058,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -6816,15 +6957,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1054,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 232,
+  "items": 237,
   "by_topic": {
-   "fashion": 36,
+   "fashion": 37,
    "tooling": 27,
    "research": 23,
    "ai-video": 18,
@@ -6833,14 +6974,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 161,
+   "news": 166,
    "paper": 46,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 106,
+  "duplicates_in_run": 105,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-15T21:07:06+00:00",
+ "updated_at": "2026-12-15T22:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
