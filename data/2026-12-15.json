@@ -3,6 +3,133 @@
  "date": "2026-12-15",
  "items": [
   {
+   "id": "06c8f5772b3091e8",
+   "title": "Amazon’s 30-Minute Delivery Service Spreads to 300+ US Cities",
+   "url": "https://wwd.com/sourcing-journal/logistics/amazon-now-30-minute-delivery-300-us-cities-same-day-shipping-1239500813",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T23:07:05+00:00",
+   "summary": "Amazon Now uses small neighborhood facilities to host and ship essentials, betting speed will make Prime members shop more often.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T23:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T23:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "18bd050f83160d15",
+   "title": "Nike Cleverly Transforms the Heel of This Valentine’s Day Air Force 1 Into a Heart",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-force-1-valentines-day-release-date-ja7843-010-1239500478",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-15T22:58:53+00:00",
+   "summary": "The subtle detail comes amid an all-patent leather upper.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T23:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T23:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T23:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7377969b38fa2cf9",
+   "title": "Comité Colbert Gives French Luxury an AI-Powered Voice",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/comite-colbert-louise-ai-guide-launch-napster-1239500767",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T22:51:35+00:00",
+   "summary": "Developed with AI platform Napster, Louise will talk to visitors of the industry body’s website through more than 300 videos on artisanal crafts as well as a host of other initiatives and news.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T23:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T23:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ad25d2712a2a0d2e",
+   "title": "Zendaya and Anya Taylor-Joy Join Law Roach at FIT to Discuss ‘Anatomy of a Press Tour’ for ‘Dune: Part Three’",
+   "url": "https://wwd.com/fashion-news/fashion-features/zendaya-anya-taylor-joy-law-roach-fit-to-discuss-press-tour-dune-part-three-1239499459",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T22:40:19+00:00",
+   "summary": "They shared insights on creating standout red carpet moments for their upcoming movie during a lively conversation with FIT president Jason Schupbach.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T23:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T23:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "064c039bfd2283e4",
+   "title": "How Quinn Shephard Brought Her Teenage Dreams Live With ‘The Body’",
+   "url": "https://wwd.com/eye/people/netflix-the-body-quinn-shephard-1239485584",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T22:27:03+00:00",
+   "summary": "The creator of the hit Netflix show turned her early 2000s obsessions into one of the year’s biggest TV hits. “We support women’s rights,” she says. “We also support women’s wrongs.”",
+   "topics": [],
+   "retrieved_at": "2026-12-15T23:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T23:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "2644a2ddc503da59",
    "title": "Michael Jordan’s Air Jordan 6 Is Getting a New Batman-Themed Style Referencing an Obscure Piece of Sneaker Lore",
    "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-6-retro-batman-2027-release-date-1239500142",
@@ -6877,9 +7004,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2434,
-   "runs": 20,
-   "items_run": 180
+   "elapsed_ms": 2552,
+   "runs": 21,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -6887,9 +7014,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3609,
-   "runs": 20,
-   "items_run": 270
+   "elapsed_ms": 5143,
+   "runs": 21,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -6897,9 +7024,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3097,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2659,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -6907,9 +7034,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1507,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1517,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_video",
@@ -6917,9 +7044,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7042,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 7054,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "glossy",
@@ -6928,8 +7055,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1073,
-   "runs": 20,
-   "items_run": 400
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -6937,9 +7064,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1267,
-   "runs": 20,
-   "items_run": 380
+   "elapsed_ms": 1697,
+   "runs": 21,
+   "items_run": 398
   },
   {
    "id": "retaildive",
@@ -6947,9 +7074,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1054,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -6957,15 +7084,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2846,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 237,
+  "items": 242,
   "by_topic": {
-   "fashion": 37,
+   "fashion": 38,
    "tooling": 27,
    "research": 23,
    "ai-video": 18,
@@ -6974,14 +7101,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 166,
+   "news": 171,
    "paper": 46,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 105,
+  "duplicates_in_run": 104,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-15T22:07:08+00:00",
+ "updated_at": "2026-12-15T23:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
