@@ -3,6 +3,52 @@
  "date": "2026-12-15",
  "items": [
   {
+   "id": "67be850a5836ab86",
+   "title": "LeBron James Sinks First-Ever Golf Hole-in-One From 170 Yards Out",
+   "url": "https://hypebeast.com/2026/12/lebron-james-first-ever-golf-hole-in-one-leace-video",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-15T03:49:35+00:00",
+   "summary": "Summary LeBron James sank his first-ever golf hole-in-one from 170 yards out on Sunday, December 13, 2026, just a year after picking up the sportThe milestone shot took place on the par-3 fifth hole at the Isleworth Golf & Country Club in Windermere, Florida, alongside Usher…",
+   "topics": [],
+   "retrieved_at": "2026-12-15T04:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T04:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "33e907d91de1dec2",
+   "title": "Rosalía and Amazon Music Unveil 'The LUX Tour - Live from Miami' Concert Film",
+   "url": "https://hypebeast.com/2026/12/rosalia-amazon-music-the-lux-tour-live-from-miami-concert-film-christmas-eve-2026-special-announcement",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-15T03:18:31+00:00",
+   "summary": "Summary Rosalía and Amazon Music have announced the concert film 'Amazon Music presents: ROSALÍA - The LUX Tour - Live from Miami,' premiering December 24Recorded during the sold-out September 16 finale of her 57-date, 17-country arena tour, the film blends ballet, opera, pop…",
+   "topics": [],
+   "retrieved_at": "2026-12-15T04:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T04:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "2740b8f252aca31b",
    "title": "\"DunesDay\" Advance Ticket Sales for 'Avengers: Doomsday' and 'Dune: Part Three' Surpass $100 Million USD at AMC",
    "url": "https://hypebeast.com/2026/12/dunesday-advance-ticket-sales-avengers-doomsday-dune-part-three-surpass-100-million-usd-amc",
@@ -3757,9 +3803,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2487,
-   "runs": 3,
-   "items_run": 20
+   "elapsed_ms": 2092,
+   "runs": 4,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3767,9 +3813,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3371,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 3475,
+   "runs": 4,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3777,9 +3823,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2234,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2102,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3787,9 +3833,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1565,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2559,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3797,9 +3843,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6997,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 5949,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3807,9 +3853,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1073,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3817,9 +3863,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1601,
-   "runs": 3,
-   "items_run": 57
+   "elapsed_ms": 1958,
+   "runs": 4,
+   "items_run": 76
   },
   {
    "id": "retaildive",
@@ -3827,9 +3873,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1050,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3837,13 +3883,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1436,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1049,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 124,
+  "items": 126,
   "by_topic": {
    "tooling": 24,
    "fashion": 16,
@@ -3854,14 +3900,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 72,
+   "news": 74,
    "paper": 29,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 104,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-15T03:07:08+00:00",
+ "updated_at": "2026-12-15T04:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
