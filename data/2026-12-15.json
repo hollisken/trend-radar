@@ -3,6 +3,108 @@
  "date": "2026-12-15",
  "items": [
   {
+   "id": "bf056739475bc449",
+   "title": "MSC, Maersk and CMA CGM Advance in Panama’s $2.6 Billion Port Race",
+   "url": "https://wwd.com/sourcing-journal/logistics/msc-maersk-cma-cgm-panama-ports-container-terminals-corozal-telfers-1239498083",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T13:00:00+00:00",
+   "summary": "The container lines were selected as the frontrunners to operate the Corozal and Telfers terminals, leaving China's Cosco, OOCL and U.S.-based SSA Marine off Panama's shortlist.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T13:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T13:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6980bb30c2d0a71a",
+   "title": "Levi’s Brings Holiday Activations and Community Initiatives to Stores",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/levis-holiday-activations-community-initiatives-1239498092",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T13:00:00+00:00",
+   "summary": "The brand also received an award for its early leadership in the fight against HIV/AIDS.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T13:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T13:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "95815531845abd92",
+   "title": "Build-A-Bear’s plan to break out of a slump? More experiential retail",
+   "url": "https://www.retaildive.com/news/build-a-bear-just-getting-started-holiday-toy-retail/877178",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-15T12:30:00+00:00",
+   "summary": "After a disappointing Q3, the toy retailer needs a solid holiday season. Meanwhile, a new Florida store may hold the key to its next chapter.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-15T13:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T13:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3029c6b494e0e755",
+   "title": "Vince Holding Reports Q3 Gains, Integrates OVO operations",
+   "url": "https://wwd.com/business-news/retail/vince-holding-q3-gains-ovo-1239498115",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T12:15:00+00:00",
+   "summary": "The company is seeking to build up its operating platform with additional brands.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T13:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T13:07:13+00:00"
+    }
+   ]
+  },
+  {
    "id": "51c5909ed9e3ace8",
    "title": "Tyrese Haliburton Lights Up the Dark With the PUMA Hali 2 \"Night Vision\"",
    "url": "https://hypebeast.com/2026/12/puma-x-tyrese-haliburton-puma-hali-2-collab-release-info",
@@ -5383,9 +5485,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 15272,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 2463,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -5393,9 +5495,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 14454,
-   "runs": 11,
-   "items_run": 150
+   "elapsed_ms": 3471,
+   "runs": 12,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -5403,9 +5505,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2274,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2106,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -5413,9 +5515,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2050,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1551,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -5423,9 +5525,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6617,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 7101,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -5433,9 +5535,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1065,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1061,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -5443,9 +5545,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1698,
-   "runs": 11,
-   "items_run": 212
+   "elapsed_ms": 1404,
+   "runs": 12,
+   "items_run": 232
   },
   {
    "id": "retaildive",
@@ -5453,9 +5555,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1093,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -5464,30 +5566,30 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1049,
-   "runs": 11,
-   "items_run": 110
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 180,
+  "items": 184,
   "by_topic": {
    "fashion": 25,
    "tooling": 25,
    "research": 23,
    "ai-video": 18,
-   "retail": 13,
+   "retail": 15,
    "beauty": 12,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 110,
+   "news": 114,
    "paper": 46,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-15T11:07:10+00:00",
+ "updated_at": "2026-12-15T13:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
