@@ -3,6 +3,62 @@
  "date": "2026-12-15",
  "items": [
   {
+   "id": "c1d31afff525ea5a",
+   "title": "SuperCircle Takes Aim at Footwear’s Recycling Disassembly Problem",
+   "url": "https://wwd.com/sourcing-journal/industry-news/supercircle-supergrind-footwear-recycling-automation-1239497875",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T14:00:00+00:00",
+   "summary": "The company's automated SuperGrind system processes whole shoes into reusable material fractions without requiring manual disassembly.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T14:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1ec8ad741922d77d",
+   "title": "EXCLUSIVE: Melanie Martinez Turns Three ‘Portals’ Songs Into New Fragrances",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/melanie-martinez-portals-parfums-deluxe-collection-1239498311",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T14:00:00+00:00",
+   "summary": "The singer-songwriter’s Portals Parfums is unveiling its Deluxe Collection, featuring Milk of the Siren, Powder and Pluto.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T14:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "bf056739475bc449",
    "title": "MSC, Maersk and CMA CGM Advance in Panama’s $2.6 Billion Port Race",
    "url": "https://wwd.com/sourcing-journal/logistics/msc-maersk-cma-cgm-panama-ports-container-terminals-corozal-telfers-1239498083",
@@ -5485,9 +5541,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2463,
-   "runs": 12,
-   "items_run": 110
+   "elapsed_ms": 2083,
+   "runs": 13,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
@@ -5495,9 +5551,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3471,
-   "runs": 12,
-   "items_run": 165
+   "elapsed_ms": 3493,
+   "runs": 13,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -5505,9 +5561,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2106,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2230,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_tryon",
@@ -5515,9 +5571,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1551,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1561,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -5525,9 +5581,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7101,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 6993,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -5535,9 +5591,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1061,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1068,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "hypebeast",
@@ -5545,9 +5601,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1404,
-   "runs": 12,
-   "items_run": 232
+   "elapsed_ms": 1922,
+   "runs": 13,
+   "items_run": 252
   },
   {
    "id": "retaildive",
@@ -5555,9 +5611,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1093,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1059,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "wwd",
@@ -5566,30 +5622,30 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1049,
-   "runs": 12,
-   "items_run": 120
+   "runs": 13,
+   "items_run": 130
   }
  ],
  "stats": {
-  "items": 184,
+  "items": 186,
   "by_topic": {
+   "tooling": 26,
    "fashion": 25,
-   "tooling": 25,
    "research": 23,
    "ai-video": 18,
    "retail": 15,
-   "beauty": 12,
+   "beauty": 13,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 114,
+   "news": 116,
    "paper": 46,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-15T13:07:13+00:00",
+ "updated_at": "2026-12-15T14:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
