@@ -3,6 +3,225 @@
  "date": "2026-12-15",
  "items": [
   {
+   "id": "078a7abb33768e07",
+   "title": "All the Beauty Retail Expansions of 2026",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/beauty-wellness-retail-expansions-launch-1238467470",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T19:41:55+00:00",
+   "summary": "The latest beauty retail expansions to know.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-15T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T20:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f95191390c19e2a9",
+   "title": "TWP Pre-Fall 2027: Buckle Up",
+   "url": "https://wwd.com/runway/pre-fall-2027/new-york/twp/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T19:40:48+00:00",
+   "summary": "Across Trish Wescoat Pounds' pre-fall collection of mix-and-match, transitional layers, an emphasis on the waist through belts, cummerbunds and sparkling sashes delightfully emerged.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T20:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d85e32ea0956cc3c",
+   "title": "Tiffany & Co. Reimagines Toronto Flagship",
+   "url": "https://wwd.com/accessories-news/jewelry/tiffany-co-reimagines-toronto-flagship-fine-jewelry-1239499530",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T19:32:00+00:00",
+   "summary": "The American jeweler’s latest opening on Bloor Street West is part of a three-year strategy to reshape its Canadian retail network, with an emphasis on private client hospitality.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T20:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1dd68c70b6b55d47",
+   "title": "Ishod Wair’s Next Skate Shoe Takes Inspiration From a ‘Slept-on’ Early Nike SB Model",
+   "url": "https://wwd.com/footwear-news/sneaker-news/ishod-wair-nike-sb-ishod-3-reveal-1239499554",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-15T19:03:00+00:00",
+   "summary": "The spirit of 2004's SB Air Zoom FC lives on.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T20:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T20:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ce2f2aab1079adc1",
+   "title": "You Might’ve Missed the Boots Zendaya Wore With Her Brooklyn Museum-Sourced Iris van Herpen Look",
+   "url": "https://wwd.com/footwear-news/shoe-trends/zendaya-iris-van-herpen-boots-dune-part-three-law-roach-1239499537",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-15T19:02:19+00:00",
+   "summary": "Zendaya modeled a fall 2016 haute couture look at a New York photo call for \"Dune: Part Three.\"",
+   "topics": [],
+   "retrieved_at": "2026-12-15T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T20:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T20:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "533f97520272454b",
+   "title": "AGI Denim, G-Star Use Living Ink’s Algae-Based Black Pigment",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/agi-denim-g-star-living-ink-algae-black-pigment-1239493534",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T19:00:00+00:00",
+   "summary": "Algae Black offers a drop-in alternative to fossil fuel-derived carbon black.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T20:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e1a2d845359bb249",
+   "title": "This Rising New York Streetwear Brand Is Finally Getting a Nike Collaboration You Can Buy",
+   "url": "https://wwd.com/footwear-news/sneaker-news/homerun-nyc-nike-air-trainer-sc-low-release-date-iv5571-001-1239499761",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-15T18:59:35+00:00",
+   "summary": "Details on Homerun NYC's upcoming Nike Air Trainer SC Low release.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T20:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T20:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "04164595a16ca7eb",
+   "title": "Browns Fashion Rebounds With a Blend of New and Classic Brands — and a Dash of Lifestyle and Design",
+   "url": "https://wwd.com/business-news/retail/browns-fashion-new-classic-brands-lifestyle-design-success-1239499271",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T18:49:50+00:00",
+   "summary": "\"This year was a turning point for the business — profitability increased and we're scaling back up,\" said Rachel Costa, managing director of Browns, which still draws inspiration from its longtime owner, the late Joan Burstein.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T20:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "cde3c22a2e1b2d64",
    "title": "Parisian Bag Brand Kassandre Bets on Guangzhou Craft, Expands Into Jewelry",
    "url": "https://wwd.com/accessories-news/handbags/kassandre-ilan-delouis-handbags-guangzhou-jewelry-expansion-1239499262",
@@ -2555,6 +2774,45 @@
      "retrieved_at": "2026-12-15T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "40a6c2e3ce6769e1",
+   "title": "shenfu1/DeepAI-Face",
+   "url": "https://github.com/shenfu1/DeepAI-Face",
+   "publisher": "shenfu1",
+   "kind": "repo",
+   "published_at": "2026-12-14T17:47:52+00:00",
+   "summary": "AI-powered media creation tool for image and video transformation, synthetic media generation, and advanced visual effects.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-15T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T20:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 90,
+    "language": null,
+    "topics": [
+     "ai-face-replacement",
+     "deep-face-recognition",
+     "deep-live-cam",
+     "deepface",
+     "deepfacelab"
+    ]
+   }
   },
   {
    "id": "42faa470ee380cbd",
@@ -6340,22 +6598,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_429",
-   "elapsed_ms": 2274,
-   "runs": 17,
-   "items_run": 150
+   "error": "",
+   "elapsed_ms": 2437,
+   "runs": 18,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 18314,
-   "runs": 17,
-   "items_run": 225
+   "error": "",
+   "elapsed_ms": 3165,
+   "runs": 18,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -6363,9 +6621,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2114,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2854,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -6373,9 +6631,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1624,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1041,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -6383,9 +6641,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6930,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 7030,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -6393,9 +6651,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1068,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -6403,9 +6661,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1693,
-   "runs": 17,
-   "items_run": 326
+   "elapsed_ms": 1071,
+   "runs": 18,
+   "items_run": 344
   },
   {
    "id": "retaildive",
@@ -6413,9 +6671,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1144,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1078,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -6423,31 +6681,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1103,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1049,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 218,
+  "items": 227,
   "by_topic": {
-   "fashion": 32,
-   "tooling": 26,
+   "fashion": 33,
+   "tooling": 27,
    "research": 23,
    "ai-video": 18,
    "retail": 17,
-   "beauty": 13,
+   "beauty": 14,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 148,
+   "news": 156,
    "paper": 46,
-   "repo": 24
+   "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 74,
+  "duplicates_in_run": 101,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-15T18:07:06+00:00",
+ "updated_at": "2026-12-15T20:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
