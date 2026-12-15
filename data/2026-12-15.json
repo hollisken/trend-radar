@@ -3,6 +3,136 @@
  "date": "2026-12-15",
  "items": [
   {
+   "id": "a321b3d48fc5243b",
+   "title": "INFINITI’s Q50S Returns in 2027 With a Twin-Turbo V6 and a Manual",
+   "url": "https://hypebeast.com/2026/12/infiniti-q50s-reveal-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-15T06:00:19+00:00",
+   "summary": "Summary INFINITI revives the Q50S sedan as North America’s Nissan Skyline twin.It features a twin-turbo V6, rear-wheel drive, and a manual option.Built in Japan, it launches across the U.S. and Canada in 2027. The iconic performance nameplate is officially back, with INFINITI…",
+   "topics": [],
+   "retrieved_at": "2026-12-15T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T06:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e79dfc6549e09865",
+   "title": "EXCLUSIVE: Jewelry Designer Eddie Borgo Debuts First Home Collection",
+   "url": "https://wwd.com/home-design/home-decor/eddie-borgo-art-deco-luxury-first-home-collection-launch-1239496504",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T06:00:00+00:00",
+   "summary": "Known for his sculptural, edgy jewelry pieces, Borgo's home debut is characterized by timeless pieces that celebrate New York's Art Deco zenith and American craftsmanship.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-15T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T06:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e3d21f5c45376e53",
+   "title": "EXCLUSIVE: Rains Returning to Copenhagen Fashion Week",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/rains-copenhagen-fashion-week-1239496611",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T06:00:00+00:00",
+   "summary": "The Danish brand plans to showcase a host of categories beyond waterproof outerwear and tease a collaboration.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T06:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a7d46a3eda66c547",
+   "title": "EXCLUSIVE: Miu Miu Partners With LACMA on Yearlong Film Initiative",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/miu-miu-lacma-film-partnership-steve-tisch-theater-1239497981",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T06:00:00+00:00",
+   "summary": "The Los Angeles County Museum of Art has unveiled the inaugural film programming for its new Steve Tisch Theater, set to begin in January.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T06:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "985702f545fa25d7",
+   "title": "EXCLUSIVE: Pucci Picks Naples, Italy, for Next Fashion Show",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/pucci-next-fashion-show-location-2027-naples-1239477893",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T06:00:00+00:00",
+   "summary": "The runway display is scheduled for April 23, and the collection is titled “Partenope\" after the siren in Greek mythology.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-15T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T06:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "46b74eec88a3680a",
    "title": "Dior Beauty Tops November Engagement — Who’s Next?",
    "url": "https://wwd.com/beauty-industry-news/beauty-features/top-10-beauty-brands-media-impact-value-1239485038",
@@ -4204,9 +4334,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2587,
-   "runs": 5,
-   "items_run": 40
+   "elapsed_ms": 2097,
+   "runs": 6,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
@@ -4214,9 +4344,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3272,
-   "runs": 5,
-   "items_run": 60
+   "elapsed_ms": 3477,
+   "runs": 6,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -4224,9 +4354,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2226,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2227,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -4234,9 +4364,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1530,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1495,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -4244,9 +4374,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7085,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 7123,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -4254,9 +4384,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1067,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -4264,9 +4394,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1958,
-   "runs": 5,
-   "items_run": 95
+   "elapsed_ms": 1955,
+   "runs": 6,
+   "items_run": 114
   },
   {
    "id": "retaildive",
@@ -4274,9 +4404,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1063,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -4284,16 +4414,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1464,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1047,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 140,
+  "items": 145,
   "by_topic": {
    "tooling": 24,
-   "fashion": 17,
+   "fashion": 20,
    "research": 16,
    "ai-video": 12,
    "beauty": 12,
@@ -4301,14 +4431,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 84,
+   "news": 89,
    "paper": 33,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 99,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-15T05:07:10+00:00",
+ "updated_at": "2026-12-15T06:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
