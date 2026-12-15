@@ -3,6 +3,141 @@
  "date": "2026-12-15",
  "items": [
   {
+   "id": "0ee67291bcc50d79",
+   "title": "Fashion’s Textile Waste Obligations are Multiplying. So Are the Rules.",
+   "url": "https://wwd.com/sourcing-journal/industry-news/global-fashion-agenda-textile-epr-waste-regulations-1239498956",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T20:42:43+00:00",
+   "summary": "Global Fashion Agenda’s latest mapping of textile EPR highlights the growing patchwork of regulations facing fashion companies.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-15T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9667da761d7d46e1",
+   "title": "How Anya Taylor-Joy Became the Reverend Mother of Fashion on the ‘Dune: Part Three’ Press Tour",
+   "url": "https://wwd.com/pop-culture/celebrity-news/anya-taylor-joy-dune-part-three-press-tour-style-1239499631",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T20:28:53+00:00",
+   "summary": "With stylist Law Roach, the actress turned to archival couture and custom designs by Gareth Pugh, Robert Sun and more to reference her character’s wardrobe.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-15T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ebcf94fafe6adf45",
+   "title": "Beauty Tips From the Dallas Cowboys Cheerleaders: ‘The High Maintenance Things You Do to Be Low Maintenance’",
+   "url": "https://wwd.com/shop/shop-beauty/dallas-cowboys-cheerleaders-favorite-beauty-products-shop-1239491943",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T20:16:06+00:00",
+   "summary": "DCC veteran Brenley Herrera and rookie Savanna Dastrup share their beauty routines, go-to products, and recovery rituals after game day.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-15T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c4de81adc1cfb4e4",
+   "title": "Vietnam Courts FedEx, Atlas Air Ahead of US Trade Deal",
+   "url": "https://wwd.com/sourcing-journal/logistics/fedex-atlas-air-cargo-vietnam-airlines-agreements-trade-to-lam-1239499550",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T20:15:25+00:00",
+   "summary": "Vietnam Airlines will lean on the U.S. air carriers to expand its cargo business beyond its passenger aircraft bellies, though neither deal is binding.",
+   "topics": [],
+   "retrieved_at": "2026-12-15T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4a88da788f9a96bf",
+   "title": "From the Archive: Y2K to 2026 — What’s Next for Fashion?",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/archive-y2k-to-2026-whats-next-for-fashion-1239499533",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-15T20:09:23+00:00",
+   "summary": "From Y2K jitters to 2026’s déjà vu, fashion keeps a few things in rotation — including its favorite descriptor, “chic.”",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-15T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T21:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "078a7abb33768e07",
    "title": "All the Beauty Retail Expansions of 2026",
    "url": "https://wwd.com/beauty-industry-news/beauty-features/beauty-wellness-retail-expansions-launch-1238467470",
@@ -6601,9 +6736,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2437,
-   "runs": 18,
-   "items_run": 160
+   "elapsed_ms": 2087,
+   "runs": 19,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -6611,9 +6746,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3165,
-   "runs": 18,
-   "items_run": 240
+   "elapsed_ms": 3989,
+   "runs": 19,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -6621,9 +6756,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2854,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2933,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -6631,9 +6766,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1041,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1562,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_video",
@@ -6641,9 +6776,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7030,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 6961,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -6651,9 +6786,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1060,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -6661,9 +6796,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1071,
-   "runs": 18,
-   "items_run": 344
+   "elapsed_ms": 1417,
+   "runs": 19,
+   "items_run": 362
   },
   {
    "id": "retaildive",
@@ -6671,9 +6806,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1078,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1106,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -6681,31 +6816,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1046,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 227,
+  "items": 232,
   "by_topic": {
-   "fashion": 33,
+   "fashion": 36,
    "tooling": 27,
    "research": 23,
    "ai-video": 18,
    "retail": 17,
-   "beauty": 14,
+   "beauty": 15,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 156,
+   "news": 161,
    "paper": 46,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 101,
+  "duplicates_in_run": 106,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-15T20:07:08+00:00",
+ "updated_at": "2026-12-15T21:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
