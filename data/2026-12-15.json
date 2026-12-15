@@ -3,6 +3,57 @@
  "date": "2026-12-15",
  "items": [
   {
+   "id": "15b2460a301a27ea",
+   "title": "Nike’s Caitlin 1 \"Sunrise\" Set for Spring 2027 Release",
+   "url": "https://hypebeast.com/2026/12/nike-caitlin-1-sunrise-jj9579-600-first-look-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-15T06:25:02+00:00",
+   "summary": "Summary Nike is releasing Caitlin Clark’s gradient-colored Caitlin 1 \"Sunrise\" silhouette to the public in Spring 2027First worn during All-Star events, the design transitions from pink to orange and yellow across its mesh and OptiCast upper with blue accentsPriced at $150 USD…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-15T07:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T07:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3157df8eba7f55ec",
+   "title": "Middle-earth Stirs Again in the First 'The Lord of the Rings: The Hunt for Gollum' Teaser",
+   "url": "https://hypebeast.com/2026/12/the-lord-of-the-rings-the-hunt-for-gollum-teaser-trailer-stream",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-15T06:09:17+00:00",
+   "summary": "Summary Warner Bros. has released the first teaser for 'The Lord of the Rings: The Hunt for Gollum,' set between 'The Hobbit' and 'The Lord of the Rings'Ian McKellen's Gandalf, Elijah Wood's Frodo, Lee Pace's Thranduil and Andy Serkis' Gollum all appear in the footageThe trailer…",
+   "topics": [],
+   "retrieved_at": "2026-12-15T07:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T07:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "a321b3d48fc5243b",
    "title": "INFINITI’s Q50S Returns in 2027 With a Twin-Turbo V6 and a Manual",
    "url": "https://hypebeast.com/2026/12/infiniti-q50s-reveal-info",
@@ -1058,6 +1109,41 @@
    ]
   },
   {
+   "id": "23d776c93409bd6d",
+   "title": "DriveRSI: Recursive Self-Improvement of World Action Models for End-to-end Autonomous Driving",
+   "url": "http://arxiv.org/abs/2612.22613v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-14T16:22:23+00:00",
+   "summary": "World action models (WAMs) generate ego trajectories together with future scene dynamics, enabling them to anticipate the consequences of driving decisions. However, existing WAMs do not use their imagination for self-improvement: it serves only action generation, and…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T07:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T07:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhenjie Yang",
+     "Xinqi Wang",
+     "Haochen Tian"
+    ]
+   }
+  },
+  {
    "id": "48321d77b948ad41",
    "title": "Stitch Fix gains from weight-loss boom, but is it enough?",
    "url": "https://www.retaildive.com/news/stitch-fix-gains-sales-glp-1-weight-loss-boom/877077",
@@ -1084,6 +1170,45 @@
      "retrieved_at": "2026-12-15T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "c6b662fbad207c84",
+   "title": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+   "url": "http://arxiv.org/abs/2612.22396v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-14T14:53:51+00:00",
+   "summary": "Video-generation intelligence depends not only on visual fidelity, but on faithful physical dynamics and causal consequences. This report introduces a series of HiDream Video models, namely \\textbf{HiDream-O1-Video} and \\textbf{HiDream-A1}, as complementary paths toward this…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T07:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T07:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hao Ai",
+     "Qi Cai",
+     "Jingwen Chen"
+    ]
+   }
   },
   {
    "id": "28145e475278aae5",
@@ -1192,6 +1317,41 @@
    ]
   },
   {
+   "id": "dbdc71407e236953",
+   "title": "GaLaDrive: An Efficient World-Action Model in Semantic Gaussian Latent Space",
+   "url": "http://arxiv.org/abs/2612.22137v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-14T12:36:27+00:00",
+   "summary": "World-action models (WAMs) support predictive planning for autonomous driving by jointly learning future world states and driving actions. Most existing WAMs build on video generation models, which must capture both scene dynamics and visual appearance. These methods typically…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T07:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T07:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Sibing Yang",
+     "Haoang Lu",
+     "Zhenye Wang"
+    ]
+   }
+  },
+  {
    "id": "79bb78168bccaee1",
    "title": "Everything Dropping at Palace This Week",
    "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info",
@@ -1213,6 +1373,119 @@
      "retrieved_at": "2026-12-15T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "66d51f3ac81cb0b3",
+   "title": "SEE-Attn: Simple, Effective, and Efficient Attention for MiniMax-H3 Video Generation",
+   "url": "http://arxiv.org/abs/2612.22110v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-14T12:21:49+00:00",
+   "summary": "Video diffusion models (VDMs) have achieved remarkable progress in generating high-quality videos, but the quadratic cost of attention over long spatiotemporal sequences limits inference efficiency. Sparse attention methods reduce this cost by skipping less important…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T07:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T07:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yunfeng Wu",
+     "Liwei Xu",
+     "Jun Sun"
+    ]
+   }
+  },
+  {
+   "id": "b9fe8fe6c47086af",
+   "title": "MRFlow: Autoregressive 3D Brain MRI Generation from Radiology Reports",
+   "url": "http://arxiv.org/abs/2612.22081v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-14T12:04:51+00:00",
+   "summary": "Collecting and sharing annotated brain MRI is costly and restricted by privacy regulations. Generative models can complement real datasets beyond what conventional augmentation offers, provided they faithfully depict the clinical findings of each patient. Radiology reports…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T07:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T07:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Teodora Spasojević",
+     "Jiayi Wang",
+     "Ömer Faruk Durugöl"
+    ]
+   }
+  },
+  {
+   "id": "42e20327758b40d6",
+   "title": "DecepTIV: A Large-Scale Benchmark for Robust Detection of T2V and I2V Synthetic Videos",
+   "url": "http://arxiv.org/abs/2612.22041v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-14T11:41:25+00:00",
+   "summary": "The latest advances in generative AI have enabled the creation of synthetic media that are indistinguishable from authentic content. To counteract this, the research community has developed numerous synthetic media detectors, primarily targeting face-centric deepfake…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.83
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-15T07:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T07:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Sotirios Stamnas",
+     "Vitomir Štruc",
+     "Victor Sanchez"
+    ]
+   }
   },
   {
    "id": "97a4215621425cdd",
@@ -1479,6 +1752,45 @@
    ]
   },
   {
+   "id": "8f7a9ee31bc4052a",
+   "title": "RACE: Refresh-Anchored Cache for Diffusion Acceleration",
+   "url": "http://arxiv.org/abs/2612.21869v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-14T09:58:46+00:00",
+   "summary": "Flow matching methods have made advanced progress in image and video generation, yet their iterative sampling remains computationally expensive. Cache-based acceleration explores computational redundancy and approximates velocity in certain skipped steps. However, velocity…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T07:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T07:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yu He",
+     "Haoyang Tong",
+     "Fang Li"
+    ]
+   }
+  },
+  {
    "id": "8ec5963a6cd1005b",
    "title": "Shawn Yue’s MADNESS Teams Up With nonnative for a GORE-TEX Dweller Trainer",
    "url": "https://hypebeast.com/2026/12/shawn-yues-madness-teams-up-with-nonnative-for-a-gore-tex-dweller-trainer",
@@ -1650,6 +1962,45 @@
    ]
   },
   {
+   "id": "3af3134b7feaf1bc",
+   "title": "Reshaping RoPE Phase of Sink Frames for Consistent Autoregressive Video Generation",
+   "url": "http://arxiv.org/abs/2612.21777v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-14T08:51:05+00:00",
+   "summary": "Sink frames are introduced in autoregressive video generation models to mitigate quality degradation and maintain long-horizon consistency. However, it can also induce sink collapse, where the generated content abruptly reverts to the sink frames at certain times. Previous…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T07:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T07:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Shuai Ma",
+     "Lei Tu",
+     "Nanxing Hu"
+    ]
+   }
+  },
+  {
    "id": "b8554d86ad176fee",
    "title": "Feature and Saucony Look to an Abandoned Water Park for the ProGrid Omni 9 \"Lost in the Desert\"",
    "url": "https://hypebeast.com/2026/12/feature-saucony-progrid-omni-9-lost-in-the-desert-collaboration-release-info",
@@ -1732,6 +2083,80 @@
     "language": null,
     "topics": [
      "uncensored-ai-image-video-generator"
+    ]
+   }
+  },
+  {
+   "id": "c87414d1a13f703e",
+   "title": "Hot-Swapping On-Screen Content in Streaming Video Generation",
+   "url": "http://arxiv.org/abs/2612.21682v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-14T07:45:51+00:00",
+   "summary": "Streaming video generation promises interactive applications such as swapping a game character or changing the scene, which require abrupt prompt switches that replace on-screen content while the ongoing motion continues. Existing prompt-switching methods mainly target gradual…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T07:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T07:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hengyuan Cao",
+     "Mingyu Qi",
+     "Mingxuan Liu"
+    ]
+   }
+  },
+  {
+   "id": "7555560de56d0bfa",
+   "title": "WAMU: Understanding How World Action Models Use Video Representations to Generalize",
+   "url": "http://arxiv.org/abs/2612.21654v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-14T07:26:35+00:00",
+   "summary": "World Action Models (WAMs) build on pretrained video generators to support robot control under visual distribution shifts. Yet WAMs with similar in-distribution success can differ substantially out of distribution (OOD), raising the question of whether this gap stems from the…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-15T07:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-15T07:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Lishan Yang",
+     "Ruibiao Zhu",
+     "King Hang Wong"
     ]
    }
   },
@@ -4334,9 +4759,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2097,
-   "runs": 6,
-   "items_run": 50
+   "elapsed_ms": 2492,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -4344,9 +4769,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3477,
-   "runs": 6,
-   "items_run": 75
+   "elapsed_ms": 3419,
+   "runs": 7,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -4354,9 +4779,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2227,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2252,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -4364,9 +4789,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1495,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1507,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -4374,9 +4799,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7123,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 6991,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -4384,9 +4809,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1067,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1060,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -4394,9 +4819,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1955,
-   "runs": 6,
-   "items_run": 114
+   "elapsed_ms": 1439,
+   "runs": 7,
+   "items_run": 133
   },
   {
    "id": "retaildive",
@@ -4404,9 +4829,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1070,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -4414,31 +4839,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1051,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 145,
+  "items": 157,
   "by_topic": {
    "tooling": 24,
+   "research": 21,
    "fashion": 20,
-   "research": 16,
-   "ai-video": 12,
+   "ai-video": 17,
    "beauty": 12,
-   "retail": 10,
+   "retail": 11,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 89,
-   "paper": 33,
+   "news": 91,
+   "paper": 43,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 102,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-15T06:07:10+00:00",
+ "updated_at": "2026-12-15T07:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
