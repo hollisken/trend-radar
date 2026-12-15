@@ -3,6 +3,29 @@
  "date": "2026-12-15",
  "items": [
   {
+   "id": "51c5909ed9e3ace8",
+   "title": "Tyrese Haliburton Lights Up the Dark With the PUMA Hali 2 \"Night Vision\"",
+   "url": "https://hypebeast.com/2026/12/puma-x-tyrese-haliburton-puma-hali-2-collab-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-15T10:52:30+00:00",
+   "summary": "Name: PUMA Hali 2 Night VisionColorway: Black/GreenSKU: TBCMSRP: $130 USDRelease Date: December 18Where to Buy: PUMA, Dick’s Sporting Goods, Champs, Foot LockerPUMA and Tyrese Haliburton are expanding the Hali 2 lineup with the \"Night Vision\" colorway. Continuing the…",
+   "topics": [],
+   "retrieved_at": "2026-12-15T11:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-15T11:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "c8e8141caf866a28",
    "title": "Don Toliver’s 'Nitrous' Debuts at No. 1 on the Billboard 200 for His Second Chart-Topper of 2026",
    "url": "https://hypebeast.com/2026/12/don-toliver-nitrous-debuts-no-1-billboard-200-his-second-chart-topper-2026",
@@ -5360,9 +5383,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2110,
-   "runs": 10,
-   "items_run": 90
+   "elapsed_ms": 15272,
+   "runs": 11,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -5370,9 +5393,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3527,
-   "runs": 10,
-   "items_run": 135
+   "elapsed_ms": 14454,
+   "runs": 11,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -5380,9 +5403,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2131,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2274,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
@@ -5390,9 +5413,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1727,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2050,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -5400,9 +5423,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7048,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 6617,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -5410,9 +5433,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1078,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1065,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -5420,9 +5443,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1684,
-   "runs": 10,
-   "items_run": 192
+   "elapsed_ms": 1698,
+   "runs": 11,
+   "items_run": 212
   },
   {
    "id": "retaildive",
@@ -5430,9 +5453,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1066,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1064,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -5440,13 +5463,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1049,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 179,
+  "items": 180,
   "by_topic": {
    "fashion": 25,
    "tooling": 25,
@@ -5457,14 +5480,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 109,
+   "news": 110,
    "paper": 46,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-15T10:07:07+00:00",
+ "updated_at": "2026-12-15T11:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
