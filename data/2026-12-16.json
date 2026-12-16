@@ -3,6 +3,41 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "b3d0d82990e38b0c",
+   "title": "Crocs Scrubs ‘Bio-Circular’ Clog Claim After Watchdog Challenge",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/crocs-bio-circular-action-speaks-louder-complaint-1239500871",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-16T00:22:41+00:00",
+   "summary": "The shoemaker swapped its 25 percent claim for a recycled-content certification as a watchdog filed a Dutch ad complaint, arguing mass balance misleads shoppers.",
+   "topics": [
+    {
+     "name": "sustainability",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-16T01:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T01:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T01:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "06c8f5772b3091e8",
    "title": "Amazon’s 30-Minute Delivery Service Spreads to 300+ US Cities",
    "url": "https://wwd.com/sourcing-journal/logistics/amazon-now-30-minute-delivery-300-us-cities-same-day-shipping-1239500813",
@@ -3288,9 +3323,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2086,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2428,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
@@ -3298,9 +3333,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3489,
-   "runs": 1,
-   "items_run": 15
+   "elapsed_ms": 3587,
+   "runs": 2,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3308,9 +3343,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2906,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2959,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_tryon",
@@ -3318,9 +3353,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1518,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1587,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_video",
@@ -3328,9 +3363,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6972,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 6938,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "glossy",
@@ -3338,9 +3373,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1071,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1093,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "hypebeast",
@@ -3348,9 +3383,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1516,
-   "runs": 1,
-   "items_run": 18
+   "elapsed_ms": 1395,
+   "runs": 2,
+   "items_run": 36
   },
   {
    "id": "retaildive",
@@ -3358,9 +3393,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1077,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "wwd",
@@ -3368,30 +3403,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1051,
+   "runs": 2,
+   "items_run": 20
   }
  ],
  "stats": {
-  "items": 109,
+  "items": 110,
   "by_topic": {
    "tooling": 20,
    "fashion": 16,
    "research": 14,
    "ai-video": 8,
    "beauty": 6,
-   "retail": 5
+   "retail": 5,
+   "sustainability": 1
   },
   "by_kind": {
-   "news": 64,
+   "news": 65,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 0,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-16T00:07:08+00:00",
+ "updated_at": "2026-12-16T01:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
