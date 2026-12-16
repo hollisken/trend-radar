@@ -3,6 +3,29 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "c2ddce226844688e",
+   "title": "Watch Greta Gerwig Bring C. S. Lewis’s Origin Story to Life in the Official Trailer for 'Narnia: The Magician’s Nephew'",
+   "url": "https://hypebeast.com/2026/12/netflix-narnia-the-magicians-nephew-official-trailer-greta-gerwig-daniel-craig-meryl-streep-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-16T01:20:57+00:00",
+   "summary": "Summary The official trailer has arrived for Academy Award-nominated filmmaker Greta Gerwig’s first-ever screen adaptation of C. S. Lewis’s 'Narnia: The Magician’s Nephew'The story follows Digory Kirke and Polly Plummer as Uncle Andrew’s reckless experiments with magic rings…",
+   "topics": [],
+   "retrieved_at": "2026-12-16T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T02:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "b3d0d82990e38b0c",
    "title": "Crocs Scrubs ‘Bio-Circular’ Clog Claim After Watchdog Challenge",
    "url": "https://wwd.com/footwear-news/shoe-industry-news/crocs-bio-circular-action-speaks-louder-complaint-1239500871",
@@ -3323,9 +3346,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2428,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2105,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3333,9 +3356,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3587,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 3476,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3343,9 +3366,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2959,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 3039,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3353,9 +3376,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1587,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1698,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3363,9 +3386,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6938,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6818,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3373,9 +3396,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1093,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1087,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3383,9 +3406,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1395,
-   "runs": 2,
-   "items_run": 36
+   "elapsed_ms": 1730,
+   "runs": 3,
+   "items_run": 54
   },
   {
    "id": "retaildive",
@@ -3393,9 +3416,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1077,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1086,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3403,13 +3426,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1050,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 110,
+  "items": 111,
   "by_topic": {
    "tooling": 20,
    "fashion": 16,
@@ -3420,7 +3443,7 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 65,
+   "news": 66,
    "paper": 25,
    "repo": 20
   },
@@ -3428,6 +3451,6 @@
   "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-16T01:07:09+00:00",
+ "updated_at": "2026-12-16T02:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
