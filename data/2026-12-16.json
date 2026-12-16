@@ -3,6 +3,29 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "994410ea68692b11",
+   "title": "EXCLUSIVE: Kering Beefs Up Public Affairs Dept. in Italy",
+   "url": "https://wwd.com/business-news/human-resources/kering-italy-corporate-communications-hire-1239498653",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T06:00:00+00:00",
+   "summary": "The French group has recruited OTB executive Marita Spera as senior director, public affairs and corporate communications, effective Jan. 7, 2027.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T06:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "9494dd673d2d911f",
    "title": "ModaResa Opens Its Market Week Scheduling Tool to Buyers",
    "url": "https://wwd.com/fashion-news/fashion-scoops/modaresa-market-week-scheduling-app-buyers-1239498854",
@@ -91,6 +114,34 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-16T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d97ed21b0e93ea96",
+   "title": "Doctor Doom Is Coming for Your 'Magic: The Gathering' Deck in Secret Lair x Marvel's \"Doomsdrop\"",
+   "url": "https://hypebeast.com/2026/12/secret-lair-marvel-doctor-doom-doomsday-magic-the-gathering-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-16T04:45:39+00:00",
+   "summary": "Summary Secret Lair's Doomsdrop is a three-part Marvel release built around Doctor Doom and timed to his arrival in theatersThe Will of Doom and Bound by Fate pack in Necropotence, Wrath of God and a renamed Praetor's GraspA Squirrel Girl pack joins the takeover with a…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-16T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T06:07:08+00:00"
     }
    ]
   },
@@ -3909,9 +3960,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2647,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2082,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -3919,9 +3970,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3312,
-   "runs": 6,
-   "items_run": 90
+   "elapsed_ms": 3485,
+   "runs": 7,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -3929,9 +3980,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2766,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2251,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -3939,9 +3990,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1625,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1532,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -3949,9 +4000,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6904,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 7009,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -3959,9 +4010,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1072,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -3969,9 +4020,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1392,
-   "runs": 6,
-   "items_run": 108
+   "elapsed_ms": 1411,
+   "runs": 7,
+   "items_run": 126
   },
   {
    "id": "retaildive",
@@ -3979,9 +4030,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1106,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -3989,15 +4040,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1071,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1062,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 130,
+  "items": 132,
   "by_topic": {
-   "tooling": 20,
+   "tooling": 21,
    "fashion": 18,
    "research": 17,
    "ai-video": 12,
@@ -4006,14 +4057,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 78,
+   "news": 80,
    "paper": 32,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 100,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-16T05:07:10+00:00",
+ "updated_at": "2026-12-16T06:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
