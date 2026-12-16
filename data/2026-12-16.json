@@ -3,6 +3,57 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "966e2b7b5414365c",
+   "title": "Op-Ed: From Route Optimization to Autonomous Routing, What Comes Next for Retailers?",
+   "url": "https://wwd.com/sourcing-journal/logistics/op-ed-from-route-optimization-to-autonomous-routing-what-comes-next-for-retailers-ortec-1239497029",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T15:00:00+00:00",
+   "summary": "Retail delivery has become a margin problem as much as a service problem.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-16T15:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T15:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5a260c804c8c04d8",
+   "title": "Trust in Claims Is Flagging. Here’s How Brands and Suppliers Can Rebuild Confidence",
+   "url": "https://wwd.com/sourcing-journal/sustainability/rebuilding-trust-boosting-transparency-in-fashion-claims-1239464121",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T15:00:00+00:00",
+   "summary": "Oritain, which specializes in forensic origin verification, recently launched its membership program that focuses on programmatic verification.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T15:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T15:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "ccf72bd4d1e9db16",
    "title": "Gen Z’s Shopping Habits Reveal a Divide Between Basics and Temu",
    "url": "https://wwd.com/sourcing-journal/sj-denim/gen-z-shopping-habits-divide-between-basics-temu-1239499253",
@@ -4881,22 +4932,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17086,
-   "runs": 15,
-   "items_run": 130
+   "error": "",
+   "elapsed_ms": 6845,
+   "runs": 16,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 2230,
-   "runs": 15,
-   "items_run": 195
+   "error": "",
+   "elapsed_ms": 2465,
+   "runs": 16,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -4904,9 +4955,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2978,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2342,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -4914,9 +4965,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1699,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1673,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -4924,9 +4975,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7124,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 6973,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -4934,9 +4985,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1111,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -4944,9 +4995,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1471,
-   "runs": 15,
-   "items_run": 282
+   "elapsed_ms": 1567,
+   "runs": 16,
+   "items_run": 302
   },
   {
    "id": "retaildive",
@@ -4954,9 +5005,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1096,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -4964,31 +5015,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1044,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1074,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 168,
+  "items": 170,
   "by_topic": {
    "fashion": 25,
    "tooling": 24,
    "research": 17,
    "ai-video": 12,
-   "retail": 9,
+   "retail": 10,
    "beauty": 6,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 114,
+   "news": 116,
    "paper": 32,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 86,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-16T14:07:15+00:00",
+ "updated_at": "2026-12-16T15:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
