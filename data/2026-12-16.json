@@ -3,6 +3,52 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "ef227c2adb10f211",
+   "title": "EXCLUSIVE: Alexander McQueen Opens New Flagship at 15 Old Bond Street in London",
+   "url": "https://wwd.com/business-news/retail/alexander-mcqueen-new-flagship-15-old-bond-street-london-1239501225",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T13:00:00+00:00",
+   "summary": "The store showcases British materials and craft, and highlights the brand's razor-sharp tailoring.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T13:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T13:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c9c2e3275095b372",
+   "title": "Here|After Market Launches New LA Denim Trade Show for 2027",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/here-after-market-launches-new-la-denim-trade-show-1239500894",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T13:00:00+00:00",
+   "summary": "The event will feature a cross-section of the denim supply chain.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T13:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T13:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "fb59d2ecb2cc7531",
    "title": "Guillermo Del Nogal Named Canada Goose’s Chief Commercial Officer",
    "url": "https://wwd.com/business-news/human-resources/guillermo-del-nogal-canada-goose-chief-commercial-officer-1239500527",
@@ -4734,22 +4780,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17101,
-   "runs": 13,
-   "items_run": 120
+   "error": "",
+   "elapsed_ms": 2083,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 2213,
-   "runs": 13,
-   "items_run": 180
+   "error": "",
+   "elapsed_ms": 3808,
+   "runs": 14,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -4757,9 +4803,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2085,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2214,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -4767,9 +4813,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1539,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1627,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -4777,9 +4823,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7044,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 7231,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -4787,9 +4833,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1062,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -4797,9 +4843,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1384,
-   "runs": 13,
-   "items_run": 242
+   "elapsed_ms": 1305,
+   "runs": 14,
+   "items_run": 262
   },
   {
    "id": "retaildive",
@@ -4807,9 +4853,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1098,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1085,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -4817,13 +4863,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1041,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 3110,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 162,
+  "items": 164,
   "by_topic": {
    "fashion": 25,
    "tooling": 24,
@@ -4834,14 +4880,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 108,
+   "news": 110,
    "paper": 32,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 87,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-16T12:07:10+00:00",
+ "updated_at": "2026-12-16T13:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
