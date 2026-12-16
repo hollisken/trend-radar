@@ -3,6 +3,133 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "72e7970d7e0647f8",
+   "title": "Organic Cotton Accelerator Reports Farm Profitability Growth Amid Certification Challenges",
+   "url": "https://wwd.com/sourcing-journal/sustainability/organic-cotton-accelerator-growth-certification-challenges-1239500868",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T16:00:00+00:00",
+   "summary": "Around 83,000 farmers participated in the OCA Farm Program during the 2025-2026 growing season,",
+   "topics": [],
+   "retrieved_at": "2026-12-16T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T16:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dcf7efb6b9bd2ee6",
+   "title": "The 9 Best Sneaker Collaborations of 2026, From Fashion Houses to Familiar Faces",
+   "url": "https://wwd.com/footwear-news/sneaker-news/the-best-sneaker-collaborations-of-2026-1239500820",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-16T15:58:30+00:00",
+   "summary": "From Celine's FNAA-winning Reebok Freestyle Lo to Taller de Rafa's ACG Air Max Goadome Low.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-16T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T16:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T16:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "55f231b6aff544c5",
+   "title": "Meghan Markle and Prince Harry’s 2026 Holiday Portrait Included a Sentimental Jewelry Piece",
+   "url": "https://wwd.com/pop-culture/celebrity-news/meghan-markle-prince-harry-christmas-card-photo-1239501268",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T15:43:34+00:00",
+   "summary": "The As Ever founder wore a necklace Prince Harry gifted to her for a past Mother's Day.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T16:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "00eb3a8d531f37b8",
+   "title": "Billie Eilish Debuts Bixie Cut Via Brother Finneas’ Instagram",
+   "url": "https://wwd.com/pop-culture/celebrity-news/billie-eilish-bixie-cut-trend-finneas-instagram-1239501495",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T15:36:43+00:00",
+   "summary": "The 24-year-old singer has cut her hair even shorter.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T16:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d8e62a246253d41f",
+   "title": "EXCLUSIVE: To Gain Market Share, Share of Voice Must Grow: Launchmetrics",
+   "url": "https://wwd.com/business-news/marketing-promotion/launchmetrics-market-share-miv-voice-correlation-study-1239501099",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T15:07:58+00:00",
+   "summary": "The data firm analyzed 50 mass and premium companies, and found a correlation between high visibility and business success.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T16:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "966e2b7b5414365c",
    "title": "Op-Ed: From Route Optimization to Autonomous Routing, What Comes Next for Retailers?",
    "url": "https://wwd.com/sourcing-journal/logistics/op-ed-from-route-optimization-to-autonomous-routing-what-comes-next-for-retailers-ortec-1239497029",
@@ -4935,9 +5062,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6845,
-   "runs": 16,
-   "items_run": 140
+   "elapsed_ms": 2136,
+   "runs": 17,
+   "items_run": 150
   },
   {
    "id": "arxiv_video",
@@ -4945,9 +5072,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2465,
-   "runs": 16,
-   "items_run": 210
+   "elapsed_ms": 3533,
+   "runs": 17,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -4955,9 +5082,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2342,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 3112,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -4965,9 +5092,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1673,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1615,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -4975,9 +5102,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6973,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 7043,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -4985,9 +5112,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1111,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1557,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -4995,9 +5122,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1567,
-   "runs": 16,
-   "items_run": 302
+   "elapsed_ms": 1685,
+   "runs": 17,
+   "items_run": 322
   },
   {
    "id": "retaildive",
@@ -5005,9 +5132,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1096,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1112,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -5015,15 +5142,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 3128,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 170,
+  "items": 175,
   "by_topic": {
-   "fashion": 25,
+   "fashion": 26,
    "tooling": 24,
    "research": 17,
    "ai-video": 12,
@@ -5032,14 +5159,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 116,
+   "news": 121,
    "paper": 32,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-16T15:07:10+00:00",
+ "updated_at": "2026-12-16T16:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
