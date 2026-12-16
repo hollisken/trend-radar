@@ -3,6 +3,89 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "b14325c5b76a0a69",
+   "title": "Levi’s Expands Tailor Shop Customization With New Back Tab Colorways",
+   "url": "https://hypebeast.com/2026/12/levis-expands-tailor-shop-customization-with-new-back-tab-colorways",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-16T06:35:52+00:00",
+   "summary": "Summary Levi’s has announced the arrival of new back tab colorways for its garment customization programWhile initial previews on Levi’s Japan social channels sparked speculation of a regional exclusive, the brand confirmed that bespoke services are offered worldwideGlobal…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-16T07:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T07:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9cee33577e3984e0",
+   "title": "The Nike KD 6 \"Christmas\" Makes Its Long-Awaited Return This December",
+   "url": "https://hypebeast.com/2026/12/nike-kd6-christmas-iq0145-600-light-crimson-green-glow-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-16T06:27:45+00:00",
+   "summary": "Name: Nike KD 6 “Christmas”Colorway: Light Crimson/Green GlowSKU: IQ0145-600MSRP: $135 USDRelease Date: December 26Where to Buy: NikeKevin Durant's coveted holiday silhouette is officially back, as Nike reaches into its 2013 archive to revive the beloved KD 6 \"Christmas.\"…",
+   "topics": [],
+   "retrieved_at": "2026-12-16T07:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T07:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0e34e0717e4b22a6",
+   "title": "Tokyo Drive Car Club Taps Outlaw Car Culture for Its FW26 Collection",
+   "url": "https://hypebeast.com/2026/12/tokyo-drive-car-club-fw26-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-16T06:00:49+00:00",
+   "summary": "Summary Tokyo Drive Car Club has unveiled its 2026 Autumn/Winter Collection comprising 11 total designs anchored by two distinct vintage distressing treatmentsSpanning T-shirts, thermal tops, sweatshirts, hoodies, and a varsity jacket, the lineup blends automotive photography…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-16T07:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T07:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "994410ea68692b11",
    "title": "EXCLUSIVE: Kering Beefs Up Public Affairs Dept. in Italy",
    "url": "https://wwd.com/business-news/human-resources/kering-italy-corporate-communications-hire-1239498653",
@@ -1272,6 +1355,45 @@
    "meta": {
     "authors": [
      "Xianpan Zhou"
+    ]
+   }
+  },
+  {
+   "id": "3c199d15a05ce509",
+   "title": "fgsdg7590-sys/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide",
+   "url": "https://github.com/fgsdg7590-sys/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide",
+   "publisher": "fgsdg7590-sys",
+   "kind": "repo",
+   "published_at": "2026-12-15T08:41:20+00:00",
+   "summary": "Alibaba unveiled its multimodal video generation model HappyWan and high-speed HappyWan Prime (Dec 12–14, 2026)—see how AI video creators, short-drama studios, and ad agencies cap credit-pack spend across global video engines with CoreGold.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-16T07:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-16T07:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 10,
+    "language": null,
+    "topics": [
+     "ai",
+     "coregold",
+     "happywan",
+     "saas",
+     "token"
     ]
    }
   },
@@ -3960,9 +4082,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2082,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2456,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "arxiv_video",
@@ -3970,9 +4092,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3485,
-   "runs": 7,
-   "items_run": 105
+   "elapsed_ms": 3456,
+   "runs": 8,
+   "items_run": 120
   },
   {
    "id": "footwearnews",
@@ -3980,9 +4102,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2251,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2115,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -3990,9 +4112,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1532,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1672,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -4000,9 +4122,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7009,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 6822,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -4010,9 +4132,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1051,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -4020,9 +4142,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1411,
-   "runs": 7,
-   "items_run": 126
+   "elapsed_ms": 1401,
+   "runs": 8,
+   "items_run": 144
   },
   {
    "id": "retaildive",
@@ -4030,9 +4152,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1106,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1058,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -4040,31 +4162,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1045,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 132,
+  "items": 136,
   "by_topic": {
-   "tooling": 21,
-   "fashion": 18,
+   "tooling": 22,
+   "fashion": 19,
    "research": 17,
    "ai-video": 12,
-   "retail": 7,
+   "retail": 8,
    "beauty": 6,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 80,
+   "news": 83,
    "paper": 32,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-16T06:07:08+00:00",
+ "updated_at": "2026-12-16T07:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
