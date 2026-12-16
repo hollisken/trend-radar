@@ -3,6 +3,150 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "0937a268f3f6c5c3",
+   "title": "Outdoor Retail Consolidation Continues With Sportsman’s Warehouse Sale",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/great-american-outdoors-sportsmans-warehouse-deal-antitrust-1239501594",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-16T21:05:02+00:00",
+   "summary": "Great American Outdoors Group and Sportsman's Warehouse resurrect their 2020 deal, but the merger could still face antitrust hiccups.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-16T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T21:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T21:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3f11edf5f0c52dfd",
+   "title": "Nike Turned Kobe Bryant’s New Christmas Sneakers Into Football Cleats",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-vapor-edge-kobe-6-coals-release-date-fq7645-001-1239502749",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-16T20:44:47+00:00",
+   "summary": "Find the full details on the Nike Vapor Edge Kobe 6 Coals release here.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T21:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T21:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9f5a3b8c0b3874be",
+   "title": "Destination XL Fate to Be Determined Monday",
+   "url": "https://wwd.com/menswear-news/mens-retail-business/destination-xl-fullbeauty-merger-shareholders-1239502730",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T20:39:27+00:00",
+   "summary": "The men's big and tall retailer's shareholders will vote for or against a merger with FullBeauty.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-16T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T21:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ff27fa9c2b2d8252",
+   "title": "How Florence Pugh Brought Empress Irulan’s Otherworldly Opulence to the ‘Dune: Part Three’ Press Tour",
+   "url": "https://wwd.com/pop-culture/celebrity-news/florence-pugh-dune-part-three-press-tour-style-1239502082",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T20:38:14+00:00",
+   "summary": "The actress’ looks were curated by stylist Rebecca Corbin-Murray and included custom designs by Robert Wun, Vivienne Westwood and Thom Browne.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T21:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fe1d8380313036da",
+   "title": "M&S Debuts Dedicated Fashion and Home Returns Hub",
+   "url": "https://wwd.com/sourcing-journal/logistics/marks-spencer-ms-returns-center-fashion-home-beauty-e-commerce-1239502741",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T20:28:39+00:00",
+   "summary": "The Sheffield, England facility is expected to halve the running cost per returned item as M&S pushes online toward 50 percent of fashion, home and beauty sales.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-16T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T21:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "c11982d730493796",
    "title": "Why Fashion Chooses Landfill Over Charity",
    "url": "https://wwd.com/sourcing-journal/sustainability/fashion-landfill-charity-vessel-1239502623",
@@ -5768,9 +5912,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2076,
-   "runs": 20,
-   "items_run": 180
+   "elapsed_ms": 2402,
+   "runs": 21,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -5778,9 +5922,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3521,
-   "runs": 20,
-   "items_run": 270
+   "elapsed_ms": 6267,
+   "runs": 21,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -5788,9 +5932,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2918,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2932,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -5798,9 +5942,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1683,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1644,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_video",
@@ -5808,9 +5952,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6849,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 7005,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "glossy",
@@ -5818,9 +5962,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1069,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -5828,9 +5972,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1577,
-   "runs": 20,
-   "items_run": 378
+   "elapsed_ms": 1934,
+   "runs": 21,
+   "items_run": 396
   },
   {
    "id": "retaildive",
@@ -5838,9 +5982,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1078,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1068,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -5848,31 +5992,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2849,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 3205,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 202,
+  "items": 207,
   "by_topic": {
-   "fashion": 31,
+   "fashion": 32,
    "tooling": 24,
+   "retail": 18,
    "research": 17,
-   "retail": 16,
    "ai-video": 12,
    "beauty": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 148,
+   "news": 153,
    "paper": 32,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 106,
+  "duplicates_in_run": 105,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-16T20:07:08+00:00",
+ "updated_at": "2026-12-16T21:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
