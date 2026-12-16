@@ -3,6 +3,62 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "d6c58f050c30f31f",
+   "title": "First Look at the Undefeated x Air Jordan 5 Golf \"Moon Fossil\"",
+   "url": "https://hypebeast.com/2026/12/aundefeated-air-jordan-5-golf-moon-fossil-ju5470-001-first-look-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-16T02:38:53+00:00",
+   "summary": "Summary Undefeated and Jordan Brand are expanding their 2027 lineup with the collaborative Air Jordan 5 Golf \"Moon Fossil\"The course-ready silhouette features a textured brown suede upper, yellowed midsoles, co-branded heel tabs, and an icy blue spiked outsolePriced at $220 USD…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-16T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T03:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8d044571c27692e6",
+   "title": "Nike Readies the Kobe Air Force 1 Low Protro \"Coals\" With Lenticular Snakeskin",
+   "url": "https://hypebeast.com/2026/12/nike-kobe-air-force-1-low-protro-coals-iv4920-001-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-16T02:05:51+00:00",
+   "summary": "Summary Nike is releasing the Kobe Air Force 1 Low Protro \"Coals\" on December 15, 2026, ahead of the matching Kobe 6 Protro on Christmas DayInspired by Kobe Bryant’s intense Christmas Day mentality, the sneaker features a color-shifting lenticular snakeskin upper with Venom…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-16T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T03:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "c2ddce226844688e",
    "title": "Watch Greta Gerwig Bring C. S. Lewis’s Origin Story to Life in the Official Trailer for 'Narnia: The Magician’s Nephew'",
    "url": "https://hypebeast.com/2026/12/netflix-narnia-the-magicians-nephew-official-trailer-greta-gerwig-daniel-craig-meryl-streep-release-info",
@@ -814,6 +870,39 @@
    ]
   },
   {
+   "id": "0a6f89f6095479b4",
+   "title": "Benchmarking Video Reward Models Against Human Preference",
+   "url": "http://arxiv.org/abs/2612.24019v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-15T08:42:51+00:00",
+   "summary": "Reinforcement learning (RL) post-training for video generation relies heavily on automatic reward models, yet their ability to recover human preference rankings across modern generators and how they compare with frontier multimodal LLMs (MLLMs) remains poorly understood. We…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-16T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-16T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xianpan Zhou"
+    ]
+   }
+  },
+  {
    "id": "355b0c5d197e9373",
    "title": "The Nike Air Foamposite Pro \"Dr. Doom\" Is Back to Rule the ‘Avengers: Doomsday’ Release Day",
    "url": "https://hypebeast.com/2026/12/nike-air-foamposite-pro-dr-doom-hf0794-003-2026-release-info",
@@ -1082,6 +1171,84 @@
    ]
   },
   {
+   "id": "c6cf30f2d3b26f13",
+   "title": "ReliMVTON: Multi-View Virtual Try-On via Target-Conditioned View Reliability",
+   "url": "http://arxiv.org/abs/2612.23853v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-15T06:37:04+00:00",
+   "summary": "Recent diffusion-based virtual try-on methods have made rapid progress, yet they still rely on restrictive garment inputs: a single frontal image or, at most, a predefined front-back pair. These settings fall short in realistic multi-view scenarios, where garment views can be…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-16T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-16T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Quyen Nguyen Duc",
+     "Phuong Dam",
+     "Minh Son Hoang"
+    ]
+   }
+  },
+  {
+   "id": "ed04437558e8d398",
+   "title": "CineMuse: Learning Cinematic Language from References for Multi-Shot Video Creation",
+   "url": "http://arxiv.org/abs/2612.23824v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-15T06:14:12+00:00",
+   "summary": "Cinematic multi-shot video generation requires both holistic control over cinematic language and versatile support for diverse creation modes. Existing methods largely rely on textual prompts or condition-specific modules, making it difficult to convey complex directorial intent…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-16T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-16T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Chubin Chen",
+     "Yang Jin",
+     "Kaixing Yang"
+    ]
+   }
+  },
+  {
    "id": "49e00fda66498fa9",
    "title": "USA Fencing is courting luxury brands ahead of the 2028 Olympics",
    "url": "https://www.glossy.co/fashion/usa-fencing-luxury-brands-2028-olympics",
@@ -1136,6 +1303,80 @@
      "retrieved_at": "2026-12-16T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "62407a4902f2217d",
+   "title": "MOSAICache: Heterogeneous Memory for Long-Video Generation",
+   "url": "http://arxiv.org/abs/2612.23678v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-15T03:59:52+00:00",
+   "summary": "Autoregressive video generation relies on past frames to keep a scene coherent as the video grows. Under a fixed memory budget, however, retaining full-resolution history leaves room for only a few moments, while compressing every frame loses visual detail. We observe that…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-16T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-16T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Suyang Hou",
+     "Rui Zhao",
+     "Binyan Chen"
+    ]
+   }
+  },
+  {
+   "id": "d4120a2bc9b138be",
+   "title": "SemiColon: Learning Colonoscopy Geometry and Materials from Rendered Supervision",
+   "url": "http://arxiv.org/abs/2612.23533v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-15T01:21:31+00:00",
+   "summary": "Existing geometry foundation models carry priors from natural scenes that transfer poorly to the colon, but real colonoscopy video lacks the ground-truth labels needed to adapt them. We present SemiColon, a synthetic data pipeline that produces colonoscopy video with both…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-16T03:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-16T03:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Romain Hardy",
+     "Lucia Morris",
+     "Andrea Dunn Beltran"
+    ]
+   }
   },
   {
    "id": "6fd87c4f220d7dbc",
@@ -3346,9 +3587,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2105,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2787,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3356,9 +3597,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3476,
-   "runs": 3,
-   "items_run": 45
+   "elapsed_ms": 3593,
+   "runs": 4,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3366,9 +3607,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3039,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2108,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3376,9 +3617,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1698,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1556,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3386,9 +3627,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6818,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 6904,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3396,9 +3637,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1087,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1058,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3406,9 +3647,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1730,
-   "runs": 3,
-   "items_run": 54
+   "elapsed_ms": 1959,
+   "runs": 4,
+   "items_run": 72
   },
   {
    "id": "retaildive",
@@ -3416,9 +3657,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1086,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1095,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3426,31 +3667,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1049,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 111,
+  "items": 118,
   "by_topic": {
    "tooling": 20,
+   "research": 17,
    "fashion": 16,
-   "research": 14,
-   "ai-video": 8,
+   "ai-video": 10,
+   "retail": 7,
    "beauty": 6,
-   "retail": 5,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 66,
-   "paper": 25,
+   "news": 68,
+   "paper": 30,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 101,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-16T02:07:09+00:00",
+ "updated_at": "2026-12-16T03:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
