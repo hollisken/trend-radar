@@ -3,6 +3,121 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "c77a429938bd0c24",
+   "title": "Scotty James Codesigns Snowboard-Aimed Capsule for K-Way",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/scotty-james-snowboard-capsule-k-way-1239498561",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T11:00:00+00:00",
+   "summary": "This is the second collection developed by the brand with the Australian snowboarder, one of its ambassadors.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T11:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T11:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "44e59b98e0b18548",
+   "title": "Hot Wheels’s New Silver Series Lineup Is Worth Every Gold Ring",
+   "url": "https://hypebeast.com/2026/12/hot-wheels-silver-series-sonic-the-hedgehog-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-16T10:03:01+00:00",
+   "summary": "Summary Hot Wheels unveils the 2027 Sonic the Hedgehog Silver Series.The five-car lineup features custom character castings, illustrated cards, and Japanese katakana graphics.An official release date and retail pricing remain to be determined. Hot Wheels is officially teaming up…",
+   "topics": [],
+   "retrieved_at": "2026-12-16T11:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T11:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5079431477aeacd6",
+   "title": "Mercedes-AMG Proves Electric SUVs Can Still Have a Pulse With the GLC 53",
+   "url": "https://hypebeast.com/2026/12/mercedes-amg-glc-53-4matic-electric-suv-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-16T10:02:45+00:00",
+   "summary": "Summary Mercedes-AMG debuts the all-electric GLC 53 SUV with 671 horsepower.AMGFORCE Sport+ mode pairs a 3.3-second sprint with simulated six-cylinder sound.The battery provides 372 miles of range and adds 159 miles in 10 minutes. Mercedes-AMG is officially bringing its…",
+   "topics": [],
+   "retrieved_at": "2026-12-16T11:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T11:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7d87d055fb5aeaa1",
+   "title": "Bentley Brings Concert-Hall Acoustics and Champagne Gold Trim to the Flying Spur",
+   "url": "https://hypebeast.com/2026/12/bentley-flying-spur-virtuoso-by-mulliner-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-16T10:02:32+00:00",
+   "summary": "Summary Bentley brings the Virtuoso Collection to the Flying Spur with a 21-speaker Naim audio setup.Three music-driven themes: Soprano, Tenor, and Bass, paired with sound-wave stitching and Champagne Gold accents.Buyers can also work with Mulliner on custom commissions for…",
+   "topics": [],
+   "retrieved_at": "2026-12-16T11:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T11:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "304c26a72545761e",
+   "title": "James Harden's 11th Signature Shoe Gets a Lunar New Year Makeover",
+   "url": "https://hypebeast.com/2026/12/adidas-harden-vol-11-year-of-the-goat-lb3188-jade-black-red-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-16T10:01:27+00:00",
+   "summary": "Name: adidas Harden Vol. 11 “Year of the Goat”Colorway: Jade/Black-RedSKU: LB3188MSRP: $160 USDRelease Date: December 2026Where to Buy: adidasadidas is officially stepping into the Lunar New Year 2027 lineup, debuting the all-new adidas Harden Vol. 11 \"Year of the Goat.\"…",
+   "topics": [],
+   "retrieved_at": "2026-12-16T11:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T11:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "7bf09654638eaa25",
    "title": "EXCLUSIVE: You Can See Everything, Burberry Takes Its 170-Year Archive to Shanghai",
    "url": "https://wwd.com/fashion-news/fashion-features/burberry-shanghai-ever-forward-exhibition-1239498222",
@@ -4599,9 +4714,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2391,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2094,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
@@ -4609,9 +4724,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3536,
-   "runs": 11,
-   "items_run": 165
+   "elapsed_ms": 3467,
+   "runs": 12,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -4619,9 +4734,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2091,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2224,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -4629,9 +4744,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1710,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1558,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -4639,9 +4754,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6917,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 7056,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -4649,9 +4764,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1058,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -4659,9 +4774,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1298,
-   "runs": 11,
-   "items_run": 202
+   "elapsed_ms": 1373,
+   "runs": 12,
+   "items_run": 222
   },
   {
    "id": "retaildive",
@@ -4669,9 +4784,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1090,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -4679,13 +4794,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1043,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 156,
+  "items": 161,
   "by_topic": {
    "fashion": 25,
    "tooling": 24,
@@ -4696,14 +4811,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 102,
+   "news": 107,
    "paper": 32,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 106,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-16T10:07:08+00:00",
+ "updated_at": "2026-12-16T11:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
