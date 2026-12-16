@@ -3,6 +3,189 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "d93b8a9d2d685a73",
+   "title": "Another Shot at JJJJound’s Sold-out Black and Tan New Balance 990v3 Is Coming Before Christmas",
+   "url": "https://wwd.com/footwear-news/sneaker-news/jjjjound-new-balance-990v3-tan-release-date-u9904d8-1239502798",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-16T21:58:03+00:00",
+   "summary": "The sneaker with an all-suede upper previously released in October.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T22:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T22:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5dba63a779a84721",
+   "title": "Johnston & Murphy Puts a Spotlight on Houston With 5 New Store Openings",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/johnston-murphy-houston-texas-store-openings-2026-1239502906",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-16T21:40:24+00:00",
+   "summary": "Part of this expansion in the area is the opening of a third location at George Bush Intercontinental Airport.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-16T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T22:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T22:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4667cc49ab48270d",
+   "title": "These Chic Amazon Hostess Gifts Will Arrive Before Christmas (and Look Anything but Last-Minute)",
+   "url": "https://wwd.com/shop/shop-home/best-last-minute-amazon-hostess-gifts-christmas-2026-1239502679",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T21:38:45+00:00",
+   "summary": "A little something for the consummate entertainer, the tablescape enthusiast, and the friend who insists on hosting every holiday.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T22:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3597daa1a18478c6",
+   "title": "Joyce F. Brown Appointed President Emeritus of Fashion Institute of Technology",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/joyce-f-brown-president-emeritus-fashion-institute-of-technology-1239502833",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T21:29:31+00:00",
+   "summary": "The distinction recognizes Brown's 27 years of service as president of FIT and her distinguished career in public higher education.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-16T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T22:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8784019cb3222a34",
+   "title": "zekiyeilman/Multi-View-Size-Aware-Virtual-Try-On-System",
+   "url": "https://github.com/zekiyeilman/Multi-View-Size-Aware-Virtual-Try-On-System",
+   "publisher": "zekiyeilman",
+   "kind": "repo",
+   "published_at": "2026-12-16T21:17:21+00:00",
+   "summary": "AnthroVTON: Multi-View Size-Aware Virtual Try-On via Biometric Calibration and Physics-Based Fit Estimation",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-16T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-16T22:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": null,
+    "topics": [
+     "computer-vision",
+     "diffusion",
+     "fashion-tech",
+     "size-recommendation",
+     "virtual-try-on"
+    ]
+   }
+  },
+  {
+   "id": "fed9c801cecfa438",
+   "title": "The British Fashion Council, King’s Foundation Unveil Free Studio Space for Emerging Designers",
+   "url": "https://wwd.com/fashion-news/fashion-features/bfc-kings-foundation-free-studio-space-designers-london-1239502595",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T21:10:24+00:00",
+   "summary": "The east London studio marks the first phase of the BFC’s Fashion House initiative, part of the organization’s 2030 strategy and its ongoing support for emerging talent.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-16T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T22:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "0937a268f3f6c5c3",
    "title": "Outdoor Retail Consolidation Continues With Sportsman’s Warehouse Sale",
    "url": "https://wwd.com/footwear-news/shoe-industry-news/great-american-outdoors-sportsmans-warehouse-deal-antitrust-1239501594",
@@ -34,6 +217,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-16T21:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1b003397d44a3f1b",
+   "title": "Pentland Brands Acquires Huntington Beach, Calif.-Based Jolyn Swimwear and Activewear",
+   "url": "https://wwd.com/business-news/mergers-acquisitions/pentland-brands-acquires-jolyn-swimwear-activewear-1239501958",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T21:00:49+00:00",
+   "summary": "Pentland Brands owns and manages a portfolio of sports, outdoor and fashion brands including Speedo, Berghaus, Canterbury and Ellesse.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T22:07:09+00:00"
     }
    ]
   },
@@ -5912,9 +6118,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2402,
-   "runs": 21,
-   "items_run": 190
+   "elapsed_ms": 2397,
+   "runs": 22,
+   "items_run": 200
   },
   {
    "id": "arxiv_video",
@@ -5922,9 +6128,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 6267,
-   "runs": 21,
-   "items_run": 285
+   "elapsed_ms": 3183,
+   "runs": 22,
+   "items_run": 300
   },
   {
    "id": "footwearnews",
@@ -5932,9 +6138,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2932,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2674,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -5942,9 +6148,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1644,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1466,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -5952,9 +6158,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7005,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 7039,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "glossy",
@@ -5962,9 +6168,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1051,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -5972,9 +6178,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1934,
-   "runs": 21,
-   "items_run": 396
+   "elapsed_ms": 1919,
+   "runs": 22,
+   "items_run": 414
   },
   {
    "id": "retaildive",
@@ -5982,9 +6188,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1063,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -5992,31 +6198,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3205,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1041,
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 207,
+  "items": 214,
   "by_topic": {
-   "fashion": 32,
-   "tooling": 24,
-   "retail": 18,
+   "fashion": 34,
+   "tooling": 25,
+   "retail": 19,
    "research": 17,
    "ai-video": 12,
    "beauty": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 153,
+   "news": 159,
    "paper": 32,
-   "repo": 22
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 105,
+  "duplicates_in_run": 102,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-16T21:07:08+00:00",
+ "updated_at": "2026-12-16T22:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
