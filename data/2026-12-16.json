@@ -3,6 +3,29 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "fb59d2ecb2cc7531",
+   "title": "Guillermo Del Nogal Named Canada Goose’s Chief Commercial Officer",
+   "url": "https://wwd.com/business-news/human-resources/guillermo-del-nogal-canada-goose-chief-commercial-officer-1239500527",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T12:00:00+00:00",
+   "summary": "Carrie Baker decided to step down after 15 years with the company.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T12:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T12:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "c77a429938bd0c24",
    "title": "Scotty James Codesigns Snowboard-Aimed Capsule for K-Way",
    "url": "https://wwd.com/fashion-news/fashion-scoops/scotty-james-snowboard-capsule-k-way-1239498561",
@@ -4711,21 +4734,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2094,
-   "runs": 12,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17101,
+   "runs": 13,
    "items_run": 120
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3467,
-   "runs": 12,
+   "error": "http_429",
+   "elapsed_ms": 2213,
+   "runs": 13,
    "items_run": 180
   },
   {
@@ -4734,9 +4757,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2224,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2085,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_tryon",
@@ -4744,9 +4767,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1558,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1539,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -4754,9 +4777,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7056,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 7044,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -4764,9 +4787,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1050,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "hypebeast",
@@ -4774,9 +4797,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1373,
-   "runs": 12,
-   "items_run": 222
+   "elapsed_ms": 1384,
+   "runs": 13,
+   "items_run": 242
   },
   {
    "id": "retaildive",
@@ -4784,9 +4807,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1090,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1098,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "wwd",
@@ -4794,13 +4817,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1043,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1041,
+   "runs": 13,
+   "items_run": 130
   }
  ],
  "stats": {
-  "items": 161,
+  "items": 162,
   "by_topic": {
    "fashion": 25,
    "tooling": 24,
@@ -4811,14 +4834,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 107,
+   "news": 108,
    "paper": 32,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 87,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-16T11:07:07+00:00",
+ "updated_at": "2026-12-16T12:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
