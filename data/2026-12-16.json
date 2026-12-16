@@ -3,6 +3,107 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "ccf72bd4d1e9db16",
+   "title": "Gen Z’s Shopping Habits Reveal a Divide Between Basics and Temu",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/gen-z-shopping-habits-divide-between-basics-temu-1239499253",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T14:00:00+00:00",
+   "summary": "The cohort is also more likely to purchase products through social commerce platforms.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T14:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T14:07:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b57d7f6ef77baaf7",
+   "title": "Max Mara Pre-Fall 2027: Black (and White) Doves",
+   "url": "https://wwd.com/runway/pre-fall-2027/milan/max-mara/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T14:00:00+00:00",
+   "summary": "Ian Griffiths looked at London’s bustling social life and its elite of Max Mara muses for this focused, black-and-white collection.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T14:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T14:07:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d9bfa3efe1d6a125",
+   "title": "8 Drops You Don't Want to Miss This Week",
+   "url": "https://hypebeast.com/2026/12/best-drops-december-week-3-palace-skateboards-kith-columbia",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-16T13:30:16+00:00",
+   "summary": "With another week upon us, we have yet another installment of our product drops series.This week’s lineup kicks off with a triple dose of Palace Skateboards, starting with a Japan-exclusive capsule alongside THE NORTH FACE Purple Label, followed by a darts-inspired collaboration…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-16T14:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T14:07:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a4fe15d96a230392",
+   "title": "Hublot's Big Bang Winter Returns in Two Limited Editions",
+   "url": "https://hypebeast.com/2026/12/hublot-big-bang-original-winter-ceramic-sapphire-431-hxj-4290-vr-big-bang-winter-ceramic-sapphire-485-hxj-4290-vr-limited-editions-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-16T13:00:01+00:00",
+   "summary": "Summary Hublot revives its Big Bang Winter with white ceramic cases and sapphire bezels.A snowflake-shaped rotor set with crystallized osmium sparkles through each caseback.The 43mm chronograph and 33mm automatic are each limited to 100 pieces. Hublot has unveiled two frosty…",
+   "topics": [],
+   "retrieved_at": "2026-12-16T14:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T14:07:15+00:00"
+    }
+   ]
+  },
+  {
    "id": "ef227c2adb10f211",
    "title": "EXCLUSIVE: Alexander McQueen Opens New Flagship at 15 Old Bond Street in London",
    "url": "https://wwd.com/business-news/retail/alexander-mcqueen-new-flagship-15-old-bond-street-london-1239501225",
@@ -4780,21 +4881,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2083,
-   "runs": 14,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17086,
+   "runs": 15,
    "items_run": 130
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3808,
-   "runs": 14,
+   "error": "http_429",
+   "elapsed_ms": 2230,
+   "runs": 15,
    "items_run": 195
   },
   {
@@ -4803,9 +4904,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2214,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2978,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -4813,9 +4914,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1627,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1699,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -4823,9 +4924,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7231,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 7124,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -4833,9 +4934,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1056,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -4843,9 +4944,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1305,
-   "runs": 14,
-   "items_run": 262
+   "elapsed_ms": 1471,
+   "runs": 15,
+   "items_run": 282
   },
   {
    "id": "retaildive",
@@ -4853,9 +4954,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1058,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -4863,31 +4964,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3110,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1044,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 164,
+  "items": 168,
   "by_topic": {
    "fashion": 25,
    "tooling": 24,
    "research": 17,
    "ai-video": 12,
-   "retail": 8,
+   "retail": 9,
    "beauty": 6,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 110,
+   "news": 114,
    "paper": 32,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 86,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-16T13:07:08+00:00",
+ "updated_at": "2026-12-16T14:07:15+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
