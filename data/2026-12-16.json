@@ -3,6 +3,61 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "2b01694036501f09",
+   "title": "Ishod Wair Offers a First Look at the Nike SB Ishod 3",
+   "url": "https://hypebeast.com/2026/12/ishod-wair-first-look-nike-sb-ishod-3",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-16T03:33:08+00:00",
+   "summary": "Summary Ishod Wair has revealed a first glimpse of his third signature skate shoe, the Nike SB Ishod 3The silhouette removes the SB Ishod 2’s exposed Air units in favor of a drop-in midsole and an early 2000s Zoom FC-inspired designFeaturing a perforated leather upper, Jewel…",
+   "topics": [],
+   "retrieved_at": "2026-12-16T04:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T04:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "647846e5b3577c37",
+   "title": "Kappa Celebrates Fédération Française de Ski Partnership With Three-Day Val d’Isère Showcas",
+   "url": "https://hypebeast.com/2026/12/kappa-celebrates-federation-francaise-de-ski-partnership-three-day-val-disere-showcase-ffs-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-16T03:05:40+00:00",
+   "summary": "Summary Kappa celebrated its eight-year partnership with the Fédération Française de Ski during a three-day Alpine Ski World Cup event in Val d’Isère from December 11 to 13, 2026The brand presented its first official 2026/27 Kappa x FFS collection, featuring tricolore-inspired…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-16T04:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T04:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "d6c58f050c30f31f",
    "title": "First Look at the Undefeated x Air Jordan 5 Golf \"Moon Fossil\"",
    "url": "https://hypebeast.com/2026/12/aundefeated-air-jordan-5-golf-moon-fossil-ju5470-001-first-look-release-info",
@@ -3587,9 +3642,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2787,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2098,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
@@ -3597,9 +3652,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3593,
-   "runs": 4,
-   "items_run": 60
+   "elapsed_ms": 3472,
+   "runs": 5,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3607,9 +3662,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2108,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2246,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3617,9 +3672,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1556,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1544,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3627,9 +3682,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6904,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 7454,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3637,9 +3692,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1081,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3647,9 +3702,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1959,
-   "runs": 4,
-   "items_run": 72
+   "elapsed_ms": 1717,
+   "runs": 5,
+   "items_run": 90
   },
   {
    "id": "retaildive",
@@ -3657,9 +3712,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1095,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1068,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3667,31 +3722,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2809,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 118,
+  "items": 120,
   "by_topic": {
    "tooling": 20,
+   "fashion": 17,
    "research": 17,
-   "fashion": 16,
    "ai-video": 10,
    "retail": 7,
    "beauty": 6,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 68,
+   "news": 70,
    "paper": 30,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 101,
+  "duplicates_in_run": 106,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-16T03:07:08+00:00",
+ "updated_at": "2026-12-16T04:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
