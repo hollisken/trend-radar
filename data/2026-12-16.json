@@ -3,6 +3,34 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "40e50d51bfedc350",
+   "title": "The Luxury Collection Opens HOTEL THE MITSUI HAKONE Amid Forests and Thermal Springs",
+   "url": "https://hypebeast.com/2026/12/the-luxury-collection-opens-hotel-the-mitsui-hakone-amid-forests-thermal-springs-japan-travel-destination-vacation-spot-revealed",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-16T07:00:51+00:00",
+   "summary": "Summary The Luxury Collection has debuted in Hakone, Japan, with the opening of the 126-room HOTEL THE MITSUI HAKONE, a Luxury Collection Hotel & SpaDesigned by Yabu Pushelberg across 33.5 forested acres in Fuji-Hakone-Izu National Park, every guestroom, suite, and villa…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-16T08:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T08:07:13+00:00"
+    }
+   ]
+  },
+  {
    "id": "b14325c5b76a0a69",
    "title": "Levi’s Expands Tailor Shop Customization With New Back Tab Colorways",
    "url": "https://hypebeast.com/2026/12/levis-expands-tailor-shop-customization-with-new-back-tab-colorways",
@@ -4082,9 +4110,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2456,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2843,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -4092,9 +4120,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3456,
-   "runs": 8,
-   "items_run": 120
+   "elapsed_ms": 3090,
+   "runs": 9,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -4102,9 +4130,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2115,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2160,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -4112,9 +4140,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1672,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1573,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -4122,9 +4150,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6822,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 6980,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -4132,9 +4160,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1096,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -4142,9 +4170,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1401,
-   "runs": 8,
-   "items_run": 144
+   "elapsed_ms": 1423,
+   "runs": 9,
+   "items_run": 162
   },
   {
    "id": "retaildive",
@@ -4152,9 +4180,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1084,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -4162,16 +4190,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1045,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1046,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 136,
+  "items": 137,
   "by_topic": {
    "tooling": 22,
-   "fashion": 19,
+   "fashion": 20,
    "research": 17,
    "ai-video": 12,
    "retail": 8,
@@ -4179,14 +4207,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 83,
+   "news": 84,
    "paper": 32,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-16T07:07:08+00:00",
+ "updated_at": "2026-12-16T08:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
