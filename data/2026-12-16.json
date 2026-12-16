@@ -3,6 +3,340 @@
  "date": "2026-12-16",
  "items": [
   {
+   "id": "9505d310b3252f81",
+   "title": "How Holiday Shoppers Are Outsmarting Retailers While Reshaping 2027",
+   "url": "https://wwd.com/sourcing-journal/industry-news/how-holiday-shoppers-are-outsmarting-retailers-1239502073",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T19:07:25+00:00",
+   "summary": "From checking out as “guests” to walking away from weak discounts and turning to AI agents, new data shows consumers are rewriting the rules of retail engagement.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-16T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "558cb30d00a366d7",
+   "title": "Did Zendaya’s Issey Miyake Spring 2027 Breastplate Runway Look Deserve a Bolder Shoe?",
+   "url": "https://wwd.com/footwear-news/shoe-trends/zendaya-issey-miyake-spring-2027-breastplate-so-kate-heels-1239501666",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T19:03:28+00:00",
+   "summary": "The actress paired the look with her go-to Louboutin So Kate pumps.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-16T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "83f0b3a4f76205d6",
+   "title": "Trump Illuminates Little About G20 Trade Deals as Summit Closes",
+   "url": "https://wwd.com/sourcing-journal/trade/trump-g20-trade-deals-china-india-vietnam-1239501027",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T19:00:55+00:00",
+   "summary": "Trump referenced the deals Tuesday during his closing remarks to the press.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "340257e6a5361c51",
+   "title": "Timberland’s Premium 6-Inch Waterproof Boots Get New Special-Edition ‘Yeti’ Release",
+   "url": "https://wwd.com/footwear-news/sneaker-news/timberland-premium-6-inch-waterproof-boot-yeti-tb0a446jer3-1239502370",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-16T18:53:02+00:00",
+   "summary": "The style is available now from select retailers.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-16T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T19:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5a70f82e9ca5f23b",
+   "title": "No Creative Changes at Valentino But Will Show Couture in July",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/valentino-alessandro-michele-not-exiting-1239501856",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T18:44:56+00:00",
+   "summary": "Reiterating CEO Riccardo Bellini's stance in an exclusive interview with WWD earlier this month, the house \"categorically\" denied unfounded rumors about Alessandro Michele's exit.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-16T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "843f4ebf77752c8a",
+   "title": "From Crystal-Encrusted Heels to Metallic Pumps, These Are the Shoes Worth Ringing in 2027 In",
+   "url": "https://wwd.com/shop/shop-shoes/new-years-eve-party-shoe-trends-heels-buy-online-1239502121",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T18:38:57+00:00",
+   "summary": "A well-dressed countdown starts from the ground up, courtesy of the season’s most festive footwear finds.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "734cb0a0eae161f2",
+   "title": "Inside Salomon’s New Beverly Hills Store",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/salomon-beverly-hills-store-details-1239502235",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-16T18:07:02+00:00",
+   "summary": "The new 3,709 square-foot shop is located at 314 N. Beverly Drive.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-16T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T19:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e722f0a7e9b2c78e",
+   "title": "EXCLUSIVE: P&G Beauty to Acquire Drmtlgy",
+   "url": "https://wwd.com/beauty-industry-news/skin-care/procter-gamble-beauty-acquire-drmtlgy-1239501587",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T18:00:00+00:00",
+   "summary": "The acquisition marks P&G Beauty's latest move into the fast-growing derm-backed skin care market.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-16T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4d11993eb8dd9406",
+   "title": "Jewelry Brand Gld Partners With PDF Channel on Boxing-Inspired Capsule Collection",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/gld-pdf-channel-boxing-inspired-jewelry-apparel-collection-1239501969",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T17:50:28+00:00",
+   "summary": "The collection drops on Dec. 18 exclusively at Gld’s online store.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-16T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6e828f8740bffcd4",
+   "title": "LVMH Backs Acquisition of Major Marcel Proust Collection by French National Library",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/vmh-bnf-marcel-proust-collection-acquisition-1239502194",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-16T17:44:34+00:00",
+   "summary": "The acquisition includes unpublished drafts and handwritten pages from “In Search of Lost Time.”",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    },
+    {
+     "name": "tooling",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-16T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a72d527cdc904016",
+   "title": "Michael Jordan’s Rare Air Jordan Samples Are Being Released to the Public for the First Time",
+   "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-7-retro-og-joker-2027-release-date-1239502027",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-16T17:27:57+00:00",
+   "summary": "Nike is going all-out for the Air Jordan 7's 35th anniversary.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6790fdcb66c8c15c",
+   "title": "Westside Gunn and Saucony’s Next Collab Is Max Cushioned Running Shoe Inspired by Wrestling",
+   "url": "https://wwd.com/footwear-news/sneaker-news/westside-gunn-saucony-paramount-max-1239501633",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-16T17:26:09+00:00",
+   "summary": "The rapper is taking on a contemporary performance running shoe for the first time.",
+   "topics": [],
+   "retrieved_at": "2026-12-16T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-16T19:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "53d56adfbdf979d8",
    "title": "EXCLUSIVE: Christie’s Sale to Spotlight Yves Saint Laurent, Couturier and Collector, Ahead of 65th Anniversary",
    "url": "https://wwd.com/fashion-news/fashion-scoops/christies-sale-yves-saint-laurent-couturier-collector-anniversary-1239501653",
@@ -5325,9 +5659,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2475,
-   "runs": 18,
-   "items_run": 160
+   "elapsed_ms": 5014,
+   "runs": 19,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -5335,9 +5669,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3691,
-   "runs": 18,
-   "items_run": 240
+   "elapsed_ms": 2773,
+   "runs": 19,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -5345,9 +5679,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3050,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 3024,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -5355,9 +5689,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1630,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1550,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_video",
@@ -5365,9 +5699,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6947,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 6973,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -5375,9 +5709,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1114,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1060,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -5385,9 +5719,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1580,
-   "runs": 18,
-   "items_run": 341
+   "elapsed_ms": 1510,
+   "runs": 19,
+   "items_run": 360
   },
   {
    "id": "retaildive",
@@ -5395,9 +5729,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1094,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1068,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -5405,31 +5739,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3076,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 3354,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 186,
+  "items": 198,
   "by_topic": {
-   "fashion": 26,
+   "fashion": 30,
    "tooling": 24,
    "research": 17,
+   "retail": 15,
    "ai-video": 12,
-   "retail": 12,
-   "beauty": 6,
+   "beauty": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 132,
+   "news": 144,
    "paper": 32,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 102,
+  "duplicates_in_run": 100,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-16T17:07:09+00:00",
+ "updated_at": "2026-12-16T19:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
