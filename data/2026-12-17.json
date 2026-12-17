@@ -3,6 +3,261 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "e29f0af0baf8c18d",
+   "title": "All the World’s a Trench: Burberry Takes Its 170-Year History to Shanghai",
+   "url": "https://wwd.com/fashion-news/fashion-features/burberry-takes-its-170-year-history-to-shanghai-1239501108",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T05:01:00+00:00",
+   "summary": "Despite macro uncertainty, Joshua Schulman, CEO of the English heritage brand, said it’s more important than ever to be communicating with the brand’s Chinese customer.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b5fec648817b134e",
+   "title": "These Paris Vending Machines Sell Flowers, Not Snacks",
+   "url": "https://wwd.com/eye/lifestyle/flowers-bouquet-paris-vending-machine-1239499313",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T05:01:00+00:00",
+   "summary": "Entrepreneur Franck Mallez plans to roll out his Flwr kiosks to 50 train stations in 2027. Who said Parisians can't do convenience?",
+   "topics": [],
+   "retrieved_at": "2026-12-17T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7bb216eb106d064e",
+   "title": "All Aboard! Mytheresa Heads to the French Alps for a Pop-Up Inspired by the Golden Age of Rail Travel",
+   "url": "https://wwd.com/business-news/retail/mytheresa-maison-french-alps-pop-up-golden-age-rail-travel-1239502325",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T05:01:00+00:00",
+   "summary": "The latest Maison Mytheresa will run from Friday until Feb. 7 in Courchevel 1850, with a series of events and residencies with brands including Valentino, Chloé and Missoni.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5c953fd09e9555b3",
+   "title": "EXCLUSIVE: With Tossi, the Kalogeras Sisters Want to Be Curl Care’s Next Big Thing",
+   "url": "https://wwd.com/beauty-industry-news/hair/kalogeras-sisters-curly-hair-care-brand-tossi-target-1239502245",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T05:01:00+00:00",
+   "summary": "The Canadian influencer-sisters, who have more than 60 million combined followers across platforms, are leveraging their signature bold locks into a hair care range at Target.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "23be1524e37dec06",
+   "title": "What Goes Around Comes Around Opens Permanent Aspen Store, Cementing Year-Round Presence",
+   "url": "https://wwd.com/business-news/retail/what-goes-around-comes-around-permanent-aspen-store-1239488379",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T05:01:00+00:00",
+   "summary": "The 2,500-square-foot store offers a selection of rare, authenticated finds tailored to the mountain town's lifestyle.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-17T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0109cb67a027e088",
+   "title": "TravisMathew Partners With Dress for Success to Donate Nearly 50,000 Pieces of Women’s Apparel Worth $5 Million",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/travismathew-partners-dress-for-success-donate-50000-pieces-womens-apparel-1239486224",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T05:01:00+00:00",
+   "summary": "The donation of versatile apparel will go to women across 41 communities in the U.S.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-17T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4d65777419c14250",
+   "title": "EXCLUSIVE: Guizio Opens Fourth Retail Store in Georgetown",
+   "url": "https://wwd.com/business-news/retail/danielle-guizio-retail-store-georgetown-washington-dc-1239502614",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T05:00:00+00:00",
+   "summary": "The cult-loved, New York-based fashion brand has opened the doors to its fourth store and first location in Washington, D.C.'s Georgetown neighborhood.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-17T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2ee2fc34504d8343",
+   "title": "Fashion Briefing: How lifestyle products and apparel are helping Adidas outshine its rivals",
+   "url": "https://www.glossy.co/fashion/fashion-briefing-how-lifestyle-products-and-apparel-are-helping-adidas-outshine-its-rivals",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-17T05:00:00+00:00",
+   "summary": "This week, a look at how Adidas has managed to outperform its rivals thanks to the success of its lifestyle, apparel and Adidas Originals collabs with big names like Pharrell Williams, Oasis and Grace Wales Bonner.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-17T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1fad8bb6feeb0bd0",
+   "title": "Ami Paris Celebrates the Year of the Goat With Pastoral Chinese New Year Capsule",
+   "url": "https://hypebeast.com/2026/12/ami-paris-year-of-the-goat-chinese-new-year-collection-campaign-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T04:30:21+00:00",
+   "summary": "Summary Ami Paris celebrates the 2027 Year of the Goat with a Chinese New Year Capsule collection.Highlights include pastoral goat-knit sweaters, argyle polos, fleece smocks, and denim across navy and meadow tones.The collection is now available through the brand's website and…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-17T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cdc6924a88ebcdd9",
+   "title": "'Avengers: Doomsday' Debuts as the Lowest-Rated 'Avengers' Film in MCU History",
+   "url": "https://hypebeast.com/2026/12/avengers-doomsday-debut-lowest-rated-film-in-mcu-history",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T04:16:48+00:00",
+   "summary": "Summary Marvel’s 'Avengers: Doomsday' has opened to a 50% Rotten Tomatoes score across 101 reviews, making it the lowest-rated 'Avengers' movie to dateThe fifth ensemble installment trails previous series low 'Avengers: Age of Ultron' by 25 percentage points while sitting fourth…",
+   "topics": [],
+   "retrieved_at": "2026-12-17T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T05:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "f5d2248ed4e227aa",
    "title": "Vans Completes Its Los Angeles Dodgers Lineup With a Custom Checkerboard Old Skool",
    "url": "https://hypebeast.com/2026/12/los-angeles-dodgers-vans-old-skool-vn0015ds45k-release-info",
@@ -125,6 +380,39 @@
      "retrieved_at": "2026-12-17T03:07:06+00:00"
     }
    ]
+  },
+  {
+   "id": "a09537b05050352b",
+   "title": "Cicily17/AI-Virtual-Try-On",
+   "url": "https://github.com/Cicily17/AI-Virtual-Try-On",
+   "publisher": "Cicily17",
+   "kind": "repo",
+   "published_at": "2026-12-17T01:25:16+00:00",
+   "summary": "AI Virtual Try-On",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-17T05:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-17T05:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Python",
+    "topics": []
+   }
   },
   {
    "id": "f8488c2ef84aaabd",
@@ -3921,9 +4209,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6997,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2125,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -3931,9 +4219,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 5361,
-   "runs": 5,
-   "items_run": 75
+   "elapsed_ms": 3434,
+   "runs": 6,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -3941,9 +4229,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2082,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2212,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3951,9 +4239,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1444,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1517,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3961,9 +4249,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7043,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 6941,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3971,9 +4259,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1060,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3981,9 +4269,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1544,
-   "runs": 5,
-   "items_run": 90
+   "elapsed_ms": 1382,
+   "runs": 6,
+   "items_run": 108
   },
   {
    "id": "retaildive",
@@ -3991,9 +4279,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1092,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -4001,30 +4289,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1040,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 126,
+  "items": 137,
   "by_topic": {
-   "tooling": 22,
-   "fashion": 19,
+   "tooling": 23,
+   "fashion": 22,
    "ai-video": 17,
    "research": 16,
-   "retail": 9,
+   "retail": 11,
    "beauty": 5
   },
   "by_kind": {
-   "news": 70,
+   "news": 80,
    "paper": 35,
-   "repo": 21
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 104,
+  "duplicates_in_run": 100,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-17T04:07:08+00:00",
+ "updated_at": "2026-12-17T05:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
