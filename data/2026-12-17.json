@@ -3,6 +3,80 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "e44b6404c16f082e",
+   "title": "Better Cotton’s First Africa Conference ‘Starts With Farmers’",
+   "url": "https://wwd.com/sourcing-journal/sustainability/better-cotton-morocco-marrakesh-conference-regenerative-1239503076",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T13:00:00+00:00",
+   "summary": "In Marrakesh, the world's largest sustainable cotton program will test its new regenerative standard with brands, suppliers and growers at its first summit on the continent.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T13:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T13:07:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5b67c591eb23368e",
+   "title": "Monthly Cotton Economic Newsletter: December 2026",
+   "url": "https://wwd.com/sourcing-journal/industry-news/monthly-cotton-incorporated-economic-newsletter-december-2026-1239498064",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T13:00:00+00:00",
+   "summary": "Despite strong gains in NY/ICE futures, movement in global cotton prices was mixed over the past month, with Chinese prices flat to slightly lower.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T13:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T13:07:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8a2e81ccd14eb40f",
+   "title": "Alex Honnold and Emily Harrington Go Full G.O.A.T. for The North Face Year of the Goat Exploration Collection",
+   "url": "https://hypebeast.com/2026/12/the-north-face-spring-summer-2027-chinese-new-year-cny-campaign-new-year-new-trails-year-of-the-goat-exploration-collection-shanghai",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T12:10:27+00:00",
+   "summary": "Summary The North Face kicked off its SS27 Chinese New Year campaign, \"New Year. New trails.,\" with a two-day activation in Shanghai led by Alex Honnold and Emily HarringtonThe two climbers made their first joint ascent in China on a new route built inside the West Bund silosThe…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-17T13:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T13:07:15+00:00"
+    }
+   ]
+  },
+  {
    "id": "8f43aab8aca38fdb",
    "title": "Reflective Swooshes Wake Up Under Light on the Air Jordan 1 Element Low “Dark Obsidian”",
    "url": "https://hypebeast.com/2026/12/nike-air-jordan-1-element-low-dark-obsidian-release-info",
@@ -4976,9 +5050,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6660,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2116,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -4986,9 +5060,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2606,
-   "runs": 13,
-   "items_run": 195
+   "elapsed_ms": 3873,
+   "runs": 14,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -4996,9 +5070,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2140,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2124,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -5006,9 +5080,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1602,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1590,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -5016,9 +5090,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6900,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 7001,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -5026,9 +5100,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1071,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1075,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -5036,9 +5110,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1586,
-   "runs": 13,
-   "items_run": 241
+   "elapsed_ms": 1429,
+   "runs": 14,
+   "items_run": 261
   },
   {
    "id": "retaildive",
@@ -5046,9 +5120,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1099,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1088,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -5056,15 +5130,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1056,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 166,
+  "items": 169,
   "by_topic": {
-   "fashion": 26,
+   "fashion": 27,
    "tooling": 25,
    "ai-video": 19,
    "research": 16,
@@ -5073,14 +5147,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 106,
+   "news": 109,
    "paper": 37,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 115,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-17T12:07:11+00:00",
+ "updated_at": "2026-12-17T13:07:15+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
