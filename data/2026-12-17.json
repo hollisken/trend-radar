@@ -3,6 +3,57 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "45f275af85336f92",
+   "title": "Congressional Dems Press DoorDash CEO on Instacart Acquisition",
+   "url": "https://wwd.com/sourcing-journal/logistics/doordash-instacart-deal-elizabeth-warren-delievery-acquisition-inquiry-1239503073",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T14:00:00+00:00",
+   "summary": "Sen. Elizabeth Warren and two other lawmakers want answers on the deal’s potential impact on grocery prices, small businesses and delivery worker pay.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T14:07:24+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T14:07:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9822575e27dcdeeb",
+   "title": "SGM Gives Up BHV Trademark as Department Store Preps for Court Hearing",
+   "url": "https://wwd.com/business-news/retail/bhv-trademark-transfer-paris-court-hearing-1239503301",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T13:19:56+00:00",
+   "summary": "The name transfer could remove a hurdle for prospective buyers, while SGM is preparing to launch new branding for its regional stores.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-17T14:07:24+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T14:07:24+00:00"
+    }
+   ]
+  },
+  {
    "id": "e44b6404c16f082e",
    "title": "Better Cotton’s First Africa Conference ‘Starts With Farmers’",
    "url": "https://wwd.com/sourcing-journal/sustainability/better-cotton-morocco-marrakesh-conference-regenerative-1239503076",
@@ -4038,6 +4089,45 @@
    }
   },
   {
+   "id": "43831ebf573d03ce",
+   "title": "SiddharthaOG/DigitalFittingRoom",
+   "url": "https://github.com/SiddharthaOG/DigitalFittingRoom",
+   "publisher": "SiddharthaOG",
+   "kind": "repo",
+   "published_at": "2026-12-13T05:49:43+00:00",
+   "summary": "Cinematic 3D virtual fitting room — garment-to-human particle morph, consent-gated try-on orchestration, honest fit confidence.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-17T14:07:24+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-17T14:07:24+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "TypeScript",
+    "topics": [
+     "clothsy",
+     "fastapi",
+     "gsap",
+     "hackathon",
+     "neon-postgres"
+    ]
+   }
+  },
+  {
    "id": "25e23f1136ba81f9",
    "title": "GauriKolte-02/Virtual-Jewellery-Try-On",
    "url": "https://github.com/GauriKolte-02/Virtual-Jewellery-Try-On",
@@ -5047,21 +5137,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2116,
-   "runs": 14,
+   "error": "http_429",
+   "elapsed_ms": 2256,
+   "runs": 15,
    "items_run": 140
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3873,
-   "runs": 14,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 18344,
+   "runs": 15,
    "items_run": 210
   },
   {
@@ -5070,9 +5160,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2124,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2723,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -5081,8 +5171,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1590,
-   "runs": 14,
-   "items_run": 140
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -5090,9 +5180,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7001,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 7003,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -5100,9 +5190,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1117,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -5110,9 +5200,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1429,
-   "runs": 14,
-   "items_run": 261
+   "elapsed_ms": 1313,
+   "runs": 15,
+   "items_run": 281
   },
   {
    "id": "retaildive",
@@ -5120,9 +5210,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1088,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1204,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -5130,31 +5220,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1057,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 169,
+  "items": 172,
   "by_topic": {
    "fashion": 27,
-   "tooling": 25,
+   "tooling": 26,
    "ai-video": 19,
    "research": 16,
-   "retail": 14,
+   "retail": 15,
    "beauty": 6,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 109,
+   "news": 111,
    "paper": 37,
-   "repo": 23
+   "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 87,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-17T13:07:15+00:00",
+ "updated_at": "2026-12-17T14:07:24+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
