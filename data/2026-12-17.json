@@ -3,6 +3,75 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "a1746e43eb654bde",
+   "title": "Brands Extend Bangladesh Safety Pact, But Pressure Over Worker Rights Persists",
+   "url": "https://wwd.com/sourcing-journal/sustainability/bangladesh-accord-grievance-mechanism-human-rights-watch-1239504735",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T23:06:52+00:00",
+   "summary": "Human Rights Watch says an expanded grievance system is welcome, but it can't fix retaliation or the pricing pressure that holds wages down.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T23:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T23:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fb5a2621a9f84629",
+   "title": "Amazon Faces Possible NYC Delivery Overhaul After Council Vote",
+   "url": "https://wwd.com/sourcing-journal/logistics/amazon-delivery-protection-act-new-york-city-council-vote-mamdani-1239504731",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T22:39:40+00:00",
+   "summary": "The N.Y. City Council passed the Delivery Protection Act after a 41-8 vote, forcing the e-commerce giant's control over subcontracted delivery drivers.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T23:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T23:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "83962c91cc06a0ee",
+   "title": "WWD Style Awards to Shine a Light on Ralph Lauren, Michelle Pfeiffer, Selena Gomez and More",
+   "url": "https://wwd.com/fashion-news/fashion-features/wwd-style-awards-2027-ralph-lauren-selena-gomez-1239504699",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T22:19:34+00:00",
+   "summary": "The third annual Style Awards will help define the star-filled run-up to the Golden Globes.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T23:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T23:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "76ef1f64c203cdf2",
    "title": "Donna Karan Showcases Artisanal Designs at Urban Zen Holiday Marketplace in New York",
    "url": "https://wwd.com/fashion-news/designer-luxury/donna-karan-urban-zen-holiday-marketplace-new-york-1239504361",
@@ -4783,6 +4852,45 @@
    }
   },
   {
+   "id": "f1593e03ec3ba9c6",
+   "title": "kldhsh123/FluxScale",
+   "url": "https://github.com/kldhsh123/FluxScale",
+   "publisher": "kldhsh123",
+   "kind": "repo",
+   "published_at": "2026-12-14T22:36:58+00:00",
+   "summary": "A Windows tool for real-time frame generation and spatial upscaling across any app, game, or video | 在 Windows 上为任意应用、游戏与视频提供实时插帧及超分的工具",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-17T23:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-17T23:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 12,
+    "language": "Rust",
+    "topics": [
+     "directx12",
+     "flyhigh-engine",
+     "frame-generation",
+     "frame-interpolation",
+     "fsr"
+    ]
+   }
+  },
+  {
    "id": "6fd87c4f220d7dbc",
    "title": "Track Action Model: Repurposing a 3D Point Tracker as a Generalizable Manipulation Policy",
    "url": "http://arxiv.org/abs/2612.22942v1",
@@ -6508,9 +6616,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2406,
-   "runs": 22,
-   "items_run": 210
+   "elapsed_ms": 2115,
+   "runs": 23,
+   "items_run": 220
   },
   {
    "id": "arxiv_video",
@@ -6518,9 +6626,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3453,
-   "runs": 22,
-   "items_run": 315
+   "elapsed_ms": 3476,
+   "runs": 23,
+   "items_run": 330
   },
   {
    "id": "footwearnews",
@@ -6528,9 +6636,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2770,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 2731,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_tryon",
@@ -6538,9 +6646,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1579,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1562,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_video",
@@ -6548,9 +6656,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6960,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 6944,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "glossy",
@@ -6558,9 +6666,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 22,
-   "items_run": 440
+   "elapsed_ms": 1087,
+   "runs": 23,
+   "items_run": 460
   },
   {
    "id": "hypebeast",
@@ -6568,9 +6676,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1715,
-   "runs": 22,
-   "items_run": 413
+   "elapsed_ms": 1955,
+   "runs": 23,
+   "items_run": 431
   },
   {
    "id": "retaildive",
@@ -6578,9 +6686,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1077,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1076,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "wwd",
@@ -6588,16 +6696,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3834,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1048,
+   "runs": 23,
+   "items_run": 230
   }
  ],
  "stats": {
-  "items": 224,
+  "items": 228,
   "by_topic": {
    "fashion": 36,
-   "tooling": 27,
+   "tooling": 28,
    "retail": 21,
    "ai-video": 19,
    "research": 16,
@@ -6605,14 +6713,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 163,
+   "news": 166,
    "paper": 37,
-   "repo": 24
+   "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 101,
+  "duplicates_in_run": 106,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-17T22:07:08+00:00",
+ "updated_at": "2026-12-17T23:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
