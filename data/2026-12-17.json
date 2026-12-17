@@ -3,6 +3,145 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "1e3fd68f8a8be9d2",
+   "title": "Material World: Loop Revises Recycling Timeline, RX Acquires Performance Days",
+   "url": "https://wwd.com/sourcing-journal/sustainability/material-world-loop-industries-polartec-hyosung-spinnova-1239501935",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T19:00:00+00:00",
+   "summary": "Polartec and eVent expand alternative membrane applications; Hyosung forecasts textile trends and Karl Mayer gauges Indian machinery demand.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-17T19:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T19:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "edc928cc3dc70a29",
+   "title": "On Taps Five Material Innovators to Scale Textile-to-Textile Recycling",
+   "url": "https://wwd.com/sourcing-journal/sustainability/on-spinnova-samsara-eco-loop-industries-circ-cyclone-1239502419",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T18:46:48+00:00",
+   "summary": "The Swiss sportswear brand inked a multi-year deal with Loop Industries and will introduce textile-derived polyester to its core running apparel.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    },
+    {
+     "name": "tooling",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-17T19:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T19:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f1fc9c55164dd185",
+   "title": "Former Ulta CEO David Kimbell Joins American Eagle Outfitter’s Board",
+   "url": "https://wwd.com/business-news/financial/david-kimbell-ulta-joins-american-eagle-outfitters-board-1239503621",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T18:31:50+00:00",
+   "summary": "The former beauty executive is now the sixth independent voice on the retailer’s seven-person board.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-17T19:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T19:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "598d3477a8c94517",
+   "title": "Biodance’s founder on the brand’s viral rise and expansion",
+   "url": "https://www.glossy.co/sponsored/biodances-founder-on-the-brands-viral-rise-and-expansion",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-17T18:30:19+00:00",
+   "summary": "Partner insights from Biodance For many strong beauty brands, the origin story is incredibly personal. While recovering from facial scars following a serious car accident in 2013, Biodance founder and Chief Product Officer Mihwa Kim relied on hydrogel, a material that adheres…",
+   "topics": [],
+   "retrieved_at": "2026-12-17T19:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T19:07:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ea665ecab4e92950",
+   "title": "The Most Underrated Beauty Gift of the Holiday Season Might Just Be a Really Good Sunscreen",
+   "url": "https://wwd.com/shop/shop-beauty/eltamd-sunscreens-for-every-skin-type-beauty-gifts-1239504024",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T18:22:50+00:00",
+   "summary": "A little something for the skin care devotee, the sensitive-skinned friend, and the beauty minimalist who appreciates a multitasking formula.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-17T19:07:05+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T19:07:05+00:00"
+    }
+   ]
+  },
+  {
    "id": "84a368d9aaa534bc",
    "title": "Dolce & Gabbana Hires Global Head of Celebrity and Entertainment Relations",
    "url": "https://wwd.com/fashion-news/fashion-scoops/dolce-gabbana-global-head-celebrity-entertainment-relations-1239503762",
@@ -5851,9 +5990,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2624,
-   "runs": 18,
-   "items_run": 170
+   "elapsed_ms": 2183,
+   "runs": 19,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -5861,9 +6000,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3417,
-   "runs": 18,
-   "items_run": 255
+   "elapsed_ms": 3403,
+   "runs": 19,
+   "items_run": 270
   },
   {
    "id": "footwearnews",
@@ -5871,9 +6010,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2729,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2656,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -5881,9 +6020,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1718,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1585,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_video",
@@ -5891,9 +6030,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6828,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 6974,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -5901,9 +6040,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1082,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -5911,9 +6050,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1505,
-   "runs": 18,
-   "items_run": 338
+   "elapsed_ms": 1424,
+   "runs": 19,
+   "items_run": 357
   },
   {
    "id": "retaildive",
@@ -5921,9 +6060,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1078,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -5931,31 +6070,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1048,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 200,
+  "items": 205,
   "by_topic": {
-   "fashion": 30,
-   "tooling": 26,
+   "fashion": 31,
+   "tooling": 27,
    "ai-video": 19,
-   "retail": 18,
+   "retail": 19,
    "research": 16,
-   "beauty": 7,
+   "beauty": 8,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 139,
+   "news": 144,
    "paper": 37,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 102,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-17T18:07:08+00:00",
+ "updated_at": "2026-12-17T19:07:05+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
