@@ -3,6 +3,34 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "78f5bca532f9cc46",
+   "title": "How the Radio City Rockettes Achieve Glam Perfection Without a Hair and Makeup Team",
+   "url": "https://wwd.com/pop-culture/celebrity-news/the-radio-city-rockettes-beauty-routine-without-glam-team-1239498036",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T06:00:00+00:00",
+   "summary": "WWD spoke to three dancers about their beauty routines, including practicing the signature French twist and red lip.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-17T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T06:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "e29f0af0baf8c18d",
    "title": "All the World’s a Trench: Burberry Takes Its 170-Year History to Shanghai",
    "url": "https://wwd.com/fashion-news/fashion-features/burberry-takes-its-170-year-history-to-shanghai-1239501108",
@@ -203,6 +231,84 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-17T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "63a6b2fef5c017aa",
+   "title": "FreshService's Food and Beverage Series \"Fresh Drink Service\" Makes a Return",
+   "url": "https://hypebeast.com/2026/12/freshservice-fresh-drink-service-ramen-bowl-restock-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T04:59:41+00:00",
+   "summary": "FreshService is bringing back its beloved \"Fresh Drink Service\" series. Driven by the concept of \"delivering freshness in everything from clothing and daily necessities to food and beverages,\" the collection reimagines dining tools with the brand's signature design and…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-17T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T06:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9e371549e377d781",
+   "title": "'James Turrell: Blue Sea Sky' Dissolves Space Into Pure Light at Superblue Kyoto",
+   "url": "https://hypebeast.com/2026/12/james-turrell-blue-sea-sky-superblue-kyoto-teamlab-exhibition-opening-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T04:59:20+00:00",
+   "summary": "Summary Superblue Kyoto opens with 'James Turrell: Blue Sea Sky,' a two-year exhibition built around the Light and Space pioneer's newest Ganzfeld installationThe show covers six decades of Turrell's work, from an early projection piece made in 1967 to holograms on glass and a…",
+   "topics": [],
+   "retrieved_at": "2026-12-17T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T06:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bf4e652562c88b8c",
+   "title": "HYSTERIC GLAMOUR and Tsuyoshi Noguchi Release New Collab: The Return of the ABCDEFUCK Logo",
+   "url": "https://hypebeast.com/2026/12/hysteric-glamour-tsuyoshi-noguchi-collaboration-v3-abcdefuck-sonic-youth-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T04:59:07+00:00",
+   "summary": "HYSTERIC GLAMOUR, led by Nobuhiko Kitamura, has unveiled its latest collaborative collection with stylist Tsuyoshi Noguchi.The two have been working together for nearly 20 years since their first partnership in 2005. This time, they are releasing a three-piece collection…",
+   "topics": [],
+   "retrieved_at": "2026-12-17T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T06:07:10+00:00"
     }
    ]
   },
@@ -855,6 +961,45 @@
    ]
   },
   {
+   "id": "6a3acbeef5c95601",
+   "title": "Causal Parallel Decoding Distillation for Few-Step Autoregressive Video Generation",
+   "url": "http://arxiv.org/abs/2612.27215v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-16T18:58:10+00:00",
+   "summary": "Autoregressive, few-step video diffusion models enable low-latency streaming by generating frames chunk by chunk, conditioned on a key-value (KV) cache of previous frames. Such causal generation, however, can suffer from visual drift and large context requirements over long time…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-17T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-17T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Chao Liu",
+     "Ying Shen",
+     "Shaowei Liu"
+    ]
+   }
+  },
+  {
    "id": "340257e6a5361c51",
    "title": "Timberland’s Premium 6-Inch Waterproof Boots Get New Special-Edition ‘Yeti’ Release",
    "url": "https://wwd.com/footwear-news/sneaker-news/timberland-premium-6-inch-waterproof-boot-yeti-tb0a446jer3-1239502370",
@@ -955,6 +1100,45 @@
      "retrieved_at": "2026-12-17T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "33f271602652d3af",
+   "title": "Timing Is Not Enough: Mitigating Concurrent Action Omission in Video Generation",
+   "url": "http://arxiv.org/abs/2612.26978v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-16T17:11:42+00:00",
+   "summary": "Text-to-video prompts ask one subject to perform several actions at once. Temporal binding places each action at its requested time, but timing does not make an action appear: when actions overlap, many never appear or appear on the wrong subject. We trace this concurrent action…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-17T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-17T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Chaewon Park",
+     "Sehwa Lee",
+     "Jaeyeon Kang"
+    ]
+   }
   },
   {
    "id": "0a1ebcee330f1a50",
@@ -4209,9 +4393,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2125,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2405,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -4219,9 +4403,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3434,
-   "runs": 6,
-   "items_run": 90
+   "elapsed_ms": 3507,
+   "runs": 7,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -4229,9 +4413,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2212,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2090,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -4239,9 +4423,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1517,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1542,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -4249,9 +4433,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6941,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 7033,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -4259,9 +4443,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1056,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -4269,9 +4453,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1382,
-   "runs": 6,
-   "items_run": 108
+   "elapsed_ms": 1611,
+   "runs": 7,
+   "items_run": 126
   },
   {
    "id": "retaildive",
@@ -4279,9 +4463,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1092,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1090,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -4289,30 +4473,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1047,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 137,
+  "items": 143,
   "by_topic": {
    "tooling": 23,
    "fashion": 22,
-   "ai-video": 17,
+   "ai-video": 19,
    "research": 16,
-   "retail": 11,
-   "beauty": 5
+   "retail": 12,
+   "beauty": 6
   },
   "by_kind": {
-   "news": 80,
-   "paper": 35,
+   "news": 84,
+   "paper": 37,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 100,
+  "duplicates_in_run": 106,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-17T05:07:06+00:00",
+ "updated_at": "2026-12-17T06:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
