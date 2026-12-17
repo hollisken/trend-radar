@@ -3,6 +3,84 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "4539c903932d1c6c",
+   "title": "Faye Wong Surprise-Releases 'Named Faye Wong,' Her First Record in 23 Years",
+   "url": "https://hypebeast.com/2026/12/faye-wong-surprise-releases-named-faye-wong-her-first-record-in-23-years",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T02:36:17+00:00",
+   "summary": "Summary Faye Wong has surprise-released an eight-track EP titled '是名王菲' ('Named Faye Wong'), marking her first record of new music in 23 yearsOverseen by longtime producer and songwriter Zhang Yadong, the project arrived on December 15 following an overnight YouTube…",
+   "topics": [],
+   "retrieved_at": "2026-12-17T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T03:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5a5d4bd216bfd52b",
+   "title": "goyemon Brings the Fictional Waraji Sandal From ‘KochiKame’ to Life",
+   "url": "https://hypebeast.com/2026/12/goyemon-kochikame-tokyo-beat-cops-waraji-rope-sandal-limited-edition-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T02:30:50+00:00",
+   "summary": "Name: Kochikame x goyemon Waraji '26 ModelColorway: TBCSKU: TBCMSRP: ￥29,800 JPY (approx. $184 USD)Release Date: December 18Where to Buy: goyemongoyemon is marking the 50th anniversary of the* KochiKame: Tokyo Beat Cops *by turning one of the manga's sight gags into a real…",
+   "topics": [],
+   "retrieved_at": "2026-12-17T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T03:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9cc00f2c691eed1d",
+   "title": "Inside OMA and Shohei Shigematsu's Cinematic Design for Louis Vuitton's 'Visionary Journeys Hong Kong'",
+   "url": "https://hypebeast.com/2026/12/inside-oma-shohei-shigematsu-cinematic-design-louis-vuitton-visionary-journeys-lv-the-place-hong-kong-interview",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T01:56:00+00:00",
+   "summary": "Louis Vuitton has officially opened Visionary Journeys Hong Kong at LV The Place inside K11 MUSEA. Conceived as the cultural component of the brand’s multi-level destination integrating retail, culture, and gastronomy, the exhibition is designed by OMA and led by partner Shohei…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-17T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T03:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "f8488c2ef84aaabd",
    "title": "The Realest’s Historic Michael Jordan Sneaker and Jersey Auction Fetches Over $2.57 Million USD",
    "url": "https://hypebeast.com/2026/12/the-realest-historic-michael-jordan-sneaker-aj1-nba-chicago-bulls-jersey-auction-fetches-over-2-57-million-usd-results",
@@ -1150,6 +1228,45 @@
    }
   },
   {
+   "id": "3e7b10cc4de2554c",
+   "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
+   "url": "http://arxiv.org/abs/2612.25958v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-16T06:01:25+00:00",
+   "summary": "We introduce PixVerse-Omni, to the best of our knowledge, the world's first video model to natively generate 90-second videos at 2K resolution. A single backbone supports generation and editing from text, images, and multimodal references without task- or modality-based routing…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-17T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-17T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Lionel Deng",
+     "Muyuan Lin",
+     "Jason Chen"
+    ]
+   }
+  },
+  {
    "id": "4f9a486a055b6eb4",
    "title": "Wellness Briefing: Everything that was ‘in’ and ‘out’ on ClassPass this year, plus news",
    "url": "https://www.glossy.co/beauty/wellness/wellness-briefing-everything-that-was-in-and-out-on-classpass-this-year-plus-news",
@@ -1194,6 +1311,193 @@
      "retrieved_at": "2026-12-17T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "e87d34ce227da7b5",
+   "title": "ReCast: Customizing and Recasting Subjects on the Fly in Streaming Video Generation",
+   "url": "http://arxiv.org/abs/2612.25882v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-16T04:41:30+00:00",
+   "summary": "Reference-guided subject switching replaces the subject of a causal streaming video when a new reference image arrives during generation. A successful switch must replace the subject, preserve the scene, and continue the video. However, changing the subject makes the cached…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-17T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-17T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Wenchuan Wang",
+     "Shaojin Wu",
+     "Mengqi Huang"
+    ]
+   }
+  },
+  {
+   "id": "2c5bf6dfcdcfdc60",
+   "title": "WorldMax: Agentic Long Video Generation from a Code World",
+   "url": "http://arxiv.org/abs/2612.25832v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-16T03:42:20+00:00",
+   "summary": "Long-form video generation holds immense promise for automated filmmaking. However, existing pipelines propagate cross-shot state primarily through generated visual frames, struggling to maintain coherent 3D world evolution across shots, and their parallel scheduling relies on…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-17T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-17T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Renhua Ding",
+     "Jingwen Zhang",
+     "Xiao Yang"
+    ]
+   }
+  },
+  {
+   "id": "9a4dfdc39cd097b7",
+   "title": "LaDrive: End-to-End Driving Can Be Simpler Than You Think with World-Action Models",
+   "url": "http://arxiv.org/abs/2612.25437v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-15T20:16:28+00:00",
+   "summary": "Planning a safe trajectory requires anticipating how the driving scene will evolve. World-action models (WAMs) predict the future scene together with the ego actions, so that the future itself supervises planning. A central choice is the space in which the future is predicted…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-17T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-17T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Efstathios Karypidis",
+     "Eloi Zablocki",
+     "Alexandre Boulch"
+    ]
+   }
+  },
+  {
+   "id": "c0f9a33dccdddde0",
+   "title": "Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation",
+   "url": "http://arxiv.org/abs/2612.25314v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-15T19:00:05+00:00",
+   "summary": "Long-horizon video generation requires remembering more than the recent past. Autoregressive (AR) generators typically rely on bounded KV caches that discard older information, limiting visual consistency as generation continues. We present BeST (Beyond-the-Window State Memory)…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-17T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-17T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hongze Chen",
+     "Lunjie Zhu",
+     "Xingtong Ge"
+    ]
+   }
+  },
+  {
+   "id": "7f13bb0c84242b0e",
+   "title": "Agentic Programming of Articulated Motion for Video Authoring and Editing",
+   "url": "http://arxiv.org/abs/2612.25288v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-15T18:59:55+00:00",
+   "summary": "Recent video generation models can produce compelling motion from images and language, yet following precise sequences of articulated actions within a scene remains challenging. Existing motion controls such as 3D bounding boxes do not specify the relative motion of articulated…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-17T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-17T03:07:06+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Maxwell Jones",
+     "Ashley Hu",
+     "Ruslan Salakhutdinov"
+    ]
+   }
   },
   {
    "id": "fb2d66689f576fa6",
@@ -1584,6 +1888,45 @@
      "via": "arXiv API",
      "engine": "",
      "retrieved_at": "2026-12-17T00:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Chubin Chen",
+     "Yang Jin",
+     "Kaixing Yang"
+    ]
+   }
+  },
+  {
+   "id": "b3d0cfaee9b0d3b8",
+   "title": "CineDive: Learning Cinematic Language from References for Multi-Shot Video Creation",
+   "url": "http://arxiv.org/abs/2612.23824v2",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-15T06:14:12+00:00",
+   "summary": "Cinematic multi-shot video generation requires both holistic control over cinematic language and versatile support for diverse creation modes. Existing methods largely rely on textual prompts or condition-specific modules, making it difficult to convey complex directorial intent…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-17T03:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-17T03:07:06+00:00"
     }
    ],
    "meta": {
@@ -3411,9 +3754,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2076,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2474,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3421,9 +3764,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3483,
-   "runs": 3,
-   "items_run": 45
+   "elapsed_ms": 3491,
+   "runs": 4,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3431,9 +3774,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2235,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2219,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3441,9 +3784,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1484,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1524,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3451,9 +3794,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7054,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 6941,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3461,9 +3804,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1057,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3471,9 +3814,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1639,
-   "runs": 3,
-   "items_run": 54
+   "elapsed_ms": 1436,
+   "runs": 4,
+   "items_run": 72
   },
   {
    "id": "retaildive",
@@ -3481,9 +3824,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1102,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3491,30 +3834,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1043,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1039,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 111,
+  "items": 121,
   "by_topic": {
    "tooling": 22,
    "fashion": 19,
-   "research": 14,
+   "research": 16,
+   "ai-video": 14,
    "retail": 9,
-   "ai-video": 8,
    "beauty": 5
   },
   "by_kind": {
-   "news": 65,
-   "paper": 25,
+   "news": 68,
+   "paper": 32,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 99,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-17T02:07:08+00:00",
+ "updated_at": "2026-12-17T03:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
