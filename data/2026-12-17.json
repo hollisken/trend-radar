@@ -3,6 +3,90 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "82a5768d2bad4834",
+   "title": "Armani Sells 15% Stake to L’Oréal Group, EssilorLuxottica, and Family Members",
+   "url": "https://hypebeast.com/2026/12/armani-sells-15-perecent-stake-loreal-group-essilorluxottica-family-members-news",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T07:43:17+00:00",
+   "summary": "Summary Armani has announced the sale of a 10% stake to L’Oréal Group, a 2% stake to EssilorLuxottica, and a 3% share to Silvana Armani, Andrea Camerana, and Leo Dell’OrcoWhile exact transaction values were not disclosed, Reuters reports the initial 15% stake is worth around…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-17T08:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T08:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a5f64f8faf7a6f01",
+   "title": "Arpitmishra89/Virtual-TRY-ON",
+   "url": "https://github.com/Arpitmishra89/Virtual-TRY-ON",
+   "publisher": "Arpitmishra89",
+   "kind": "repo",
+   "published_at": "2026-12-17T07:29:46+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-17T08:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-17T08:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "TypeScript",
+    "topics": []
+   }
+  },
+  {
+   "id": "8f9c29921dd6a571",
+   "title": "Tokyo’s Cult Music Bar Lion Expands to Seoul With a New Yongsan Outpost",
+   "url": "https://hypebeast.com/2026/12/inside-music-bar-lion-seoul-south-korea-closer-look",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T07:00:28+00:00",
+   "summary": "Summary Tokyo’s members-only music bar Lion has expanded to South Korea with a new sibling venue on the fourth floor of a building off Daesagwan-ro in Seoul’s Yongsan districtSpanning 310 square metres, the room unites spatial and furniture design by En One Tokyo and Sungmin Jo…",
+   "topics": [],
+   "retrieved_at": "2026-12-17T08:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T08:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "84e2c6633db600fe",
    "title": "Hanover and Crescent Down Works Debut the Limited Pink City Puffer Jacket",
    "url": "https://hypebeast.com/2026/12/hanover-crescent-down-works-debut-limited-pink-city-puffer-jacket-release-info",
@@ -4490,9 +4574,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2114,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2460,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -4500,9 +4584,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3469,
-   "runs": 8,
-   "items_run": 120
+   "elapsed_ms": 3499,
+   "runs": 9,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -4510,9 +4594,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2251,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2119,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -4520,9 +4604,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1655,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1599,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -4530,9 +4614,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6960,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 6904,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -4540,9 +4624,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1084,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1074,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -4550,9 +4634,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1570,
-   "runs": 8,
-   "items_run": 144
+   "elapsed_ms": 1673,
+   "runs": 9,
+   "items_run": 162
   },
   {
    "id": "retaildive",
@@ -4560,9 +4644,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1080,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1083,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -4570,30 +4654,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1055,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 147,
+  "items": 150,
   "by_topic": {
-   "tooling": 23,
+   "tooling": 24,
    "fashion": 22,
    "ai-video": 19,
    "research": 16,
-   "retail": 13,
+   "retail": 14,
    "beauty": 6
   },
   "by_kind": {
-   "news": 88,
+   "news": 90,
    "paper": 37,
-   "repo": 22
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-17T07:07:08+00:00",
+ "updated_at": "2026-12-17T08:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
