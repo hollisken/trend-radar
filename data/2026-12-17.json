@@ -3,6 +3,75 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "8f43aab8aca38fdb",
+   "title": "Reflective Swooshes Wake Up Under Light on the Air Jordan 1 Element Low “Dark Obsidian”",
+   "url": "https://hypebeast.com/2026/12/nike-air-jordan-1-element-low-dark-obsidian-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T10:03:47+00:00",
+   "summary": "Name: Air Jordan 1 Element Low “Dark Obsidian”Colorway: Obsidian/Black-College/Navy-SilverSKU: FV4227-401MSRP: $205 USDRelease Date: December 2026Where to Buy: NikeJordan Brand pushes the Air Jordan 1 Element Low further into utilitarian territory with a moody \"Dark Obsidian\"…",
+   "topics": [],
+   "retrieved_at": "2026-12-17T11:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T11:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5b3138bc6def4759",
+   "title": "Earth Meets Shadow on the Nike SB Dunk Low \"Dark Hazel/Purple Dynasty\"",
+   "url": "https://hypebeast.com/2026/12/nike-sb-dunk-low-dark-hazel-purple-dynasty-night-purple-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T10:00:21+00:00",
+   "summary": "Name: Nike SB Dunk LowColorway: Dark Hazel/Purple Dynasty-Night PurpleSKU: HQ1625-202MSRP: $120 USDRelease Date: Spring 2027Where to Buy: NikeNike SB is already building momentum for 2027 following an eventful 2026. Official images of the upcoming Nike SB Dunk Low \"Dark…",
+   "topics": [],
+   "retrieved_at": "2026-12-17T11:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T11:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3269960848b5bdaa",
+   "title": "Beyoncé Will Reportedly Perform Alongside JAY-Z at the Super Bowl LXI Halftime Show",
+   "url": "https://hypebeast.com/2026/12/beyonce-perform-with-jay-z-super-bowl-lxi-halftime-show-reports",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T09:56:24+00:00",
+   "summary": "Summary Beyoncé will reportedly join Jay-Z as a special guest during the Apple Music Super Bowl LXI Halftime ShowThe rumored appearance would mark her third halftime performance following sets in 2013 and 2016Super Bowl LXI kicks off February 14, 2027, at 6 p.m. ET at SoFi…",
+   "topics": [],
+   "retrieved_at": "2026-12-17T11:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T11:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "6f9f9e3447393061",
    "title": "NBA Reportedly Set to Approve a Las Vegas Expansion Team Next Week, Led by Walmart Heiress Nancy Walton Laurie",
    "url": "https://hypebeast.com/2026/12/nba-approves-10-5-billion-las-vegas-expansion-team",
@@ -657,6 +726,38 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-17T05:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e77a6f3a0d29733b",
+   "title": "Poshmark, ThredUp, Fashionphile ramp up holiday promotions as shoppers turn to resale",
+   "url": "https://www.glossy.co/fashion/poshmark-thredup-fashionphile-ramp-up-holiday-promotions-as-shoppers-turn-to-resale",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-17T05:00:00+00:00",
+   "summary": "Resale players like Poshmark, ThredUp and Fashionphile are using deals, live selling and pop-ups to push resale as a holiday gifting option.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-17T11:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T11:07:09+00:00"
     }
    ]
   },
@@ -4875,9 +4976,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2563,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2110,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
@@ -4885,9 +4986,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3642,
-   "runs": 11,
-   "items_run": 165
+   "elapsed_ms": 3480,
+   "runs": 12,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -4895,9 +4996,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2142,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2125,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -4905,9 +5006,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1663,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1578,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -4915,9 +5016,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6929,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 7020,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -4925,9 +5026,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1087,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1065,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -4935,9 +5036,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1435,
-   "runs": 11,
-   "items_run": 201
+   "elapsed_ms": 1923,
+   "runs": 12,
+   "items_run": 221
   },
   {
    "id": "retaildive",
@@ -4946,8 +5047,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1073,
-   "runs": 11,
-   "items_run": 110
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -4955,15 +5056,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1421,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1053,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 162,
+  "items": 166,
   "by_topic": {
-   "fashion": 25,
+   "fashion": 26,
    "tooling": 25,
    "ai-video": 19,
    "research": 16,
@@ -4972,14 +5073,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 102,
+   "news": 106,
    "paper": 37,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 106,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-17T10:07:14+00:00",
+ "updated_at": "2026-12-17T11:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
