@@ -3,6 +3,179 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "84a368d9aaa534bc",
+   "title": "Dolce & Gabbana Hires Global Head of Celebrity and Entertainment Relations",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/dolce-gabbana-global-head-celebrity-entertainment-relations-1239503762",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T17:47:03+00:00",
+   "summary": "This is a new role and Paola Cabano has joined the Italian fashion brand from Loro Piana and, previously, Valentino.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3e67e5a5446eb4b3",
+   "title": "In the Throes of a Major Tourism Boom, Rome Is Getting Its Own Aman",
+   "url": "https://wwd.com/home-design/architecture/aman-rome-new-hotel-1239503772",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T17:42:06+00:00",
+   "summary": "Aman Rome will be located in the Pinciano area of the Eternal City on the edge of Villa Borghese.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6055142bf62b9784",
+   "title": "Inside Schiaparelli’s First Stand-Alone U.S. Boutique at South Coast Plaza",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/schiaparelli-south-coast-plaza-boutique-opening-1239503784",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T17:34:48+00:00",
+   "summary": "The appointment-only boutique draws inspiration from the house’s Parisian salon.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e805c1a4b7dc8771",
+   "title": "Adidas appoints CIO to executive board",
+   "url": "https://www.retaildive.com/news/adidas-appoints-cio-executive-board/885908",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-17T17:30:00+00:00",
+   "summary": "Dan Barnicle has been selected for a term of three years as the company integrates tech more into its business.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8b54e0909d69b507",
+   "title": "Corteiz’s ‘Black Widow’ Nike Shox Appears to Be Getting an Early Release in NYC This Weekend",
+   "url": "https://wwd.com/footwear-news/sneaker-news/corteiz-nike-shox-r419-black-widow-release-date-nyc-1239503668",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-17T17:28:05+00:00",
+   "summary": "Nothing less than a spectacle should be expected.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T18:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "aa97968cf825800e",
+   "title": "NRF: Super Saturday will set record-breaking numbers",
+   "url": "https://www.retaildive.com/news/nrf-super-saturday-record-number-shoppers/886166",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-17T17:16:00+00:00",
+   "summary": "A full six days before Christmas, shoppers are expected to come out in droves as they look for last-minute gifts and bargains.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6c75df686bdb178e",
+   "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
+   "url": "https://www.retaildive.com/news/senator-calls-retailers-keep-tariff-refunds-out-of-executive-pay-packages/886164",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-17T17:13:00+00:00",
+   "summary": "Edward Markey of Massachusetts sent letters to the leadership at companies with the biggest reimbursements, including Amazon, Walmart and Target.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-17T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T18:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "02256dddf3a659ad",
    "title": "Anya Taylor-Joy Pairs Jude Sandals With Pistachio Green Dress for ‘Dune: Part Three’ Press",
    "url": "https://wwd.com/footwear-news/shoe-trends/anya-taylor-joy-jude-sandals-dune-press-1239503328",
@@ -52,6 +225,38 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-17T17:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e645d5daef35ee79",
+   "title": "Seoul’s Next Wave: Four Emerging Labels Claim Korea’s Highest Fashion Honor at the 2026 THE NEXT K-Fashion Awards",
+   "url": "https://hypebeast.com/2026/12/seouls-next-wave-four-emerging-labels-claim-koreas-highest-fashion-honor-at-the-2026-the-next-k-fashion-awards",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T17:00:14+00:00",
+   "summary": "Every fashion capital has a proving ground for emerging talent — a platform where promising brands take their first steps toward global recognition. In Seoul, that platform is THE NEXT K-Fashion Awards, Korea's leading fashion brand competition and the only one to confer a…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-17T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T18:07:08+00:00"
     }
    ]
   },
@@ -5646,9 +5851,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2106,
-   "runs": 17,
-   "items_run": 160
+   "elapsed_ms": 2624,
+   "runs": 18,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -5656,9 +5861,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3476,
-   "runs": 17,
-   "items_run": 240
+   "elapsed_ms": 3417,
+   "runs": 18,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -5666,9 +5871,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2657,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2729,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -5676,9 +5881,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1595,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1718,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -5686,9 +5891,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7052,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 6828,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -5696,9 +5901,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1617,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1073,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -5706,9 +5911,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1693,
-   "runs": 17,
-   "items_run": 319
+   "elapsed_ms": 1505,
+   "runs": 18,
+   "items_run": 338
   },
   {
    "id": "retaildive",
@@ -5716,9 +5921,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1077,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1085,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -5726,31 +5931,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3111,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1060,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 192,
+  "items": 200,
   "by_topic": {
-   "fashion": 29,
+   "fashion": 30,
    "tooling": 26,
    "ai-video": 19,
-   "retail": 17,
+   "retail": 18,
    "research": 16,
    "beauty": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 131,
+   "news": 139,
    "paper": 37,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 100,
+  "duplicates_in_run": 102,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-17T17:07:07+00:00",
+ "updated_at": "2026-12-17T18:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
