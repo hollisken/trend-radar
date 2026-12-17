@@ -3,6 +3,92 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "c1bcd94b9516f3f4",
+   "title": "Stuart Weitzman Brings New Retail Concept Stateside at Reopened Aventura Boutique",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/stuart-weitzman-aventura-florida-store-details-1239504497",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-17T20:41:54+00:00",
+   "summary": "The store is located on the upper level of the Miami-area shopping mall.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-17T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T21:07:06+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2986ff7cc7c4a7d6",
+   "title": "New Survey Reveals Stark Divide in Holiday Spending",
+   "url": "https://wwd.com/sourcing-journal/industry-news/survey-reveals-stark-divide-in-holiday-spending-1239504339",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T20:40:53+00:00",
+   "summary": "While analysts from several firms forecast upwards of $1,600 per household, metro-level data from Doss tells a different story.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T21:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "32216cef1ffe130a",
+   "title": "What the Armani Group’s Deal Reveals About Luxury Valuations",
+   "url": "https://wwd.com/business-news/business-features/armani-deal-luxury-valuations-1239504016",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T20:13:44+00:00",
+   "summary": "A prolonged luxury slowdown has made profitability and deal terms all the more important to valuations.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-17T21:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T21:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "fd6a20bb2c0d29d7",
    "title": "Bogner Taps Former Marni Executive Chungaiz Khan Mumtaz as Chief Marketing Officer",
    "url": "https://wwd.com/business-news/human-resources/bogner-chungaiz-khan-mumtaz-chief-marketing-officer-1239503989",
@@ -6207,9 +6293,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2438,
-   "runs": 20,
-   "items_run": 190
+   "elapsed_ms": 2101,
+   "runs": 21,
+   "items_run": 200
   },
   {
    "id": "arxiv_video",
@@ -6217,9 +6303,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3849,
-   "runs": 20,
-   "items_run": 285
+   "elapsed_ms": 3490,
+   "runs": 21,
+   "items_run": 300
   },
   {
    "id": "footwearnews",
@@ -6227,9 +6313,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2450,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2757,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -6237,9 +6323,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1684,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1516,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_video",
@@ -6247,9 +6333,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6822,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 7025,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "glossy",
@@ -6257,9 +6343,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1084,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1065,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -6267,9 +6353,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1514,
-   "runs": 20,
-   "items_run": 376
+   "elapsed_ms": 1573,
+   "runs": 21,
+   "items_run": 395
   },
   {
    "id": "retaildive",
@@ -6277,9 +6363,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1222,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1070,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -6287,31 +6373,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3119,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1050,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 213,
+  "items": 216,
   "by_topic": {
-   "fashion": 33,
+   "fashion": 34,
    "tooling": 27,
-   "retail": 20,
+   "retail": 21,
    "ai-video": 19,
    "research": 16,
    "beauty": 8,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 152,
+   "news": 155,
    "paper": 37,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 104,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-17T20:07:06+00:00",
+ "updated_at": "2026-12-17T21:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
