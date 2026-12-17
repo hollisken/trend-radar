@@ -3,6 +3,80 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "31510e1e1bc5b3af",
+   "title": "Valentino Confirms Alessandro Michele Is Staying and Moves Next Couture Show to July 2027",
+   "url": "https://hypebeast.com/2026/12/valentino-confirms-alessandro-michele-is-staying-moves-next-couture-show-july-2027",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T08:42:54+00:00",
+   "summary": "Summary Valentino has categorically denied online rumors regarding creative director Alessandro Michele's departure, reaffirming long-term commitment alongside shareholders Mayhoola and KeringThe house confirmed that its next couture show will move from January 2027 to Paris…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-17T09:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T09:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d2e440930b1c45d3",
+   "title": "Doechii and TDE Respond to Gotye's $10 Million USD Lawsuit Over 'Anxiety' Sample",
+   "url": "https://hypebeast.com/2026/12/doechii-tde-respond-to-gotye-10-million-usd-lawsuit-over-anxiety-sample",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T08:21:31+00:00",
+   "summary": "Summary Doechii and Top Dawg Entertainment have responded to Gotye’s $10 million USD copyright lawsuit over the \"Somebody That I Used to Know\" sample used in \"Anxiety\"TDE states it obtained written clearance through DMG and points to Capitol Records as solely responsible for…",
+   "topics": [],
+   "retrieved_at": "2026-12-17T09:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T09:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f84cbf6aac9d8e30",
+   "title": "'Grand Theft Auto 6' In-Game WAiNK App Comes to Life With New Car-Scanning Website",
+   "url": "https://hypebeast.com/2026/12/grand-theft-auto-6-in-game-waink-app-comes-to-life-with-new-car-scanning-website",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T07:47:40+00:00",
+   "summary": "Summary A new website named WAiNK In Public brings the vehicle-scanning WAiNK app from 'Grand Theft Auto 6' into the real worldUsers can sign up to frame and scan actual cars on-screen to uncover vehicle details, value insights, and collection bonusesPlayers can compare…",
+   "topics": [],
+   "retrieved_at": "2026-12-17T09:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T09:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "82a5768d2bad4834",
    "title": "Armani Sells 15% Stake to L’Oréal Group, EssilorLuxottica, and Family Members",
    "url": "https://hypebeast.com/2026/12/armani-sells-15-perecent-stake-loreal-group-essilorluxottica-family-members-news",
@@ -4574,9 +4648,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2460,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2368,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -4584,9 +4658,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3499,
-   "runs": 9,
-   "items_run": 135
+   "elapsed_ms": 3496,
+   "runs": 10,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -4594,9 +4668,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2119,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2303,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
@@ -4604,9 +4678,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1599,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1548,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -4614,9 +4688,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6904,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 7006,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -4624,9 +4698,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1077,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -4634,9 +4708,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1673,
-   "runs": 9,
-   "items_run": 162
+   "elapsed_ms": 1372,
+   "runs": 10,
+   "items_run": 181
   },
   {
    "id": "retaildive",
@@ -4644,9 +4718,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1083,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1062,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -4654,30 +4728,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1462,
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 150,
+  "items": 153,
   "by_topic": {
    "tooling": 24,
-   "fashion": 22,
+   "fashion": 23,
    "ai-video": 19,
    "research": 16,
    "retail": 14,
    "beauty": 6
   },
   "by_kind": {
-   "news": 90,
+   "news": 93,
    "paper": 37,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-17T08:07:09+00:00",
+ "updated_at": "2026-12-17T09:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
