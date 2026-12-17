@@ -3,6 +3,221 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "76ef1f64c203cdf2",
+   "title": "Donna Karan Showcases Artisanal Designs at Urban Zen Holiday Marketplace in New York",
+   "url": "https://wwd.com/fashion-news/designer-luxury/donna-karan-urban-zen-holiday-marketplace-new-york-1239504361",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T22:07:20+00:00",
+   "summary": "The designer has transformed her Greenwich Street studio into a curated haven featuring 17 apparel, jewelry, home decor and accessory vendors.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-17T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2115e56954df35ef",
+   "title": "The Cutest Quarter-Zips for Women Who Have Mastered the Art of Off-Duty Dressing",
+   "url": "https://wwd.com/shop/shop-fashion/best-cute-womens-quarter-zip-buy-online-1239504500",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T22:03:26+00:00",
+   "summary": "With iterations spanning ultra-soft cashmere and structured cotton, the sporty staple has never looked more chic.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3b16193d1022359b",
+   "title": "New York City passes bill tightening oversight on Amazon delivery model",
+   "url": "https://www.retaildive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886254",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-17T22:01:00+00:00",
+   "summary": "Amazon has threatened to move last-mile operations out of the city if the Delivery Protection Act passed. Now, the bill is a step away from becoming law.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "96e2b556cfcac7c5",
+   "title": "Nike Narrowly Misses Q2 Expectations as Multi-year Turnaround Persists",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/nike-nke-q2-2027-earnings-miss-stock-price-1239504687",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-17T22:00:36+00:00",
+   "summary": "Net sales in the quarter tallied $11.02 billion, down 11 percent from the same time last year.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T22:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4de2683ff7e9622a",
+   "title": "Skechers Makes Big Moves in Running With New Athletes, Including 4 in College",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/skechers-running-roster-nine-new-signees-1239504615",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-17T21:50:17+00:00",
+   "summary": "Each of the nine athletes will train in the Aero franchise, which launched the brand's first super shoe this year.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T22:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "66303734f2bf4921",
+   "title": "Nike Is Bringing Back Jason Kidd’s First Signature Sneaker From the ’90s",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-zoom-flight-v-black-lapis-release-date-ja7837-010-1239504558",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-17T21:32:34+00:00",
+   "summary": "The long-awaited return of the Zoom Flight 5 is just months away.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T22:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "84e25f9a5551cedb",
+   "title": "Chalhoub Group Targets Major Brand Acquisition in 2027 as It Looks Beyond the Gulf",
+   "url": "https://wwd.com/business-news/mergers-acquisitions/chalhoub-group-investment-strategy-beyond-the-gulf-1239503659",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T21:17:59+00:00",
+   "summary": "In an exclusive interview with WWD, chief executive officer Michael Chalhoub continues to look to brand ownership and new markets to diversify the group beyond the Middle East.",
+   "topics": [],
+   "retrieved_at": "2026-12-17T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "71c64be2c84efe79",
+   "title": "Public Consultations for EU’s Delegated Act on Textiles Have Begun",
+   "url": "https://wwd.com/sourcing-journal/industry-news/eu-commission-fashion-dpp-espr-public-consultation-1239504550",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-17T21:09:54+00:00",
+   "summary": "The conversation will also cover the highly anticipated digital product passports, and which information should be under mandatory disclosure.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-17T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T22:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "c1bcd94b9516f3f4",
    "title": "Stuart Weitzman Brings New Retail Concept Stateside at Reopened Aventura Boutique",
    "url": "https://wwd.com/footwear-news/shoe-industry-news/stuart-weitzman-aventura-florida-store-details-1239504497",
@@ -6293,9 +6508,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2101,
-   "runs": 21,
-   "items_run": 200
+   "elapsed_ms": 2406,
+   "runs": 22,
+   "items_run": 210
   },
   {
    "id": "arxiv_video",
@@ -6303,9 +6518,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3490,
-   "runs": 21,
-   "items_run": 300
+   "elapsed_ms": 3453,
+   "runs": 22,
+   "items_run": 315
   },
   {
    "id": "footwearnews",
@@ -6313,9 +6528,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2757,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2770,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -6323,9 +6538,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1516,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1579,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -6333,9 +6548,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7025,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 6960,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "glossy",
@@ -6343,9 +6558,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1065,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1062,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -6353,9 +6568,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1573,
-   "runs": 21,
-   "items_run": 395
+   "elapsed_ms": 1715,
+   "runs": 22,
+   "items_run": 413
   },
   {
    "id": "retaildive",
@@ -6363,9 +6578,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1077,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -6373,15 +6588,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 3834,
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 216,
+  "items": 224,
   "by_topic": {
-   "fashion": 34,
+   "fashion": 36,
    "tooling": 27,
    "retail": 21,
    "ai-video": 19,
@@ -6390,14 +6605,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 155,
+   "news": 163,
    "paper": 37,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 101,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-17T21:07:06+00:00",
+ "updated_at": "2026-12-17T22:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
