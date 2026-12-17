@@ -3,6 +3,34 @@
  "date": "2026-12-17",
  "items": [
   {
+   "id": "f8488c2ef84aaabd",
+   "title": "The Realest’s Historic Michael Jordan Sneaker and Jersey Auction Fetches Over $2.57 Million USD",
+   "url": "https://hypebeast.com/2026/12/the-realest-historic-michael-jordan-sneaker-aj1-nba-chicago-bulls-jersey-auction-fetches-over-2-57-million-usd-results",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-17T01:24:08+00:00",
+   "summary": "Summary The Realest’s landmark seven-lot Michael Jordan auction closed on December 12, 2026, generating $2,573,590 USD in total salesA MeiGray-photomatched 1997–98 Chicago Bulls home jersey led the event at $1,415,200 USD, more than doubling the previous public auction record…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-17T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-17T02:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "52286aa812880821",
    "title": "WPPlugins/tryiton-virtual-try-on",
    "url": "https://github.com/WPPlugins/tryiton-virtual-try-on",
@@ -1087,6 +1115,39 @@
      "retrieved_at": "2026-12-17T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "a75222ef7f435663",
+   "title": "ikaa2903/Virtual_Try_On_Kacamata",
+   "url": "https://github.com/ikaa2903/Virtual_Try_On_Kacamata",
+   "publisher": "ikaa2903",
+   "kind": "repo",
+   "published_at": "2026-12-16T07:05:13+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-17T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-17T02:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Jupyter Notebook",
+    "topics": []
+   }
   },
   {
    "id": "4f9a486a055b6eb4",
@@ -3350,9 +3411,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7718,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2076,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3360,9 +3421,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 4464,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 3483,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3370,9 +3431,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2316,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2235,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3380,9 +3441,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1445,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1484,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3390,9 +3451,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7060,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 7054,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3400,9 +3461,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1054,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3410,9 +3471,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1535,
-   "runs": 2,
-   "items_run": 36
+   "elapsed_ms": 1639,
+   "runs": 3,
+   "items_run": 54
   },
   {
    "id": "retaildive",
@@ -3420,9 +3481,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1084,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1062,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3430,30 +3491,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1043,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 109,
+  "items": 111,
   "by_topic": {
-   "tooling": 21,
-   "fashion": 18,
+   "tooling": 22,
+   "fashion": 19,
    "research": 14,
    "retail": 9,
    "ai-video": 8,
    "beauty": 5
   },
   "by_kind": {
-   "news": 64,
+   "news": 65,
    "paper": 25,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-17T01:07:22+00:00",
+ "updated_at": "2026-12-17T02:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
