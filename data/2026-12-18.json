@@ -3,6 +3,210 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "1a8ea805366bc871",
+   "title": "Shakira Returns to Her Towering Leather Amina Muaddi Yigit Boots at American Business Forum in Miami",
+   "url": "https://wwd.com/footwear-news/shoe-trends/shakira-amina-muaddi-yigit-platform-boots-miami-1239505590",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T18:55:18+00:00",
+   "summary": "The singer previously wore the leather platform boots for her appearance on \"The Tonight Show Starring Jimmy Fallon\" in May 2025.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T19:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T19:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "51e9ce96305f4edf",
+   "title": "Golden Eve Gives Awards Season Its First Dose of Sparkle With Melissa McCarthy, Jennifer Flavin and More",
+   "url": "https://wwd.com/pop-culture/celebrity-news/golden-eve-red-carpet-shimmering-gowns-trend-1239505792",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T18:52:46+00:00",
+   "summary": "Heidi Klum, Tatyana Ali, Lisa Ann Walter and more embraced intricate beadwork and metallic embellishments ahead of the 2027 Golden Globes.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T19:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T19:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "980e5ed4a7e0ce6c",
+   "title": "The Art of Gifting Well (Even at the Last Minute): 25 Luxury Christmas Gifts for Men Who Appreciate the Finer Things",
+   "url": "https://wwd.com/shop/shop-fashion/best-luxury-christmas-gifts-for-men-online-1239393411",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T18:52:33+00:00",
+   "summary": "Consider this your shortcut to gifting the impossible-to-shop-for man, with designer finds, timeless classics, and a few unexpected luxuries.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-18T19:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T19:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7c56e17cc17d15d5",
+   "title": "Fashion Forward Taps Grammy-Nominated Artist Arian Buhler for Inaugural Fashion Drop",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/fashion-forward-arian-buhler-fashion-art-miami-collab-1239505647",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T18:49:58+00:00",
+   "summary": "The digital network platform has teamed up with the multidisciplinary, Grammy-nominated artist to release Arian Buhler x The House of Fashion Forward, its first tangible fashion product.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-18T19:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T19:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "df14d1f6640f1e74",
+   "title": "What New Balance, Old Navy and The North Face Got Right in 2026",
+   "url": "https://wwd.com/sourcing-journal/industry-news/new-balance-nike-old-navy-fashion-brand-equity-2026-1239505417",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T18:30:00+00:00",
+   "summary": "BERA.ai’s 2026 index reveals which fashion brands made the biggest gains in pricing power, customer loyalty and consumer acquisition.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T19:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T19:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "49bc6bd5968274d4",
+   "title": "How footwear brand OluKai broke down marketing silos to drive growth",
+   "url": "https://www.glossy.co/sponsored/how-footwear-brand-olukai-broke-down-marketing-silos-to-drive-growth",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-18T18:29:14+00:00",
+   "summary": "Partner insights from LaRue As consumers encounter brands across an increasingly fragmented media landscape, the path from product discovery to purchase is becoming less linear. A consumer might discover a brand in an editorial feature, see it again in a creator’s social post…",
+   "topics": [],
+   "retrieved_at": "2026-12-18T19:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T19:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c958fd79bac90dce",
+   "title": "Resale Isn’t Stealing Off-Price’s Thunder—Both Are Winning",
+   "url": "https://wwd.com/sourcing-journal/industry-news/resale-isnt-stealing-off-prices-thunder-both-win-1239505809",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T18:21:15+00:00",
+   "summary": "A new Bank of America report finds that surging secondhand sales aren’t hurting discount giants like TJX, Ross and Burlington. Instead, both channels are pulling shoppers away from department stores and mass-market retail.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-18T19:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T19:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4b8de107b5860137",
+   "title": "Whitney Bromberg Hawkings Takes Her Fashion Playbook to Desert Blooms",
+   "url": "https://wwd.com/eye/scoops/whitney-bromberg-hawkings-takes-fashion-playbook-to-desert-blooms-1239504224",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T18:18:32+00:00",
+   "summary": "After nearly two decades at Tom Ford’s side, the Flowerbx founder has moved to the UAE to launch Xseed, a grower of luxury tulips and roses.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-18T19:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T19:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "0eefaafcc50f47e2",
    "title": "Nike Reveals New Details About How China, Jordan and Sportswear Are Dragging Down Results",
    "url": "https://wwd.com/footwear-news/shoe-industry-news/nike-performance-jordan-sales-detail-analysts-reaction-q2-1239505745",
@@ -6072,9 +6276,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2401,
-   "runs": 19,
-   "items_run": 160
+   "elapsed_ms": 2090,
+   "runs": 20,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -6082,9 +6286,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3440,
-   "runs": 19,
-   "items_run": 240
+   "elapsed_ms": 3467,
+   "runs": 20,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -6092,9 +6296,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2783,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2598,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -6102,9 +6306,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1605,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1642,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -6112,9 +6316,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6990,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 6886,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -6122,9 +6326,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1707,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1052,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -6132,9 +6336,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1397,
-   "runs": 19,
-   "items_run": 364
+   "elapsed_ms": 1460,
+   "runs": 20,
+   "items_run": 384
   },
   {
    "id": "retaildive",
@@ -6142,9 +6346,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1065,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1068,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -6152,31 +6356,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1489,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1041,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 209,
+  "items": 217,
   "by_topic": {
-   "fashion": 28,
+   "fashion": 31,
    "tooling": 27,
    "ai-video": 20,
    "research": 20,
-   "retail": 13,
+   "retail": 14,
    "beauty": 5,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 140,
+   "news": 148,
    "paper": 43,
    "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 102,
+  "duplicates_in_run": 106,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T18:07:09+00:00",
+ "updated_at": "2026-12-18T19:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
