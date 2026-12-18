@@ -3,6 +3,307 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "a61fcde729d638c9",
+   "title": "Ferrari Pre-Fall 2027: Staying in Context",
+   "url": "https://wwd.com/runway/pre-fall-2027/milan/ferrari/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T05:01:00+00:00",
+   "summary": "Rocco Iannone continues to define the Ferrari wardrobe, framed by the brand’s lifestyle, which provides the context, with superior fabrics and extensive research.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "06680286c2d5363f",
+   "title": "This Former Argentine Professional Skier Wants Skiwear to Look Cool Again",
+   "url": "https://wwd.com/fashion-news/designer-luxury/carolina-blaquier-eiras-ski-goggles-dover-street-market-1239479949",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T05:01:00+00:00",
+   "summary": "Carolina Blaquier Eiras’ brand, established in 2025, is debuting its latest drop — ski goggles — at Dover Street Market New York.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f8c4cdfdfa5df5bc",
+   "title": "Alanui Embarks on Caribbean Trip With Eden Rock St Barths Collaboration",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/alanui-eden-rock-st-barths-fashion-capsule-collection-drop-1239503766",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T05:00:00+00:00",
+   "summary": "Creative director Carlotta Oddi reimagined Alanui’s signature jacquard cardigan in two exclusive versions inspired by the luxury resort and the natural landscape.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bd50851deab47739",
+   "title": "Luxury Briefing: Jewelry’s rise is putting pressure on luxury fashion’s handbag business",
+   "url": "https://www.glossy.co/fashion/luxury/luxury-briefing-jewelry-watches-luxury-handbags",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-18T05:00:00+00:00",
+   "summary": "Record watch auction sales, resilient jewelry earnings and declining luxury fashion promotions reveal how fashion brands are adjusting to changing consumer spending priorities.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-18T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "aef12497c1313149",
+   "title": "Glossy Pop Newsletter: How premium hand care became a holiday gifting hit",
+   "url": "https://www.glossy.co/pop/premium-hand-care-holiday-gifting",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-18T05:00:00+00:00",
+   "summary": "From Quince's sellout hand creams to popular K-beauty souvenirs, premium hand care is emerging as a growth opportunity for beauty brands and retailers.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-18T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "aba61c5f6b04165a",
+   "title": "Glossy Podcast: From Chanel to Gucci, these were 2026’s big luxury brand moments",
+   "url": "https://www.glossy.co/podcasts/glossy-podcast-from-chanel-to-gucci-these-were-2026s-big-luxury-brand-moments",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-18T05:00:00+00:00",
+   "summary": "On the Glossy Podcast this week, to wrap up the end of the year, senior fashion reporter Danny Parisi, international reporter Zofia Zwieglinska and editor-in-chief Jill Manoff rounded up the biggest moments in 2026 for nine luxury brands. We looked at Chanel, Dior, Saint…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-18T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9847477996ca1579",
+   "title": "QC Spa of Wonders in Expansion Mode",
+   "url": "https://wwd.com/beauty-industry-news/wellness/qc-spa-of-wonders-expansion-ceo-strategy-milan-lake-como-france-1239503891",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T05:00:00+00:00",
+   "summary": "CEO Francesco Varni mapped out the growth strategy of the Italian spa and wellness center operator, which will include new retreats in Milan, Lake Como and France.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "340ef5a48c56678e",
+   "title": "Rapha Turns the Iconic Red Bull Can Into 2027 WorldTour Racewear",
+   "url": "https://hypebeast.com/2026/12/rapha-turn-iconic-red-bull-can-into-2027-worldtour-racewear-team-kits-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T04:27:43+00:00",
+   "summary": "Summary Inspired by historical jockey silks and backed by wind-tunnel R&D, the Red Bull – BORA – hansgrohe replica kit launches December 14 and 15 Rapha and Red Bull – BORA – hansgrohe have unveiled their 2027 team kit, marking Rapha’s return to the WorldTour as the team’s…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-18T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "556ad48a3980b5b7",
+   "title": "NEIGHBORHOOD Taps Hollywood Trading Company for Vintage-Inspired Stud Belts",
+   "url": "https://hypebeast.com/2026/12/neighborhood-hollywood-trading-company-leather-stud-belts-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T04:00:57+00:00",
+   "summary": "Summary NEIGHBORHOOD and Hollywood Trading Company team up on two studded leather belts.The designs merge oxidized nickel and brass hardware with motorcycle-inspired streetwear aesthetics.Launches December 19 via NEIGHBORHOOD retail and online stores. NEIGHBORHOOD has teamed up…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-18T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8e2c7671f1777d7a",
+   "title": "Lisa Ann Walter Glitters on Red Carpet for the Second Annual Golden Eve in Los Angeles",
+   "url": "https://wwd.com/pop-culture/celebrity-news/lisa-ann-walter-karen-millet-golden-eve-los-angeles-1239504942",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T03:56:09+00:00",
+   "summary": "The “Abbott Elementary” star wore a sequined Karen Millen gown for the occasion.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4f09b9c9bfdf1bed",
+   "title": "New Balance Confirms December Release for JJJJound x New Balance 990v3 \"Beige Suede\"",
+   "url": "https://hypebeast.com/2026/12/jjjjound-new-balance-990v3-beige-suede-u9904d8-general-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T03:56:09+00:00",
+   "summary": "Summary New Balance has confirmed a wider release for the JJJJound x New Balance 990v3 \"Beige Suede\" on December 22, 2026Replacing traditional mesh paneling, the updated construction covers the entire upper in tan suede paired with black branding and outsole detailsFollowing an…",
+   "topics": [],
+   "retrieved_at": "2026-12-18T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fb484df01ff0740e",
+   "title": "sacai's Group Company Opens Cafe 's' in Nakameguro",
+   "url": "https://hypebeast.com/2026/12/sacai-s-cafe-nakameguro-open-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T03:55:45+00:00",
+   "summary": "Cafe 's', operated by a group company of sacai slash—the company behind sacai—will open its doors in Nakameguro, Tokyo, on Monday, December 21.Rooted in the calm atmosphere and welcoming hospitality cultivated by Japanese kissaten (traditional coffee shop) culture, the cafe…",
+   "topics": [],
+   "retrieved_at": "2026-12-18T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T05:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "d8c31664e1f50fa9",
    "title": "Johnny Depp Set for Four-Part Netflix Documentary Directed by Allen Hughes",
    "url": "https://hypebeast.com/2026/12/johnny-depp-sets-four-part-netflix-documentary-announcement",
@@ -3905,21 +4206,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2108,
-   "runs": 5,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17110,
+   "runs": 6,
    "items_run": 40
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3498,
-   "runs": 5,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17095,
+   "runs": 6,
    "items_run": 60
   },
   {
@@ -3928,9 +4229,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2190,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2439,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3938,9 +4239,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1600,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1503,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3949,8 +4250,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 6961,
-   "runs": 5,
-   "items_run": 50
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3958,9 +4259,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1118,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1089,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3968,9 +4269,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 2972,
-   "runs": 5,
-   "items_run": 90
+   "elapsed_ms": 1407,
+   "runs": 6,
+   "items_run": 108
   },
   {
    "id": "retaildive",
@@ -3978,9 +4279,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1098,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1071,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3988,31 +4289,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1084,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1048,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 128,
+  "items": 140,
   "by_topic": {
    "tooling": 23,
-   "fashion": 19,
+   "fashion": 22,
    "ai-video": 16,
    "research": 14,
-   "retail": 6,
+   "retail": 8,
    "beauty": 4,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 73,
+   "news": 85,
    "paper": 33,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 100,
+  "duplicates_in_run": 76,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T04:07:15+00:00",
+ "updated_at": "2026-12-18T05:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
