@@ -3,6 +3,131 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "eff757d9d000cfe3",
+   "title": "masuixx90/virtual-try-on-ios",
+   "url": "https://github.com/masuixx90/virtual-try-on-ios",
+   "publisher": "masuixx90",
+   "kind": "repo",
+   "published_at": "2026-12-18T02:42:01+00:00",
+   "summary": "VESTIA iOS sideload build (temporary public repo for GitHub Actions macOS runner)",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-18T03:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T03:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Dart",
+    "topics": []
+   }
+  },
+  {
+   "id": "a030c024a3e67701",
+   "title": "Devin Booker Meets Chevy Impala SS Creator Jon Moss to Sign All Three Chevrolet x Nike Book 1 PEs",
+   "url": "https://hypebeast.com/2026/12/devin-booker-meets-chevy-impala-ss-creator-jon-moss-sign-all-three-chevrolet-nike-book-1-pe-shoes",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T02:40:07+00:00",
+   "summary": "Summary Devin Booker met with Jon Moss, the creator of the 1994–1996 Chevy Impala SS, at Booker’s placeMoss left his mark under the hood of one of Booker’s cars and autographed several pairs of shoesThe signed pairs included all three unreleased Chevrolet x Nike Book 1 PE…",
+   "topics": [],
+   "retrieved_at": "2026-12-18T03:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T03:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "11924085a5f06a0f",
+   "title": "Lionsgate Unveils Action-Packed New Trailer for Near-Future Thriller 'Karōshi'",
+   "url": "https://hypebeast.com/2026/12/lionsgate-action-packed-new-trailer-thriller-karoshi-revealed-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T02:23:13+00:00",
+   "summary": "Summary Lionsgate has released the second official trailer for the upcoming martial arts thriller 'Karōshi'Set in a near-future Manhattan, the story follows a corporate executive who uncovers a sinister mystery while interviewing a replacement for a worker who leaped from the…",
+   "topics": [],
+   "retrieved_at": "2026-12-18T03:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T03:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "32e943b985446ad0",
+   "title": "GDC and NANGA Reunite for a Second Technical Collaborative Capsule",
+   "url": "https://hypebeast.com/2026/12/gdc-nanga-capsule-collaboration-drop-2-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T02:00:01+00:00",
+   "summary": "Takashi Kumagai’s streetwear label GDC has reunited with NANGA for a second collaborative drop, blending technical alpine functionality with everyday urban styling.Leading the drop is a reworked iteration of NANGA’s popular AURORA TEX Stand Collar Down Jacket, crafted with…",
+   "topics": [],
+   "retrieved_at": "2026-12-18T03:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T03:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6d850f5e03a91650",
+   "title": "MIYOSHI RUG Turns Snorlax, Pikachu, and Ditto Into Handcrafted Pokémon 30th Anniversary Rugs",
+   "url": "https://hypebeast.com/2026/12/miyoshi-rug-pokemon-30th-anniversary-collaboration-pikachu-snorlax-ditto-poke-ball-pre-order-announcement",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T01:50:04+00:00",
+   "summary": "Summary MIYOSHI RUG and Pokémon are bringing back their 30th anniversary collaborative rug mat collection for a new pre-order window in JapanHandcrafted one by one in Miyoshi City, Tokushima Prefecture, the limited-edition designs showcase Snorlax, Pikachu, Ditto, and Poké…",
+   "topics": [],
+   "retrieved_at": "2026-12-18T03:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T03:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "7cae9507fa9cdfdf",
    "title": "ERL Introduces the ERL VULCS, Its First Vulcanized Slip-On Loafer",
    "url": "https://hypebeast.com/2026/12/erl-introduces-vulcs-first-vulcanized-slip-on-loafer-release-info",
@@ -3401,21 +3526,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2103,
-   "runs": 3,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17161,
+   "runs": 4,
    "items_run": 30
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3480,
-   "runs": 3,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17149,
+   "runs": 4,
    "items_run": 45
   },
   {
@@ -3424,9 +3549,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2122,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2340,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3434,9 +3559,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1580,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1596,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3444,9 +3569,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6927,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 6946,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3454,9 +3579,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1076,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1110,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3464,9 +3589,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 2680,
-   "runs": 3,
-   "items_run": 54
+   "elapsed_ms": 1447,
+   "runs": 4,
+   "items_run": 72
   },
   {
    "id": "retaildive",
@@ -3474,9 +3599,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1094,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3484,15 +3609,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1070,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 112,
+  "items": 117,
   "by_topic": {
-   "tooling": 21,
+   "tooling": 22,
    "fashion": 19,
    "ai-video": 13,
    "research": 9,
@@ -3501,14 +3626,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 67,
+   "news": 71,
    "paper": 25,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 80,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T02:07:08+00:00",
+ "updated_at": "2026-12-18T03:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
