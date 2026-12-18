@@ -3,6 +3,75 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "38f95f6ccf8b9f79",
+   "title": "Selena Gomez Embraces Classic Hollywood Glamour",
+   "url": "https://wwd.com/fashion-news/fashion-features/selena-gomez-hollywood-era-red-carpet-style-1239501623",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T16:00:00+00:00",
+   "summary": "The singer, actress and entrepreneur's style evolution is a seamless blend of vintage Hollywood style, modern elements and a notable Chanel connection.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T16:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T16:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1616679f63b9de1e",
+   "title": "Catherine Deneuve Gets the Museum Treatment in Marrakech",
+   "url": "https://wwd.com/fashion-news/designer-luxury/catherine-deneuve-exhibition-ysl-marrakech-1239501552",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T15:29:07+00:00",
+   "summary": "The Yves Saint Laurent Museum is tracing the French actress's long friendship and collaboration with the couture legend, who died in 2008.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T16:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T16:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7636d67a09c88b78",
+   "title": "How premium brands turn aspiration into acquisition",
+   "url": "https://www.glossy.co/sponsored/how-premium-brands-turn-aspiration-into-acquisition",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-18T15:28:26+00:00",
+   "summary": "Partner insights from Rymax In-person retail remains a critical part of the customer journey for premium brands, but it is no longer the only path to engagement. As loyalty, recognition and rewards programs grow more sophisticated, they are creating new opportunities for brands…",
+   "topics": [],
+   "retrieved_at": "2026-12-18T16:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T16:07:14+00:00"
+    }
+   ]
+  },
+  {
    "id": "9a5fa3e372f26f6f",
    "title": "Op-Ed: The Tariff Swings Taught Me to Sell Proof, Not Price",
    "url": "https://wwd.com/sourcing-journal/trade/op-ed-the-tariff-swings-taught-me-to-sell-proof-not-price-india-nebo-house-1239500884",
@@ -5386,9 +5455,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2569,
-   "runs": 16,
-   "items_run": 130
+   "elapsed_ms": 2432,
+   "runs": 17,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -5396,9 +5465,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 4326,
-   "runs": 16,
-   "items_run": 195
+   "elapsed_ms": 3469,
+   "runs": 17,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -5406,9 +5475,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2655,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2669,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -5416,9 +5485,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1604,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1558,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -5426,9 +5495,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6961,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 7008,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -5436,9 +5505,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1594,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1061,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -5446,9 +5515,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1416,
-   "runs": 16,
-   "items_run": 304
+   "elapsed_ms": 1414,
+   "runs": 17,
+   "items_run": 324
   },
   {
    "id": "retaildive",
@@ -5456,9 +5525,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1078,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -5466,13 +5535,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3003,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1046,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 182,
+  "items": 185,
   "by_topic": {
    "fashion": 26,
    "tooling": 25,
@@ -5483,14 +5552,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 115,
+   "news": 118,
    "paper": 43,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T15:07:08+00:00",
+ "updated_at": "2026-12-18T16:07:14+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
