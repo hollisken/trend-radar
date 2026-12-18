@@ -3,6 +3,87 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "1d9fc22aaf6bd99a",
+   "title": "UniUni Suspends US Pickups as Customers Hunt for Stranded Shipments",
+   "url": "https://wwd.com/sourcing-journal/logistics/uniuni-suspends-us-pickups-stranded-shipments-last-mile-delivery-1239506179",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T20:54:59+00:00",
+   "summary": "Thin margins and heavy losses left the last-mile carrier little cushion when peak volume strained its delivery network, casting doubt on its future.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T21:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ff16a31656bdd85f",
+   "title": "Colder Temperatures and Snow Could Help Heat Up Winter Boot Sales",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/colder-weather-snow-midwest-sales-winter-boots-shoe-stores-1239505390",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-18T20:49:40+00:00",
+   "summary": "Colder weather and even snow next week across the Midwest could drive sales for winter boots following the unseasonably warmer temperatures thus far.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-18T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T21:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T21:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fe3e633dd6f3d809",
+   "title": "I Am a Wife & I Have a Wife: These Are the Christmas Gifts for Wives You Still Have Time to Buy",
+   "url": "https://wwd.com/shop/shop-beauty/best-christmas-gifts-for-wives-2026-shop-gifts-for-her-1239412309",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T20:16:24+00:00",
+   "summary": "From $10 finds to $2,000 splurges, I’m sharing the best gifts for her as a wife and professional shopper, including some major Black Friday deals.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T21:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "8c3d25c1b2079740",
    "title": "Alessia Rizzetto PR and Communication Agency Expands Globally and Launches Creative Initiatives",
    "url": "https://wwd.com/business-news/media/alessia-rizzetto-pr-expands-global-launches-arts-club-1239505720",
@@ -6458,11 +6539,11 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2379,
-   "runs": 21,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17074,
+   "runs": 22,
    "items_run": 180
   },
   {
@@ -6471,9 +6552,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3471,
-   "runs": 21,
-   "items_run": 270
+   "elapsed_ms": 2403,
+   "runs": 22,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -6481,9 +6562,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2402,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2570,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -6491,9 +6572,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1552,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1544,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -6501,9 +6582,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6919,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 6973,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "glossy",
@@ -6511,9 +6592,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1052,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -6521,9 +6602,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1408,
-   "runs": 21,
-   "items_run": 404
+   "elapsed_ms": 1554,
+   "runs": 22,
+   "items_run": 424
   },
   {
    "id": "retaildive",
@@ -6532,8 +6613,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1058,
-   "runs": 21,
-   "items_run": 210
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -6541,31 +6622,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2933,
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 224,
+  "items": 227,
   "by_topic": {
    "fashion": 32,
    "tooling": 27,
    "ai-video": 20,
    "research": 20,
-   "retail": 15,
+   "retail": 16,
    "beauty": 5,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 155,
+   "news": 158,
    "paper": 43,
    "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 106,
+  "duplicates_in_run": 99,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T20:07:07+00:00",
+ "updated_at": "2026-12-18T21:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
