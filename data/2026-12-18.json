@@ -3,6 +3,103 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "aac291995d1995c6",
+   "title": "Netflix Sets January Release for Guillermo del Toro’s 'Frankenstein: The Reborn Cut'",
+   "url": "https://hypebeast.com/2026/12/netflix-guillermo-del-toro-frankenstein-the-reborn-cut-january-release-set-news",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T09:45:37+00:00",
+   "summary": "Summary Netflix will release a director’s cut of Guillermo del Toro’s 'Frankenstein' titled 'Frankenstein: The Reborn Cut' on January 1, 2027The edition adds new footage and director commentary from del Toro following the original film’s 2025 debutPreviously earning nine Oscar…",
+   "topics": [],
+   "retrieved_at": "2026-12-18T10:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T10:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7a20c6f293084fc1",
+   "title": "adidas Originals and Avirex Sign Off With a Luxury Leather Finale",
+   "url": "https://hypebeast.com/2026/12/adidas-original-avirex-final-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T09:31:25+00:00",
+   "summary": "Summary adidas Originals and Avirex end their partnership with a final capsule.It pairs a $1,500 USD Italian leather jacket with a $140 USD BW Army sneaker.Both launch December 18 exclusively on CONFIRMED and the Avirex webstore. adidas Originals and Avirex are bringing their…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-18T10:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T10:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1c9238dd04b45a8f",
+   "title": "Hartcopy and adidas Flip the Script on the Hyperboost Run With an Inverted Polka Dot Pack",
+   "url": "https://hypebeast.com/2026/12/hartcopy-adidas-hyperboost-run-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T09:15:45+00:00",
+   "summary": "Name: Hartcopy x adidas Hyperboost RunColorway: Red/White PolkaSKU: TBCMSRP: $180 USDRelease Date: Available nowWhere to Buy: Hartcopy StoreHartcopy and adidas have reunited for a surprise take on the Hyperboost Run silhouette. After spending a full calendar year teasing a white…",
+   "topics": [],
+   "retrieved_at": "2026-12-18T10:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T10:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "39073d6bef9a6671",
+   "title": "Wrist Check: Ray Surprises Kai Cenat With $75,000 USD Custom Chrome Hearts Rolex Oyster Perpetual",
+   "url": "https://hypebeast.com/2026/12/wrist-check-ray-asianboy-surprises-kai-cenat-75000-usd-custom-chrome-hearts-rolex-oyster-perpetual",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T09:07:23+00:00",
+   "summary": "Summary Streamer Ray surprised Kai Cenat live on stream for his 25th birthday with a custom Chrome Hearts x Rolex Oyster Perpetual reportedly worth around $75,000 USDIdentified from stream footage, the watch pairs a blue-green dial and no-date display with a custom gothic-style…",
+   "topics": [],
+   "retrieved_at": "2026-12-18T10:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T10:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "f49c7ef4c5a08ec1",
    "title": "Apple TV Renews Owen Wilson's Golf Series 'Stick' for Season 3 Ahead of Season 2 Finale",
    "url": "https://hypebeast.com/2026/12/apple-tv-renews-owen-wilson-golf-series-stick-for-season-3-announcement",
@@ -5016,9 +5113,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2085,
-   "runs": 10,
-   "items_run": 80
+   "elapsed_ms": 2357,
+   "runs": 11,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -5026,9 +5123,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3490,
-   "runs": 10,
-   "items_run": 120
+   "elapsed_ms": 3569,
+   "runs": 11,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -5036,9 +5133,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2123,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2345,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
@@ -5046,9 +5143,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1531,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1539,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -5056,9 +5153,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7023,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 6957,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -5066,9 +5163,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1081,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1087,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -5076,9 +5173,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1481,
-   "runs": 10,
-   "items_run": 184
+   "elapsed_ms": 1613,
+   "runs": 11,
+   "items_run": 204
   },
   {
    "id": "retaildive",
@@ -5086,9 +5183,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1049,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -5096,15 +5193,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1084,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1040,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 168,
+  "items": 172,
   "by_topic": {
-   "fashion": 23,
+   "fashion": 24,
    "tooling": 23,
    "ai-video": 20,
    "research": 20,
@@ -5113,14 +5210,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 103,
+   "news": 107,
    "paper": 43,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 106,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T09:07:06+00:00",
+ "updated_at": "2026-12-18T10:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
