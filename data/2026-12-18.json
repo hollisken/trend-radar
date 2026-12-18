@@ -3,6 +3,45 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "9db9e01842bffd07",
+   "title": "ikawn/virtual-try-on-react",
+   "url": "https://github.com/ikawn/virtual-try-on-react",
+   "publisher": "ikawn",
+   "kind": "repo",
+   "published_at": "2026-12-18T11:37:04+00:00",
+   "summary": "Real-time virtual try-on with React, Node.js and the iKawn Mirror API. Try garments on a live camera feed and switch looks in one session.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-18T12:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T12:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "JavaScript",
+    "topics": [
+     "ecommerce",
+     "javascript",
+     "nodejs",
+     "react",
+     "virtual-try-on"
+    ]
+   }
+  },
+  {
    "id": "0415272373ce1905",
    "title": "EXCLUSIVE: Hermès’ Double Debut, Atelier Versace Among Highlights of January Provisional Schedules",
    "url": "https://wwd.com/fashion-news/designer-luxury/provisional-paris-schedule-couture-mens-hermes-versace-debuts-1239505073",
@@ -5159,9 +5198,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2361,
-   "runs": 12,
-   "items_run": 100
+   "elapsed_ms": 2072,
+   "runs": 13,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -5169,9 +5208,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3496,
-   "runs": 12,
-   "items_run": 150
+   "elapsed_ms": 3491,
+   "runs": 13,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -5179,9 +5218,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2107,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2227,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_tryon",
@@ -5189,9 +5228,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1529,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1523,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -5199,9 +5238,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7020,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 7052,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -5209,9 +5248,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1081,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1062,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "hypebeast",
@@ -5219,9 +5258,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1436,
-   "runs": 12,
-   "items_run": 224
+   "elapsed_ms": 1404,
+   "runs": 13,
+   "items_run": 244
   },
   {
    "id": "retaildive",
@@ -5229,9 +5268,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1063,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "wwd",
@@ -5239,16 +5278,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1041,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1044,
+   "runs": 13,
+   "items_run": 130
   }
  ],
  "stats": {
-  "items": 174,
+  "items": 175,
   "by_topic": {
    "fashion": 24,
-   "tooling": 23,
+   "tooling": 24,
    "ai-video": 20,
    "research": 20,
    "retail": 11,
@@ -5258,12 +5297,12 @@
   "by_kind": {
    "news": 109,
    "paper": 43,
-   "repo": 22
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T11:07:10+00:00",
+ "updated_at": "2026-12-18T12:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
