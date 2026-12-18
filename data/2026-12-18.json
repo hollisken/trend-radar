@@ -3,6 +3,52 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "d8c31664e1f50fa9",
+   "title": "Johnny Depp Set for Four-Part Netflix Documentary Directed by Allen Hughes",
+   "url": "https://hypebeast.com/2026/12/johnny-depp-sets-four-part-netflix-documentary-announcement",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T03:12:24+00:00",
+   "summary": "Summary Netflix is releasing a four-part documentary chronicling the life and career of Johnny Depp in 2027Directed by Emmy nominee Allen Hughes, the project includes interviews with Depp alongside unrestricted access to his personal journals, sketches, and archivesAccording to…",
+   "topics": [],
+   "retrieved_at": "2026-12-18T04:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T04:07:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1b55389afdeabaad",
+   "title": "Tatyana Ali Wears Sentimental Ensemble to Second Annual Golden Eve in Los Angeles",
+   "url": "https://wwd.com/pop-culture/celebrity-news/tatyana-ali-monique-lauren-golden-eve-in-los-angeles-1239504916",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T03:01:00+00:00",
+   "summary": "The recent “Dancing the the Stars” alum sported a vintage gown made by her close friend, costume designer Monique Lauren.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T04:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T04:07:15+00:00"
+    }
+   ]
+  },
+  {
    "id": "eff757d9d000cfe3",
    "title": "masuixx90/virtual-try-on-ios",
    "url": "https://github.com/masuixx90/virtual-try-on-ios",
@@ -920,6 +966,41 @@
    ]
   },
   {
+   "id": "e70365899496ee58",
+   "title": "GMWorld: Geometry-Aware Multimodal Generation for Autonomous Driving",
+   "url": "http://arxiv.org/abs/2612.28461v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T11:58:28+00:00",
+   "summary": "Joint camera and LiDAR generation supports data augmentation and simulation-based testing for autonomous driving. Existing cascaded methods rely on intermediate outputs. Although single-stage generation avoids this, cross-modal correspondence remains ambiguous due to differences…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-18T04:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T04:07:15+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jinlong Wang",
+     "Yuang Jia",
+     "Junhong Lin"
+    ]
+   }
+  },
+  {
    "id": "8f43aab8aca38fdb",
    "title": "Reflective Swooshes Wake Up Under Light on the Air Jordan 1 Element Low “Dark Obsidian”",
    "url": "https://hypebeast.com/2026/12/nike-air-jordan-1-element-low-dark-obsidian-release-info",
@@ -987,6 +1068,45 @@
      "retrieved_at": "2026-12-18T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "9baf12e9063ed5e5",
+   "title": "Rollout Endpoint Supervision for Image and Video Generation with Flow Matching",
+   "url": "http://arxiv.org/abs/2612.28260v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T09:32:50+00:00",
+   "summary": "During sampling, an error in the predicted velocity changes the latent used for the next prediction. We fine-tune flow-matching models with an endpoint loss alongside the standard pointwise velocity loss. During training, we select one interval of a base sampling schedule and…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-18T04:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T04:07:15+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhihan Gao",
+     "Jiaqing Hu",
+     "Yaowu Hu"
+    ]
+   }
   },
   {
    "id": "6f9f9e3447393061",
@@ -1277,6 +1397,158 @@
    }
   },
   {
+   "id": "9d5ddec48e1493eb",
+   "title": "GenLoop: Adaptive Looped Diffusion Transformer for Video Generation",
+   "url": "http://arxiv.org/abs/2612.28061v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T07:08:23+00:00",
+   "summary": "Denoising difficulty in video generation varies substantially across steps, yet existing methods typically rely on uniform per-step computation or rigid stage-wise switching, limiting the flexibility of computation allocation. To address this limitation, we propose GenLoop, a…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-18T04:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T04:07:15+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Shuyao Shang",
+     "Qiushi Yang",
+     "Zihao Wang"
+    ]
+   }
+  },
+  {
+   "id": "034352b09f65e66e",
+   "title": "See as I Move, Move as I See: World Modeling with Human Motion",
+   "url": "http://arxiv.org/abs/2612.28024v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T06:40:49+00:00",
+   "summary": "Human motion and egocentric vision are inherently coupled, allowing humans to anticipate what they see from how they move, and infer how they move from what they see. Yet existing approaches largely model these two directions separately, overlooking their reciprocal…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-18T04:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T04:07:15+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jungbin Cho",
+     "Minsu Kim",
+     "Yiming Huang"
+    ]
+   }
+  },
+  {
+   "id": "eb807beeeb3802ea",
+   "title": "MICA: Multi-resolution Inference via Curvature-adaptive Scheduling and Entropy-aware Attention",
+   "url": "http://arxiv.org/abs/2612.27995v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T06:14:12+00:00",
+   "summary": "Diffusion Transformer (DiT) architectures have demonstrated strong performance in video generation. However, the quadratic complexity of self-attention, coupled with iterative flow matching solvers, imposes prohibitive inference latency. Existing paradigms incur substantial…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-18T04:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T04:07:15+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Huimin Liu",
+     "Weibo Zhao",
+     "Lansong Diao"
+    ]
+   }
+  },
+  {
+   "id": "9e1bf9beffabab3c",
+   "title": "Beyond Motion Style Similarity: Camera Motion Plagiarism Detection and Localization in Generative Videos",
+   "url": "http://arxiv.org/abs/2612.27918v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T05:07:28+00:00",
+   "summary": "Camera motion is a fundamental technique in filmmaking and video production that conveys the artistic intent of creators, yet remains an overlooked high-value copyright asset. With the rapid development of generative video models, distinctive camera motions can now be easily…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-18T04:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T04:07:15+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Chengguo Zhang",
+     "Ping Ping",
+     "Zhiying Zhu"
+    ]
+   }
+  },
+  {
    "id": "e77a6f3a0d29733b",
    "title": "Poshmark, ThredUp, Fashionphile ramp up holiday promotions as shoppers turn to resale",
    "url": "https://www.glossy.co/fashion/poshmark-thredup-fashionphile-ramp-up-holiday-promotions-as-shoppers-turn-to-resale",
@@ -1335,6 +1607,45 @@
      "retrieved_at": "2026-12-18T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "f17682040fa9ef0d",
+   "title": "Can Video Generators Simulate Strategic Behavior?",
+   "url": "http://arxiv.org/abs/2612.27842v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T03:43:21+00:00",
+   "summary": "Planning in multi-agent environments requires anticipating how other agents will respond to alternative actions. Video generation models offer a way to simulate how such alternatives unfold directly from visual observations. In this work, we study whether pretrained video…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-18T04:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T04:07:15+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Han Yi",
+     "Yulu Pan",
+     "Gedas Bertasius"
+    ]
+   }
   },
   {
    "id": "c5211cf5a93f4064",
@@ -1760,6 +2071,41 @@
    }
   },
   {
+   "id": "0e7f17bc26a0c6b6",
+   "title": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
+   "url": "http://arxiv.org/abs/2612.27264v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-16T13:21:10+00:00",
+   "summary": "Building interactive and simulation-ready 3D worlds from limited observations is a central goal of world models. Prevailing video generation-centered methods constrain spatial consistency, geometric fidelity, and inference costs. In this work, we introduce a…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-18T04:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T04:07:15+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Qi Zhu",
+     "Deyi Ji",
+     "Hanjie Xu"
+    ]
+   }
+  },
+  {
    "id": "24e7c5f8dcb32576",
    "title": "kuvi17131/Try-On",
    "url": "https://github.com/kuvi17131/Try-On",
@@ -2086,6 +2432,39 @@
      "retrieved_at": "2026-12-18T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "52e6374a45e3ea19",
+   "title": "stopaimme/Beyond-the-Window",
+   "url": "https://github.com/stopaimme/Beyond-the-Window",
+   "publisher": "stopaimme",
+   "kind": "repo",
+   "published_at": "2026-12-15T16:14:29+00:00",
+   "summary": "Beyond-the-Window: Learning State Memory for Long-Horizon Streaming and Interactive Video Generation",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-18T04:07:15+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T04:07:15+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 3,
+    "language": "Python",
+    "topics": []
+   }
   },
   {
    "id": "aa8e0a1451786578",
@@ -3526,22 +3905,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17161,
-   "runs": 4,
-   "items_run": 30
+   "error": "",
+   "elapsed_ms": 2108,
+   "runs": 5,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17149,
-   "runs": 4,
-   "items_run": 45
+   "error": "",
+   "elapsed_ms": 3498,
+   "runs": 5,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3549,9 +3928,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2340,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2190,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3559,9 +3938,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1596,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1600,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3569,9 +3948,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6946,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 6961,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3579,9 +3958,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1110,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1118,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3589,9 +3968,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1447,
-   "runs": 4,
-   "items_run": 72
+   "elapsed_ms": 2972,
+   "runs": 5,
+   "items_run": 90
   },
   {
    "id": "retaildive",
@@ -3599,9 +3978,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1094,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1098,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3609,31 +3988,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1084,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 117,
+  "items": 128,
   "by_topic": {
-   "tooling": 22,
+   "tooling": 23,
    "fashion": 19,
-   "ai-video": 13,
-   "research": 9,
+   "ai-video": 16,
+   "research": 14,
    "retail": 6,
    "beauty": 4,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 71,
-   "paper": 25,
-   "repo": 21
+   "news": 73,
+   "paper": 33,
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 80,
+  "duplicates_in_run": 100,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T03:07:11+00:00",
+ "updated_at": "2026-12-18T04:07:15+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
