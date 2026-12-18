@@ -3,6 +3,163 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "2c857e7aa651c5b1",
+   "title": "Trade Court Rules That Government Must Pay Back IEEPA Refunds in Class Action Suit",
+   "url": "https://wwd.com/sourcing-journal/trade/trade-court-cit-trump-tariff-refunds-class-action-suit-1239506433",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T23:02:03+00:00",
+   "summary": "Refunds from the Trump administration’s IEEPA duties must be granted to importers that paid the tariffs but didn’t file their own lawsuits, a judge said.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T23:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T23:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c15b4786817a6aa0",
+   "title": "New Arrivals From HBX: Paly",
+   "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-paly-3",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T22:49:15+00:00",
+   "summary": "Brand Information: Paly Hollywood is a Los Angeles-based streetwear label founded in 2020 by actor James Franco and designer Kyle Lindgren. Drawing from the hidden side of Hollywood, the brand blends DIY punk with cinematic storytelling featuring hand-distressed, vintage-washed…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-18T23:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T23:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8c047610b3f95f72",
+   "title": "Vanessa Bryant Reveals an Optimus Prime-Inspired Nike Kobe Sneaker",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-kobe-9-protro-high-optimus-prime-1239506342",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-18T22:30:03+00:00",
+   "summary": "The unofficial tribute to a giant fittingly comes to the Nike Kobe 9 High.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T23:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T23:07:06+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T23:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "02202e9e100df89b",
+   "title": "Tapestry Loses Ground on 2030 Leather Goal",
+   "url": "https://wwd.com/sourcing-journal/industry-news/tapestry-2026-corporate-responsibility-report-1239506206",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T22:11:26+00:00",
+   "summary": "Conventional leather volumes rose about 10 percent in fiscal 2026 as the Coach and Kate Spade parent reported mixed sustainability progress.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T23:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T23:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "479be9513c1590fc",
+   "title": "As Rivals Capture $5 Billion in Market Share, Nike Institutes Hiring Freeze and More Cost Cuts for Remainder of Fiscal Year",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/nike-hiring-freeze-costs-cuts-fiscal-2027-1239506340",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-18T22:11:07+00:00",
+   "summary": "CFO Dave Denton told employees about the move at an all-hands meeting on Thursday.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T23:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T23:07:06+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T23:07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "62b98bbb73a3fc6c",
+   "title": "Designing the Future: Cotton, Denim & Digital Innovation",
+   "url": "https://wwd.com/sourcing-journal/lifestyle-monitor/3d-design-sustainable-cotton-denim-1239497959",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T22:08:42+00:00",
+   "summary": "Some in the fashion industry are leveraging 3D design and virtual sampling, along with design practices that reduce waste and speed up cycles.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T23:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T23:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "8c95bac1a457c661",
    "title": "On the Line: Three Factory Fires in Five Days Leave Four Garment Workers Dead in India",
    "url": "https://wwd.com/sourcing-journal/sustainability/on-the-line-factory-fires-india-mas-holdings-closures-1239506265",
@@ -6639,9 +6796,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2076,
-   "runs": 23,
-   "items_run": 190
+   "elapsed_ms": 2330,
+   "runs": 24,
+   "items_run": 200
   },
   {
    "id": "arxiv_video",
@@ -6649,9 +6806,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3481,
-   "runs": 23,
-   "items_run": 300
+   "elapsed_ms": 4225,
+   "runs": 24,
+   "items_run": 315
   },
   {
    "id": "footwearnews",
@@ -6659,9 +6816,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2830,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 2571,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "github_tryon",
@@ -6669,9 +6826,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1576,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 1505,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "github_video",
@@ -6679,9 +6836,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6920,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 6988,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "glossy",
@@ -6689,9 +6846,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 23,
-   "items_run": 460
+   "elapsed_ms": 1051,
+   "runs": 24,
+   "items_run": 480
   },
   {
    "id": "hypebeast",
@@ -6699,9 +6856,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1424,
-   "runs": 23,
-   "items_run": 443
+   "elapsed_ms": 1260,
+   "runs": 24,
+   "items_run": 462
   },
   {
    "id": "retaildive",
@@ -6709,9 +6866,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 1060,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "wwd",
@@ -6719,15 +6876,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 2917,
+   "runs": 24,
+   "items_run": 240
   }
  ],
  "stats": {
-  "items": 231,
+  "items": 237,
   "by_topic": {
-   "fashion": 33,
+   "fashion": 34,
    "tooling": 27,
    "ai-video": 20,
    "research": 20,
@@ -6736,14 +6893,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 162,
+   "news": 168,
    "paper": 43,
    "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 106,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T22:07:08+00:00",
+ "updated_at": "2026-12-18T23:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
