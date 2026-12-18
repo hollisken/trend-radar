@@ -3,6 +3,59 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "d2214d604f29b1ef",
+   "title": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Tariff Refunds to Consumers",
+   "url": "https://wwd.com/sourcing-journal/industry-news/senate-democrat-calls-amazon-walmart-nike-gap-inc-tariff-refunds-consumers-1239504873",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T13:38:28+00:00",
+   "summary": "The executives of the 11 American corporations that received the biggest tariff refunds this year received letters calling for a public commitment that tariff refunds would benefit consumers, not C-suite bonuses.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T14:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T14:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f21db8f459e865e3",
+   "title": "Ugg Reunites With Hidden NY on New Black and Camo Versions of the Hardware Boot and Tasman",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/ugg-hidden-hardware-boots-tasman-black-camo-winter-release-1239499293",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-18T13:23:20+00:00",
+   "summary": "The release follows the duo's spring launch in February.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T14:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T14:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T14:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "9db9e01842bffd07",
    "title": "ikawn/virtual-try-on-react",
    "url": "https://github.com/ikawn/virtual-try-on-react",
@@ -5195,21 +5248,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2438,
-   "runs": 14,
+   "error": "http_429",
+   "elapsed_ms": 2261,
+   "runs": 15,
    "items_run": 120
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3474,
-   "runs": 14,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 18307,
+   "runs": 15,
    "items_run": 180
   },
   {
@@ -5218,9 +5271,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2239,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2733,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -5228,9 +5281,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1636,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1524,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -5238,9 +5291,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6847,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 7127,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -5248,9 +5301,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1061,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1056,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -5258,9 +5311,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1669,
-   "runs": 14,
-   "items_run": 264
+   "elapsed_ms": 1285,
+   "runs": 15,
+   "items_run": 284
   },
   {
    "id": "retaildive",
@@ -5268,9 +5321,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1090,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1072,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -5279,12 +5332,12 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1044,
-   "runs": 14,
-   "items_run": 140
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 175,
+  "items": 177,
   "by_topic": {
    "fashion": 24,
    "tooling": 24,
@@ -5295,14 +5348,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 109,
+   "news": 111,
    "paper": 43,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 115,
+  "duplicates_in_run": 87,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T13:07:07+00:00",
+ "updated_at": "2026-12-18T14:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
