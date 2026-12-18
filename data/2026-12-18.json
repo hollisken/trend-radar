@@ -3,6 +3,141 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "9a5fa3e372f26f6f",
+   "title": "Op-Ed: The Tariff Swings Taught Me to Sell Proof, Not Price",
+   "url": "https://wwd.com/sourcing-journal/trade/op-ed-the-tariff-swings-taught-me-to-sell-proof-not-price-india-nebo-house-1239500884",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T15:00:00+00:00",
+   "summary": "At the G20 in Florida, Prime Minister Narendra Modi and President Donald Trump announced the \"substantial conclusion\" of an interim trade deal. What does it mean, really?",
+   "topics": [],
+   "retrieved_at": "2026-12-18T15:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T15:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2ced6155b39018bd",
+   "title": "How the Designer Behind ‘The Tonight Show Starring Jimmy Fallon’ Christmas Sweaters Brought ‘A Little Fantasy’ to Late Night",
+   "url": "https://wwd.com/pop-culture/culture-news/tonight-show-christmas-sweaters-mario-martines-interview-1239504250",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T15:00:00+00:00",
+   "summary": "Mario Martines, the show's costume designer, talks the inspiration behind those eight holiday sweaters.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-18T15:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T15:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cfd2b7983444555b",
+   "title": "Dolce & Gabbana Adds Powder Pink Hues, Silver Sparkle to Its Newly Refurbished Shop at Harrods",
+   "url": "https://wwd.com/fashion-news/fashion-features/dolce-gabbana-powder-pink-silver-refurbished-shop-harrods-1239505160",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T14:40:11+00:00",
+   "summary": "The new space has a dedicated suite for very important customers, in addition to exclusive pieces, accessories and a greater emphasis on fine jewelry.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T15:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T15:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "938b21948bb19798",
+   "title": "rohan-mishra07/Virtual-Try-on",
+   "url": "https://github.com/rohan-mishra07/Virtual-Try-on",
+   "publisher": "rohan-mishra07",
+   "kind": "repo",
+   "published_at": "2026-12-18T14:30:40+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-18T15:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T15:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "JavaScript",
+    "topics": []
+   }
+  },
+  {
+   "id": "2e93320a0f4fad99",
+   "title": "US, Colombia Announce Bilateral Trade Pact, Drawing Down Duties on Apparel",
+   "url": "https://wwd.com/sourcing-journal/trade/us-colombia-agreement-on-reciprocal-trade-tariffs-apparel-1239504830",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T14:23:19+00:00",
+   "summary": "On Thursday, the White House announced the completion of an agreement on reciprocal trade with Colombia, building upon the 2012 U.S.-Colombia Trade Promotion Agreement.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-18T15:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T15:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "d2214d604f29b1ef",
    "title": "Senate Democrat Calls on Amazon, Walmart, Nike, Gap Inc. to Tariff Refunds to Consumers",
    "url": "https://wwd.com/sourcing-journal/industry-news/senate-democrat-calls-amazon-walmart-nike-gap-inc-tariff-refunds-consumers-1239504873",
@@ -5248,22 +5383,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_429",
-   "elapsed_ms": 2261,
-   "runs": 15,
-   "items_run": 120
+   "error": "",
+   "elapsed_ms": 2569,
+   "runs": 16,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 18307,
-   "runs": 15,
-   "items_run": 180
+   "error": "",
+   "elapsed_ms": 4326,
+   "runs": 16,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -5271,9 +5406,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2733,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2655,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -5281,9 +5416,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1524,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1604,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -5291,9 +5426,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7127,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 6961,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -5301,9 +5436,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1594,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -5311,9 +5446,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1285,
-   "runs": 15,
-   "items_run": 284
+   "elapsed_ms": 1416,
+   "runs": 16,
+   "items_run": 304
   },
   {
    "id": "retaildive",
@@ -5321,9 +5456,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1064,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -5331,16 +5466,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1044,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 3003,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 177,
+  "items": 182,
   "by_topic": {
-   "fashion": 24,
-   "tooling": 24,
+   "fashion": 26,
+   "tooling": 25,
    "ai-video": 20,
    "research": 20,
    "retail": 11,
@@ -5348,14 +5483,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 111,
+   "news": 115,
    "paper": 43,
-   "repo": 23
+   "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 87,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T14:07:09+00:00",
+ "updated_at": "2026-12-18T15:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
