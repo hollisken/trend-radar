@@ -3,6 +3,285 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "fa4dce7ac32fde9a",
+   "title": "Where are the holiday mall shoppers?",
+   "url": "https://www.retaildive.com/news/where-are-the-holiday-mall-shoppers/886284",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-18T16:59:00+00:00",
+   "summary": "There’s one less Saturday in the season this year and Black Friday provided a boost, but footfall began to slow down even earlier for many mall stores.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-18T17:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T17:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "64296810dcefa9a2",
+   "title": "Good American Ordered to Pay $9M in Wrongful Termination Suit",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/good-american-ordered-to-pay-9-million-iin-suit-1239505554",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T16:55:04+00:00",
+   "summary": "A Los Angeles jury found Khloé Kardashian and Emma Grede's fashion brand 100 percent liable for discriminating against an employee with cancer and denying her reasonable accommodations.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T17:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T17:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4bb2169b20e4c213",
+   "title": "Rodo Marks 70 Years of Italian Craftsmanship",
+   "url": "https://wwd.com/accessories-news/leather-goods/rodo-celebration-70-years-italian-craftsmanship-1239505297",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T16:48:44+00:00",
+   "summary": "CEO Gianni Dori highlighted how the family-owned company has always championed handmade artistry.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T17:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T17:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e4a87783c829c017",
+   "title": "Charli XCX Pulls a Jimmy Choo Croc-embossed Boot to Complete Acne Studios Look",
+   "url": "https://wwd.com/footwear-news/shoe-trends/charli-xcx-jimmy-choo-boots-acne-studios-1239505295",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T16:47:28+00:00",
+   "summary": "Croc-embossed and reptilian footwear has been on the rise lately.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T17:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T17:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dbe48a90c59ddd10",
+   "title": "Beyond the Moment: Building Beauty’s Everyday Fandom",
+   "url": "https://wwd.com/voices/from-the-mainstage/building-beautys-everyday-fandom-spotify-the-catalysts-1239504666",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T16:35:59+00:00",
+   "summary": "At Beauty Inc The Catalysts, Spotify's Ann Piper explained how brands can use music to connect with consumers.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-18T17:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T17:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "18032516b5b13dd7",
+   "title": "Heidi Klum Brings a Touch of Tony Ward Sparkle to the Second Annual Golden Eve Red Carpet",
+   "url": "https://wwd.com/pop-culture/celebrity-news/heidi-klum-tony-ward-dress-golden-eve-1239505302",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T16:22:04+00:00",
+   "summary": "The model wore a look from the fall 2026 collection.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T17:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T17:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ad393f682498a399",
+   "title": "David Corenswet Pays Homage to Dallas in Cowboy-Approved Two-Toned Western Boots at ‘Mr. Irrelevant’ Screening",
+   "url": "https://wwd.com/footwear-news/shoe-trends/david-corenswet-western-boots-mr-irrelevant-screening-1239505359",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T16:20:09+00:00",
+   "summary": "The footwear harkened back to more traditional western silhouettes, but with a modern twist.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T17:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T17:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "564490b6ac4e64d4",
+   "title": "Nike Trades the Air Max 95’s Signature Waves for Rows of Hearts",
+   "url": "https://hypebeast.com/2026/12/nike-trades-the-air-max-95s-signature-waves-for-rows-of-hearts",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T16:15:46+00:00",
+   "summary": "Summary Nike replaces the Air Max 95’s layered side panels with embossed hearts in black and SailBoth women’s colorways released in Japan on December 18 for ¥25,520 JPY each Name: Nike Air Max 95 Big Bubble “Valentine’s Day”Colorways: Black/Challenge Red/Black and Sail/Challenge…",
+   "topics": [],
+   "retrieved_at": "2026-12-18T17:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T17:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "aebbdb4c057d89a5",
+   "title": "Nike’s turnaround may be running into more trouble",
+   "url": "https://www.retaildive.com/news/nike-turnaround-running-into-trouble-q2-earnings-sales-declines/886265",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-18T16:15:00+00:00",
+   "summary": "In the activewear giant’s Q2, problem areas continued to struggle and even its performance business — previously a bright spot — fell flat.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T17:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T17:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6fcba5905f884267",
+   "title": "stefaniaeth2/uncensored-ai-photo-video-generator",
+   "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
+   "publisher": "stefaniaeth2",
+   "kind": "repo",
+   "published_at": "2026-12-18T16:12:00+00:00",
+   "summary": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompanionsdesk.com",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-18T17:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T17:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 299,
+    "language": null,
+    "topics": [
+     "adult-api",
+     "ai-image-generator-free",
+     "chatbot",
+     "chatbot-development",
+     "chatbots"
+    ]
+   }
+  },
+  {
+   "id": "ff64d57bfac59474",
+   "title": "Melissa McCarthy and Daughters Sport Matching Glitter and Glam at Golden Eve Red Carpet",
+   "url": "https://wwd.com/pop-culture/celebrity-news/melissa-mccarthy-daughters-matching-glam-golden-eve-1239505307",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T16:09:30+00:00",
+   "summary": "Daughters Vivian and Georgie Falcone attended the event on Thursday in celebration of their mom.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T17:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T17:07:13+00:00"
+    }
+   ]
+  },
+  {
    "id": "38f95f6ccf8b9f79",
    "title": "Selena Gomez Embraces Classic Hollywood Glamour",
    "url": "https://wwd.com/fashion-news/fashion-features/selena-gomez-hollywood-era-red-carpet-style-1239501623",
@@ -22,6 +301,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-18T16:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9766490d98558f81",
+   "title": "Consumer Confidence Ticks Up for December",
+   "url": "https://wwd.com/business-news/financial/consumer-confidence-rises-december-2026-1239505177",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T15:37:31+00:00",
+   "summary": "The University of Michigan’s Surveys of Consumers showed the second straight month of strengthening with a 6.6 percent increase.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T17:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T17:07:13+00:00"
     }
    ]
   },
@@ -68,6 +370,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-18T16:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1938080b3b3115f1",
+   "title": "Puma slows down, Kourtney Kardashian Barker’s brand inks acquisition deal",
+   "url": "https://www.retaildive.com/news/puma-slows-down-kourtney-kardashian-barkers-brand-inks-acquisition-deal/886255",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-18T15:21:00+00:00",
+   "summary": "A licensing partner with the athletics company failed to pay its fees, while The Quality Group aims to expand Lemme’s distribution and product lineup.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T17:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T17:07:13+00:00"
     }
    ]
   },
@@ -5455,9 +5780,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2432,
-   "runs": 17,
-   "items_run": 140
+   "elapsed_ms": 2075,
+   "runs": 18,
+   "items_run": 150
   },
   {
    "id": "arxiv_video",
@@ -5465,9 +5790,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3469,
-   "runs": 17,
-   "items_run": 210
+   "elapsed_ms": 3477,
+   "runs": 18,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -5475,9 +5800,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2669,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2743,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -5485,9 +5810,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1558,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1628,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -5495,9 +5820,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7008,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 6906,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -5505,9 +5830,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1061,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1063,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -5515,9 +5840,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1414,
-   "runs": 17,
-   "items_run": 324
+   "elapsed_ms": 1406,
+   "runs": 18,
+   "items_run": 344
   },
   {
    "id": "retaildive",
@@ -5525,9 +5850,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1078,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1060,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -5535,31 +5860,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1041,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 185,
+  "items": 198,
   "by_topic": {
    "fashion": 26,
-   "tooling": 25,
+   "tooling": 26,
    "ai-video": 20,
    "research": 20,
-   "retail": 11,
-   "beauty": 4,
+   "retail": 12,
+   "beauty": 5,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 118,
+   "news": 130,
    "paper": 43,
-   "repo": 24
+   "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 102,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T16:07:14+00:00",
+ "updated_at": "2026-12-18T17:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
