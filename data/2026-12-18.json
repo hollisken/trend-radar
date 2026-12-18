@@ -3,6 +3,52 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "0415272373ce1905",
+   "title": "EXCLUSIVE: Hermès’ Double Debut, Atelier Versace Among Highlights of January Provisional Schedules",
+   "url": "https://wwd.com/fashion-news/designer-luxury/provisional-paris-schedule-couture-mens-hermes-versace-debuts-1239505073",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T11:00:00+00:00",
+   "summary": "Jacquemus, DSM Kei Ninomiya and Toteme are among the 69 brands on the men’s calendar from Jan. 19 to 24, while London’s Dilara Findikoglu joins the Jan. 25 to 28 couture lineup.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T11:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T11:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "725a914a3413bc21",
+   "title": "WHITESPACE and Moncler Grenoble Unveil Limited-Edition Snowboard Collaboration",
+   "url": "https://hypebeast.com/2026/12/whitespace-x-moncler-grenoble-collab-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T10:07:17+00:00",
+   "summary": "Summary WHITESPACE and Moncler Grenoble launched a limited-edition all-mountain snowboard in Red and Green/Black colorways.Technical specs include hybrid camber, dual sidecut, Poplar/Balsa core, carbon-reinforced fiberglass, sintered base, and ABS sidewalls.Each 156 cm deck…",
+   "topics": [],
+   "retrieved_at": "2026-12-18T11:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T11:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "aac291995d1995c6",
    "title": "Netflix Sets January Release for Guillermo del Toro’s 'Frankenstein: The Reborn Cut'",
    "url": "https://hypebeast.com/2026/12/netflix-guillermo-del-toro-frankenstein-the-reborn-cut-january-release-set-news",
@@ -5113,9 +5159,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2357,
-   "runs": 11,
-   "items_run": 90
+   "elapsed_ms": 2361,
+   "runs": 12,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -5123,9 +5169,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3569,
-   "runs": 11,
-   "items_run": 135
+   "elapsed_ms": 3496,
+   "runs": 12,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -5133,9 +5179,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2345,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2107,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -5143,9 +5189,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1539,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1529,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -5153,9 +5199,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6957,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 7020,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -5163,9 +5209,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1087,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1081,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -5173,9 +5219,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1613,
-   "runs": 11,
-   "items_run": 204
+   "elapsed_ms": 1436,
+   "runs": 12,
+   "items_run": 224
   },
   {
    "id": "retaildive",
@@ -5183,9 +5229,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1075,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -5193,13 +5239,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1041,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 172,
+  "items": 174,
   "by_topic": {
    "fashion": 24,
    "tooling": 23,
@@ -5210,14 +5256,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 107,
+   "news": 109,
    "paper": 43,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T10:07:08+00:00",
+ "updated_at": "2026-12-18T11:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
