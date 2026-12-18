@@ -916,6 +916,122 @@
    ]
   },
   {
+   "id": "d823404850199162",
+   "title": "RankGPO: Efficient Reward Alignment for Video Flow Models via Listwise Ranking",
+   "url": "http://arxiv.org/abs/2612.29448v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T18:59:58+00:00",
+   "summary": "Group Relative Policy Optimization (GRPO) has driven remarkable progress in aligning large language models, but extending it to video diffusion models remains a severe bottleneck. The most efficient video samplers are flow-matching models built on deterministic ODE-based…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-18T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Connor Dunlop",
+     "Pinar Yanardag"
+    ]
+   }
+  },
+  {
+   "id": "362837e9fb62bbe6",
+   "title": "OctoPhys: Orthogonal Disentanglement of Concurrent Events for Physically Plausible Video Generation",
+   "url": "http://arxiv.org/abs/2612.29445v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T18:59:57+00:00",
+   "summary": "Recent video generation models produce visually compelling videos, yet they often struggle to depict physically plausible dynamics. This challenge becomes more pronounced when multiple physical events unfold simultaneously: models may entangle distinct behaviors, assigning the…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-18T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Tahira Kazimi",
+     "Connor Dunlop",
+     "Shubhankar Borse"
+    ]
+   }
+  },
+  {
+   "id": "6e89763644841d42",
+   "title": "PACE: Phase-Dispersion-Aware Cache Scheduling for Accelerating Diffusion Models",
+   "url": "http://arxiv.org/abs/2612.29356v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T18:40:31+00:00",
+   "summary": "Feature caching accelerates Diffusion Transformers (DiTs) by reusing or forecasting internal features across denoising steps, but the placement of the few steps that are still fully computed, the cache schedule, is usually set by fixed intervals or by generic feature distances…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-18T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhongjing Du",
+     "Xuehan Hou",
+     "Lei Zhu"
+    ]
+   }
+  },
+  {
    "id": "598d3477a8c94517",
    "title": "Biodance’s founder on the brand’s viral rise and expansion",
    "url": "https://www.glossy.co/sponsored/biodances-founder-on-the-brands-viral-rise-and-expansion",
@@ -937,6 +1053,41 @@
      "retrieved_at": "2026-12-18T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "a86cfdb5318c7eea",
+   "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+   "url": "http://arxiv.org/abs/2612.29238v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T17:43:42+00:00",
+   "summary": "World generation aims to synthesize persistent worlds whose states endure across viewpoints and time, evolve under physically plausible dynamics, and respond faithfully to camera and action control. Yet video synthesis, camera-conditioned video generation, explicit 3D and 4D…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-18T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Juanxi Tian",
+     "Jiadong Hou",
+     "Xin Lin"
+    ]
+   }
   },
   {
    "id": "e805c1a4b7dc8771",
@@ -983,6 +1134,45 @@
      "retrieved_at": "2026-12-18T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "ad2cc5e207b1d08c",
+   "title": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+   "url": "http://arxiv.org/abs/2612.29191v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T17:21:22+00:00",
+   "summary": "Feature-space world models predict image features that a planner can compare with a goal image, but they do not generate video. Video diffusion world models generate video, but need tens of denoising steps per prediction, too many for a planner that compares thousands of…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-18T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jai Bardhan",
+     "Elizaveta Isianova",
+     "Josef Sivic"
+    ]
+   }
   },
   {
    "id": "aa97968cf825800e",
@@ -1165,6 +1355,45 @@
    ]
   },
   {
+   "id": "35e673873bdf6cfa",
+   "title": "StereoGraft: Training-Free Text-To-Stereo Video Generation Via Stereo Branching",
+   "url": "http://arxiv.org/abs/2612.29130v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T16:53:57+00:00",
+   "summary": "Stereoscopic video generation requires two views that agree on shared surfaces while coherently synthesizing regions visible to only one eye. We present StereoGraft, a training-free method that turns frozen text-to-video models into controllable stereo video generators. Our key…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-18T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Israel Ben David",
+     "Noam Issachar",
+     "Matan Levy"
+    ]
+   }
+  },
+  {
    "id": "179d80acf2f9c1af",
    "title": "Kohl’s makes bid for last-minute holiday shoppers",
    "url": "https://www.retaildive.com/news/kohls-last-minute-holiday-shoppers-deals-extended-hours/886054",
@@ -1193,6 +1422,41 @@
    ]
   },
   {
+   "id": "0b56cd40e48e4e6e",
+   "title": "Phy-Judger: Learned Physics Rewards for Joint Prompt and Video RL",
+   "url": "http://arxiv.org/abs/2612.28916v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T15:25:46+00:00",
+   "summary": "While modern video generators synthesize visually compelling clips, they frequently violate basic physical laws. Many reinforcement learning (RL) methods for video generation rely on hand-crafted verifiers that use object tracks, 3D estimates, or simulation states to check…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-18T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hui Li",
+     "Jun Dan",
+     "Chaojie Mao"
+    ]
+   }
+  },
+  {
    "id": "c41856aade2665c4",
    "title": "Saint Laurent Quietly Drops Suede Polaroid SX-70 Instant Cameras in Beige and Khaki",
    "url": "https://hypebeast.com/2026/12/saint-laurent-quietly-drops-suede-polaroid-sx-70-instant-cameras-collaboration-beige-khaki-colorways-release-info",
@@ -1216,6 +1480,41 @@
    ]
   },
   {
+   "id": "a109e6add8f512da",
+   "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+   "url": "http://arxiv.org/abs/2612.28870v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T15:03:22+00:00",
+   "summary": "We present PhyState, a world model that forecasts the physics-grounded 4D future from RGB. Instead of predicting pixels, PhyState predicts where things will be in 3D, how fast they move, and when they collide. Our key idea is to construct a compact latent space from a pretrained…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-18T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yuqun Wu",
+     "Vikram Voleti",
+     "Mallikarjun Byrasandra Ramalinga Reddy"
+    ]
+   }
+  },
+  {
    "id": "179f33be096e1d91",
    "title": "Devin Booker Pays Tribute to Hockeytown With the Nike Book 2 \"Red Wings\" PE",
    "url": "https://hypebeast.com/2026/12/devin-booker-pays-tribute-hockeytown-nike-book-2-red-wings-pe-detroit-nba-match-closer-look",
@@ -1237,6 +1536,80 @@
      "retrieved_at": "2026-12-18T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "61c6f3982fb1b439",
+   "title": "Panode: World Exploration via Incremental Panoramic Node Generation",
+   "url": "http://arxiv.org/abs/2612.28675v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T13:35:38+00:00",
+   "summary": "Generating explorable worlds from a single image is a foundational capability for interactive content creation. Existing methods mostly expand the world through perspective video generation, leading to error accumulation over long-range exploration. To address this, we present…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-18T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yajiao Xiong",
+     "Youyu Luan",
+     "Xiaoyu Zhou"
+    ]
+   }
+  },
+  {
+   "id": "93170ec29a0fa615",
+   "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+   "url": "http://arxiv.org/abs/2612.28590v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-17T13:00:36+00:00",
+   "summary": "Action-conditioned video world models offer a promising approach to simulating physical interactions for embodied AI. To support applications such as policy learning, evaluation, and planning, these models need to learn from diverse sources of physical interactions, faithfully…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-18T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-18T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Runjia Qian",
+     "Yunhan Zhou",
+     "Fan Wu"
+    ]
+   }
   },
   {
    "id": "8a2e81ccd14eb40f",
@@ -4206,22 +4579,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17110,
-   "runs": 6,
-   "items_run": 40
+   "error": "",
+   "elapsed_ms": 2117,
+   "runs": 7,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17095,
-   "runs": 6,
-   "items_run": 60
+   "error": "",
+   "elapsed_ms": 3479,
+   "runs": 7,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -4229,9 +4602,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2439,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2415,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -4239,9 +4612,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1503,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1475,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -4249,9 +4622,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6961,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 7006,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -4259,9 +4632,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1089,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1079,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -4269,9 +4642,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1407,
-   "runs": 6,
-   "items_run": 108
+   "elapsed_ms": 1960,
+   "runs": 7,
+   "items_run": 126
   },
   {
    "id": "retaildive",
@@ -4279,9 +4652,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1071,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1091,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -4289,31 +4662,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1052,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 140,
+  "items": 150,
   "by_topic": {
    "tooling": 23,
    "fashion": 22,
-   "ai-video": 16,
-   "research": 14,
+   "ai-video": 20,
+   "research": 20,
    "retail": 8,
    "beauty": 4,
    "sustainability": 1
   },
   "by_kind": {
    "news": 85,
-   "paper": 33,
+   "paper": 43,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 76,
+  "duplicates_in_run": 103,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T05:07:10+00:00",
+ "updated_at": "2026-12-18T06:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
