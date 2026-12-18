@@ -3,6 +3,62 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "7cae9507fa9cdfdf",
+   "title": "ERL Introduces the ERL VULCS, Its First Vulcanized Slip-On Loafer",
+   "url": "https://hypebeast.com/2026/12/erl-introduces-vulcs-first-vulcanized-slip-on-loafer-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T01:32:42+00:00",
+   "summary": "Summary ERL has unveiled the ERL VULCS, a brand-new silhouette marking the label’s first vulcanized shoeBuilt as a slip-on loafer, it pairs a cowhide suede upper and cotton-blend lining with cushioned foam, an EVA midsole, and a vulcanized rubber outsoleThe new shoe drops via…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-18T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T02:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e71f5486ed78e6a2",
+   "title": "New Balance 992 \"Donatello\" Closes Out the FW26 Made in USA Lineup",
+   "url": "https://hypebeast.com/2026/12/new-balance-992-donatello-u992gp-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-18T01:11:42+00:00",
+   "summary": "Summary New Balance concludes its Fall/Winter 2026 Made in USA lineup with the 992 \"Sport Green/Interstellar/Arctic Grey\"Sport Green suede overlays and Interstellar and Arctic Grey accents inspire the unofficial \"Donatello\" nickname, though the pair is not a TMNT…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-18T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T02:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "157aa4ba066ba989",
    "title": "Lilli Kay on the Joy of Figuring It Out",
    "url": "https://wwd.com/eye/people/lilli-kay-stick-apple-tv-1239504352",
@@ -3348,9 +3404,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 15257,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2103,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3358,9 +3414,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 16515,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 3480,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3368,9 +3424,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2292,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2122,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3378,9 +3434,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1610,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1580,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3388,9 +3444,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6899,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6927,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3398,9 +3454,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1396,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1076,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3408,9 +3464,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 2781,
-   "runs": 2,
-   "items_run": 36
+   "elapsed_ms": 2680,
+   "runs": 3,
+   "items_run": 54
   },
   {
    "id": "retaildive",
@@ -3418,9 +3474,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1120,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1072,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3428,31 +3484,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1092,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1055,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 110,
+  "items": 112,
   "by_topic": {
    "tooling": 21,
-   "fashion": 18,
+   "fashion": 19,
    "ai-video": 13,
    "research": 9,
-   "retail": 5,
+   "retail": 6,
    "beauty": 4,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 65,
+   "news": 67,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T01:07:09+00:00",
+ "updated_at": "2026-12-18T02:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
