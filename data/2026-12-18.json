@@ -3,6 +3,103 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "8c95bac1a457c661",
+   "title": "On the Line: Three Factory Fires in Five Days Leave Four Garment Workers Dead in India",
+   "url": "https://wwd.com/sourcing-journal/sustainability/on-the-line-factory-fires-india-mas-holdings-closures-1239506265",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T21:48:18+00:00",
+   "summary": "Also in this edition: Turkey's textile and garment sectors are shrinking, MAS Holdings denies move to Tamil Nadu amid Sri Lankan factory closures and Nike employees in France strike again to demand better profit-sharing.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-18T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "85a67e05950da4c0",
+   "title": "Roar Forward’s 10 Most Age-Inclusive Ads of 2026",
+   "url": "https://wwd.com/business-news/media/age-inclusive-loreal-paris-burberry-ads-fashion-beauty-1239506182",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T21:29:03+00:00",
+   "summary": "L’Oréal, Burberry and Michael Kors were among the companies whose advertisements were named to this year's list.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "833b7b9130e8bde5",
+   "title": "Amalia Yoo Steps Into ‘Spring Awakening’",
+   "url": "https://wwd.com/eye/people/amalia-yoo-spring-awakening-off-broadway-1239505334",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T21:20:37+00:00",
+   "summary": "The 24-year-old actress makes her musical debut in Danya Taymor’s new off-Broadway revival, finding fresh meaning in a show she has loved for years.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T22:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "26bebdee1eb2fe34",
+   "title": "Taraji P. Henson Dances Down the ‘Jennifer Hudson’ Spirit Tunnel in Dangerously Curvy Le Silla Pumps",
+   "url": "https://wwd.com/footwear-news/shoe-trends/taraji-p-henson-jennifer-hudson-spirit-tunnel-le-silla-shoe-1239506079",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T21:15:00+00:00",
+   "summary": "She paired the shoes with a Rowen Rose look.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T22:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "1d9fc22aaf6bd99a",
    "title": "UniUni Suspends US Pickups as Customers Hunt for Stranded Shipments",
    "url": "https://wwd.com/sourcing-journal/logistics/uniuni-suspends-us-pickups-stranded-shipments-last-mile-delivery-1239506179",
@@ -6539,12 +6636,12 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17074,
-   "runs": 22,
-   "items_run": 180
+   "error": "",
+   "elapsed_ms": 2076,
+   "runs": 23,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -6552,9 +6649,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2403,
-   "runs": 22,
-   "items_run": 285
+   "elapsed_ms": 3481,
+   "runs": 23,
+   "items_run": 300
   },
   {
    "id": "footwearnews",
@@ -6562,9 +6659,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2570,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 2830,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_tryon",
@@ -6572,9 +6669,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1544,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1576,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_video",
@@ -6582,9 +6679,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6973,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 6920,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "glossy",
@@ -6592,9 +6689,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 22,
-   "items_run": 440
+   "elapsed_ms": 1047,
+   "runs": 23,
+   "items_run": 460
   },
   {
    "id": "hypebeast",
@@ -6602,9 +6699,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1554,
-   "runs": 22,
-   "items_run": 424
+   "elapsed_ms": 1424,
+   "runs": 23,
+   "items_run": 443
   },
   {
    "id": "retaildive",
@@ -6612,9 +6709,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1051,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "wwd",
@@ -6622,15 +6719,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2933,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1039,
+   "runs": 23,
+   "items_run": 230
   }
  ],
  "stats": {
-  "items": 227,
+  "items": 231,
   "by_topic": {
-   "fashion": 32,
+   "fashion": 33,
    "tooling": 27,
    "ai-video": 20,
    "research": 20,
@@ -6639,14 +6736,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 158,
+   "news": 162,
    "paper": 43,
    "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 99,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T21:07:08+00:00",
+ "updated_at": "2026-12-18T22:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
