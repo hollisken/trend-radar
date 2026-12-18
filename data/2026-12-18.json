@@ -3,6 +3,191 @@
  "date": "2026-12-18",
  "items": [
   {
+   "id": "8c3d25c1b2079740",
+   "title": "Alessia Rizzetto PR and Communication Agency Expands Globally and Launches Creative Initiatives",
+   "url": "https://wwd.com/business-news/media/alessia-rizzetto-pr-expands-global-launches-arts-club-1239505720",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T19:57:50+00:00",
+   "summary": "The Milan-based PR firm, founded in 2013, is strengthening its presence in Rome and New York.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T20:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T20:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1d0c9b80531c6b28",
+   "title": "Lanvin Looks to Pivot From Transformation to a Year of Recovery",
+   "url": "https://wwd.com/business-news/financial/lanvin-group-transformation-commercial-recovery-1239505713",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T19:54:46+00:00",
+   "summary": "Executives updated investors on the company's transformation at its annual meeting.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T20:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T20:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7d6cbf77d1623311",
+   "title": "Mckenna Grace Brings Gothic Glamour to Golden Eve in an Elie Saab Gown From the Year She Was Born",
+   "url": "https://wwd.com/pop-culture/celebrity-news/mckenna-grace-vintage-elie-saab-gown-golden-eve-1239505781",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T19:51:20+00:00",
+   "summary": "The actress wore a black velvet gown from the designer's fall 2006 ready-to-wear collection.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-18T20:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T20:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c097ea7849523faf",
+   "title": "Asics Turned Its Classic Gel-Lyte 3 Into a Skate Shoe",
+   "url": "https://wwd.com/footwear-news/sneaker-news/emilie-laurent-asics-gel-lyte-3-release-date-1239505869",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-18T19:48:46+00:00",
+   "summary": "The runner turned lifestyle staple of the 2010s gets another function.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T20:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T20:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T20:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "64a15678742e9293",
+   "title": "Charli XCX Brings Erdem’s Eerie Glamour to ‘Late Night With Seth Meyers’ in a Sheer Minidress",
+   "url": "https://wwd.com/pop-culture/celebrity-news/charli-xcx-erdem-late-night-seth-meyers-1239505803",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T19:31:53+00:00",
+   "summary": "The artist wore a look from the Hitchcock-inspired pre-fall 2027 collection.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T20:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T20:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b568acc420538e6f",
+   "title": "Nike CEO Says Caitlin Clark’s Sneaker Launch Brought In a ‘New Generation of Consumers’",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/nike-ceo-caitlin-clark-sneaker-launch-remarks-1239505961",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-18T19:22:21+00:00",
+   "summary": "The Nike Caitlin 1 launched on Oct. 1 during the Swoosh's second quarter.",
+   "topics": [],
+   "retrieved_at": "2026-12-18T20:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T20:07:07+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T20:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "48d10b01084731ab",
+   "title": "AI Shopping Agents Will Hand the Power Back to Bargain Hunters in 2027",
+   "url": "https://wwd.com/sourcing-journal/industry-news/ai-agents-will-hand-the-power-back-to-bargain-hunters-1239505917",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-18T19:07:32+00:00",
+   "summary": "As automated bots track prices and hunt deals, retailers face a looming reckoning over walled gardens, ad metrics, and who pays when an AI goes rogue.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-18T20:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-18T20:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "1a8ea805366bc871",
    "title": "Shakira Returns to Her Towering Leather Amina Muaddi Yigit Boots at American Business Forum in Miami",
    "url": "https://wwd.com/footwear-news/shoe-trends/shakira-amina-muaddi-yigit-platform-boots-miami-1239505590",
@@ -6276,9 +6461,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2090,
-   "runs": 20,
-   "items_run": 170
+   "elapsed_ms": 2379,
+   "runs": 21,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -6286,9 +6471,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3467,
-   "runs": 20,
-   "items_run": 255
+   "elapsed_ms": 3471,
+   "runs": 21,
+   "items_run": 270
   },
   {
    "id": "footwearnews",
@@ -6296,9 +6481,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2598,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2402,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -6306,9 +6491,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1642,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1552,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_video",
@@ -6316,9 +6501,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6886,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 6919,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "glossy",
@@ -6326,9 +6511,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1072,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -6336,9 +6521,9 @@
    "status": "ok",
    "items": 18,
    "error": "",
-   "elapsed_ms": 1460,
-   "runs": 20,
-   "items_run": 384
+   "elapsed_ms": 1408,
+   "runs": 21,
+   "items_run": 404
   },
   {
    "id": "retaildive",
@@ -6346,9 +6531,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1058,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -6356,24 +6541,24 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1041,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1042,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 217,
+  "items": 224,
   "by_topic": {
-   "fashion": 31,
+   "fashion": 32,
    "tooling": 27,
    "ai-video": 20,
    "research": 20,
-   "retail": 14,
+   "retail": 15,
    "beauty": 5,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 148,
+   "news": 155,
    "paper": 43,
    "repo": 26
   },
@@ -6381,6 +6566,6 @@
   "duplicates_in_run": 106,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-18T19:07:07+00:00",
+ "updated_at": "2026-12-18T20:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
