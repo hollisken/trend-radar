@@ -3,6 +3,75 @@
  "date": "2026-12-19",
  "items": [
   {
+   "id": "f2802aac9f1111c9",
+   "title": "Kendrick Lamar and Dave Free Exit Film From 'South Park' Creators",
+   "url": "https://hypebeast.com/2026/12/kendrick-lamar-dave-free-exit-south-park-creators-film-pglang",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T07:10:30+00:00",
+   "summary": "Summary Kendrick Lamar and Dave Free have stepped away from Trey Parker and Matt Stone’s filmThe pgLang co-founders cited differences in how the two teams workedParamount is still moving ahead with the project, according to Deadline Kendrick Lamar and Dave Free have left the…",
+   "topics": [],
+   "retrieved_at": "2026-12-19T08:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T08:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "59bf70a545e5bd8d",
+   "title": "UNIQLO Celebrates 40 Years of 'Final Fantasy' With Five Graphic Tees",
+   "url": "https://hypebeast.com/2026/12/uniqlo-ut-final-fantasy-40th-anniversary-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T07:10:30+00:00",
+   "summary": "Summary UNIQLO UT is marking 40 years of Final Fantasy with five T-shirtsThe collection pairs characters from all 16 mainline games with artwork from Final Fantasy VII and XIVThe tees are due in Japan in early March 2027 for ¥1,990 JPY each On one of UNIQLO’s new Final Fantasy…",
+   "topics": [],
+   "retrieved_at": "2026-12-19T08:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T08:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d4c5b9dfa56e279e",
+   "title": "FTP Makes Vans’ Signature Sidestripe Removable",
+   "url": "https://hypebeast.com/2026/12/ftp-otw-by-vans-crosspath-xc-silver-black-vn000v47y43-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T07:10:29+00:00",
+   "summary": "Summary FTP and OTW by Vans are releasing a silver and black Crosspath XCThe shoe’s removable Sidestripe carries a repeating FTP logoVans lists the pair for $170 USD ahead of its December 21 release Name: FTP x OTW by Vans Crosspath XCColorway: FTP Silver/BlackSKU…",
+   "topics": [],
+   "retrieved_at": "2026-12-19T08:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T08:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "392d0a8b4dfb3cd2",
    "title": "The Nike Air Force 1 Low \"Black/Hyper Pink\" Takes a Night Drive Through Vice City",
    "url": "https://hypebeast.com/2026/12/nike-air-force-1-low-black-hyper-pink-ja3791-010-official-images",
@@ -3532,9 +3601,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 4226,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2070,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "arxiv_video",
@@ -3542,9 +3611,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2378,
-   "runs": 7,
-   "items_run": 105
+   "elapsed_ms": 3484,
+   "runs": 8,
+   "items_run": 120
   },
   {
    "id": "footwearnews",
@@ -3552,9 +3621,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2111,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2506,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -3562,9 +3631,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1493,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1511,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -3572,9 +3641,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6948,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 6931,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -3582,9 +3651,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1086,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1057,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -3592,9 +3661,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1664,
-   "runs": 7,
-   "items_run": 133
+   "elapsed_ms": 1414,
+   "runs": 8,
+   "items_run": 152
   },
   {
    "id": "retaildive",
@@ -3602,9 +3671,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1086,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -3612,13 +3681,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1042,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 119,
+  "items": 122,
   "by_topic": {
    "tooling": 21,
    "fashion": 18,
@@ -3628,14 +3697,14 @@
    "beauty": 1
   },
   "by_kind": {
-   "news": 73,
+   "news": 76,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-19T07:07:17+00:00",
+ "updated_at": "2026-12-19T08:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
