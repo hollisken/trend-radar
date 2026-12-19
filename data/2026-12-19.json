@@ -3,6 +3,57 @@
  "date": "2026-12-19",
  "items": [
   {
+   "id": "7ba1e437d3386084",
+   "title": "Elijah Wood Returns to Middle-earth for Kith's 'The Lord of the Rings' Collection",
+   "url": "https://hypebeast.com/2026/12/kith-lord-of-the-rings-elijah-wood-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T04:57:38+00:00",
+   "summary": "Summary Elijah Wood fronts Kith’s campaign celebrating 25 years of The Fellowship of the RingThe collection includes a made-to-order 18-karat gold ring by Greg Yüna and a Sauron incense holderThe drop arrives December 21 through Kith’s Monday Program Elijah Wood has the One Ring…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-19T06:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T06:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2ec2da004464669c",
+   "title": "Xbox Is Bringing 'Halo' to the Big Screen and 'Warcraft' to TV",
+   "url": "https://hypebeast.com/2026/12/halo-film-warcraft-series-xbox-skydance-announcement",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T04:57:38+00:00",
+   "summary": "Summary Xbox and Skydance are developing the first Halo feature film and a Warcraft TV seriesJonathan Nolan, Lisa Joy and Athena Wickham will executive produce WarcraftNeither project has a release date yet Halo and Warcraft are trading screens. Xbox has announced that it’s…",
+   "topics": [],
+   "retrieved_at": "2026-12-19T06:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T06:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "47157f6d31e661ec",
    "title": "Nike Reportedly Plans Hiring Freeze as Sales Fall 11%",
    "url": "https://hypebeast.com/2026/12/nike-hiring-freeze-travel-cuts-fiscal-2027-sales-report",
@@ -3458,9 +3509,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2428,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2471,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -3468,9 +3519,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3494,
-   "runs": 5,
-   "items_run": 75
+   "elapsed_ms": 3376,
+   "runs": 6,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -3478,9 +3529,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2224,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2599,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3488,9 +3539,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1452,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1495,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3498,9 +3549,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7059,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 6947,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3508,9 +3559,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1049,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3518,9 +3569,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1418,
-   "runs": 5,
-   "items_run": 95
+   "elapsed_ms": 1413,
+   "runs": 6,
+   "items_run": 114
   },
   {
    "id": "retaildive",
@@ -3528,9 +3579,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1079,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1060,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3538,23 +3589,23 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1039,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 116,
+  "items": 118,
   "by_topic": {
    "tooling": 21,
-   "fashion": 17,
+   "fashion": 18,
    "research": 15,
    "retail": 11,
    "ai-video": 7,
    "beauty": 1
   },
   "by_kind": {
-   "news": 70,
+   "news": 72,
    "paper": 25,
    "repo": 21
   },
@@ -3562,6 +3613,6 @@
   "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-19T05:07:08+00:00",
+ "updated_at": "2026-12-19T06:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
