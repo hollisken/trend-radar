@@ -26,6 +26,29 @@
    ]
   },
   {
+   "id": "9de26dc1509f20a9",
+   "title": "Veronica Beard Alerts Customers to Data Security Incident Involving Yotpo Service Provider",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/veronica-beard-alerts-customers-data-security-incident-yotpo-service-provider-1239506825",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-19T19:35:59+00:00",
+   "summary": "The brand confirmed no payment information or passwords were compromised, but warned customers to be cautious of potential phishing attempts.",
+   "topics": [],
+   "retrieved_at": "2026-12-19T22:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T22:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "9e00c5ff6e1115f0",
    "title": "Nike’s Air Max 95 OG Big Bubble Is Getting New Heart-Covered Patent Leather Styles for Valentine’s Day",
    "url": "https://wwd.com/footwear-news/sneaker-news/nikes-air-max-95-og-big-bubble-valentines-day-ir5114-001-1239506814",
@@ -4091,9 +4114,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2445,
-   "runs": 21,
-   "items_run": 200
+   "elapsed_ms": 2388,
+   "runs": 22,
+   "items_run": 210
   },
   {
    "id": "arxiv_video",
@@ -4101,9 +4124,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3512,
-   "runs": 21,
-   "items_run": 300
+   "elapsed_ms": 3520,
+   "runs": 22,
+   "items_run": 315
   },
   {
    "id": "footwearnews",
@@ -4111,9 +4134,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2211,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2081,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -4121,9 +4144,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1539,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1489,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -4131,9 +4154,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6914,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 6992,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "glossy",
@@ -4141,9 +4164,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1113,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -4151,9 +4174,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1233,
-   "runs": 21,
-   "items_run": 380
+   "elapsed_ms": 1410,
+   "runs": 22,
+   "items_run": 399
   },
   {
    "id": "retaildive",
@@ -4161,9 +4184,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1081,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1055,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -4171,13 +4194,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1041,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1046,
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 141,
+  "items": 142,
   "by_topic": {
    "tooling": 23,
    "fashion": 20,
@@ -4187,7 +4210,7 @@
    "beauty": 1
   },
   "by_kind": {
-   "news": 94,
+   "news": 95,
    "paper": 25,
    "repo": 22
   },
@@ -4195,6 +4218,6 @@
   "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-19T21:07:09+00:00",
+ "updated_at": "2026-12-19T22:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
