@@ -3,6 +3,57 @@
  "date": "2026-12-19",
  "items": [
   {
+   "id": "47157f6d31e661ec",
+   "title": "Nike Reportedly Plans Hiring Freeze as Sales Fall 11%",
+   "url": "https://hypebeast.com/2026/12/nike-hiring-freeze-travel-cuts-fiscal-2027-sales-report",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T04:16:20+00:00",
+   "summary": "Summary Nike reportedly plans to pause most hiring through May 2027, with exceptions for critical rolesThe company posted $11 billion USD in quarterly revenue, down 11% year over year Nike plans to freeze most hiring for the rest of its fiscal year and scale back corporate…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-19T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4c02866925c141f4",
+   "title": "Nike Honors Two Pacific Northwest Icons With the Air Griffey Max 1 \"Seattle's Finest\"",
+   "url": "https://hypebeast.com/2026/12/nike-air-griffey-max-1-seattles-finest-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T04:00:27+00:00",
+   "summary": "Name: Nike Air Griffey Max 1 \"Seattle's Finest\"Colorway: Multi-colorSKU: JA7699-300MSRP: $180 USDRelease Date: March 5, 2027Where to Buy: NikeFew athletes embody Seattle sports history like Ken Griffey Jr. and Gary Payton. With the SuperSonics slated to return to the NBA as an…",
+   "topics": [],
+   "retrieved_at": "2026-12-19T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T05:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "9a4e014abf13d6a0",
    "title": "Blancpain Welcomes the Year of the Fire Goat With Its 16th Chinese Calendar Watch",
    "url": "https://hypebeast.com/2026/12/blancpain-2027-villeret-calendrier-chinois-traditionnel-year-of-the-goat-watch-ref-0888-3446b-55b-release-info",
@@ -3407,9 +3458,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2072,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2428,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
@@ -3417,9 +3468,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3480,
-   "runs": 4,
-   "items_run": 60
+   "elapsed_ms": 3494,
+   "runs": 5,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3428,8 +3479,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 2224,
-   "runs": 4,
-   "items_run": 40
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3437,9 +3488,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1484,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1452,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3447,9 +3498,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7015,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 7059,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3457,9 +3508,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1074,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3467,9 +3518,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1415,
-   "runs": 4,
-   "items_run": 76
+   "elapsed_ms": 1418,
+   "runs": 5,
+   "items_run": 95
   },
   {
    "id": "retaildive",
@@ -3477,9 +3528,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1079,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3487,30 +3538,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1046,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 114,
+  "items": 116,
   "by_topic": {
    "tooling": 21,
    "fashion": 17,
    "research": 15,
-   "retail": 10,
+   "retail": 11,
    "ai-video": 7,
    "beauty": 1
   },
   "by_kind": {
-   "news": 68,
+   "news": 70,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-19T04:07:09+00:00",
+ "updated_at": "2026-12-19T05:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
