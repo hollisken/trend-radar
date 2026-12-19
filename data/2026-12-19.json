@@ -3,6 +3,29 @@
  "date": "2026-12-19",
  "items": [
   {
+   "id": "9a4e014abf13d6a0",
+   "title": "Blancpain Welcomes the Year of the Fire Goat With Its 16th Chinese Calendar Watch",
+   "url": "https://hypebeast.com/2026/12/blancpain-2027-villeret-calendrier-chinois-traditionnel-year-of-the-goat-watch-ref-0888-3446b-55b-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T02:00:28+00:00",
+   "summary": "Summary Blancpain unveils the Villeret Calendrier Chinois Traditionnel Year of the Fire Goat in platinum.It features a coppery-brown Grand Feu enamel dial and ruby-set 22K red gold goat rotor.Limited to 50 pieces, the watch is priced at 81,000 CHF (approx. $93,169 USD)…",
+   "topics": [],
+   "retrieved_at": "2026-12-19T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T03:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "8f074d8398789b4f",
    "title": "CEO Talks with Bianca Anghelina of Aily Labs",
    "url": "https://wwd.com/video/ceo-talks-with-bianca-anghelina-of-aily-labs",
@@ -3384,9 +3407,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2078,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 10209,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3394,9 +3417,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3473,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 7172,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3404,9 +3427,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2082,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2227,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3414,9 +3437,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1502,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1482,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3424,9 +3447,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6893,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6960,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3434,9 +3457,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 2062,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1076,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3444,9 +3467,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1287,
-   "runs": 2,
-   "items_run": 38
+   "elapsed_ms": 1418,
+   "runs": 3,
+   "items_run": 57
   },
   {
    "id": "retaildive",
@@ -3454,9 +3477,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1042,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3464,13 +3487,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1041,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 113,
+  "items": 114,
   "by_topic": {
    "tooling": 21,
    "fashion": 17,
@@ -3480,7 +3503,7 @@
    "beauty": 1
   },
   "by_kind": {
-   "news": 67,
+   "news": 68,
    "paper": 25,
    "repo": 21
   },
@@ -3488,6 +3511,6 @@
   "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-19T02:07:07+00:00",
+ "updated_at": "2026-12-19T03:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
