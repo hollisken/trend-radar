@@ -3,6 +3,29 @@
  "date": "2026-12-19",
  "items": [
   {
+   "id": "392d0a8b4dfb3cd2",
+   "title": "The Nike Air Force 1 Low \"Black/Hyper Pink\" Takes a Night Drive Through Vice City",
+   "url": "https://hypebeast.com/2026/12/nike-air-force-1-low-black-hyper-pink-ja3791-010-official-images",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T06:00:33+00:00",
+   "summary": "Name: Nike Air Force 1 Low “Black/Hyper Pink”Colorway: Black/Metallic Silver-Hyper PinkSKU: JA3791-010MSRP: $125 USDRelease Date: 2027Nike is giving the Air Force 1 Low an after-dark look with a new \"Black/Hyper Pink\" colorway, officially listed as Black/Metallic Silver-Hyper…",
+   "topics": [],
+   "retrieved_at": "2026-12-19T07:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T07:07:17+00:00"
+    }
+   ]
+  },
+  {
    "id": "7ba1e437d3386084",
    "title": "Elijah Wood Returns to Middle-earth for Kith's 'The Lord of the Rings' Collection",
    "url": "https://hypebeast.com/2026/12/kith-lord-of-the-rings-elijah-wood-collection-release-info",
@@ -3509,9 +3532,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2471,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 4226,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -3519,9 +3542,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3376,
-   "runs": 6,
-   "items_run": 90
+   "elapsed_ms": 2378,
+   "runs": 7,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -3529,9 +3552,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2599,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2111,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -3539,9 +3562,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1495,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1493,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -3549,9 +3572,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6947,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 6948,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -3559,9 +3582,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1086,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -3569,9 +3592,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1413,
-   "runs": 6,
-   "items_run": 114
+   "elapsed_ms": 1664,
+   "runs": 7,
+   "items_run": 133
   },
   {
    "id": "retaildive",
@@ -3579,9 +3602,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1059,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -3589,13 +3612,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1050,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 118,
+  "items": 119,
   "by_topic": {
    "tooling": 21,
    "fashion": 18,
@@ -3605,14 +3628,14 @@
    "beauty": 1
   },
   "by_kind": {
-   "news": 72,
+   "news": 73,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-19T06:07:09+00:00",
+ "updated_at": "2026-12-19T07:07:17+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
