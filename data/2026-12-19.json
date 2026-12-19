@@ -3,6 +3,34 @@
  "date": "2026-12-19",
  "items": [
   {
+   "id": "c6ca4ea55d2b52c6",
+   "title": "STABILO Gives the Everyday Highlighter a Jeweled Swarovski® Zirconia-Embellished Glow-Up",
+   "url": "https://hypebeast.com/2026/12/stabilo-swarovski-zirconia-embellished-boss-jewel-highlighter-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T08:00:35+00:00",
+   "summary": "Summary STABILO has introduced the limited-edition BOSS Jewel highlighter, updating its 1971 flat, anti-roll silhouette with a metallic casing embellished with Swarovski® ZirconiaAvailable in Radiant Gold with red ink and Elegant Silver with fluorescent pink ink, the release…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-19T09:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T09:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "f2802aac9f1111c9",
    "title": "Kendrick Lamar and Dave Free Exit Film From 'South Park' Creators",
    "url": "https://hypebeast.com/2026/12/kendrick-lamar-dave-free-exit-south-park-creators-film-pglang",
@@ -2510,6 +2538,43 @@
    ]
   },
   {
+   "id": "adc2153aaa1ab798",
+   "title": "Mosherif0/cartwise-ai-commerce",
+   "url": "https://github.com/Mosherif0/cartwise-ai-commerce",
+   "publisher": "Mosherif0",
+   "kind": "repo",
+   "published_at": "2026-12-15T19:16:14+00:00",
+   "summary": "AI-powered fashion e-commerce ecosystem (Storefront, Admin Dashboard, FastAPI Backend) featuring Virtual Try-On, Biometric Smart Sizing, AI Stylist, OCR Auto-Tagger, and 30-day Demand Forecasting.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-19T09:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-19T09:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "TypeScript",
+    "topics": []
+   }
+  },
+  {
    "id": "52e6374a45e3ea19",
    "title": "stopaimme/Beyond-the-Window",
    "url": "https://github.com/stopaimme/Beyond-the-Window",
@@ -3601,9 +3666,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2070,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2475,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -3611,9 +3676,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3484,
-   "runs": 8,
-   "items_run": 120
+   "elapsed_ms": 3551,
+   "runs": 9,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -3621,9 +3686,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2506,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2090,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -3631,9 +3696,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1511,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1528,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -3641,9 +3706,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6931,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 6935,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -3651,9 +3716,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1072,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -3661,9 +3726,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1414,
-   "runs": 8,
-   "items_run": 152
+   "elapsed_ms": 1405,
+   "runs": 9,
+   "items_run": 171
   },
   {
    "id": "retaildive",
@@ -3671,9 +3736,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1086,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1052,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -3681,30 +3746,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1043,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 122,
+  "items": 124,
   "by_topic": {
-   "tooling": 21,
-   "fashion": 18,
+   "tooling": 22,
+   "fashion": 19,
    "research": 15,
    "retail": 11,
    "ai-video": 7,
    "beauty": 1
   },
   "by_kind": {
-   "news": 76,
+   "news": 77,
    "paper": 25,
-   "repo": 21
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-19T08:07:08+00:00",
+ "updated_at": "2026-12-19T09:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
