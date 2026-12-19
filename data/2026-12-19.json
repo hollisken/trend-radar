@@ -3,6 +3,80 @@
  "date": "2026-12-19",
  "items": [
   {
+   "id": "48b152ef1448dc96",
+   "title": "'Kagurabachi' Reveals Its First Full Trailer and the Voice of Genichi Sojo",
+   "url": "https://hypebeast.com/2026/12/kagurabachi-first-anime-trailer-genichi-sojo-junichi-suwabe-april-2027",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T09:51:16+00:00",
+   "summary": "Summary Kagurabachi unveiled its first full trailer and key visual at Jump Festa 2027Junichi Suwabe will voice Genichi Sojo in the series, premiering April 3, 2027 Chihiro Rokuhira cuts a lone figure in red beneath a pair of enormous, watchful eyes. The first key visual for…",
+   "topics": [],
+   "retrieved_at": "2026-12-19T10:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T10:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "26234081c6c573bb",
+   "title": "MASSES Looks to a Rare 1930s Grizzly Jacket for Its New Year Drop",
+   "url": "https://hypebeast.com/2026/12/masses-grizzly-jacket-vanson-leathers-new-year-2027-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T09:51:06+00:00",
+   "summary": "Summary MASSES revisits a vintage Grizzly jacket with thick shearling panels and a checked wool liningThe eight-piece drop arrives January 2, 2027 and includes a custom Vanson Leathers TJV The starting point for MASSES’ New Year collection was a 1930s Grizzly jacket reportedly…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-19T10:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T10:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f27563ec02166e12",
+   "title": "'Jujutsu Kaisen' Season 4 Sets an October 2027 Premiere With Its First Trailer",
+   "url": "https://hypebeast.com/2026/12/jujutsu-kaisen-season-4-culling-game-part-2-october-2027-trailer",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T09:48:10+00:00",
+   "summary": "Summary Jujutsu Kaisen returns in October 2027 for the second half of the Culling GameThe first Season 4 trailer debuted at Jump Festa 2027 and offers a glimpse of Hana Kurusu and Angel Jujutsu Kaisen will return in October 2027. At Jump Festa 2027, the team behind the anime…",
+   "topics": [],
+   "retrieved_at": "2026-12-19T10:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T10:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "c6ca4ea55d2b52c6",
    "title": "STABILO Gives the Everyday Highlighter a Jeweled Swarovski® Zirconia-Embellished Glow-Up",
    "url": "https://hypebeast.com/2026/12/stabilo-swarovski-zirconia-embellished-boss-jewel-highlighter-release-info",
@@ -3666,9 +3740,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2475,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2081,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -3676,9 +3750,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3551,
-   "runs": 9,
-   "items_run": 135
+   "elapsed_ms": 3473,
+   "runs": 10,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -3686,9 +3760,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2090,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2088,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
@@ -3696,9 +3770,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1528,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1607,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -3706,9 +3780,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6935,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 7001,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -3716,9 +3790,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1120,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -3726,9 +3800,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1405,
-   "runs": 9,
-   "items_run": 171
+   "elapsed_ms": 1321,
+   "runs": 10,
+   "items_run": 190
   },
   {
    "id": "retaildive",
@@ -3736,9 +3810,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1099,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -3746,30 +3820,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1043,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1091,
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 124,
+  "items": 127,
   "by_topic": {
    "tooling": 22,
    "fashion": 19,
    "research": 15,
-   "retail": 11,
+   "retail": 12,
    "ai-video": 7,
    "beauty": 1
   },
   "by_kind": {
-   "news": 77,
+   "news": 80,
    "paper": 25,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-19T09:07:10+00:00",
+ "updated_at": "2026-12-19T10:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
