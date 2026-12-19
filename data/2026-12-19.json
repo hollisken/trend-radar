@@ -3,6 +3,156 @@
  "date": "2026-12-19",
  "items": [
   {
+   "id": "cb55bdd93f9292ec",
+   "title": "Debi Mazar Fronts Taller Marmo’s Holiday Campaign",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/debi-mazar-taller-marmos-holiday-pre-spring-campaign-1239505694",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-19T17:00:00+00:00",
+   "summary": "Actress Debi Mazar appears in the festive, glamorous brand's pre-spring 2027 campaign.",
+   "topics": [],
+   "retrieved_at": "2026-12-19T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1b76c8fe9851ebaf",
+   "title": "Michael Jordan’s Most Popular Air Jordan Is Getting a New Gore-Tex Upgrade for Winter",
+   "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-4-retro-gore-tex-2027-release-date-1239506719",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-19T16:56:23+00:00",
+   "summary": "Find early details on the upcoming Air Jordan 4 Retro Gore-Tex sneaker here.",
+   "topics": [],
+   "retrieved_at": "2026-12-19T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T17:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "970293498369864f",
+   "title": "New Arrivals From HBX: Human Made",
+   "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-human-made-12",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T16:33:56+00:00",
+   "summary": "Brand Information: In 2010, Japanese DJ and fashion designer NIGO® launched “HUMAN MADE” in partnership with Pharrell Williams. A lifestyle brand based on the concept of “The Future is in the Past,” HUMAN MADE products combine the best of vintage and street culture with…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-19T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "49e62d66be1655f1",
+   "title": "Jacques Marie Mage Turns Stanley Kubrick’s ‘A Clockwork Orange’ Into Eyewear",
+   "url": "https://hypebeast.com/2026/12/jacques-marie-mage-stanley-kubrick-a-clockwork-orange-eyewear-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T16:29:30+00:00",
+   "summary": "Summary Jacques Marie Mage reinterprets Julian’s glasses and the Korova Milk Bar’s lettering across two limited-edition framesThe Ludovico and Moloko Velocet are available to pre-order for $1,190 USD each One of the smallest details in Jacques Marie Mage’s new eyewear collection…",
+   "topics": [],
+   "retrieved_at": "2026-12-19T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4e628e61fa3505c2",
+   "title": "The Air Force 1 That Doesn’t Wait for Clear Skies",
+   "url": "https://hypebeast.com/2026/12/the-air-force-1-that-doesnt-wait-for-clear-skies",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T16:00:17+00:00",
+   "summary": "White Air Force 1s have held down New York sidewalks for decades, but shifting forecasts leave room for a heavier option in the rotation. The Nike Air Force 1 Duckboot Low builds on that staple, retaining the familiar shape while adapting it for harsher conditions. Rather than…",
+   "topics": [],
+   "retrieved_at": "2026-12-19T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "64c1e87a05370ca4",
+   "title": "Anya Taylor-Joy Forgoes Method Dressing in Favor of Comfort in Satin Blazer Paired with a Dior Toujours Hobo Bag in New York",
+   "url": "https://wwd.com/pop-culture/celebrity-news/anya-taylor-joy-satin-blazer-dior-hobo-bag-new-york-1239506682",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-19T15:35:36+00:00",
+   "summary": "The actress has been working alongside stylist Law Roach to curate looks for her \"Dune: Part Three\" press tour.",
+   "topics": [],
+   "retrieved_at": "2026-12-19T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T17:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "1154bef61b3e3274",
    "title": "Masashi Kishimoto Is Bringing 'Naruto' Back to 'Weekly Shonen Jump' in 2027",
    "url": "https://hypebeast.com/2026/12/masashi-kishimoto-naruto-shadow-rising-weekly-shonen-jump-2027-manga-trailer",
@@ -3814,9 +3964,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2664,
-   "runs": 16,
-   "items_run": 150
+   "elapsed_ms": 2072,
+   "runs": 17,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -3824,9 +3974,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3450,
-   "runs": 16,
-   "items_run": 225
+   "elapsed_ms": 3480,
+   "runs": 17,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -3834,9 +3984,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2178,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2703,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -3844,9 +3994,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1548,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1549,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -3854,9 +4004,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7066,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 6884,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -3864,19 +4014,19 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1096,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1063,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
    "kind": "rss",
-   "status": "error",
+   "status": "ok",
    "items": 19,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 16056,
-   "runs": 16,
-   "items_run": 285
+   "error": "",
+   "elapsed_ms": 1321,
+   "runs": 17,
+   "items_run": 304
   },
   {
    "id": "retaildive",
@@ -3884,9 +4034,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1065,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -3894,30 +4044,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1042,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 130,
+  "items": 136,
   "by_topic": {
    "tooling": 23,
-   "fashion": 19,
+   "fashion": 20,
    "research": 15,
    "retail": 12,
    "ai-video": 7,
    "beauty": 1
   },
   "by_kind": {
-   "news": 83,
+   "news": 89,
    "paper": 25,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 93,
+  "duplicates_in_run": 105,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-19T16:07:10+00:00",
+ "updated_at": "2026-12-19T17:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
