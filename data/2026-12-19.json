@@ -3,6 +3,80 @@
  "date": "2026-12-19",
  "items": [
   {
+   "id": "1154bef61b3e3274",
+   "title": "Masashi Kishimoto Is Bringing 'Naruto' Back to 'Weekly Shonen Jump' in 2027",
+   "url": "https://hypebeast.com/2026/12/masashi-kishimoto-naruto-shadow-rising-weekly-shonen-jump-2027-manga-trailer",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T10:13:21+00:00",
+   "summary": "Summary Masashi Kishimoto’s Naruto: Shadow Rising will begin weekly serialization in Weekly Shonen Jump in 2027A new trailer unveiled at Jump Festa brings Naruto, Sasuke and Sakura back together Masashi Kishimoto is taking Naruto back to the pages of Weekly Shonen Jump. At Jump…",
+   "topics": [],
+   "retrieved_at": "2026-12-19T11:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T11:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "083e5deac67e4eec",
+   "title": "Inside Arc’teryx’s Snow Hub in Niseko, Japan",
+   "url": "https://hypebeast.com/2026/12/arcteryx-snow-hub-niseko-japan-rebird-customization-pop-up",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T10:00:45+00:00",
+   "summary": "Summary Arc’teryx opened its Snow Hub in Niseko, Hokkaido on December 19, with a Gear Library and a ReBIRD customization counterThe pop-up runs through February 28, 2027 and carries an exclusive long-sleeve tee and sake cup On the navy noren hanging across the entrance to the…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-19T11:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T11:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cb9222b6a4e1d606",
+   "title": "An Unaired Children's TV Show Goes Dark in the Official Trailer for 'Play House'",
+   "url": "https://hypebeast.com/2026/12/focus-features-blumhouse-play-house-horror-official-trailer-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-19T10:00:24+00:00",
+   "summary": "Summary Focus Features has released the first official trailer for 'Play House', an indie horror film marking Nicolas Curcio's feature directorial debutStarring Will Harrison, Jessica Sula, Jordan Gonzalez, and James Urbaniak, the story follows a young man who uncovers musty VHS…",
+   "topics": [],
+   "retrieved_at": "2026-12-19T11:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-19T11:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "48b152ef1448dc96",
    "title": "'Kagurabachi' Reveals Its First Full Trailer and the Voice of Genichi Sojo",
    "url": "https://hypebeast.com/2026/12/kagurabachi-first-anime-trailer-genichi-sojo-junichi-suwabe-april-2027",
@@ -3740,9 +3814,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2081,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2408,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -3750,9 +3824,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3473,
-   "runs": 10,
-   "items_run": 150
+   "elapsed_ms": 3532,
+   "runs": 11,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -3760,9 +3834,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2088,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2110,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
@@ -3770,9 +3844,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1607,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1464,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -3780,9 +3854,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7001,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 7036,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -3790,9 +3864,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1120,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1085,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -3800,9 +3874,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1321,
-   "runs": 10,
-   "items_run": 190
+   "elapsed_ms": 1438,
+   "runs": 11,
+   "items_run": 209
   },
   {
    "id": "retaildive",
@@ -3810,9 +3884,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1099,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1068,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -3820,15 +3894,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1091,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1044,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 127,
+  "items": 130,
   "by_topic": {
-   "tooling": 22,
+   "tooling": 23,
    "fashion": 19,
    "research": 15,
    "retail": 12,
@@ -3836,7 +3910,7 @@
    "beauty": 1
   },
   "by_kind": {
-   "news": 80,
+   "news": 83,
    "paper": 25,
    "repo": 22
   },
@@ -3844,6 +3918,6 @@
   "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-19T10:07:09+00:00",
+ "updated_at": "2026-12-19T11:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
