@@ -1176,6 +1176,39 @@
    ]
   },
   {
+   "id": "eff757d9d000cfe3",
+   "title": "masuixx90/virtual-try-on-ios",
+   "url": "https://github.com/masuixx90/virtual-try-on-ios",
+   "publisher": "masuixx90",
+   "kind": "repo",
+   "published_at": "2026-12-18T02:42:01+00:00",
+   "summary": "VESTIA iOS sideload build (temporary public repo for GitHub Actions macOS runner)",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-19T02:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-19T02:07:07+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Dart",
+    "topics": []
+   }
+  },
+  {
    "id": "3b16193d1022359b",
    "title": "New York City passes bill tightening oversight on Amazon delivery model",
    "url": "https://www.retaildive.com/news/new-york-city-passes-bill-tightening-oversight-on-amazon-delivery-model/886254",
@@ -3351,9 +3384,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 15422,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2078,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
@@ -3361,9 +3394,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 15614,
-   "runs": 1,
-   "items_run": 15
+   "elapsed_ms": 3473,
+   "runs": 2,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3371,9 +3404,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2152,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2082,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_tryon",
@@ -3381,9 +3414,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1119,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1502,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_video",
@@ -3391,9 +3424,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6972,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 6893,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "glossy",
@@ -3401,9 +3434,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1122,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 2062,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "hypebeast",
@@ -3411,9 +3444,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1126,
-   "runs": 1,
-   "items_run": 19
+   "elapsed_ms": 1287,
+   "runs": 2,
+   "items_run": 38
   },
   {
    "id": "retaildive",
@@ -3421,9 +3454,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1080,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1059,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "wwd",
@@ -3431,15 +3464,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1081,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1042,
+   "runs": 2,
+   "items_run": 20
   }
  ],
  "stats": {
-  "items": 112,
+  "items": 113,
   "by_topic": {
-   "tooling": 20,
+   "tooling": 21,
    "fashion": 17,
    "research": 15,
    "retail": 10,
@@ -3449,12 +3482,12 @@
   "by_kind": {
    "news": 67,
    "paper": 25,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 0,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-19T01:07:08+00:00",
+ "updated_at": "2026-12-19T02:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
