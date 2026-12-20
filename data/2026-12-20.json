@@ -59,6 +59,45 @@
    ]
   },
   {
+   "id": "f9ea7cf9d85e4864",
+   "title": "zhu-j-faceonlive/diffusers.js",
+   "url": "https://github.com/zhu-j-faceonlive/diffusers.js",
+   "publisher": "zhu-j-faceonlive",
+   "kind": "repo",
+   "published_at": "2026-12-20T08:08:25+00:00",
+   "summary": "Diffusers.js: AI image, video and music generation in the browser with WebGPU. Integration guides, runnable examples and a live demo. Unofficial community fork.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-20T10:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-20T10:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 5,
+    "language": "TypeScript",
+    "topics": [
+     "ai-image-generator",
+     "browser",
+     "client-side",
+     "diffusers",
+     "diffusers-js"
+    ]
+   }
+  },
+  {
    "id": "c74a507004092f68",
    "title": "‘DAN DA DAN’ Is Taking the Zuma Arc to Theaters in 2028",
    "url": "https://hypebeast.com/2026/12/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027",
@@ -3760,9 +3799,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2445,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2083,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -3770,9 +3809,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3441,
-   "runs": 10,
-   "items_run": 150
+   "elapsed_ms": 3471,
+   "runs": 11,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -3780,9 +3819,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2106,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2093,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
@@ -3790,9 +3829,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1491,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1523,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -3800,9 +3839,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6982,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 6898,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -3810,9 +3849,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1077,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -3820,9 +3859,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1236,
-   "runs": 10,
-   "items_run": 197
+   "elapsed_ms": 1380,
+   "runs": 11,
+   "items_run": 217
   },
   {
    "id": "retaildive",
@@ -3830,9 +3869,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1082,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -3840,15 +3879,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1054,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 128,
+  "items": 129,
   "by_topic": {
-   "tooling": 23,
+   "tooling": 24,
    "fashion": 19,
    "research": 15,
    "retail": 10,
@@ -3858,12 +3897,12 @@
   "by_kind": {
    "news": 81,
    "paper": 25,
-   "repo": 22
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 105,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-20T09:07:31+00:00",
+ "updated_at": "2026-12-20T10:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
