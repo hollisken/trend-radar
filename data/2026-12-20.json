@@ -3,6 +3,29 @@
  "date": "2026-12-20",
  "items": [
   {
+   "id": "90bb5ed17cf5b4fe",
+   "title": "‘One Piece Film God Valley’ Gets a Teaser and an August 2027 Release Date",
+   "url": "https://hypebeast.com/2026/12/one-piece-film-god-valley-teaser-trailer-japan-release-date-eiichiro-oda",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T13:54:44+00:00",
+   "summary": "Summary One Piece Film God Valley opens in Japan on August 6, 2027The story revisits the gathering of Gol D. Roger, Rocks D. Xebec and Monkey D. Garp 38 years earlier Why did God Valley have to disappear? The next One Piece film goes back 38 years to the day that brought Gol D…",
+   "topics": [],
+   "retrieved_at": "2026-12-20T14:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T14:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "faa93917be93825c",
    "title": "Action Bronson Teases His 20th New Balance Release With the 2811 “Brushwolf”",
    "url": "https://hypebeast.com/2026/12/action-bronson-teases-new-balance-2811-brushwolf-for-2027",
@@ -3883,9 +3906,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2447,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2080,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "arxiv_video",
@@ -3893,9 +3916,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3937,
-   "runs": 14,
-   "items_run": 210
+   "elapsed_ms": 3477,
+   "runs": 15,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -3903,9 +3926,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2111,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2222,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -3913,9 +3936,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1564,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1491,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -3923,9 +3946,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6959,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 7008,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -3933,9 +3956,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1083,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1052,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -3943,9 +3966,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1603,
-   "runs": 14,
-   "items_run": 277
+   "elapsed_ms": 1275,
+   "runs": 15,
+   "items_run": 297
   },
   {
    "id": "retaildive",
@@ -3953,9 +3976,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1069,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -3963,13 +3986,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1042,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 132,
+  "items": 133,
   "by_topic": {
    "tooling": 25,
    "fashion": 19,
@@ -3979,14 +4002,14 @@
    "beauty": 1
   },
   "by_kind": {
-   "news": 83,
+   "news": 84,
    "paper": 25,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-20T13:07:15+00:00",
+ "updated_at": "2026-12-20T14:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
