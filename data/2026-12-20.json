@@ -3,6 +3,29 @@
  "date": "2026-12-20",
  "items": [
   {
+   "id": "64af81543d1f2648",
+   "title": "Official Look at the Nike Air Force 1 ‘07 Low in “Canvas/Woodland Camo”",
+   "url": "https://hypebeast.com/2026/12/nike-air-force-1-07-low-canvas-woodland-camo-medium-olive-brownstone-phantom-cargo-khaki-iw7885-200-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T02:00:32+00:00",
+   "summary": "Name: Nike Air Force 1 07 Low “Canvas/Woodland Camo”Colorway: Medium Olive/Brownstone/Phantom/Cargo KhakiSKU: IW7885-200MSRP: ¥18,150 JPY (approx. $112 USD)Release Date: Available NowWhere to Buy: NikeNike is giving the Air Force 1 '07 Low a military-surplus makeover, applying…",
+   "topics": [],
+   "retrieved_at": "2026-12-20T03:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T03:07:13+00:00"
+    }
+   ]
+  },
+  {
    "id": "0000dade82e86ae8",
    "title": "From Ugg Blankets to Prada Gift Sets, 13 Last-Minute Gifts Under $50 From Macy’s",
    "url": "https://wwd.com/shop/shop-fashion/best-last-minute-christmas-gifts-under-50-macys-buy-online-1239506735",
@@ -3348,9 +3371,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2404,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2667,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3358,9 +3381,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3160,
-   "runs": 3,
-   "items_run": 45
+   "elapsed_ms": 6397,
+   "runs": 4,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3368,9 +3391,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2096,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2082,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3378,9 +3401,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1620,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1568,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3388,9 +3411,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6853,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 6829,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3398,9 +3421,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1066,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1052,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3408,9 +3431,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1544,
-   "runs": 3,
-   "items_run": 57
+   "elapsed_ms": 1565,
+   "runs": 4,
+   "items_run": 77
   },
   {
    "id": "retaildive",
@@ -3418,9 +3441,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1078,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1045,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3428,13 +3451,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1041,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 112,
+  "items": 113,
   "by_topic": {
    "tooling": 21,
    "fashion": 18,
@@ -3444,7 +3467,7 @@
    "beauty": 1
   },
   "by_kind": {
-   "news": 67,
+   "news": 68,
    "paper": 25,
    "repo": 20
   },
@@ -3452,6 +3475,6 @@
   "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-20T02:07:11+00:00",
+ "updated_at": "2026-12-20T03:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
