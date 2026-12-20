@@ -4219,5 +4219,73 @@
   "title_duplicates": 0
  },
  "updated_at": "2026-12-19T23:07:12+00:00",
- "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
+ "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md.",
+ "verification": {
+  "generated_at": "2026-12-20T21:45:40+00:00",
+  "summary": {
+   "events": 2,
+   "corroborated": 1,
+   "conflicting": 1,
+   "unconfirmed": 0,
+   "unreadable": 0
+  },
+  "events": [
+   {
+    "subject": "Nike Reportedly Plans Hiring Freeze as Sales Fall 11%",
+    "publishers": [
+     "Footwear News",
+     "Hypebeast"
+    ],
+    "publisher_count": 2,
+    "readable_articles": 2,
+    "evidence_strength": "corroborated",
+    "same_event_confirmations": 1,
+    "sources": [
+     {
+      "publisher": "Footwear News",
+      "url": "https://wwd.com/footwear-news/shoe-industry-news/nike-hiring-freeze-costs-cuts-fiscal-2027-1239506340",
+      "title": "As Rivals Capture $5 Billion in Market Share, Nike Institutes Hiring Freeze and More Cost Cuts for Remainder of Fiscal Year",
+      "readable": true,
+      "note": "ok"
+     },
+     {
+      "publisher": "Hypebeast",
+      "url": "https://hypebeast.com/2026/12/nike-hiring-freeze-travel-cuts-fiscal-2027-sales-report",
+      "title": "Nike Reportedly Plans Hiring Freeze as Sales Fall 11%",
+      "readable": true,
+      "note": "ok"
+     }
+    ],
+    "checks": []
+   },
+   {
+    "subject": "Nike’s Air Max 95 OG Big Bubble Is Getting New Heart-Covered Patent Leather Styles for Valentine’s Day",
+    "publishers": [
+     "Footwear News",
+     "Hypebeast"
+    ],
+    "publisher_count": 2,
+    "readable_articles": 2,
+    "evidence_strength": "conflicting",
+    "same_event_confirmations": 1,
+    "sources": [
+     {
+      "publisher": "Hypebeast",
+      "url": "https://hypebeast.com/2026/12/nike-trades-the-air-max-95s-signature-waves-for-rows-of-hearts",
+      "title": "Nike Trades the Air Max 95’s Signature Waves for Rows of Hearts",
+      "readable": true,
+      "note": "ok"
+     },
+     {
+      "publisher": "Footwear News",
+      "url": "https://wwd.com/footwear-news/sneaker-news/nikes-air-max-95-og-big-bubble-valentines-day-ir5114-001-1239506814",
+      "title": "Nike’s Air Max 95 OG Big Bubble Is Getting New Heart-Covered Patent Leather Styles for Valentine’s Day",
+      "readable": true,
+      "note": "ok"
+     }
+    ],
+    "checks": []
+   }
+  ]
+ }
 }
