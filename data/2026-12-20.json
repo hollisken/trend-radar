@@ -3,6 +3,34 @@
  "date": "2026-12-20",
  "items": [
   {
+   "id": "c7985f7aa776cc28",
+   "title": "Christopher King Creates a Showcase for Ultra Luxury",
+   "url": "https://wwd.com/business-news/retail/christopher-king-townhouse-ultra-luxury-1239502771",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-20T17:07:31+00:00",
+   "summary": "His passion for Italian artisanship, antiques and natural materials comes to life at his Manhattan townhouse, which launched this month.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-20T18:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T18:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "1f1beb9cdc800e11",
    "title": "Nike’s Classic Air Max 90 Sneaker Is Getting a New Supreme Collaboration",
    "url": "https://wwd.com/footwear-news/sneaker-news/supreme-nike-air-max-90-release-date-iz5604-001-1239507107",
@@ -4074,9 +4102,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2486,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2356,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -4084,9 +4112,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3435,
-   "runs": 18,
-   "items_run": 270
+   "elapsed_ms": 3543,
+   "runs": 19,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -4094,9 +4122,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2595,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2084,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -4104,9 +4132,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1563,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1539,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_video",
@@ -4114,9 +4142,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6930,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 6868,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -4124,9 +4152,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1096,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1080,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -4134,9 +4162,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1292,
-   "runs": 18,
-   "items_run": 357
+   "elapsed_ms": 1371,
+   "runs": 19,
+   "items_run": 377
   },
   {
    "id": "retaildive",
@@ -4144,9 +4172,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1055,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -4154,30 +4182,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1042,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 140,
+  "items": 141,
   "by_topic": {
    "tooling": 25,
-   "fashion": 19,
+   "fashion": 20,
    "research": 15,
    "retail": 10,
    "ai-video": 7,
    "beauty": 1
   },
   "by_kind": {
-   "news": 91,
+   "news": 92,
    "paper": 25,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-20T17:07:10+00:00",
+ "updated_at": "2026-12-20T18:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
