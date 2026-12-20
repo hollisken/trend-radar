@@ -3,6 +3,29 @@
  "date": "2026-12-20",
  "items": [
   {
+   "id": "deda106f0d4f9e45",
+   "title": "SUBU and MoMA Turn Three Modern Art Icons Into Winter Slippers",
+   "url": "https://hypebeast.com/2026/12/subu-and-moma-turn-three-modern-art-icons-into-winter-slippers",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T04:30:36+00:00",
+   "summary": "Name: SUBU × MoMA Design Store SlippersMSRP: $85 USDRelease Date: Available NowWhere to Buy: MoMA Design StoreSUBU and MoMA Design Store have teamed up on three new slippers that spotlights iconic modern artwork.Each pair reproduces a different painting across its quilted shell…",
+   "topics": [],
+   "retrieved_at": "2026-12-20T05:07:22+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T05:07:22+00:00"
+    }
+   ]
+  },
+  {
    "id": "9c19dcf3117297e1",
    "title": "Snoop Dogg, Tori Kelly, Satoshi Fujihara and Ado Unite on the ‘Stranger Than Heaven’ Game Theme Song",
    "url": "https://hypebeast.com/2026/12/snoop-dogg-tori-kelly-satoshi-fujihara-official-hige-dandism-ado-stranger-than-heaven-official-video-game-theme-song-release-stream-info",
@@ -3468,9 +3491,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2076,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2496,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -3478,9 +3501,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3476,
-   "runs": 5,
-   "items_run": 75
+   "elapsed_ms": 3547,
+   "runs": 6,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -3488,9 +3511,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2085,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2239,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3498,9 +3521,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1469,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1535,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3508,9 +3531,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7013,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 6916,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3518,9 +3541,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1069,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3528,9 +3551,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1532,
-   "runs": 5,
-   "items_run": 97
+   "elapsed_ms": 1423,
+   "runs": 6,
+   "items_run": 117
   },
   {
    "id": "retaildive",
@@ -3538,9 +3561,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1075,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3548,13 +3571,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1041,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1055,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 117,
+  "items": 118,
   "by_topic": {
    "tooling": 21,
    "fashion": 18,
@@ -3564,14 +3587,14 @@
    "beauty": 1
   },
   "by_kind": {
-   "news": 72,
+   "news": 73,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-20T04:07:11+00:00",
+ "updated_at": "2026-12-20T05:07:22+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
