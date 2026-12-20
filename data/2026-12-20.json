@@ -3,6 +3,75 @@
  "date": "2026-12-20",
  "items": [
   {
+   "id": "3fd18ac62d220d4b",
+   "title": "Princess Charlotte Wears Classic Hunter Rain Boots for Family Christmas Card",
+   "url": "https://wwd.com/footwear-news/shoe-trends/princess-charlotte-hunter-rain-boots-christmas-card-1239507317",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-20T20:52:35+00:00",
+   "summary": "The princess’s footwear choice was both quintessentially British and a nod to her late grandmother.",
+   "topics": [],
+   "retrieved_at": "2026-12-20T21:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T21:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e33fb351085eabf5",
+   "title": "Charli XCX Glitters in Gold at Saturday Night Live After Party in New York City",
+   "url": "https://wwd.com/pop-culture/fashion-features/charli-xcx-gold-jacket-saturday-night-live-after-party-1239507226",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-20T19:34:27+00:00",
+   "summary": "The singer-songwriter strutted into Buddakan in a gold bomber jacket worn over a semi-nude busier.",
+   "topics": [],
+   "retrieved_at": "2026-12-20T21:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T21:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d3dfccf845216b6d",
+   "title": "Anya Taylor-Joy Goes Sheer in Schiaparelli Mini-Dress at Saturday Night Live After Party in New York",
+   "url": "https://wwd.com/pop-culture/celebrity-news/anya-taylor-joy-schiaparelli-mini-dress-saturday-night-live-1239507213",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-20T19:20:42+00:00",
+   "summary": "The actress wore a sheer form-fitted mini-dress with hourglass boning and a curved basque waist.",
+   "topics": [],
+   "retrieved_at": "2026-12-20T21:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T21:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "d63bf12aac88594e",
    "title": "Timberland’s Latest Premium 6-Inch Waterproof Boot Collaboration Features Some Major Upgrades",
    "url": "https://wwd.com/footwear-news/sneaker-news/billys-ent-timberland-premium-6-inch-boot-vibram-gore-tex-1239507165",
@@ -4165,9 +4234,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2643,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2075,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "arxiv_video",
@@ -4175,9 +4244,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3370,
-   "runs": 21,
-   "items_run": 315
+   "elapsed_ms": 3493,
+   "runs": 22,
+   "items_run": 330
   },
   {
    "id": "footwearnews",
@@ -4185,9 +4254,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2098,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2488,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -4195,9 +4264,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1490,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1555,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -4205,9 +4274,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7018,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 6868,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "glossy",
@@ -4215,9 +4284,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1073,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -4225,9 +4294,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1410,
-   "runs": 21,
-   "items_run": 417
+   "elapsed_ms": 1291,
+   "runs": 22,
+   "items_run": 437
   },
   {
    "id": "retaildive",
@@ -4235,23 +4304,23 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1067,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1056,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
    "kind": "rss",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_502",
-   "elapsed_ms": 1814,
-   "runs": 21,
-   "items_run": 200
+   "error": "",
+   "elapsed_ms": 2858,
+   "runs": 22,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 143,
+  "items": 146,
   "by_topic": {
    "tooling": 26,
    "fashion": 20,
@@ -4261,14 +4330,14 @@
    "beauty": 1
   },
   "by_kind": {
-   "news": 93,
+   "news": 96,
    "paper": 25,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 105,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-20T20:07:12+00:00",
+ "updated_at": "2026-12-20T21:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
