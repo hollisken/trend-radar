@@ -2395,6 +2395,39 @@
    }
   },
   {
+   "id": "a75222ef7f435663",
+   "title": "ikaa2903/Virtual_Try_On_Kacamata",
+   "url": "https://github.com/ikaa2903/Virtual_Try_On_Kacamata",
+   "publisher": "ikaa2903",
+   "kind": "repo",
+   "published_at": "2026-12-16T07:05:13+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-20T06:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-20T06:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Jupyter Notebook",
+    "topics": []
+   }
+  },
+  {
    "id": "4f9a486a055b6eb4",
    "title": "Wellness Briefing: Everything that was ‘in’ and ‘out’ on ClassPass this year, plus news",
    "url": "https://www.glossy.co/beauty/wellness/wellness-briefing-everything-that-was-in-and-out-on-classpass-this-year-plus-news",
@@ -3491,9 +3524,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2496,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2073,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -3501,9 +3534,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3547,
-   "runs": 6,
-   "items_run": 90
+   "elapsed_ms": 3479,
+   "runs": 7,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -3511,9 +3544,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2239,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2082,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -3521,9 +3554,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1535,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1486,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -3531,9 +3564,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6916,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 6920,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -3541,9 +3574,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1052,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -3551,9 +3584,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1423,
-   "runs": 6,
-   "items_run": 117
+   "elapsed_ms": 1424,
+   "runs": 7,
+   "items_run": 137
   },
   {
    "id": "retaildive",
@@ -3561,9 +3594,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1044,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -3571,15 +3604,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1047,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 118,
+  "items": 119,
   "by_topic": {
-   "tooling": 21,
+   "tooling": 22,
    "fashion": 18,
    "research": 15,
    "retail": 10,
@@ -3589,12 +3622,12 @@
   "by_kind": {
    "news": 73,
    "paper": 25,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
   "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-20T05:07:22+00:00",
+ "updated_at": "2026-12-20T06:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
