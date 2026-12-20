@@ -3,6 +3,36 @@
  "date": "2026-12-20",
  "items": [
   {
+   "id": "d63bf12aac88594e",
+   "title": "Timberland’s Latest Premium 6-Inch Waterproof Boot Collaboration Features Some Major Upgrades",
+   "url": "https://wwd.com/footwear-news/sneaker-news/billys-ent-timberland-premium-6-inch-boot-vibram-gore-tex-1239507165",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-20T18:36:46+00:00",
+   "summary": "Including waterproof Gore-Tex, durable Vibram rubber and oiled suede.",
+   "topics": [],
+   "retrieved_at": "2026-12-20T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T19:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T19:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "c7985f7aa776cc28",
    "title": "Christopher King Creates a Showcase for Ultra Luxury",
    "url": "https://wwd.com/business-news/retail/christopher-king-townhouse-ultra-luxury-1239502771",
@@ -2940,6 +2970,39 @@
    ]
   },
   {
+   "id": "e0451880db8af11a",
+   "title": "Crypt720/aicte-idealab-cartistry",
+   "url": "https://github.com/Crypt720/aicte-idealab-cartistry",
+   "publisher": "Crypt720",
+   "kind": "repo",
+   "published_at": "2026-12-16T15:09:59+00:00",
+   "summary": "Cartistry is an AI-powered virtual shopping platform for saree stores, inspired by the Lenskart shopping experience. It aims to transform traditional saree shopping through interactive product visualization, virtual try-on, and a seamless online shopping experience, helping…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-20T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-20T19:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "JavaScript",
+    "topics": []
+   }
+  },
+  {
    "id": "24e7c5f8dcb32576",
    "title": "kuvi17131/Try-On",
    "url": "https://github.com/kuvi17131/Try-On",
@@ -4102,9 +4165,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2356,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2086,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "arxiv_video",
@@ -4112,9 +4175,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3543,
-   "runs": 19,
-   "items_run": 285
+   "elapsed_ms": 3483,
+   "runs": 20,
+   "items_run": 300
   },
   {
    "id": "footwearnews",
@@ -4122,9 +4185,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2084,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2640,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -4132,9 +4195,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1539,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1496,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -4142,9 +4205,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6868,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 7001,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -4152,9 +4215,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1080,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1069,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -4162,9 +4225,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1371,
-   "runs": 19,
-   "items_run": 377
+   "elapsed_ms": 1278,
+   "runs": 20,
+   "items_run": 397
   },
   {
    "id": "retaildive",
@@ -4172,9 +4235,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1060,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -4183,14 +4246,14 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1042,
-   "runs": 19,
-   "items_run": 190
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 141,
+  "items": 143,
   "by_topic": {
-   "tooling": 25,
+   "tooling": 26,
    "fashion": 20,
    "research": 15,
    "retail": 10,
@@ -4198,14 +4261,14 @@
    "beauty": 1
   },
   "by_kind": {
-   "news": 92,
+   "news": 93,
    "paper": 25,
-   "repo": 24
+   "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-20T18:07:11+00:00",
+ "updated_at": "2026-12-20T19:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
