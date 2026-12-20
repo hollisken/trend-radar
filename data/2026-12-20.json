@@ -3,6 +3,89 @@
  "date": "2026-12-20",
  "items": [
   {
+   "id": "f6c36659b1bf22bd",
+   "title": "How to Keep Winter Weather From Ruining Your Satin Shoes",
+   "url": "https://wwd.com/footwear-news/shoe-trends/how-to-keep-winter-weather-from-ruining-satin-shoes-1239502805",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-20T07:00:00+00:00",
+   "summary": "Valentina Rangoni, founder of her namesake footwear label, offered tips to FN about protecting and caring for satin shoes.",
+   "topics": [],
+   "retrieved_at": "2026-12-20T07:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T07:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T07:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "27fcef5f2db2bca7",
+   "title": "The Most Talked-About Shoe Moments in 2026",
+   "url": "https://wwd.com/footwear-news/shoe-trends/2026-biggest-shoe-moments-1239503329",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-20T06:30:00+00:00",
+   "summary": "Chanel barefoot shoes, chaotic Vans releases, Converse controversy, and more.",
+   "topics": [],
+   "retrieved_at": "2026-12-20T07:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T07:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T07:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0962f226477d396d",
+   "title": "New Balance Dresses the Made in UK 991v1 in Harris Tweed and Luxe Leather",
+   "url": "https://hypebeast.com/2026/12/new-balance-made-in-uk-991v1-tweed-luxe-leather-raven-chipmunk-m991ht1-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T06:00:39+00:00",
+   "summary": "Name: New Balance Made in UK 991V1 Tweed Luxe LeatherColorway: Raven/ChipmunkSKU: M991HT1MSRP: $280 USDRelease Date: December 21Where to Buy: New BalanceNew Balance is adding Scottish textile heritage to its Made in UK line with the 991V1 Tweed Luxe Leather, a unisex, seasonal…",
+   "topics": [],
+   "retrieved_at": "2026-12-20T07:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T07:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "deda106f0d4f9e45",
    "title": "SUBU and MoMA Turn Three Modern Art Icons Into Winter Slippers",
    "url": "https://hypebeast.com/2026/12/subu-and-moma-turn-three-modern-art-icons-into-winter-slippers",
@@ -3524,9 +3607,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2073,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2464,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "arxiv_video",
@@ -3534,9 +3617,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3479,
-   "runs": 7,
-   "items_run": 105
+   "elapsed_ms": 3360,
+   "runs": 8,
+   "items_run": 120
   },
   {
    "id": "footwearnews",
@@ -3544,9 +3627,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2082,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2727,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -3554,9 +3637,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1486,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1448,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -3564,9 +3647,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6920,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 6992,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -3574,9 +3657,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1069,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -3584,9 +3667,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1424,
-   "runs": 7,
-   "items_run": 137
+   "elapsed_ms": 1423,
+   "runs": 8,
+   "items_run": 157
   },
   {
    "id": "retaildive",
@@ -3594,9 +3677,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1044,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1073,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -3604,13 +3687,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1039,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 119,
+  "items": 122,
   "by_topic": {
    "tooling": 22,
    "fashion": 18,
@@ -3620,14 +3703,14 @@
    "beauty": 1
   },
   "by_kind": {
-   "news": 73,
+   "news": 76,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-20T06:07:12+00:00",
+ "updated_at": "2026-12-20T07:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
