@@ -3,6 +3,59 @@
  "date": "2026-12-20",
  "items": [
   {
+   "id": "1f1beb9cdc800e11",
+   "title": "Nike’s Classic Air Max 90 Sneaker Is Getting a New Supreme Collaboration",
+   "url": "https://wwd.com/footwear-news/sneaker-news/supreme-nike-air-max-90-release-date-iz5604-001-1239507107",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-20T16:41:58+00:00",
+   "summary": "Here's what we know so far about the upcoming project.",
+   "topics": [],
+   "retrieved_at": "2026-12-20T17:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T17:07:10+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T17:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e87678947248355e",
+   "title": "Palace and Oakley Are Heading Back to the Slopes",
+   "url": "https://hypebeast.com/2026/12/palace-skateboards-oakley-snow-camo-puffer-winter-2026-teaser",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T16:28:20+00:00",
+   "summary": "Summary Palace and Oakley have teased their next collaboration with a first look at a camo puffer and matching snow pantsThe two brands released their first snowboarding collection in 2024 Palace Skateboards and Oakley have teased their return to the slopes with a single…",
+   "topics": [],
+   "retrieved_at": "2026-12-20T17:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T17:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "4c39b47bfd872361",
    "title": "Tiffany & Co.’s Jewelry Legacy Thrives on the Red Carpet",
    "url": "https://wwd.com/accessories-news/jewelry/tiffany-jewelry-legacy-red-carpet-archive-1239506336",
@@ -22,6 +75,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-20T16:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a65554c6fafcd11e",
+   "title": "Eiichiro Oda Brings 30 ‘One Piece’ Fan Favorites Together in One Giant Poster",
+   "url": "https://hypebeast.com/2026/12/one-piece-eiichiro-oda-world-top-30-poster-weekly-shonen-jump-30th-anniversary",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T15:56:02+00:00",
+   "summary": "Summary Eiichiro Oda drew the 30 highest-ranked characters from the second One Piece World Top 100 pollThree consecutive print issues of Weekly Shonen Jump form one continuous illustration It takes three issues of Weekly Shonen Jump to fit Eiichiro Oda’s latest illustration. The…",
+   "topics": [],
+   "retrieved_at": "2026-12-20T17:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T17:07:10+00:00"
     }
    ]
   },
@@ -3998,9 +4074,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2085,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2486,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -4008,9 +4084,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3491,
-   "runs": 17,
-   "items_run": 255
+   "elapsed_ms": 3435,
+   "runs": 18,
+   "items_run": 270
   },
   {
    "id": "footwearnews",
@@ -4018,9 +4094,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2112,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2595,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -4028,9 +4104,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1508,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1563,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -4038,9 +4114,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6910,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 6930,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -4048,9 +4124,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1067,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1096,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -4058,9 +4134,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1252,
-   "runs": 17,
-   "items_run": 337
+   "elapsed_ms": 1292,
+   "runs": 18,
+   "items_run": 357
   },
   {
    "id": "retaildive",
@@ -4068,9 +4144,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1059,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -4078,13 +4154,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1048,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 137,
+  "items": 140,
   "by_topic": {
    "tooling": 25,
    "fashion": 19,
@@ -4094,14 +4170,14 @@
    "beauty": 1
   },
   "by_kind": {
-   "news": 88,
+   "news": 91,
    "paper": 25,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-20T16:07:12+00:00",
+ "updated_at": "2026-12-20T17:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
