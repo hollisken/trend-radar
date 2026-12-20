@@ -3,6 +3,52 @@
  "date": "2026-12-20",
  "items": [
   {
+   "id": "4c39b47bfd872361",
+   "title": "Tiffany & Co.’s Jewelry Legacy Thrives on the Red Carpet",
+   "url": "https://wwd.com/accessories-news/jewelry/tiffany-jewelry-legacy-red-carpet-archive-1239506336",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-20T16:00:00+00:00",
+   "summary": "Tiffany & Co. has made its mark on red-carpet history, from its 19th-century beginnings, the 1957 \"Tiffany Ball\" to today's celebrity moments.",
+   "topics": [],
+   "retrieved_at": "2026-12-20T16:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T16:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8f4c91ab2fde0afd",
+   "title": "IShowSpeed Turns Japan’s Hayabusa Bullet Train Into a Sneaker",
+   "url": "https://hypebeast.com/2026/12/ishowspeed-balun-jr-east-spd-01-hayabusa-japan-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T15:53:32+00:00",
+   "summary": "Summary Balun’s SPD-01 borrows its green upper, white sole and pink stripe from JR East’s E5 series ShinkansenThe 300-pair “Hayabusa” edition released in Japan on December 20 for ¥10,900 JPY Name: Balun x JR East SPD-01 “Hayabusa”Colorway: Green/PinkSKU: SPD012701-716-MSMSRP…",
+   "topics": [],
+   "retrieved_at": "2026-12-20T16:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T16:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "1bc3efc30101fbfe",
    "title": "Nike’s Shox Monsterfly Pairs a Slim Forefoot With a Sculpted Silver Heel",
    "url": "https://hypebeast.com/2026/12/nike-shox-monsterfly-black-grey-iq7384-001-iq7384-002-release-info",
@@ -3952,9 +3998,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2376,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2085,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -3962,9 +4008,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3571,
-   "runs": 16,
-   "items_run": 240
+   "elapsed_ms": 3491,
+   "runs": 17,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -3972,9 +4018,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2084,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2112,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -3982,9 +4028,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1506,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1508,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -3992,9 +4038,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7008,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 6910,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -4002,9 +4048,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1079,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1067,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -4012,9 +4058,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1274,
-   "runs": 16,
-   "items_run": 317
+   "elapsed_ms": 1252,
+   "runs": 17,
+   "items_run": 337
   },
   {
    "id": "retaildive",
@@ -4022,9 +4068,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1077,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1062,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -4032,13 +4078,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1043,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1039,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 135,
+  "items": 137,
   "by_topic": {
    "tooling": 25,
    "fashion": 19,
@@ -4048,14 +4094,14 @@
    "beauty": 1
   },
   "by_kind": {
-   "news": 86,
+   "news": 88,
    "paper": 25,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-20T15:07:14+00:00",
+ "updated_at": "2026-12-20T16:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
