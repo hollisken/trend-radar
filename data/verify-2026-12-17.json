@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-19T23:49:10+00:00",
+ "events": [
+  {
+   "subject": "Armani Sells 15% Stake to L’Oréal Group, EssilorLuxottica, and Family Members",
+   "publishers": [
+    "Hypebeast",
+    "WWD"
+   ],
+   "publisher_count": 2,
+   "readable_articles": 2,
+   "evidence_strength": "corroborated",
+   "same_event_confirmations": 1,
+   "sources": [
+    {
+     "publisher": "Hypebeast",
+     "url": "https://hypebeast.com/2026/12/armani-sells-15-perecent-stake-loreal-group-essilorluxottica-family-members-news",
+     "title": "Armani Sells 15% Stake to L’Oréal Group, EssilorLuxottica, and Family Members",
+     "readable": true,
+     "note": "ok"
+    },
+    {
+     "publisher": "WWD",
+     "url": "https://wwd.com/business-news/business-features/armani-deal-luxury-valuations-1239504016",
+     "title": "What the Armani Group’s Deal Reveals About Luxury Valuations",
+     "readable": true,
+     "note": "ok"
+    }
+   ],
+   "checks": []
+  }
+ ],
+ "summary": {
+  "events": 1,
+  "corroborated": 1,
+  "conflicting": 0,
+  "unconfirmed": 1,
+  "unreadable": 1
+ }
+}

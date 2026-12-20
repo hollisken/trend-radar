@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-19T23:50:33+00:00",
+ "events": [
+  {
+   "subject": "Asics Turned Its Classic Gel-Lyte 3 Into a Skate Shoe",
+   "publishers": [
+    "Footwear News",
+    "Hypebeast"
+   ],
+   "publisher_count": 2,
+   "readable_articles": 2,
+   "evidence_strength": "conflicting",
+   "same_event_confirmations": 1,
+   "sources": [
+    {
+     "publisher": "Hypebeast",
+     "url": "https://hypebeast.com/2026/12/emile-laurent-asics-skateboarding-gel-lyte-iii-1203b207-020-grey-dark-grey-collaboration-release-info",
+     "title": "ASICS Taps Pro Skater Emile Laurent for a Skate-Ready GEL-Lyte III",
+     "readable": true,
+     "note": "ok"
+    },
+    {
+     "publisher": "Footwear News",
+     "url": "https://wwd.com/footwear-news/sneaker-news/emilie-laurent-asics-gel-lyte-3-release-date-1239505869",
+     "title": "Asics Turned Its Classic Gel-Lyte 3 Into a Skate Shoe",
+     "readable": true,
+     "note": "ok"
+    }
+   ],
+   "checks": []
+  },
+  {
+   "subject": "Nike Basketball’s Lunar New Year Collection Has a Lot of Fun With the Year of the Goat Concept",
+   "publishers": [
+    "Footwear News",
+    "Hypebeast"
+   ],
+   "publisher_count": 2,
+   "readable_articles": 2,
+   "evidence_strength": "corroborated",
+   "same_event_confirmations": 1,
+   "sources": [
+    {
+     "publisher": "Footwear News",
+     "url": "https://wwd.com/footwear-news/sneaker-news/nike-basketball-year-goat-lunar-new-year-release-date-1239505411",
+     "title": "Nike Basketball’s Lunar New Year Collection Has a Lot of Fun With the Year of the Goat Concept",
+     "readable": true,
+     "note": "ok"
+    },
+    {
+     "publisher": "Hypebeast",
+     "url": "https://hypebeast.com/2026/12/nike-kobe-10-flyknit-elite-protro-year-of-the-goat-iu7420-100-first-look-release-info",
+     "title": "First Look at the Nike Kobe 10 Flyknit Elite Protro \"Year of the Goat\"",
+     "readable": true,
+     "note": "ok"
+    }
+   ],
+   "checks": []
+  }
+ ],
+ "summary": {
+  "events": 2,
+  "corroborated": 1,
+  "conflicting": 1,
+  "unconfirmed": 0,
+  "unreadable": 1
+ }
+}
