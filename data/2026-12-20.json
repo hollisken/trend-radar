@@ -3,6 +3,52 @@
  "date": "2026-12-20",
  "items": [
   {
+   "id": "1bc3efc30101fbfe",
+   "title": "Nike’s Shox Monsterfly Pairs a Slim Forefoot With a Sculpted Silver Heel",
+   "url": "https://hypebeast.com/2026/12/nike-shox-monsterfly-black-grey-iq7384-001-iq7384-002-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T14:00:38+00:00",
+   "summary": "Summary The women’s Nike Shox Monsterfly comes in black and gray with exposed silver heel columnsatmos Japan lists both pairs for December 27 at ¥22,000 JPY each Name: Nike Women’s Shox MonsterflyColorway: Black and gray optionsSKU: IQ7384-001 (black), IQ7384-002 (gray)MSRP…",
+   "topics": [],
+   "retrieved_at": "2026-12-20T15:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T15:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e83ca9a7a464a6d0",
+   "title": "POP MART Turns Sonic and Shadow Into Plush Bag Charms",
+   "url": "https://hypebeast.com/2026/12/pop-mart-sonic-the-hedgehog-plush-doll-pendants-blind-box-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T13:58:44+00:00",
+   "summary": "Summary POP MART’s Sonic the Hedgehog collection includes six regular plush pendants and one secret designUS online orders open December 23 at 5 p.m. PT for $29.99 USD per blind box POP MART has turned Sonic the Hedgehog and five of his SEGA counterparts into plush bag charms…",
+   "topics": [],
+   "retrieved_at": "2026-12-20T15:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T15:07:14+00:00"
+    }
+   ]
+  },
+  {
    "id": "90bb5ed17cf5b4fe",
    "title": "‘One Piece Film God Valley’ Gets a Teaser and an August 2027 Release Date",
    "url": "https://hypebeast.com/2026/12/one-piece-film-god-valley-teaser-trailer-japan-release-date-eiichiro-oda",
@@ -3906,9 +3952,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2080,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2376,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -3916,9 +3962,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3477,
-   "runs": 15,
-   "items_run": 225
+   "elapsed_ms": 3571,
+   "runs": 16,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -3926,9 +3972,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2222,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2084,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -3936,9 +3982,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1491,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1506,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -3947,8 +3993,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 7008,
-   "runs": 15,
-   "items_run": 150
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -3956,9 +4002,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1079,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -3966,9 +4012,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1275,
-   "runs": 15,
-   "items_run": 297
+   "elapsed_ms": 1274,
+   "runs": 16,
+   "items_run": 317
   },
   {
    "id": "retaildive",
@@ -3976,9 +4022,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1077,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -3986,13 +4032,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1043,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 133,
+  "items": 135,
   "by_topic": {
    "tooling": 25,
    "fashion": 19,
@@ -4002,14 +4048,14 @@
    "beauty": 1
   },
   "by_kind": {
-   "news": 84,
+   "news": 86,
    "paper": 25,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-20T14:07:12+00:00",
+ "updated_at": "2026-12-20T15:07:14+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
