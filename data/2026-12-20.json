@@ -3,6 +3,103 @@
  "date": "2026-12-20",
  "items": [
   {
+   "id": "9c19dcf3117297e1",
+   "title": "Snoop Dogg, Tori Kelly, Satoshi Fujihara and Ado Unite on the ‘Stranger Than Heaven’ Game Theme Song",
+   "url": "https://hypebeast.com/2026/12/snoop-dogg-tori-kelly-satoshi-fujihara-official-hige-dandism-ado-stranger-than-heaven-official-video-game-theme-song-release-stream-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T03:30:15+00:00",
+   "summary": "Summary SEGA and RGG Studio released the 'STRANGER THAN HEAVEN' main theme via 10K Projects.The crossover track unites Snoop Dogg, Tori Kelly, Satoshi Fujihara, and Ado ahead of launch.A free Prologue Demo and Jay Pharoah’s Tupac-portrayed role were also announced. SEGA and RGG…",
+   "topics": [],
+   "retrieved_at": "2026-12-20T04:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T04:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cfa815e3deaa50a8",
+   "title": "Takahiro Miyashita Prints All Eight Rules of ‘Fight Club’ on a Number (N)ine Tee",
+   "url": "https://hypebeast.com/2026/12/number-nine-takahiro-miyashita-fight-club-t-shirt-nt-019-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T03:10:12+00:00",
+   "summary": "Summary Number (N)ine by Takahiro Miyashita has opened orders for its black and white Fight Club tees.The Japanese label will take orders until December 28 unless it reaches its production limit sooner. The first two rules of Fight Club tell members to keep quiet about it…",
+   "topics": [],
+   "retrieved_at": "2026-12-20T04:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T04:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ec13967b536c3d72",
+   "title": "Slam City Skates Gives the adidas Samba a Predator Tongue",
+   "url": "https://hypebeast.com/2026/12/slam-city-skates-adidas-slamba-40th-anniversary-la8720-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T03:10:11+00:00",
+   "summary": "Summary Slam City Skates borrows the adidas Predator’s fold-over tongue for its 40th anniversary Samba.The 200-pair release comes in numbered boxes and retails for £89.99 GBP. Name: Slam City Skates x adidas SlambaColorway: Black/White/Better ScarletSKU: LA8720Retail Price…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-20T04:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T04:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "12349c9d8a6ddbfb",
+   "title": "NBA Strips Milwaukee Bucks of Two First-Round Picks Over Gary Trent Jr. Deal",
+   "url": "https://hypebeast.com/2026/12/nba-milwaukee-bucks-gary-trent-jr-salary-cap-draft-picks",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T03:10:11+00:00",
+   "summary": "Summary Milwaukee forfeits first-round picks in 2031 and 2032 and faces a $15 million USD fine.Gary Trent Jr.’s deal ends after 2026–27, but the full contract counts against the Bucks’ cap through 2029–30. The Milwaukee Bucks will lose a first-round pick in each of the 2031 and…",
+   "topics": [],
+   "retrieved_at": "2026-12-20T04:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T04:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "64af81543d1f2648",
    "title": "Official Look at the Nike Air Force 1 ‘07 Low in “Canvas/Woodland Camo”",
    "url": "https://hypebeast.com/2026/12/nike-air-force-1-07-low-canvas-woodland-camo-medium-olive-brownstone-phantom-cargo-khaki-iw7885-200-release-info",
@@ -3371,9 +3468,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2667,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2076,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
@@ -3381,9 +3478,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 6397,
-   "runs": 4,
-   "items_run": 60
+   "elapsed_ms": 3476,
+   "runs": 5,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3391,9 +3488,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2082,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2085,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3401,9 +3498,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1568,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1469,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3411,9 +3508,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6829,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 7013,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3421,9 +3518,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1047,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3431,9 +3528,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1565,
-   "runs": 4,
-   "items_run": 77
+   "elapsed_ms": 1532,
+   "runs": 5,
+   "items_run": 97
   },
   {
    "id": "retaildive",
@@ -3441,9 +3538,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1045,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1060,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3452,29 +3549,29 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1041,
-   "runs": 4,
-   "items_run": 40
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 113,
+  "items": 117,
   "by_topic": {
    "tooling": 21,
    "fashion": 18,
    "research": 15,
-   "retail": 9,
+   "retail": 10,
    "ai-video": 7,
    "beauty": 1
   },
   "by_kind": {
-   "news": 68,
+   "news": 72,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-20T03:07:13+00:00",
+ "updated_at": "2026-12-20T04:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
