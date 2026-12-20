@@ -3,6 +3,159 @@
  "date": "2026-12-20",
  "items": [
   {
+   "id": "6311cbd6eb92a5a0",
+   "title": "lsreejith443-gif/virtual-try-on-3.0-beta",
+   "url": "https://github.com/lsreejith443-gif/virtual-try-on-3.0-beta",
+   "publisher": "lsreejith443-gif",
+   "kind": "repo",
+   "published_at": "2026-12-20T08:37:45+00:00",
+   "summary": "Virtual Try-On 3.0 Beta · Extract a dress or top from a photo and try it on with live pose tracking in your browser.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-20T09:07:31+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-20T09:07:31+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "JavaScript",
+    "topics": []
+   }
+  },
+  {
+   "id": "d94f5f1a68bc2719",
+   "title": "Inside THEiCON Taipei 2026, From Takashi Murakami to Kasing Lung",
+   "url": "https://hypebeast.com/2026/12/theicon-taipei-2026-takashi-murakami-kasing-lung-exhibition-recap",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T08:14:25+00:00",
+   "summary": "SummaryTHEiCON Taipei 2026 runs through December 21 at Songshan Cultural and Creative ParkHypebeast’s Ryan Kwok takes a look inside the three warehouses hosting this year’s showA towering white figure stands on the roof of an orange sports car at THEiCON Taipei. A single flower…",
+   "topics": [],
+   "retrieved_at": "2026-12-20T09:07:31+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T09:07:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c74a507004092f68",
+   "title": "‘DAN DA DAN’ Is Taking the Zuma Arc to Theaters in 2028",
+   "url": "https://hypebeast.com/2026/12/dan-da-dan-zuma-arc-movie-2028-season-3-july-2027",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T08:07:38+00:00",
+   "summary": "SummaryScience SARU is adapting the Zuma Arc for a DAN DA DAN feature film due in Japan in 2028Season 3 will begin airing in Japan in July 2027DAN DA DAN has two dates on the calendar. First up is a July 2027 return to TV for Momo and Okarun. Then, in 2028, the pair will head to…",
+   "topics": [],
+   "retrieved_at": "2026-12-20T09:07:31+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T09:07:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "63a53b4310ece7af",
+   "title": "Gallery HBX Puts Archival Raf Simons and Maison Martin Margiela Side by Side in Hong Kong",
+   "url": "https://hypebeast.com/2026/12/gallery-hbx-belowground-hong-kong-raf-simons-maison-martin-margiela-archive",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T08:07:25+00:00",
+   "summary": "SummaryGallery HBX has opened a temporary extension at BELOWGROUND in Hong KongThe selection pairs archival fashion with an expanded womenswear offeringTwo eras of Margiela share a floor at Gallery HBX in Hong Kong. Pieces from the Maison Martin Margiela Artisanal line sit…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-20T09:07:31+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T09:07:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ffe55951d914cb74",
+   "title": "‘Katekyo Hitman REBORN!’ Is Getting a New Anime 16 Years After Its Last Episode",
+   "url": "https://hypebeast.com/2026/12/katekyo-hitman-reborn-new-anime-announcement-jump-festa-teaser",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T08:07:08+00:00",
+   "summary": "SummaryA new Katekyo Hitman REBORN! anime is officially in productionThe announcement comes 20 years after the original series premieredSixteen years after Tsuna’s last TV outing, his infant tutor is back on the clock. The team behind Katekyo Hitman REBORN! announced a new anime…",
+   "topics": [],
+   "retrieved_at": "2026-12-20T09:07:31+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T09:07:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "170d1efcf7342b72",
+   "title": "ARTRA Lab Shrinks the Iconic Rolleiflex Camera Into a Wristwatch",
+   "url": "https://hypebeast.com/2026/12/artra-lab-camera-dual-rolleiflex-limited-edition-at-9007-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-20T08:00:07+00:00",
+   "summary": "Summary ARTRA Lab celebrates Rollei's centenary with the Camera Dual Rolleiflex Limited Edition watch.Twin tinted sapphire dials and a winding lever mimic the classic twin-lens camera.6 colorways are each limited to 100 pieces. ARTRA Lab has teamed up with Rollei to commemorate…",
+   "topics": [],
+   "retrieved_at": "2026-12-20T09:07:31+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-20T09:07:31+00:00"
+    }
+   ]
+  },
+  {
    "id": "f6c36659b1bf22bd",
    "title": "How to Keep Winter Weather From Ruining Your Satin Shoes",
    "url": "https://wwd.com/footwear-news/shoe-trends/how-to-keep-winter-weather-from-ruining-satin-shoes-1239502805",
@@ -3607,9 +3760,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2401,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2445,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -3617,9 +3770,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3858,
-   "runs": 9,
-   "items_run": 135
+   "elapsed_ms": 3441,
+   "runs": 10,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -3627,9 +3780,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2104,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2106,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
@@ -3637,9 +3790,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1520,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1491,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -3647,9 +3800,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6923,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 6982,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -3657,9 +3810,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1071,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1056,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -3667,9 +3820,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1387,
-   "runs": 9,
-   "items_run": 177
+   "elapsed_ms": 1236,
+   "runs": 10,
+   "items_run": 197
   },
   {
    "id": "retaildive",
@@ -3677,9 +3830,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1063,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -3688,29 +3841,29 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1042,
-   "runs": 9,
-   "items_run": 90
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 122,
+  "items": 128,
   "by_topic": {
-   "tooling": 22,
-   "fashion": 18,
+   "tooling": 23,
+   "fashion": 19,
    "research": 15,
    "retail": 10,
    "ai-video": 7,
    "beauty": 1
   },
   "by_kind": {
-   "news": 76,
+   "news": 81,
    "paper": 25,
-   "repo": 21
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 105,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-20T08:07:18+00:00",
+ "updated_at": "2026-12-20T09:07:31+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
