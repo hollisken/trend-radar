@@ -3,6 +3,80 @@
  "date": "2026-12-21",
  "items": [
   {
+   "id": "502f38ad885b4b07",
+   "title": "Op-Ed: A Bipartisan Opportunity to Strengthen American Textile Manufacturing",
+   "url": "https://wwd.com/sourcing-journal/industry-news/op-ed-a-bipartisan-opportunity-to-strengthen-american-textile-manufacturing-ncto-1239503057",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T15:00:00+00:00",
+   "summary": "The November midterm elections reshaped Washington's political landscape, opening the door to a pivotal moment for American textile manufacturing.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-21T15:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T15:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "244c1ffb827243e0",
+   "title": "Helly Hansen to close Washington distribution center",
+   "url": "https://www.retaildive.com/news/helly-hansen-to-close-washington-distribution-center/886076",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-21T14:57:00+00:00",
+   "summary": "The phased closure will take place between March and August next year even after parent company Kontoor Brands called the banner its “growth engine.”",
+   "topics": [],
+   "retrieved_at": "2026-12-21T15:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T15:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "309e0ed2a82d7fed",
+   "title": "Cos Taps Global Brand Ambassador Cai Xukun for Spring Festival Campaign",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/cos-brand-ambassador-cai-xukun-spring-festival-campaign-1239507803",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T14:37:52+00:00",
+   "summary": "The campaign will be accompanied by an immersive experience in Beijing in January, part of a broader Asian expansion push.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T15:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T15:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "ec8f3c7de2cb331e",
    "title": "EXCLUSIVE: Alix Earle Steps Up Her Wellness Game With Gorgie’s New Limited Edition Energy Drink",
    "url": "https://wwd.com/pop-culture/new-fashion-releases/alix-earle-gorgie-kiwi-lime-energy-drink-1239505639",
@@ -50,6 +124,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-21T14:07:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4c9bea7d59670443",
+   "title": "Sportmax Pre-Fall 2027: Little Twists, Big Energy",
+   "url": "https://wwd.com/runway/pre-fall-2027/milan/sportmax/review",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T14:00:00+00:00",
+   "summary": "The design team addressed warmer days with easy-to-pack wardrobe staples that conveyed high impact with minimum effort.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T15:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T15:07:12+00:00"
     }
    ]
   },
@@ -5414,9 +5511,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2091,
-   "runs": 15,
-   "items_run": 110
+   "elapsed_ms": 2427,
+   "runs": 16,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
@@ -5424,9 +5521,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3474,
-   "runs": 15,
-   "items_run": 165
+   "elapsed_ms": 3501,
+   "runs": 16,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -5434,9 +5531,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2227,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2089,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -5444,9 +5541,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1589,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1553,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -5454,9 +5551,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6942,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 6950,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -5464,9 +5561,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1051,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -5474,9 +5571,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1695,
-   "runs": 15,
-   "items_run": 280
+   "elapsed_ms": 1396,
+   "runs": 16,
+   "items_run": 300
   },
   {
    "id": "retaildive",
@@ -5484,9 +5581,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1095,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -5494,15 +5591,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 3199,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 188,
+  "items": 192,
   "by_topic": {
-   "fashion": 27,
+   "fashion": 28,
    "tooling": 26,
    "research": 17,
    "retail": 14,
@@ -5510,7 +5607,7 @@
    "beauty": 3
   },
   "by_kind": {
-   "news": 128,
+   "news": 132,
    "paper": 32,
    "repo": 28
   },
@@ -5518,6 +5615,6 @@
   "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-21T14:07:30+00:00",
+ "updated_at": "2026-12-21T15:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
