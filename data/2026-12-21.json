@@ -3,6 +3,64 @@
  "date": "2026-12-21",
  "items": [
   {
+   "id": "33862c53eed0d455",
+   "title": "Nike Will Ring in the New Year With a Small Litter of Dalmatian Print Air Max 95s",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-max-95-dalmatian-pack-release-date-1239508434",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-21T18:58:38+00:00",
+   "summary": "Pink and black colorways are right around the corner.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T19:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b03b77735d1035fd",
+   "title": "Vhernier’s Retail Expansion Now Includes a Shanghai Flagship",
+   "url": "https://wwd.com/accessories-news/jewelry/vhernier-retail-expansion-shanghai-flagship-1239508498",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T18:54:28+00:00",
+   "summary": "In Italy, the Milan-based jeweler just inaugurated a store in Florence.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-21T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T19:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "a84e70a8725c7016",
    "title": "Adria Arjona and Jason Momoa Show Their Wild Couple Shoe Style at the ‘SNL’ After Party",
    "url": "https://wwd.com/footwear-news/shoe-trends/adria-arjona-jason-momoa-couple-shoe-style-snl-1239508291",
@@ -6194,9 +6252,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2423,
-   "runs": 19,
-   "items_run": 150
+   "elapsed_ms": 2081,
+   "runs": 20,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -6204,9 +6262,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3527,
-   "runs": 19,
-   "items_run": 225
+   "elapsed_ms": 3490,
+   "runs": 20,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -6214,9 +6272,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2681,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2090,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -6224,9 +6282,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1576,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1539,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -6234,9 +6292,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6961,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 6976,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -6244,9 +6302,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1059,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -6254,9 +6312,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1677,
-   "runs": 19,
-   "items_run": 360
+   "elapsed_ms": 1421,
+   "runs": 20,
+   "items_run": 380
   },
   {
    "id": "retaildive",
@@ -6264,9 +6322,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1067,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1139,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -6274,31 +6332,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1045,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 218,
+  "items": 220,
   "by_topic": {
    "fashion": 31,
    "tooling": 26,
-   "retail": 20,
+   "retail": 21,
    "research": 17,
    "ai-video": 13,
    "beauty": 3,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 158,
+   "news": 160,
    "paper": 32,
    "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 105,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-21T18:07:28+00:00",
+ "updated_at": "2026-12-21T19:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
