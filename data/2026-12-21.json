@@ -3,6 +3,220 @@
  "date": "2026-12-21",
  "items": [
   {
+   "id": "f4f5205622b87fed",
+   "title": "jarvis2142/ai-image-generation-ai-avatar-video-kit",
+   "url": "https://github.com/jarvis2142/ai-image-generation-ai-avatar-video-kit",
+   "publisher": "jarvis2142",
+   "kind": "repo",
+   "published_at": "2026-12-21T10:58:42+00:00",
+   "summary": "Production Agent Skills for Ai Image Generation & Ai Avatar Video Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-21T11:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-21T11:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 7,
+    "language": "JavaScript",
+    "topics": [
+     "agent-skills",
+     "ai-avatar-video",
+     "ai-image-generation",
+     "claude-code",
+     "codex"
+    ]
+   }
+  },
+  {
+   "id": "6f3010e9baa544c4",
+   "title": "shard518/find-skills-ai-video-generation-kit",
+   "url": "https://github.com/shard518/find-skills-ai-video-generation-kit",
+   "publisher": "shard518",
+   "kind": "repo",
+   "published_at": "2026-12-21T10:58:30+00:00",
+   "summary": "Production Agent Skills for Find Skills & Ai Video Generation Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-21T11:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-21T11:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 7,
+    "language": "JavaScript",
+    "topics": [
+     "agent-skills",
+     "ai-video-generation",
+     "claude-code",
+     "codex",
+     "cursor"
+    ]
+   }
+  },
+  {
+   "id": "ce90b9114efdb76d",
+   "title": "coverageruntime9286/video-generation-figma-kit",
+   "url": "https://github.com/coverageruntime9286/video-generation-figma-kit",
+   "publisher": "coverageruntime9286",
+   "kind": "repo",
+   "published_at": "2026-12-21T10:53:09+00:00",
+   "summary": "Production Agent Skills for Video Generation & Figma Agent Skills Kit (Claude Code, Cursor, Codex, Windsurf).",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-21T11:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-21T11:07:12+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 7,
+    "language": "JavaScript",
+    "topics": [
+     "agent-skills",
+     "claude-code",
+     "codex",
+     "cursor",
+     "figma"
+    ]
+   }
+  },
+  {
+   "id": "2f43432451c7ba3d",
+   "title": "NEEDLES and WILDSIDE Yohji Yamamoto Put Purple Roses on Mohair",
+   "url": "https://hypebeast.com/2026/12/wildside-yohji-yamamoto-needles-purple-rose-mohair-cardigan-christmas-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-21T10:36:54+00:00",
+   "summary": "Summary WILDSIDE Yohji Yamamoto and NEEDLES will release three black pieces on December 25 at noon JST online The purple-striped track collection will follow separately in January 2027 NEEDLES and WILDSIDE Yohji Yamamoto have each taken a side of the same black mohair cardigan…",
+   "topics": [],
+   "retrieved_at": "2026-12-21T11:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T11:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9eeca6e9a6b39afc",
+   "title": "'Chiikawa' Overtakes 'Howl’s Moving Castle' at Japan’s Box Office",
+   "url": "https://hypebeast.com/2026/12/chiikawa-the-movie-secret-of-mermaid-island-howls-moving-castle-japan-box-office",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-21T10:36:47+00:00",
+   "summary": "Summary Chiikawa The Movie: The Secret of Mermaid Island has earned ¥19.77 billion JPY in Japan, passing Howl’s Moving Castle at ¥19.6 billion JPY The film ranks 11th all time in Japan, ¥530 million JPY behind the first Harry Potter film Six years after illustrator Nagano began…",
+   "topics": [],
+   "retrieved_at": "2026-12-21T11:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T11:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b570667f93899f6b",
+   "title": "On's Year of the Goat Collection Wants You to \"Follow No Herd\"",
+   "url": "https://hypebeast.com/2026/12/on-year-of-the-goat-lunar-new-year-limited-collection-campaign-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-21T10:26:15+00:00",
+   "summary": "Summary On welcomes the Year of the Goat with a limited Lunar New Year collectionThe Cloudmonster 3 Hyper, Cloud X 5 and Cloudtilt Moon arrive in special colorwaysA golden-ratio goat logo marks the apparel and accessories On has released a limited Year of the Goat collection for…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-21T11:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T11:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fca20085368d30fe",
+   "title": "'Smiling Friends' Is Coming to 'Fortnite' on December 22",
+   "url": "https://hypebeast.com/2026/12/smiling-friends-fortnite-december-22-crossover-teaser",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-21T10:13:06+00:00",
+   "summary": "Summary Fortnite has set December 22 for its crossover with Adult Swim’s Smiling Friends The teaser features a call from Mr. Boss but leaves the character lineup and prices under wraps Fortnite has confirmed a December 22 crossover with Adult Swim’s Smiling Friends.On the show…",
+   "topics": [],
+   "retrieved_at": "2026-12-21T11:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T11:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "df36da691970897f",
    "title": "The Most Famous Photo From Apollo 11 Is Now a LEGO Ideas Build Called \"Magnificent Desolation\"",
    "url": "https://hypebeast.com/2026/12/lego-ideas-buzz-aldrin-magnificent-desolation-images",
@@ -4924,21 +5138,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2392,
-   "runs": 11,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17083,
+   "runs": 12,
    "items_run": 80
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3479,
-   "runs": 11,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17071,
+   "runs": 12,
    "items_run": 120
   },
   {
@@ -4947,9 +5161,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2096,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2106,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -4957,9 +5171,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1544,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1493,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -4967,9 +5181,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7019,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 7133,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -4977,9 +5191,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1064,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -4987,9 +5201,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1278,
-   "runs": 11,
-   "items_run": 200
+   "elapsed_ms": 1387,
+   "runs": 12,
+   "items_run": 220
   },
   {
    "id": "retaildive",
@@ -4997,9 +5211,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1092,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1094,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -5007,30 +5221,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1044,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1045,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 170,
+  "items": 177,
   "by_topic": {
-   "tooling": 23,
-   "fashion": 22,
+   "tooling": 26,
+   "fashion": 23,
    "research": 17,
    "retail": 14,
    "ai-video": 13,
    "beauty": 3
   },
   "by_kind": {
-   "news": 113,
+   "news": 117,
    "paper": 32,
-   "repo": 25
+   "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 99,
+  "duplicates_in_run": 83,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-21T10:07:11+00:00",
+ "updated_at": "2026-12-21T11:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
