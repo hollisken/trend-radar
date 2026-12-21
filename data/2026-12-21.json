@@ -3,6 +3,337 @@
  "date": "2026-12-21",
  "items": [
   {
+   "id": "2afba10cf6ecbeef",
+   "title": "Ikea to open up to 300 small-format stores within 2 years",
+   "url": "https://www.retaildive.com/news/ikea-opening-three-hundred-small-format-stores/886444",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-21T17:02:00+00:00",
+   "summary": "Ingka Group, the largest franchisee of Ikea, will open hundreds of Ikea Shop locations in the coming years, largely across Europe.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-21T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bc465ae4c511cbdf",
+   "title": "Measurable Impact: U.S. Cotton Trust Protocol Reports Six-Year Milestones",
+   "url": "https://wwd.com/sourcing-journal/sustainability/us-cotton-trust-protocol-reports-six-year-milestones-1239506188",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T17:00:00+00:00",
+   "summary": "In 2025/26, U.S. Cotton Trust Protocol growers met or exceeded all six National Goals for Continuous Improvement compared to a 2015 baseline.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bb86a2d650d14d7f",
+   "title": "Old Navy Launches SuperSoft Denim Collection",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/old-navy-launches-supersoft-denim-collection-tencel-1239505414",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T17:00:00+00:00",
+   "summary": "Tencel is at the heart of Old Navy’s new SuperSoft Denim collection.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-21T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3508a68c86251a71",
+   "title": "Charli XCX Ends the Year With a Gunmetal Bang",
+   "url": "https://wwd.com/pop-culture/celebrity-news/charli-xcx-gunmetal-eyeshadow-snl-1239508057",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T16:59:59+00:00",
+   "summary": "The 34-year-old musician appeared on \"SNL\" over the weekend for her fourth stint as musical guest.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2b1d2ecda4493d25",
+   "title": "Walmart touts last-minute holiday delivery options",
+   "url": "https://www.retaildive.com/news/walmart-last-minute-holiday-shopping-delivery-options/886436",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-21T16:52:00+00:00",
+   "summary": "The retailer has beefed up its delivery options for shoppers with items left on their holiday shopping lists as Christmas fast approaches.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-21T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "421478909fc6f0c3",
+   "title": "Martha Stewart, Lars Ulrich, Jessica Miller and More Toast Conscious Fashion With Aera New York",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/aera-new-york-lars-ulrich-martha-stewart-bedford-playhouse-1239507992",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-21T16:47:08+00:00",
+   "summary": "The holiday gathering at Bedford Playhouse put a spotlight on eco-luxury style and kindness to animals.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-21T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T17:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0b195e8f90487d70",
+   "title": "Donde Esteban’s ‘La Tiendita’ Returns to The Standard Miami Beach",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/donde-estabans-la-tiendita-returns-to-standard-miami-1239507998",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T16:47:06+00:00",
+   "summary": "Designer Esteban Cortázar is brightening up stormy South Florida heading into the holidays.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1b314d45d58c9757",
+   "title": "Logistics Plus Opens Headquarters in Milan",
+   "url": "https://wwd.com/sourcing-journal/industry-news/logistics-plus-opens-headquarters-milan-italy-1239507995",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T16:43:33+00:00",
+   "summary": "The company described Milan as a key gateway to the market.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e72cf97b3a8c2384",
+   "title": "Scarlett Johansson Reopens a 13-Year-Old Case in New ‘The Exorcist: Martyrs’ Trailer",
+   "url": "https://hypebeast.com/2026/12/the-exorcist-martyrs-trailer-2-scarlett-johansson-mike-flanagan",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-21T16:32:13+00:00",
+   "summary": "Summary Universal Pictures has released the second trailer for Mike Flanagan’s The Exorcist: Martyrs . Scarlett Johansson plays a detective drawn back to a case she closed 13 years earlier. The film opens in theaters on March 12, 2027. Thirteen years after Detective Julie Miller…",
+   "topics": [],
+   "retrieved_at": "2026-12-21T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "02d9dddff916f09d",
+   "title": "Kylie Jenner Unveils Shortest Hair in Years During Night Out With Jordyn Woods",
+   "url": "https://wwd.com/pop-culture/celebrity-news/kylie-jenner-shortest-hair-in-years-night-out-jordyn-woods-1239507872",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T16:30:47+00:00",
+   "summary": "The 29-year-old multihyphenate was in New York to support Timotheé Chalamet's \"SNL\" apperance.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "11d6b862d37b3b64",
+   "title": "With a return to growth still years off, Nike limits hiring, cuts travel budget",
+   "url": "https://www.retaildive.com/news/nike-limits-hiring-cuts-travel-budget-turnaround/886438",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-21T16:27:00+00:00",
+   "summary": "The retailer is taking action to trim its expenses on the back of an 11% revenue decline in its latest quarter.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-21T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8fbed39f1f6c00f4",
+   "title": "Dr. Robby Returns to the ER in HBO Max's 'The Pitt' Season 3 Official Trailer",
+   "url": "https://hypebeast.com/2026/12/dr-robby-returns-to-the-er-in-hbo-maxs-the-pitt-season-3-official-trailer",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-21T16:20:18+00:00",
+   "summary": "Summary HBO Max has released the first trailer for 'The Pitt' Season 3 ahead of its January 7, 2027 premiereNoah Wyle returns as Dr. Michael \"Robby\" Robinavitch for a pre-holiday November shift exploring his fragile therapeutic progress post-sabbaticalAyesha Harris moves up to…",
+   "topics": [],
+   "retrieved_at": "2026-12-21T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e34dea0c1e82c761",
+   "title": "Armani Hotel, Residences to Debut in Thailand",
+   "url": "https://wwd.com/home-design/interior-design/armani-hotel-residences-debut-thailand-1239507960",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T16:07:42+00:00",
+   "summary": "Expected to be unveiled in Bangkok in 2030, the project is being developed by Eagle Hills Thailand.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T17:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "5f7786bd6344c646",
    "title": "How Arc’teryx’s New Footwear Design and Innovation Head Plans to Conquer Fresh Territory",
    "url": "https://wwd.com/footwear-news/shoe-industry-news/don-reardon-design-innovation-footwear-arcteryx-amer-sports-1239507105",
@@ -5683,9 +6014,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2466,
-   "runs": 17,
-   "items_run": 130
+   "elapsed_ms": 2084,
+   "runs": 18,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -5693,9 +6024,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3399,
-   "runs": 17,
-   "items_run": 195
+   "elapsed_ms": 3480,
+   "runs": 18,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -5703,9 +6034,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2526,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2721,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -5713,9 +6044,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1583,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1560,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -5723,9 +6054,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7024,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 6928,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -5733,9 +6064,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1714,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1053,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -5743,9 +6074,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1250,
-   "runs": 17,
-   "items_run": 320
+   "elapsed_ms": 1576,
+   "runs": 18,
+   "items_run": 340
   },
   {
    "id": "retaildive",
@@ -5753,9 +6084,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1090,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1067,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -5763,30 +6094,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1041,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 198,
+  "items": 211,
   "by_topic": {
-   "fashion": 29,
+   "fashion": 31,
    "tooling": 26,
+   "retail": 20,
    "research": 17,
-   "retail": 17,
    "ai-video": 13,
    "beauty": 3
   },
   "by_kind": {
-   "news": 138,
+   "news": 151,
    "paper": 32,
    "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 100,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-21T16:07:21+00:00",
+ "updated_at": "2026-12-21T17:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
