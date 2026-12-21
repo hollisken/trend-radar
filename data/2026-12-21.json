@@ -3,6 +3,186 @@
  "date": "2026-12-21",
  "items": [
   {
+   "id": "a84e70a8725c7016",
+   "title": "Adria Arjona and Jason Momoa Show Their Wild Couple Shoe Style at the ‘SNL’ After Party",
+   "url": "https://wwd.com/footwear-news/shoe-trends/adria-arjona-jason-momoa-couple-shoe-style-snl-1239508291",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T17:58:48+00:00",
+   "summary": "He wore his trusted snake-print boots.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T18:07:28+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T18:07:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3bea1fc85a49d32f",
+   "title": "Tiger Woods’ Partner TaylorMade Golf Set for New Owners in Multi-billion Dollar Deal",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/taylormade-golf-sold-new-ownership-2026-1239508473",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-21T17:58:16+00:00",
+   "summary": "The transaction remains subject to regulatory approvals and closing conditions.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T18:07:28+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T18:07:28+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T18:07:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6c028d9397cba7c9",
+   "title": "Global Denim Challenges Students to Rethink Denim Design and Circularity",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/global-denim-challenges-students-rethink-denim-design-1239508241",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T17:46:56+00:00",
+   "summary": "The project connects students with the realities and challenges of the denim industry.",
+   "topics": [
+    {
+     "name": "sustainability",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-21T18:07:28+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T18:07:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4029af50115e4a41",
+   "title": "Cindy Sherman, Wes Anderson Exhibits Are Coming to Fondazione Prada in Milan",
+   "url": "https://wwd.com/eye/lifestyle/fondazione-prada-milan-wes-anderson-cindy-sherman-exhibits-1239508301",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T17:45:30+00:00",
+   "summary": "The two shows will add to what is shaping up to be an effervescent 2027 in the city’s cultural scene, which will also see an exhibit on Gianfranco Ferré bowing at the Triennale Milano museum.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T18:07:28+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T18:07:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e5a4159aeb45709e",
+   "title": "Supreme and Dr. Martens Bring Woven Leather to the 1461 Oxford",
+   "url": "https://wwd.com/footwear-news/sneaker-news/supreme-dr-martens-1461-woven-release-date-1239508207",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-21T17:19:25+00:00",
+   "summary": "Three colorways of the shoe are dropping this week.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T18:07:28+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T18:07:28+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T18:07:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6d4e8d4a149afc4d",
+   "title": "Super Saturday Lives Up to Expectations",
+   "url": "https://wwd.com/business-news/retail/super-saturday-shopper-traffic-surge-mri-software-1239508045",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T17:11:18+00:00",
+   "summary": "MRI Software reports a big surge in shopper traffic over the weekend, though still below last year’s level.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T18:07:28+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T18:07:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2349f9b3ef65baf9",
+   "title": "Skechers builds out running program, signs 9 athletes",
+   "url": "https://www.retaildive.com/news/skechers-signs-9-athletes-aero-running/886440",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-21T17:11:00+00:00",
+   "summary": "Continuing its years-long performance push, the brand has teamed up with collegiate and professional athletes to promote its Aero line.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T18:07:28+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T18:07:28+00:00"
+    }
+   ]
+  },
+  {
    "id": "2afba10cf6ecbeef",
    "title": "Ikea to open up to 300 small-format stores within 2 years",
    "url": "https://www.retaildive.com/news/ikea-opening-three-hundred-small-format-stores/886444",
@@ -6014,9 +6194,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2084,
-   "runs": 18,
-   "items_run": 140
+   "elapsed_ms": 2423,
+   "runs": 19,
+   "items_run": 150
   },
   {
    "id": "arxiv_video",
@@ -6024,9 +6204,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3480,
-   "runs": 18,
-   "items_run": 210
+   "elapsed_ms": 3527,
+   "runs": 19,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -6034,9 +6214,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2721,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2681,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -6044,9 +6224,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1560,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1576,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_video",
@@ -6054,9 +6234,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6928,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 6961,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -6064,9 +6244,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1056,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -6074,9 +6254,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1576,
-   "runs": 18,
-   "items_run": 340
+   "elapsed_ms": 1677,
+   "runs": 19,
+   "items_run": 360
   },
   {
    "id": "retaildive",
@@ -6085,8 +6265,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1067,
-   "runs": 18,
-   "items_run": 180
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -6094,30 +6274,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1041,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1046,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 211,
+  "items": 218,
   "by_topic": {
    "fashion": 31,
    "tooling": 26,
    "retail": 20,
    "research": 17,
    "ai-video": 13,
-   "beauty": 3
+   "beauty": 3,
+   "sustainability": 1
   },
   "by_kind": {
-   "news": 151,
+   "news": 158,
    "paper": 32,
    "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 100,
+  "duplicates_in_run": 105,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-21T17:07:08+00:00",
+ "updated_at": "2026-12-21T18:07:28+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
