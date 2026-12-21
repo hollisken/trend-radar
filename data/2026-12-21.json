@@ -1021,6 +1021,39 @@
    ]
   },
   {
+   "id": "e78e4ba616c84b6d",
+   "title": "lingyuliu/UACD_code",
+   "url": "https://github.com/lingyuliu/UACD_code",
+   "publisher": "lingyuliu",
+   "kind": "repo",
+   "published_at": "2026-12-20T07:19:44+00:00",
+   "summary": "[ICLR2027]Uncertainty-Aware Consistency Distillation for Few-Step Video Generation",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-21T08:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-21T08:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "f6c36659b1bf22bd",
    "title": "How to Keep Winter Weather From Ruining Your Satin Shoes",
    "url": "https://wwd.com/footwear-news/shoe-trends/how-to-keep-winter-weather-from-ruining-satin-shoes-1239502805",
@@ -4049,9 +4082,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2084,
-   "runs": 8,
-   "items_run": 50
+   "elapsed_ms": 6998,
+   "runs": 9,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -4059,9 +4092,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3476,
-   "runs": 8,
-   "items_run": 75
+   "elapsed_ms": 2753,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -4069,9 +4102,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2106,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2088,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -4079,9 +4112,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1457,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1565,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -4089,9 +4122,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7062,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 6919,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -4099,18 +4132,18 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1063,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
    "kind": "rss",
-   "status": "ok",
+   "status": "error",
    "items": 20,
-   "error": "",
-   "elapsed_ms": 1427,
-   "runs": 8,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 16037,
+   "runs": 9,
    "items_run": 160
   },
   {
@@ -4119,9 +4152,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1078,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -4129,15 +4162,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1044,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1050,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 137,
+  "items": 138,
   "by_topic": {
-   "tooling": 20,
+   "tooling": 21,
    "fashion": 17,
    "research": 17,
    "ai-video": 12,
@@ -4147,12 +4180,12 @@
   "by_kind": {
    "news": 85,
    "paper": 32,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 93,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-21T07:07:11+00:00",
+ "updated_at": "2026-12-21T08:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
