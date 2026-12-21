@@ -3,6 +3,34 @@
  "date": "2026-12-21",
  "items": [
   {
+   "id": "a4c8d3f66ea52863",
+   "title": "sacai Collides Preppy Tailoring With Soul II Soul for Its New 2027 Collection",
+   "url": "https://hypebeast.com/2026/12/sacai-soul-ii-soul-spring-summer-2027-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-21T03:32:30+00:00",
+   "summary": "Summary sacai is launching its Men’s Spring & Summer 2027 Collection and Women’s Spring 2027 Collection alongside a collaboration with Soul II SoulGuided by the concept of “THE NEW CLASSICS,” the designs pair traditional tailoring and preppy style with Soul II Soul phrases…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-21T04:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T04:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "cbf17000ae38b965",
    "title": "Bianca Censori Gives Her Voice to a 10-Foot Robotic Self-Portrait in New York",
    "url": "https://hypebeast.com/2026/12/bianca-censori-10-foot-robotic-self-portrait-exhibition-new-york",
@@ -3412,8 +3440,8 @@
    "status": "error",
    "items": 10,
    "error": "transport_TimeoutError",
-   "elapsed_ms": 17080,
-   "runs": 4,
+   "elapsed_ms": 17078,
+   "runs": 5,
    "items_run": 20
   },
   {
@@ -3422,8 +3450,8 @@
    "status": "error",
    "items": 15,
    "error": "transport_TimeoutError",
-   "elapsed_ms": 17057,
-   "runs": 4,
+   "elapsed_ms": 17087,
+   "runs": 5,
    "items_run": 30
   },
   {
@@ -3432,9 +3460,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2232,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2253,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3442,9 +3470,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1439,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1644,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3452,9 +3480,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6975,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 6882,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3462,9 +3490,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1109,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3472,9 +3500,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1387,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1434,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "retaildive",
@@ -3482,9 +3510,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1104,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3492,30 +3520,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1067,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 115,
+  "items": 116,
   "by_topic": {
    "tooling": 20,
-   "fashion": 15,
+   "fashion": 16,
    "research": 15,
    "retail": 9,
    "ai-video": 7,
    "beauty": 1
   },
   "by_kind": {
-   "news": 70,
+   "news": 71,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 83,
+  "duplicates_in_run": 85,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-21T03:07:12+00:00",
+ "updated_at": "2026-12-21T04:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
