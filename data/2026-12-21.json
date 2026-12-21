@@ -3,6 +3,140 @@
  "date": "2026-12-21",
  "items": [
   {
+   "id": "8b086e24cbb2088f",
+   "title": "We’re Wearing These Stylish Winter Boots During Snowstorms, El Niños, & Everything in Between",
+   "url": "https://wwd.com/shop/shop-shoes/stylish-winter-boots-shop-online-promo-code-discounts-1239505664",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T21:00:18+00:00",
+   "summary": "Shop the best waterproof winter boots that keep your feet dry, warm, and fashionable in rain or snow.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T21:07:28+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T21:07:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "62e8607384e8ba96",
+   "title": "Terry de Havilland Is Ready to Dazzle Again, With Plans for U.S., Middle East Expansion",
+   "url": "https://wwd.com/footwear-news/shoe-features/terry-de-havilland-dazzle-again-us-middle-east-expansion-1239508760",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-21T20:47:43+00:00",
+   "summary": "The footwear brand synonymous with disco glam has a starring role in the upcoming “Narnia” film, and is ready to make inroads beyond Europe.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T21:07:28+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T21:07:28+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T21:07:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cc95898c70dc7115",
+   "title": "On Set to Open Massive Fifth Avenue Store, Amplifying Its NYC Presence",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/on-running-fifth-avenue-flagship-store-lease-details-1239508955",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-21T20:40:46+00:00",
+   "summary": "The 14,400-square-foot store was formerly occupied by a temporary Dior boutique.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-21T21:07:28+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T21:07:28+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T21:07:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e05fbe43c235184e",
+   "title": "Lucas Bravo Says Goodbye to ‘Emily in Paris’",
+   "url": "https://wwd.com/eye/people/lucas-bravo-emily-in-paris-1239508869",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T20:33:32+00:00",
+   "summary": "As the series comes to a close, the French actor reflects on his journey as Gabriel and eyes what’s next.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T21:07:28+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T21:07:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0a3e00f6302a6433",
+   "title": "Colored Tights Are the Antidote to Predictable Winter Dressing — Here Are the Chicest Pairs to Shop Now",
+   "url": "https://wwd.com/shop/shop-fashion/best-colored-tights-winter-fashion-trend-1239508616",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T20:26:05+00:00",
+   "summary": "From rich burgundy to punchy cherry red, the runway-approved hosiery trend is arriving just in time for the holiday party circuit.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T21:07:28+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T21:07:28+00:00"
+    }
+   ]
+  },
+  {
    "id": "a2dd56546d2d1eb1",
    "title": "Cascale Calls on Policymakers to Improve Access to Clean Energy",
    "url": "https://wwd.com/sourcing-journal/sustainability/cascale-policymakers-clean-energy-decarbonization-apparel-production-1239508783",
@@ -6349,9 +6483,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2481,
-   "runs": 21,
-   "items_run": 170
+   "elapsed_ms": 2073,
+   "runs": 22,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -6359,9 +6493,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3428,
-   "runs": 21,
-   "items_run": 255
+   "elapsed_ms": 3484,
+   "runs": 22,
+   "items_run": 270
   },
   {
    "id": "footwearnews",
@@ -6369,9 +6503,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2832,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2943,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -6379,9 +6513,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1466,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1748,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -6389,9 +6523,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7141,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 6762,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "glossy",
@@ -6399,9 +6533,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1064,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -6409,9 +6543,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1691,
-   "runs": 21,
-   "items_run": 400
+   "elapsed_ms": 1383,
+   "runs": 22,
+   "items_run": 420
   },
   {
    "id": "retaildive",
@@ -6419,9 +6553,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1062,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -6429,31 +6563,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3178,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2777,
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 224,
+  "items": 229,
   "by_topic": {
    "fashion": 32,
    "tooling": 26,
-   "retail": 21,
+   "retail": 22,
    "research": 17,
    "ai-video": 13,
    "beauty": 3,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 164,
+   "news": 169,
    "paper": 32,
    "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-21T20:07:39+00:00",
+ "updated_at": "2026-12-21T21:07:28+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
