@@ -3,6 +3,34 @@
  "date": "2026-12-21",
  "items": [
   {
+   "id": "adc440021454a39a",
+   "title": "NOCTA and Nike Revisit the Air Max BW in \"Dusty Cactus\"",
+   "url": "https://hypebeast.com/2026/12/nocta-nike-air-max-bw-dusty-cactus-iw7854-300-first-look-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-21T01:18:01+00:00",
+   "summary": "Summary Following emerging images of a \"Black/White\" pair, NOCTA and Nike have surfaced the Air Max BW \"Dusty Cactus\" as one of several colorways set to drop in 2027Closely tied to Grime and UK sneaker culture, the silhouette pairs a two-tone blue leather upper with vivid orange…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-21T02:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T02:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "3fd18ac62d220d4b",
    "title": "Princess Charlotte Wears Classic Hunter Rain Boots for Family Christmas Card",
    "url": "https://wwd.com/footwear-news/shoe-trends/princess-charlotte-hunter-rain-boots-christmas-card-1239507317",
@@ -3312,21 +3340,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2080,
-   "runs": 2,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17082,
+   "runs": 3,
    "items_run": 20
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3473,
-   "runs": 2,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17064,
+   "runs": 3,
    "items_run": 30
   },
   {
@@ -3335,9 +3363,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2674,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2637,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3345,9 +3373,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1477,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1499,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3356,8 +3384,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 6982,
-   "runs": 2,
-   "items_run": 20
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3365,9 +3393,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1063,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3375,9 +3403,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1236,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1441,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "retaildive",
@@ -3385,9 +3413,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1042,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3395,30 +3423,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1041,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1042,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 111,
+  "items": 112,
   "by_topic": {
    "tooling": 20,
    "fashion": 15,
    "research": 15,
-   "retail": 8,
+   "retail": 9,
    "ai-video": 7,
    "beauty": 1
   },
   "by_kind": {
-   "news": 66,
+   "news": 67,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 85,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-21T01:07:11+00:00",
+ "updated_at": "2026-12-21T02:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
