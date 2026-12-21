@@ -3,6 +3,59 @@
  "date": "2026-12-21",
  "items": [
   {
+   "id": "d510c1ec814884cc",
+   "title": "The Best Home Saunas for Optimizing Your Recovery and Relaxation This Season",
+   "url": "https://wwd.com/shop/shop-home/best-home-saunas-1238352383",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T21:30:16+00:00",
+   "summary": "Get your sweat on with these editor-selected picks that don't take a fancy gym membership to enjoy.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T22:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T22:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a38801ebea262100",
+   "title": "Ken Griffey Jr.’s Nike Sneaker Could Be Foreshadowing the Seattle SuperSonics Rebirth",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-griffey-max-1-supersonics-release-date-ja7699-300-1239508934",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-21T21:29:12+00:00",
+   "summary": "The Air Griffey Max 1 takes on Sonics colors from 1995 to 2001 ahead of the franchise's expected return.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T22:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T22:07:11+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T22:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "8b086e24cbb2088f",
    "title": "We’re Wearing These Stylish Winter Boots During Snowstorms, El Niños, & Everything in Between",
    "url": "https://wwd.com/shop/shop-shoes/stylish-winter-boots-shop-online-promo-code-discounts-1239505664",
@@ -6483,9 +6536,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2073,
-   "runs": 22,
-   "items_run": 180
+   "elapsed_ms": 2622,
+   "runs": 23,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -6493,9 +6546,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3484,
-   "runs": 22,
-   "items_run": 270
+   "elapsed_ms": 3424,
+   "runs": 23,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -6503,9 +6556,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2943,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 2642,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_tryon",
@@ -6513,9 +6566,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1748,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1590,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_video",
@@ -6523,9 +6576,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6762,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 6971,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "glossy",
@@ -6533,9 +6586,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 22,
-   "items_run": 440
+   "elapsed_ms": 1061,
+   "runs": 23,
+   "items_run": 460
   },
   {
    "id": "hypebeast",
@@ -6543,9 +6596,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1383,
-   "runs": 22,
-   "items_run": 420
+   "elapsed_ms": 1293,
+   "runs": 23,
+   "items_run": 439
   },
   {
    "id": "retaildive",
@@ -6553,9 +6606,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1065,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "wwd",
@@ -6563,13 +6616,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2777,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1058,
+   "runs": 23,
+   "items_run": 230
   }
  ],
  "stats": {
-  "items": 229,
+  "items": 231,
   "by_topic": {
    "fashion": 32,
    "tooling": 26,
@@ -6580,14 +6633,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 169,
+   "news": 171,
    "paper": 32,
    "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-21T21:07:28+00:00",
+ "updated_at": "2026-12-21T22:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
