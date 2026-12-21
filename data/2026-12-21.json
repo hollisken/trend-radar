@@ -3,6 +3,103 @@
  "date": "2026-12-21",
  "items": [
   {
+   "id": "a2dd56546d2d1eb1",
+   "title": "Cascale Calls on Policymakers to Improve Access to Clean Energy",
+   "url": "https://wwd.com/sourcing-journal/sustainability/cascale-policymakers-clean-energy-decarbonization-apparel-production-1239508783",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T20:01:29+00:00",
+   "summary": "Cascale thinks policymakers should take on the lack of access to clean, reliable and affordable electricity across the apparel and footwear supply chain.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T20:07:39+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T20:07:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": "89ff76daa23b8848",
+   "title": "UPS to Add 20 New Boeing 777 Aircrafts to Its Fleet in Push for Global Expansion",
+   "url": "https://wwd.com/sourcing-journal/logistics/ups-20-boeing-777-aircrafts-global-expansion-air-freight-1239508674",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T19:30:00+00:00",
+   "summary": "UPS is turbo-charging its growth with plans to add at least 20 new aircraft to its global fleet.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T20:07:39+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T20:07:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e267a10b6cc438ec",
+   "title": "How Alexandra Daddario, Lily Collins and Malin Akerman Are Styling Velvet Shoes This Winter",
+   "url": "https://wwd.com/footwear-news/shoe-trends/velvet-shoe-trend-celebrity-winter-style-1239508236",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T19:26:11+00:00",
+   "summary": "Velvet shoes are a wintertime staple, with casual loafers and jewel-toned heels among this season's celebrity favorites.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T20:07:39+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T20:07:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ca235db23003dce8",
+   "title": "Army Seeks PFAS-Free Textiles Fit for Military Use",
+   "url": "https://wwd.com/sourcing-journal/industry-news/army-pfas-free-military-textiles-1239508317",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T19:15:29+00:00",
+   "summary": "The Army has extended its search for alternative textile technologies, from experimental materials to manufacturing-ready innovations.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-21T20:07:39+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T20:07:39+00:00"
+    }
+   ]
+  },
+  {
    "id": "33862c53eed0d455",
    "title": "Nike Will Ring in the New Year With a Small Litter of Dalmatian Print Air Max 95s",
    "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-max-95-dalmatian-pack-release-date-1239508434",
@@ -6252,9 +6349,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2081,
-   "runs": 20,
-   "items_run": 160
+   "elapsed_ms": 2481,
+   "runs": 21,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -6262,9 +6359,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3490,
-   "runs": 20,
-   "items_run": 240
+   "elapsed_ms": 3428,
+   "runs": 21,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -6272,9 +6369,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2090,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2832,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -6282,9 +6379,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1539,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1466,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_video",
@@ -6292,9 +6389,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6976,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 7141,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "glossy",
@@ -6302,9 +6399,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1055,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -6312,9 +6409,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1421,
-   "runs": 20,
-   "items_run": 380
+   "elapsed_ms": 1691,
+   "runs": 21,
+   "items_run": 400
   },
   {
    "id": "retaildive",
@@ -6322,9 +6419,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1139,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1064,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -6332,15 +6429,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1045,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 3178,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 220,
+  "items": 224,
   "by_topic": {
-   "fashion": 31,
+   "fashion": 32,
    "tooling": 26,
    "retail": 21,
    "research": 17,
@@ -6349,14 +6446,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 160,
+   "news": 164,
    "paper": 32,
    "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-21T19:07:08+00:00",
+ "updated_at": "2026-12-21T20:07:39+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
