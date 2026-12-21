@@ -3,6 +3,103 @@
  "date": "2026-12-21",
  "items": [
   {
+   "id": "7789756c097734c5",
+   "title": "What Cotton’s Transitional Period Means for Pricing and Supply Next Year",
+   "url": "https://wwd.com/sourcing-journal/industry-news/cotton-prices-supply-outlook-2027-jon-devine-cotton-incorporated-1239502853",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T13:00:00+00:00",
+   "summary": "Jon Devine, chief economist at Cotton Incorporated, shares insights on what will influence cotton pricing and production heading into 2027.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T13:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T13:07:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4b9939caf9eac437",
+   "title": "Converse Swaps Tigers for Dragons on the Velvet All Star Kungfu Slip-On",
+   "url": "https://hypebeast.com/2026/12/converse-all-star-kungfu-slip-on-dragon-black-oriental-red-31319890-31319891-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-21T12:56:27+00:00",
+   "summary": "Name: Converse All Star Kungfu Slip-OnColorway: Black/Black, Oriental Red/BlackSKU: 31319890, 31319891MSRP: ¥13,200 JPY eachRelease Date: December 25, 2026Where to Buy: Converse Japan (Black, Oriental Red)Converse Japan has traded the tigers on January’s All Star Kungfu Slip-On…",
+   "topics": [],
+   "retrieved_at": "2026-12-21T13:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T13:07:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b3d0edc572fee80a",
+   "title": "Kaká Joins BTS on the Pitch for ‘Run BTS 2.0’ in São Paulo",
+   "url": "https://hypebeast.com/2026/12/bts-kaka-run-bts-2-0-sao-paulo-christmas-new-year-episodes-teaser",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-21T12:56:26+00:00",
+   "summary": "Summary Brazilian soccer legend Kaká makes a guest appearance in the São Paulo preview for Run BTS 2.0 Both episodes are scheduled for 8 p.m. KST, or 6 a.m. EST BTS have a surprise guest for their São Paulo soccer game. About 12 seconds into the new trailer for Run BTS 2.0, the…",
+   "topics": [],
+   "retrieved_at": "2026-12-21T13:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T13:07:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "31aaef26f3e659d0",
+   "title": "Oakley and Palace Skateboards Suit Up for the Mountain in Custom Camo",
+   "url": "https://hypebeast.com/2026/12/oakley-palace-skateboards-holiday-2026-collaboration-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-21T12:15:12+00:00",
+   "summary": "Summary Palace and Oakley reunite for a limited-edition collection built specifically for the mountainThe capsule covers apparel, accessories, eyewear and equipment, all tied together by a custom camouflage printCo-branded graphics carry both labels across the lineup, closing…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-21T13:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T13:07:30+00:00"
+    }
+   ]
+  },
+  {
    "id": "407642f896d9d40d",
    "title": "The North Face Purple Label Pairs a Down Jacket With Denim Shorts for SS27",
    "url": "https://hypebeast.com/2026/12/the-north-face-purple-label-ss27-mountain-ivy-collection-lookbook",
@@ -5215,9 +5312,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2411,
-   "runs": 13,
-   "items_run": 90
+   "elapsed_ms": 9402,
+   "runs": 14,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -5225,9 +5322,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3153,
-   "runs": 13,
-   "items_run": 135
+   "elapsed_ms": 6512,
+   "runs": 14,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -5235,9 +5332,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2221,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2085,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -5245,9 +5342,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1512,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1509,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -5255,9 +5352,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7355,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 6974,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -5265,9 +5362,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1052,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -5275,9 +5372,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1306,
-   "runs": 13,
-   "items_run": 240
+   "elapsed_ms": 1419,
+   "runs": 14,
+   "items_run": 260
   },
   {
    "id": "retaildive",
@@ -5285,9 +5382,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1068,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -5295,30 +5392,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1045,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 180,
+  "items": 184,
   "by_topic": {
    "tooling": 26,
-   "fashion": 24,
+   "fashion": 25,
    "research": 17,
    "retail": 14,
    "ai-video": 13,
    "beauty": 3
   },
   "by_kind": {
-   "news": 120,
+   "news": 124,
    "paper": 32,
    "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-21T12:07:16+00:00",
+ "updated_at": "2026-12-21T13:07:30+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
