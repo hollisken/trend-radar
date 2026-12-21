@@ -3,6 +3,108 @@
  "date": "2026-12-21",
  "items": [
   {
+   "id": "ec8f3c7de2cb331e",
+   "title": "EXCLUSIVE: Alix Earle Steps Up Her Wellness Game With Gorgie’s New Limited Edition Energy Drink",
+   "url": "https://wwd.com/pop-culture/new-fashion-releases/alix-earle-gorgie-kiwi-lime-energy-drink-1239505639",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T14:00:00+00:00",
+   "summary": "The 26-year-old content creator is set to launch a Kiwi Lime flavor with the beverage company on Dec. 21.",
+   "topics": [],
+   "retrieved_at": "2026-12-21T14:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T14:07:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d0f017157aad73b2",
+   "title": "When Garment Workers Speak Up, What Happens Next?",
+   "url": "https://wwd.com/sourcing-journal/industry-news/primark-bangladesh-garment-worker-grievance-helpline-1239506370",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T14:00:00+00:00",
+   "summary": "Nearly one in five garment workers surveyed in a Primark-commissioned study reported retaliation after using an independent helpline.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-21T14:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T14:07:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "aed63ea52579424d",
+   "title": "Fashion Executives Need to Set a Practical AI Mandate for 2027, According to Report",
+   "url": "https://wwd.com/sourcing-journal/industry-news/fashion-executives-need-to-set-a-practical-ai-mandate-1239506869",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-21T13:52:00+00:00",
+   "summary": "A new playbook from Future Fashion Assembly and PDS Ventures reveals why skills—not budgets—are the biggest barrier to adoption.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-21T14:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T14:07:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0c324ab6e0abee1d",
+   "title": "Tiger Woods and Rory McIlroy’s TMRW Sports Hits a $1.2 Billion Valuation",
+   "url": "https://hypebeast.com/2026/12/tiger-woods-rory-mcilroy-tmrw-sports-1-2-billion-valuation-tgl-premier-flag",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-21T13:34:47+00:00",
+   "summary": "Summary Bessemer Venture Partners and Dynasty Equity led the Series B round, which values TMRW Sports at $1.2 billion USD TGL returns December 27, ahead of the company’s planned launch of Premier Flag in Chicago next summer Six days before TGL opens its third season, the company…",
+   "topics": [],
+   "retrieved_at": "2026-12-21T14:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T14:07:30+00:00"
+    }
+   ]
+  },
+  {
    "id": "7789756c097734c5",
    "title": "What Cotton’s Transitional Period Means for Pricing and Supply Next Year",
    "url": "https://wwd.com/sourcing-journal/industry-news/cotton-prices-supply-outlook-2027-jon-devine-cotton-incorporated-1239502853",
@@ -5312,9 +5414,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 9402,
-   "runs": 14,
-   "items_run": 100
+   "elapsed_ms": 2091,
+   "runs": 15,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -5322,9 +5424,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 6512,
-   "runs": 14,
-   "items_run": 150
+   "elapsed_ms": 3474,
+   "runs": 15,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -5332,9 +5434,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2085,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2227,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -5342,9 +5444,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1509,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1589,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -5352,9 +5454,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6974,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 6942,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -5362,9 +5464,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1053,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -5372,9 +5474,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1419,
-   "runs": 14,
-   "items_run": 260
+   "elapsed_ms": 1695,
+   "runs": 15,
+   "items_run": 280
   },
   {
    "id": "retaildive",
@@ -5382,9 +5484,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1068,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1064,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -5392,23 +5494,23 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1045,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1042,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 184,
+  "items": 188,
   "by_topic": {
+   "fashion": 27,
    "tooling": 26,
-   "fashion": 25,
    "research": 17,
    "retail": 14,
    "ai-video": 13,
    "beauty": 3
   },
   "by_kind": {
-   "news": 124,
+   "news": 128,
    "paper": 32,
    "repo": 28
   },
@@ -5416,6 +5518,6 @@
   "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-21T13:07:30+00:00",
+ "updated_at": "2026-12-21T14:07:30+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
