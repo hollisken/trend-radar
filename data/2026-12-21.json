@@ -3,6 +3,80 @@
  "date": "2026-12-21",
  "items": [
   {
+   "id": "56db4091ec232af8",
+   "title": "Alma Mater Builds Golf's First Super Shoe With the Mercury 01",
+   "url": "https://hypebeast.com/2026/12/alma-mater-mercury-01-golf-first-super-shoe-debut-launch-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-21T06:46:25+00:00",
+   "summary": "Summary Alma Mater has introduced the Mercury 01, pairing carbon fiber plates with CNC-milled foam to bring super-shoe engineering to golfRedesigned after October 2026 testing, the finished model swaps eight plates for seven, adds a two-piece midsole, and keeps Flying V…",
+   "topics": [],
+   "retrieved_at": "2026-12-21T07:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T07:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2d5fea8ca1ef8964",
+   "title": "Vintage Modern Leaves the Pavement Behind With the All-New Big Sky",
+   "url": "https://hypebeast.com/2026/12/vintage-modern-big-sky-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-21T06:03:04+00:00",
+   "summary": "Summary Vintage Modern unveils the Big Sky luxury adventure vehicle.The 350-horsepower restomod blends a removable hardtop, trail hardware, and crash-tested safety.Limited to 100 numbered builds, commissions are open for summer 2027 deliveries. Atlanta-based builder Vintage…",
+   "topics": [],
+   "retrieved_at": "2026-12-21T07:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T07:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a54a64692edc07c3",
+   "title": "6PM Brings Quilted Luxury to Its Debut Nike Collaboration",
+   "url": "https://hypebeast.com/2026/12/6pm-nike-air-max-90-pink-rise-ja5603-121-collab-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-21T06:02:45+00:00",
+   "summary": "Name: 6PM x Nike Air Max 90 \"Pink Rise\"Colorway: Summit White/Pink RiseSKU: JA5603-121MSRP: TBCRelease Date: Spring 2027Where to Buy: 6PM, NikeGerman streetwear label 6PM steps onto the global footwear stage with its first Nike collaboration, reimagining the iconic Air Max 90…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-21T07:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-21T07:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "d75ae165b395bda5",
    "title": "Robert Barakett Coming Out of the Shadows After 30 Years",
    "url": "https://wwd.com/menswear-news/mens-designer-luxury/robert-barakett-pima-manufacturing-sleepwear-underwear-jack-victor-1239500525",
@@ -3975,9 +4049,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2474,
-   "runs": 7,
-   "items_run": 40
+   "elapsed_ms": 2084,
+   "runs": 8,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
@@ -3985,9 +4059,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3882,
-   "runs": 7,
-   "items_run": 60
+   "elapsed_ms": 3476,
+   "runs": 8,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3995,9 +4069,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2093,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2106,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -4005,9 +4079,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1473,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1457,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -4015,9 +4089,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7180,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 7062,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -4025,9 +4099,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1051,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -4035,9 +4109,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1936,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1427,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "retaildive",
@@ -4045,9 +4119,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1072,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -4055,30 +4129,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1044,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 134,
+  "items": 137,
   "by_topic": {
    "tooling": 20,
+   "fashion": 17,
    "research": 17,
-   "fashion": 16,
    "ai-video": 12,
    "retail": 10,
    "beauty": 2
   },
   "by_kind": {
-   "news": 82,
+   "news": 85,
    "paper": 32,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-21T06:07:18+00:00",
+ "updated_at": "2026-12-21T07:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
