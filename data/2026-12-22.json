@@ -3,6 +3,59 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "44600454b92aeb16",
+   "title": "First Look: Michael Jordan’s Original Air Jordan 3 Is Getting a New Utility Upgrade",
+   "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-3-retro-utility-ix0198-001-1239510422",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-22T20:34:59+00:00",
+   "summary": "The upcoming style features reflective details and material updates.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T21:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T21:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1a5952309bc6f917",
+   "title": "Even Gwyneth Paltrow Is Turning to Amazon for Last-Minute Gifting — Here’s What She’s Buying (Colostrum Powder & All)",
+   "url": "https://wwd.com/shop/shop-beauty/gwyneth-paltrow-amazon-gifts-shop-free-overnight-shipping-1239510019",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T20:07:41+00:00",
+   "summary": "The latest iteration of Paltrow’s famously unconventional gift guides comes with an unexpectedly practical perk: expedited shipping.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T21:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "827690444c57da8a",
    "title": "Where to Watch ‘Holiday Ever After: A Disney World Wish Come True’ Extended Version Streaming Online",
    "url": "https://wwd.com/shop/shop-home/watch-holiday-ever-after-disney-world-wish-come-true-online-1239467704",
@@ -6300,9 +6353,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2399,
-   "runs": 20,
-   "items_run": 160
+   "elapsed_ms": 2153,
+   "runs": 21,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -6310,9 +6363,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3713,
-   "runs": 20,
-   "items_run": 285
+   "elapsed_ms": 3466,
+   "runs": 21,
+   "items_run": 300
   },
   {
    "id": "footwearnews",
@@ -6321,8 +6374,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 2653,
-   "runs": 20,
-   "items_run": 200
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -6330,9 +6383,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1596,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1566,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_video",
@@ -6340,9 +6393,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7168,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 7008,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "glossy",
@@ -6350,9 +6403,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1084,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -6360,9 +6413,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1687,
-   "runs": 20,
-   "items_run": 384
+   "elapsed_ms": 1446,
+   "runs": 21,
+   "items_run": 403
   },
   {
    "id": "retaildive",
@@ -6370,9 +6423,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1077,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1085,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -6380,13 +6433,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1082,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 212,
+  "items": 214,
   "by_topic": {
    "fashion": 31,
    "research": 26,
@@ -6397,14 +6450,14 @@
    "sustainability": 3
   },
   "by_kind": {
-   "news": 140,
+   "news": 142,
    "paper": 48,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-22T20:07:09+00:00",
+ "updated_at": "2026-12-22T21:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
