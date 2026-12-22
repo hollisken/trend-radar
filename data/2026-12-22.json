@@ -3,6 +3,230 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "5432ec7de535d495",
+   "title": "Behind the Mother-Daughter Brand Alameda Turquesa Featured in Season After Season of ‘Emily in Paris’",
+   "url": "https://wwd.com/footwear-news/shoe-features/alameda-turquesa-shoes-emily-in-paris-season-6-1239501275",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-22T10:00:00+00:00",
+   "summary": "Lily Collins and Ashley Park can be seen wearing whimsical shoes from independent label Alameda Turquesa in promotional materials for the final season of \"Emily in Paris.\"",
+   "topics": [],
+   "retrieved_at": "2026-12-22T10:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T10:07:10+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T10:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9cd5ccc059bc4d7a",
+   "title": "JAY-Z Lets 9-Year-Old Rumi Carter Tell His Story in His New Super Bowl Halftime Trailer",
+   "url": "https://hypebeast.com/2026/12/rumi-carter-narrates-new-jay-z-super-bowl-halftime-show-apple-music-ad",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T09:35:03+00:00",
+   "summary": "Summary JAY-Z has shared the first trailer for his Super Bowl LXI Halftime ShowHis and Beyoncé's daughter Rumi Carter narrates the black-and-white clip, filmed at Brooklyn's Marcy ProjectsThe closing shot reveals a car trunk packed with CDs of \"Can't Knock the Hustle\" JAY-Z's…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T10:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T10:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2ae5245119cd29cf",
+   "title": "A Designer Rebuilt the Winamp 2.0 Interface With 1,856 LEGO Bricks",
+   "url": "https://hypebeast.com/2026/12/a-1856-piece-lego-winamp-2-0-build-hits-lego-ideas",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T09:34:55+00:00",
+   "summary": "Summary Freelance graphic designer Jimmi Jakobsen submitted a 1,856-brick replica of the 1998 Winamp 2.0 interface to LEGO IdeasThe physical build features exact pixel-to-stud scaling, functional sliders and an integrated wall-mounting frameThe crowdsourcing project debuted…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-22T10:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T10:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2df4260f1c8d72f7",
+   "title": "You Can Finally See the ‘Avengers: Doomsday’ Post-Credit Scene in Any Theater",
+   "url": "https://hypebeast.com/2026/12/marvel-studios-avengers-doomsday-post-credit-scene-now-added-all-showings",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T09:32:10+00:00",
+   "summary": "Summary The 'Avengers: Doomsday' post-credit scene now plays at every screening of the filmThe footage was previously reserved for Infinity Vision, Disney's premium large format'Doomsday' opened to $975 million USD worldwide, the second-biggest global debut of all time Marvel's…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T10:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T10:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b1995ea30b70fecb",
+   "title": "The BTS x Fujifilm instax SQUARE 2 Maps All Seven Members in the Stars",
+   "url": "https://hypebeast.com/2026/12/bts-instax-square-2-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T09:22:33+00:00",
+   "summary": "Summary BTS and Fujifilm have given the instax SQUARE 2 an all-new black look for a special-edition releaseThe Big Dipper appears on both the camera and its film as a symbol of the group's seven membersWarm and Cool filters let users change the mood of a photo with the flip of a…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T10:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T10:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "432abfa94fbd62d4",
+   "title": "Nike Adds a “Baroque Brown/Seal Brown” Variant to its 24.7 Recovery Boot Lineup",
+   "url": "https://hypebeast.com/2026/12/nike-24-7-boot-baroque-brown-seal-brown-baroque-brown-seal-brown-ironstone-ir0450-201-official-images-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T09:21:12+00:00",
+   "summary": "Name: Nike 24.7 Boot “Baroque Brown/Seal Brown”Colorway: Baroque Brown/Seal Brown/IronstoneSKU: IR0450-201MSRP: ￥23,760 JPY ($147 USD)Release Date: 2027Where to Buy: NikeNike expands its 24.7 roster with the ankle-high Nike 24.7 Boot in “Baroque Brown/Seal Brown/Ironstone”…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T10:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T10:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8efd33869e1d0137",
+   "title": "Wrangler Announces 80th Anniversary \"HERITAGE⁺\" Collection",
+   "url": "https://hypebeast.com/2026/12/wrangler-80th-anniversary-heritage-plus-collection-archive-denim-jacket-jeans-releas-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T09:12:28+00:00",
+   "summary": "As the first installment of a special project leading up to its 80th anniversary in 2027, Wrangler has launched its new \"HERITAGE⁺\" series. The limited-edition collection offers four denim jacket and jeans styles in total, reimagining historical archive models from a modern…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-22T10:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T10:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8c8aad614f29bee9",
+   "title": "JFK's Go-To Hermès Briefcase Could Sell for Over $2 Million USD at Christie’s",
+   "url": "https://hypebeast.com/2026/12/john-f-kennedy-jfk-hermes-briefcase-christies-auction-announcement-sale-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T09:07:30+00:00",
+   "summary": "Summary John F. Kennedy's black crocodile Hermès Sac à Dépêches is heading to auction at Christie's New York in January 2027The briefcase stayed with him from the late 1940s through his presidency and his final trip to DallasRepaired seams and several replacement handles reflect…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T10:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T10:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e2fdd1c53faa84b4",
+   "title": "After Selling Out Las Vegas in 10 Minutes, LISA Is Bringing “VIVA LA LISA” to Macau",
+   "url": "https://hypebeast.com/2026/12/lisa-macau-mini-residency-concert-show-dates-announcement-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T09:06:38+00:00",
+   "summary": "Summary LISA is bringing 'VIVA LA LISA' to Galaxy Arena in Macao on February 20 and 21, 2027The new dates follow her November residency at The Colosseum at Caesars Palace in Las VegasHer original four Las Vegas shows sold out in 10 minutes, prompting two more dates LISA is…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T10:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T10:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "19a2914c2e39e23e",
    "title": "Hiroki Nakamura Wants Every Day to Feel Like Sunday for visvim SS27",
    "url": "https://hypebeast.com/2026/12/visvim-wmv-spring-summer-2027-everyday-is-sunday-collection-release-date",
@@ -2564,6 +2788,39 @@
    }
   },
   {
+   "id": "0060fee252db2901",
+   "title": "boutainalouzi/myfit",
+   "url": "https://github.com/boutainalouzi/myfit",
+   "publisher": "boutainalouzi",
+   "kind": "repo",
+   "published_at": "2026-12-19T15:04:56+00:00",
+   "summary": "A virtual try-on web application combining fashion, technology, and augmented reality.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-22T10:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T10:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "JavaScript",
+    "topics": []
+   }
+  },
+  {
    "id": "4a882c667e5f1e29",
    "title": "Act by Drawing: Robot Actions as Pixels for World Action Models",
    "url": "http://arxiv.org/abs/2612.32223v1",
@@ -4822,9 +5079,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2579,
-   "runs": 10,
-   "items_run": 70
+   "elapsed_ms": 2098,
+   "runs": 11,
+   "items_run": 80
   },
   {
    "id": "arxiv_video",
@@ -4832,9 +5089,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3577,
-   "runs": 10,
-   "items_run": 135
+   "elapsed_ms": 3485,
+   "runs": 11,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -4842,9 +5099,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2110,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2735,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
@@ -4852,9 +5109,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1927,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1577,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -4862,9 +5119,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6617,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 6970,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -4872,9 +5129,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1072,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -4882,9 +5139,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1415,
-   "runs": 10,
-   "items_run": 190
+   "elapsed_ms": 1315,
+   "runs": 11,
+   "items_run": 210
   },
   {
    "id": "retaildive",
@@ -4892,9 +5149,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1113,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2203,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -4902,31 +5159,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1527,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 156,
+  "items": 166,
   "by_topic": {
    "research": 26,
-   "fashion": 21,
+   "fashion": 23,
+   "tooling": 21,
    "ai-video": 20,
-   "tooling": 20,
    "retail": 11,
    "beauty": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 87,
+   "news": 96,
    "paper": 48,
-   "repo": 21
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 105,
+  "duplicates_in_run": 104,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-22T09:07:11+00:00",
+ "updated_at": "2026-12-22T10:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
