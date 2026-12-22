@@ -3,6 +3,29 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "e1e104bfbff1347f",
+   "title": "Nike Cuts Ties With Lifetime Athlete Kevin Durant Over Rival Futures Basketball League",
+   "url": "https://hypebeast.com/2026/12/nike-cuts-ties-with-lifetime-athlete-kevin-durant-over-rival-futures-basketball-league",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T01:36:03+00:00",
+   "summary": "Summary Nike has terminated its lifetime partnership with Kevin Durant effective immediately over his investment in the competing Futures Basketball LeagueSources told ESPN's Shams Charania that Nike is in active communication with fellow lifetime athlete LeBron James regarding…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T02:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "920c8ea33fcb4b07",
    "title": "Nike Ends Its Lifetime Deal With Kevin Durant",
    "url": "https://hypebeast.com/2026/12/nike-ends-kevin-durant-lifetime-deal",
@@ -1200,6 +1223,111 @@
     "stars": 3,
     "language": "Python",
     "topics": []
+   }
+  },
+  {
+   "id": "cd581d53d7482459",
+   "title": "GaussianTryOn: 2D Gaussian Splatting for Image-Based Virtual Try-On",
+   "url": "http://arxiv.org/abs/2612.31930v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-19T04:17:17+00:00",
+   "summary": "Image-based virtual try-on (VTON) aims to synthesize a realistic image of a person wearing a target garment while faithfully preserving garment appearance and person identity. Existing methods mainly follow either warping-based or diffusion-based paradigms. Warping-based methods…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xiangyu Mu",
+     "Haijun Zhang",
+     "Dongliang Zhou"
+    ]
+   }
+  },
+  {
+   "id": "821e140df2200cfa",
+   "title": "Orlando: One Video Generator for Sign Language Production and Understanding",
+   "url": "http://arxiv.org/abs/2612.31740v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-18T23:10:29+00:00",
+   "summary": "Our objective in this paper is twofold: (A) a model that can generate (produce) British and American Sign Language video signing sequences, directly from a gloss (sign word as text) sequence; and (B) a model that can transcribe a video signing sequence into a gloss sequence…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Alexandru Buburuzan",
+     "Ryan Wong",
+     "Puneet K. Dokania"
+    ]
+   }
+  },
+  {
+   "id": "cf25a49466d82ee8",
+   "title": "Video KV Cache Compression via Coverage-Aware Selection",
+   "url": "http://arxiv.org/abs/2612.31482v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-18T19:00:01+00:00",
+   "summary": "Video transformers store the key-value (KV) vectors of past tokens in a cache to accelerate inference, but for growing inputs such as streaming video, this cache requires substantial memory and computation. Nearby video frames often show repeated content, producing similar KVs…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Kunwoong Kim",
+     "JB Kim",
+     "Suhyeok Jang"
+    ]
    }
   },
   {
@@ -2719,6 +2847,45 @@
    ]
   },
   {
+   "id": "c6cf30f2d3b26f13",
+   "title": "ReliMVTON: Multi-View Virtual Try-On via Target-Conditioned View Reliability",
+   "url": "http://arxiv.org/abs/2612.23853v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-15T06:37:04+00:00",
+   "summary": "Recent diffusion-based virtual try-on methods have made rapid progress, yet they still rely on restrictive garment inputs: a single frontal image or, at most, a predefined front-back pair. These settings fall short in realistic multi-view scenarios, where garment views can be…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-22T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Quyen Nguyen Duc",
+     "Phuong Dam",
+     "Minh Son Hoang"
+    ]
+   }
+  },
+  {
    "id": "49e00fda66498fa9",
    "title": "USA Fencing is courting luxury brands ahead of the 2028 Olympics",
    "url": "https://www.glossy.co/fashion/usa-fencing-luxury-brands-2028-olympics",
@@ -2918,6 +3085,45 @@
    ]
   },
   {
+   "id": "54b2272cc97a0218",
+   "title": "TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video",
+   "url": "http://arxiv.org/abs/2612.16588v2",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T11:43:50+00:00",
+   "summary": "Judging a garment means seeing it on a moving person from every side. Current virtual try-on (VTON) delivers only part of this: video VTON is tied to the camera that filmed the person, multi-view VTON is frozen in time, and chaining the two lets the errors of the first stage…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-22T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xiangyu Sai",
+     "Loc-Phat Truong",
+     "Hugo Bertiche"
+    ]
+   }
+  },
+  {
    "id": "ddfcc40149fd40c3",
    "title": "Inside Westfield Century City’s bid to win holiday in Los Angeles",
    "url": "https://www.glossy.co/shop/inside-westfield-century-citys-bid-to-win-holiday-in-los-angeles",
@@ -2939,18 +3145,271 @@
      "retrieved_at": "2026-12-22T00:07:26+00:00"
     }
    ]
+  },
+  {
+   "id": "75cea33242290678",
+   "title": "Morph-VTON: Morphology-aware Virtual Try-on for Individualized Garment Adaptation",
+   "url": "http://arxiv.org/abs/2612.14561v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-09T08:33:48+00:00",
+   "summary": "The same garment can drape differently on wearers of similar height and weight because their body proportions and local contours vary. We propose Morph-VTON, a diffusion-based framework for individualized garment adaptation that uses 3D body geometry estimated from a single…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Tongze Wang",
+     "Jing Zhang"
+    ]
+   }
+  },
+  {
+   "id": "1714a1d6d3873646",
+   "title": "WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On",
+   "url": "http://arxiv.org/abs/2612.13700v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-08T18:59:55+00:00",
+   "summary": "Beyond low latency and high-fidelity garment rendering, a streaming virtual try-on framework also requires modeling user-garment interaction (e.g., jacket opening, hood lifting) to better reflect how people try on clothes in practice. In this work, we present WearAct, a…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Mengting Chen",
+     "Zuan Gao",
+     "Taihang Hu"
+    ]
+   }
+  },
+  {
+   "id": "4bcfd81c70b25306",
+   "title": "SFD: Scoring Fidelity to Detail in Modern VTONs",
+   "url": "http://arxiv.org/abs/2612.08249v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-04T19:49:38+00:00",
+   "summary": "Evaluating virtual try-on (VTON) is hard, because an evaluation must tell whether the garment in the ground truth is exactly the same garment as in the VTON image. SSIM and PSNR capture sharp local edges but regard changes in drape or lighting as errors. Perceptual metrics like…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Link Shao",
+     "David Forsyth"
+    ]
+   }
+  },
+  {
+   "id": "134837441504ac3e",
+   "title": "FashionDraft: Resolving Structural Ambiguity in Text-To-Image Fashion Generation",
+   "url": "http://arxiv.org/abs/2612.05373v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-03T09:54:52+00:00",
+   "summary": "Text prompts effectively specify semantic garment attributes such as category, fabric and style, yet remain inherently ambiguous with respect to spatial structure, silhouette and human pose which are key factors for photo realistic fashion image synthesis. In professional…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Santhosh V",
+     "Arushi Jain",
+     "Shubham Paliwal"
+    ]
+   }
+  },
+  {
+   "id": "6f26821247de8c47",
+   "title": "Improving and Inspecting Cross-View Consistency in Design-Print Virtual Try-On with a General-Purpose Image Generation API",
+   "url": "http://arxiv.org/abs/2611.39650v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-29T13:09:51+00:00",
+   "summary": "Given a print design and a photograph of a person, a general-purpose image generation API can render try-on images of a specified garment, angle and environment without training. Views generated independently, however, show different garments (length, neckline, cuffs, print…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xinxiao Li",
+     "Eisei Nakahara"
+    ]
+   }
+  },
+  {
+   "id": "fb55758c42e6c169",
+   "title": "TERZI: Three-dimensional Garment Generation and Retargeting via Optimization-free Inference",
+   "url": "http://arxiv.org/abs/2611.38028v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-24T14:17:23+00:00",
+   "summary": "Virtual try-on, animation and garment retargeting need clothing as an independent asset, yet single-image methods either fuse body and clothing into one surface or recover garments through per-subject optimization taking 10--46 minutes per image followed by post-hoc collision…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Emirhan Bilgic",
+     "Riza Alp Guler"
+    ]
+   }
+  },
+  {
+   "id": "522818f33ab48ff3",
+   "title": "AvatarAnyone: Agentic Reconstruction of Mesh-Based Layered Avatars from YouTube Video",
+   "url": "http://arxiv.org/abs/2611.30777v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-11-23T14:44:23+00:00",
+   "summary": "We introduce AvatarAnyone, a method for reconstructing avatars from casual YouTube videos as layered meshes, with each garment and footwear as a separate mesh layered on top of the body mesh. In such videos, people differ in garment classes, clothing types, and layers, and each…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Aymen Mir",
+     "Peter Wonka",
+     "Stefanos Zafeiriou"
+    ]
+   }
   }
  ],
  "sources": [
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 0,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17125,
-   "runs": 2,
-   "items_run": 0
+   "error": "",
+   "elapsed_ms": 15241,
+   "runs": 3,
+   "items_run": 10
   },
   {
    "id": "arxiv_video",
@@ -2958,9 +3417,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2122,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 15819,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -2968,9 +3427,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2746,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2215,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -2978,9 +3437,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1532,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1472,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -2988,9 +3447,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7017,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6977,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -2998,9 +3457,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1081,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1064,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3008,9 +3467,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1321,
-   "runs": 2,
-   "items_run": 38
+   "elapsed_ms": 1460,
+   "runs": 3,
+   "items_run": 57
   },
   {
    "id": "retaildive",
@@ -3018,9 +3477,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1104,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1095,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3028,31 +3487,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1086,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1064,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 100,
+  "items": 113,
   "by_topic": {
    "tooling": 18,
-   "fashion": 14,
+   "fashion": 17,
+   "research": 16,
    "ai-video": 9,
    "retail": 9,
-   "research": 7,
    "beauty": 1,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 65,
-   "paper": 15,
+   "news": 66,
+   "paper": 27,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 100,
+  "duplicates_in_run": 97,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-22T01:07:08+00:00",
+ "updated_at": "2026-12-22T02:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
