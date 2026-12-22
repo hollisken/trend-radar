@@ -3,6 +3,29 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "dc33a65eebde80dd",
+   "title": "A Few Good Kids To Release Its Nike Air Force 1 ’01 “Gorge Green” Collab This Boxing Day",
+   "url": "https://hypebeast.com/2026/12/a-few-good-kids-nike-air-force-1-01-gorge-green-university-gold-black-jj9852-300-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T03:30:15+00:00",
+   "summary": "Name: A Few Good Kids x Nike Air Force 1 ’01 “Gorge Green”Colorway: Gorge Green/University Gold-BlackSKU: JJ9852-300MSRP: $150 USDRelease Date: December 26Where to Buy: NikeA Few Good Kids, the Chinese streetwear label founded by Higher Brothers’ Ma Siwei and fellow rapper Zhang…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T04:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T04:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "e1e104bfbff1347f",
    "title": "Nike Cuts Ties With Lifetime Athlete Kevin Durant Over Rival Futures Basketball League",
    "url": "https://hypebeast.com/2026/12/nike-cuts-ties-with-lifetime-athlete-kevin-durant-over-rival-futures-basketball-league",
@@ -719,6 +742,45 @@
    ]
   },
   {
+   "id": "a0102f477ba00bf5",
+   "title": "SwiftFreighterDeem/Uncensored-AI-Porn-Generation",
+   "url": "https://github.com/SwiftFreighterDeem/Uncensored-AI-Porn-Generation",
+   "publisher": "SwiftFreighterDeem",
+   "kind": "repo",
+   "published_at": "2026-12-21T14:51:58+00:00",
+   "summary": "Open-source AI platform for generating adult-oriented images and videos with customizable models and local generation support.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-22T04:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T04:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": null,
+    "topics": [
+     "ai-image-generator-free",
+     "ai-no-restrictions",
+     "free-video-generator",
+     "gpt-uncensored",
+     "nomi-ai"
+    ]
+   }
+  },
+  {
    "id": "0c324ab6e0abee1d",
    "title": "Tiger Woods and Rory McIlroy’s TMRW Sports Hits a $1.2 Billion Valuation",
    "url": "https://hypebeast.com/2026/12/tiger-woods-rory-mcilroy-tmrw-sports-1-2-billion-valuation-tgl-premier-flag",
@@ -1223,6 +1285,80 @@
     "stars": 3,
     "language": "Python",
     "topics": []
+   }
+  },
+  {
+   "id": "5d88058feac2209f",
+   "title": "GEMS: Geometry-Enhanced Modeling and Sampling for HOI Video Generation",
+   "url": "http://arxiv.org/abs/2612.32805v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-20T03:47:39+00:00",
+   "summary": "Generating physically plausible hand-object interaction (HOI) videos is important for embodied applications, yet remains challenging when hands and objects undergo sustained contact, motion, and occlusion. Such interactions call for a holistic understanding of the physical…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T04:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T04:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhongyi Cai",
+     "Zhanbo Huang",
+     "Yu Kong"
+    ]
+   }
+  },
+  {
+   "id": "4a882c667e5f1e29",
+   "title": "Act by Drawing: Robot Actions as Pixels for World Action Models",
+   "url": "http://arxiv.org/abs/2612.32223v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-19T14:35:19+00:00",
+   "summary": "Existing World Action Models (WAMs) adapt pretrained video generators to robot control by attaching separate action modules or action tokens during embodied post-training. Because low-level states and actions lie outside the pixel space, these designs break modality consistency…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T04:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T04:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Runzhong Huang",
+     "Jiayi Su",
+     "Xiaoqian Cheng"
+    ]
    }
   },
   {
@@ -3407,9 +3543,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2080,
-   "runs": 4,
-   "items_run": 20
+   "elapsed_ms": 2581,
+   "runs": 5,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3417,9 +3553,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3476,
-   "runs": 4,
-   "items_run": 60
+   "elapsed_ms": 3369,
+   "runs": 5,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3427,9 +3563,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2099,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2235,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3437,9 +3573,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1531,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1464,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3447,9 +3583,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6865,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 7016,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3457,9 +3593,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1059,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3467,9 +3603,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1276,
-   "runs": 4,
-   "items_run": 76
+   "elapsed_ms": 1404,
+   "runs": 5,
+   "items_run": 95
   },
   {
    "id": "retaildive",
@@ -3477,9 +3613,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1063,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3487,31 +3623,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1043,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 113,
+  "items": 117,
   "by_topic": {
-   "tooling": 18,
+   "tooling": 19,
    "fashion": 17,
-   "research": 16,
-   "ai-video": 9,
+   "research": 17,
+   "ai-video": 10,
    "retail": 9,
    "beauty": 1,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 66,
-   "paper": 27,
-   "repo": 20
+   "news": 67,
+   "paper": 29,
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 106,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-22T03:07:08+00:00",
+ "updated_at": "2026-12-22T04:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
