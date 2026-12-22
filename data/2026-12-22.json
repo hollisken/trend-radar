@@ -3,6 +3,80 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "19a2914c2e39e23e",
+   "title": "Hiroki Nakamura Wants Every Day to Feel Like Sunday for visvim SS27",
+   "url": "https://hypebeast.com/2026/12/visvim-wmv-spring-summer-2027-everyday-is-sunday-collection-release-date",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T08:01:38+00:00",
+   "summary": "Summary visvim and WMV will launch their Spring/Summer 2027 collections worldwide on January 9Hiroki Nakamura drew on the feeling of losing track of time doing something he loves for “Dissertation on Everyday is Sunday”The collection includes a distressed wool and linen check…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-22T09:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T09:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ab38af4c22dfc6c5",
+   "title": "Davido Announces a Joint Album With Lil Baby for 2027",
+   "url": "https://hypebeast.com/2026/12/davido-lil-baby-joint-album-2027-lagos-announcement",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T08:01:29+00:00",
+   "summary": "Davido and Lil Baby had a decision to make onstage in Lagos: play another song or tell the crowd what they’d been working on. Davido broke the news that the two have a joint album “coming out next year.”The Nigerian singer made the announcement during Lil Baby’s set at Flytime…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T09:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T09:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e5c5c3d23f933bc0",
+   "title": "HOKA Doubles Down on Maximalist Cushioning With the Bondi 10",
+   "url": "https://hypebeast.com/2026/12/hoka-bondi-10-1181350-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T07:59:26+00:00",
+   "summary": "Name: Hoka Bondi 10MSRP: $180 USDRelease Date: January 14, 2027Where to Buy: HokaHOKA is celebrating a major milestone for its flagship road runner with the debut of the Bondi 10. Known for its voluminous sole and plush ride, the tenth-generation sneaker preserves its signature…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T09:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T09:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "92cd8d5b6486e54e",
    "title": "Here's Your First Look at the FIDAN NOVRUZOVA x adidas Originals \"STAN SMITH LO PRO\"",
    "url": "https://hypebeast.com/2026/12/fidan-novruzova-adidas-originals-stan-smith-lo-pro-release-info",
@@ -815,6 +889,84 @@
    ]
   },
   {
+   "id": "368cdc3ab1744637",
+   "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+   "url": "http://arxiv.org/abs/2612.35525v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T18:59:53+00:00",
+   "summary": "Causal world models enable interactive video generation under camera and action control, yet their Diffusion Transformer (DiT) backbones incur prohibitive memory footprints and strict latency bottlenecks. While weight-activation quantization effectively alleviates both costs in…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-22T09:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T09:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yufeng Yuan",
+     "Shuaiting Li",
+     "Jiahao Wang"
+    ]
+   }
+  },
+  {
+   "id": "08e7d7020dead036",
+   "title": "States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+   "url": "http://arxiv.org/abs/2612.35523v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T18:59:51+00:00",
+   "summary": "Video representations learned by vision foundation models encode scene semantics and dynamics as spatiotemporal world states beyond pixel appearance. While representation autoencoders have shown promise for image generation, representation-space video generation remains largely…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T09:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T09:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Tianxing Wu",
+     "Yuanzheng Ci",
+     "Kaixin Ding"
+    ]
+   }
+  },
+  {
    "id": "33862c53eed0d455",
    "title": "Nike Will Ring in the New Year With a Small Litter of Dalmatian Print Air Max 95s",
    "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-max-95-dalmatian-pack-release-date-1239508434",
@@ -836,6 +988,45 @@
      "retrieved_at": "2026-12-22T00:07:26+00:00"
     }
    ]
+  },
+  {
+   "id": "bad182740c64675d",
+   "title": "GenDynA: Generating 4D Surface Dynamics for Static Avatars from Video Diffusion Priors",
+   "url": "http://arxiv.org/abs/2612.35497v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T18:55:35+00:00",
+   "summary": "Creating photorealistic animatable avatars with natural clothing dynamics typically requires calibrated multi-view studio capture of the subject performing diverse motions, which severely limits their large-scale deployment.Recent generalizable avatar creation and monocular…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T09:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T09:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Heming Zhu",
+     "Jianchun Chen",
+     "Daoye Wang"
+    ]
+   }
   },
   {
    "id": "3bea1fc85a49d32f",
@@ -933,6 +1124,45 @@
      "retrieved_at": "2026-12-22T00:07:26+00:00"
     }
    ]
+  },
+  {
+   "id": "7799a4bcbcdd2b7c",
+   "title": "View4D: Synchronized Multi-View Video Generation in the Open World",
+   "url": "http://arxiv.org/abs/2612.35197v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T16:52:58+00:00",
+   "summary": "We present View4D, a generative method that synthesizes synchronized multi-view videos with moving cameras from a single input video. Video generation models have recently evolved toward the new paradigm of world models, yet they typically generate scenes along a single camera…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T09:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T09:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yunzhi Yan",
+     "Zhen Xu",
+     "Haotong Lin"
+    ]
+   }
   },
   {
    "id": "2b1d2ecda4493d25",
@@ -1248,6 +1478,41 @@
      "free-video-generator",
      "gpt-uncensored",
      "nomi-ai"
+    ]
+   }
+  },
+  {
+   "id": "4231bd29c64ac5d3",
+   "title": "Fewer Tokens, Fewer Layers: Efficient Vision Token Pruning and On-Policy Distillation to Accelerate VLMs",
+   "url": "http://arxiv.org/abs/2612.34850v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T14:10:28+00:00",
+   "summary": "Vision-language models (VLMs) have achieved remarkable progress. However, processing high-resolution images and long videos generates a massive number of vision tokens, creating a severe inference bottleneck due to the quadratic complexity of attention mechanisms. Previous…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T09:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T09:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Shuai Wang",
+     "Shitong Shao",
+     "Qi Xuan"
     ]
    }
   },
@@ -4557,9 +4822,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2096,
-   "runs": 9,
-   "items_run": 60
+   "elapsed_ms": 2579,
+   "runs": 10,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -4567,9 +4832,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3536,
-   "runs": 9,
-   "items_run": 120
+   "elapsed_ms": 3577,
+   "runs": 10,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -4577,9 +4842,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2229,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2110,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
@@ -4587,9 +4852,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1505,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1927,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -4597,9 +4862,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7066,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 6617,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -4607,9 +4872,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1699,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1063,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -4617,9 +4882,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1422,
-   "runs": 9,
-   "items_run": 171
+   "elapsed_ms": 1415,
+   "runs": 10,
+   "items_run": 190
   },
   {
    "id": "retaildive",
@@ -4627,9 +4892,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1066,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1113,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -4637,31 +4902,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1043,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1064,
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 148,
+  "items": 156,
   "by_topic": {
-   "research": 24,
-   "fashion": 20,
+   "research": 26,
+   "fashion": 21,
+   "ai-video": 20,
    "tooling": 20,
-   "ai-video": 17,
    "retail": 11,
    "beauty": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 84,
-   "paper": 43,
+   "news": 87,
+   "paper": 48,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 105,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-22T08:07:11+00:00",
+ "updated_at": "2026-12-22T09:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
