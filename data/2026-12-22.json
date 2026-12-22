@@ -3,6 +3,85 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "99daee45eec62818",
+   "title": "Op-Ed: The Fabric of Well-Being—Why the Apparel Sector in India Must Shift from Speed to Dignity",
+   "url": "https://wwd.com/sourcing-journal/industry-news/op-ed-the-fabric-of-well-beinng-apparel-sector-india-speed-to-dignity-1239504170",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T15:00:00+00:00",
+   "summary": "Worker well-being is a core driver of profitability, not simply a “nice to have,” and businesses must view a healthy workplace as a baseline requirement.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T15:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T15:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c6aa4bbdcb99920d",
+   "title": "The Backroom: Looking at retail’s big picture in 2027 with Doug Stephens",
+   "url": "https://www.retaildive.com/news/podcast-the-backroom-doug-stephens-2026-consumers-retailers-reflection/886341",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-22T14:31:00+00:00",
+   "summary": "The retail strategy consultant talks about why caring about more than just shareholders is good for business — and society at large.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-22T15:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T15:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2c09662a5ec50597",
+   "title": "‘The Legend of Zelda’ Reveals Ganondorf in Its First Live-Action Trailer",
+   "url": "https://hypebeast.com/2026/12/the-legend-of-zelda-live-action-movie-first-trailer-ganondorf-cast-release-date",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T14:13:44+00:00",
+   "summary": "Summary Nintendo debuted the first live-action “The Legend of Zelda” trailerUli Latukefu plays Ganondorf opposite Bo Bragason’s Zelda and Benjamin Evan Ainsworth’s LinkUS and UK theaters get the film on April 30, 2027 Nintendo has revealed Uli Latukefu as Ganondorf in the first…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T15:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T15:07:13+00:00"
+    }
+   ]
+  },
+  {
    "id": "f50daf8f257ed8c3",
    "title": "How Target is tailoring its holiday ads to reach last-minute shoppers",
    "url": "https://www.retaildive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886328",
@@ -5523,9 +5602,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 16683,
-   "runs": 14,
-   "items_run": 110
+   "elapsed_ms": 2090,
+   "runs": 15,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
@@ -5533,9 +5612,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 15234,
-   "runs": 14,
-   "items_run": 195
+   "elapsed_ms": 3476,
+   "runs": 15,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -5543,9 +5622,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2094,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2098,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -5553,9 +5632,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1574,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1655,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -5563,9 +5642,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7051,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 8289,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -5574,8 +5653,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1056,
-   "runs": 14,
-   "items_run": 280
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -5583,9 +5662,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1697,
-   "runs": 14,
-   "items_run": 270
+   "elapsed_ms": 1478,
+   "runs": 15,
+   "items_run": 289
   },
   {
    "id": "retaildive",
@@ -5593,9 +5672,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1091,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1070,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -5603,31 +5682,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1047,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1049,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 182,
+  "items": 185,
   "by_topic": {
-   "fashion": 26,
+   "fashion": 27,
    "research": 26,
    "tooling": 24,
    "ai-video": 20,
-   "retail": 15,
+   "retail": 16,
    "beauty": 7,
    "sustainability": 3
   },
   "by_kind": {
-   "news": 110,
+   "news": 113,
    "paper": 48,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 103,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-22T14:07:18+00:00",
+ "updated_at": "2026-12-22T15:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
