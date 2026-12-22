@@ -3,6 +3,191 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "d753089f2827c2c5",
+   "title": "What’s Next for Kevin Durant After Sudden Nike Split?",
+   "url": "https://wwd.com/footwear-news/sneaker-news/kevin-durant-new-deal-prospects-post-nike-1239509612",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-22T18:05:05+00:00",
+   "summary": "Durant is an all-time great, but is it worth signing a player past his best days when basketball shoes are no longer as relevant as in the past?",
+   "topics": [],
+   "retrieved_at": "2026-12-22T18:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T18:07:13+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T18:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5c137559b00cc65a",
+   "title": "Rihanna and A$AP Rocky Put Their Own Spin on Holiday Party Dressing With Vintage Mugler and Chanel",
+   "url": "https://wwd.com/pop-culture/celebrity-news/rihanna-asap-rocky-mugler-chanel-awge-holiday-party-1239509858",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T18:00:41+00:00",
+   "summary": "The couple coordinated in black tailoring, with Rihanna adding a festive touch courtesy of Jonathan Anderson’s Dior.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T18:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T18:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b1d3105ec3027def",
+   "title": "Franca Sozzani’s Legacy Honored With Milan Garden Naming",
+   "url": "https://wwd.com/eye/people/franca-sozzani-triennale-milan-garden-pierpaolo-piccioli-1239509608",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T17:54:55+00:00",
+   "summary": "Pierpaolo Piccioli gave a poignant speech at the ceremony, which saw the gardens outside Triennale Milano named after the late Vogue Italia editor in chief.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T18:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T18:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1a5713bc641c892d",
+   "title": "Mastercard, Adobe Bullish on Holiday Sales Trends",
+   "url": "https://wwd.com/business-news/retail/mastercard-adobe-issue-positive-holiday-sales-reports-1239509443",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T17:44:32+00:00",
+   "summary": "Sales during the November to December stretch suggest that decent levels of consumer spending should continue into next year.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-22T18:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T18:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9aac9cff135fc3f4",
+   "title": "Signet Jewelers’ chief operating, financial officer to exit",
+   "url": "https://www.retaildive.com/news/signet-jewelers-chief-operating-financial-officer-to-exit/886569",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-22T17:15:00+00:00",
+   "summary": "Joan Hilson will leave the company in March. Meanwhile, the company reaffirmed its fiscal 2027 guidance.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T18:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T18:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cea2abf95a866e5c",
+   "title": "Amazon finds an outside shopping bot it can live with",
+   "url": "https://www.retaildive.com/news/amazon-ai-agent-instinct-shopping-bot-partnership/886546",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-22T17:08:00+00:00",
+   "summary": "In a surprise move, the e-commerce giant has partnered with AI agent platform Instinct, though customers have to check out via Alexa for Shopping.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T18:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T18:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "91a4778261af9afb",
+   "title": "JD Sports Opens 50th NYC Area Store as It Continues to Focus on the U.S.",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/jd-sports-queens-center-mall-store-expansion-details-1239509840",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-22T17:03:18+00:00",
+   "summary": "The new 8,000 square-foot store is located inside the Queens Center Mall in Elmhurst, N.Y.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-22T18:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T18:07:13+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T18:07:13+00:00"
+    }
+   ]
+  },
+  {
    "id": "f4a0090fba215fd1",
    "title": "Nike ends partnership with Kevin Durant, 3 years after signing lifetime deal",
    "url": "https://www.retaildive.com/news/nike-kevin-durant-end-partnership-lifetime-deal/886572",
@@ -5907,9 +6092,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2632,
-   "runs": 17,
-   "items_run": 130
+   "elapsed_ms": 2424,
+   "runs": 18,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -5917,9 +6102,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2935,
-   "runs": 17,
-   "items_run": 240
+   "elapsed_ms": 3513,
+   "runs": 18,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -5927,9 +6112,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2798,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2622,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -5937,9 +6122,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1569,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1528,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -5947,9 +6132,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7065,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 6988,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -5957,9 +6142,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1056,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -5967,9 +6152,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1429,
-   "runs": 17,
-   "items_run": 327
+   "elapsed_ms": 1574,
+   "runs": 18,
+   "items_run": 346
   },
   {
    "id": "retaildive",
@@ -5978,8 +6163,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1068,
-   "runs": 17,
-   "items_run": 170
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -5987,31 +6172,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2893,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 197,
+  "items": 204,
   "by_topic": {
    "fashion": 30,
    "research": 26,
    "tooling": 24,
    "ai-video": 20,
-   "retail": 16,
+   "retail": 18,
    "beauty": 7,
    "sustainability": 3
   },
   "by_kind": {
-   "news": 125,
+   "news": 132,
    "paper": 48,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 106,
+  "duplicates_in_run": 103,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-22T17:07:12+00:00",
+ "updated_at": "2026-12-22T18:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
