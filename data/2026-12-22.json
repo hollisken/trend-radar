@@ -3,6 +3,110 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "827690444c57da8a",
+   "title": "Where to Watch ‘Holiday Ever After: A Disney World Wish Come True’ Extended Version Streaming Online",
+   "url": "https://wwd.com/shop/shop-home/watch-holiday-ever-after-disney-world-wish-come-true-online-1239467704",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T19:50:04+00:00",
+   "summary": "The new Christmas film chronicles a surprise reunion -- and unlikely romance -- that blossoms at the Most Magical Place on Earth.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T20:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "473bdf2b807fa6e7",
+   "title": "Andrés Valencia Brings 'Knockout in Color' to Museo Jumex",
+   "url": "https://hypebeast.com/2026/12/andres-valencia-brings-knockout-in-color-to-museo-jumex",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T19:23:05+00:00",
+   "summary": "Summary Andrés Valencia’s ‘Knockout in Color’ showcases paintings, drawings, sculptures and stop-motion animations informed by art history, boxing, popular culture and his Mexican heritage.Curated by Simon Watson, the exhibition runs from February 20 to March 14, 2027, at Museo…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T20:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c27c8914e6a88b54",
+   "title": "Quick Takes From the Pre-Fall 2027 Luxury and Alternative Collections",
+   "url": "https://wwd.com/fashion-news/shows-reviews/pre-fall-2027-luxury-alternative-collections-1239477002",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T19:14:48+00:00",
+   "summary": "From statement-making vacationwear to more minimal jackets and knits, this season offered everything on the spectrum.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-22T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T20:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "004216b9ba3602a1",
+   "title": "Timberland’s Hyper-Limited ‘Sonic the Hedgehog’ 6-Inch Boot Collaboration Is Back — and This Time They Made More Pairs",
+   "url": "https://wwd.com/footwear-news/sneaker-news/sonic-the-hedgehog-timberland-premium-6-inch-waterproof-boot-tb0a5rnw05j-1239510203",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-22T19:10:29+00:00",
+   "summary": "In celebration of the iconic video game franchise's 35th anniversary.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T20:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T20:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "a87215136f755265",
    "title": "Amid Turmoil, Italy’s Natuzzi Targets a 45 Percent Rise in Net Sales Between 2027 and 2031",
    "url": "https://wwd.com/home-design/furniture/natuzzi-2027-2031-sales-growth-plan-restructuring-1239509650",
@@ -6196,9 +6300,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2147,
-   "runs": 19,
-   "items_run": 150
+   "elapsed_ms": 2399,
+   "runs": 20,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -6206,9 +6310,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3491,
-   "runs": 19,
-   "items_run": 270
+   "elapsed_ms": 3713,
+   "runs": 20,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -6216,9 +6320,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2677,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2653,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -6226,9 +6330,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1576,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1596,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -6236,9 +6340,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7461,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 7168,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -6246,9 +6350,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1093,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1051,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -6256,9 +6360,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1447,
-   "runs": 19,
-   "items_run": 365
+   "elapsed_ms": 1687,
+   "runs": 20,
+   "items_run": 384
   },
   {
    "id": "retaildive",
@@ -6266,9 +6370,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1106,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1077,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -6276,15 +6380,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1091,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1074,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 208,
+  "items": 212,
   "by_topic": {
-   "fashion": 30,
+   "fashion": 31,
    "research": 26,
    "tooling": 24,
    "ai-video": 20,
@@ -6293,7 +6397,7 @@
    "sustainability": 3
   },
   "by_kind": {
-   "news": 136,
+   "news": 140,
    "paper": 48,
    "repo": 24
   },
@@ -6301,6 +6405,6 @@
   "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-22T19:07:08+00:00",
+ "updated_at": "2026-12-22T20:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
