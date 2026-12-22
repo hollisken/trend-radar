@@ -3,6 +3,29 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "4a08717aaf221135",
+   "title": "Stanley Kubrick's Stenciled Director's Chair Leads Bonhams' First Kubrick Archive Sale",
+   "url": "https://hypebeast.com/2026/12/stanley-kubricks-directors-chair-bonhams-auction-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T06:56:43+00:00",
+   "summary": "Summary Bonhams is auctioning Stanley Kubrick’s 1980s director’s chair, estimated at £8,000 - £12,000 GBP (approx. $10,200 - $15,300 USD).The folding chair features custom script boxes and Full Metal Jacket provenance.Live bidding begins February 3, 2027, after a London…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T07:07:13+00:00"
+    }
+   ]
+  },
+  {
    "id": "f414b29777c92dc3",
    "title": "The Best Red Carpet Beauty Moments of 2026: Madonna, Chase Infiniti, Lady Gaga and More",
    "url": "https://wwd.com/beauty-industry-news/beauty-features/best-red-carpet-beauty-moments-of-2026-1239498077",
@@ -1219,6 +1242,45 @@
    ]
   },
   {
+   "id": "07c4305571519891",
+   "title": "Attention Meets Artifacts: Bi-level Temporal Re-Alignment for AIGV Detection",
+   "url": "http://arxiv.org/abs/2612.34654v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T12:25:12+00:00",
+   "summary": "Recent advances in video generation have raised growing security concerns, making AI-generated video (AIGV) detection increasingly essential. Existing methods predominantly rely on Multi-modal Large Language Models (MLLMs), but overlook the discrepancies among samples produced…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-22T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Mingyi Zhu",
+     "Jiamu Sun",
+     "Ke-Yue Zhang"
+    ]
+   }
+  },
+  {
    "id": "31aaef26f3e659d0",
    "title": "Oakley and Palace Skateboards Suit Up for the Mountain in Custom Camo",
    "url": "https://hypebeast.com/2026/12/oakley-palace-skateboards-holiday-2026-collaboration-collection-release-info",
@@ -1296,6 +1358,45 @@
      "retrieved_at": "2026-12-22T00:07:26+00:00"
     }
    ]
+  },
+  {
+   "id": "a96ff1be8f0594e6",
+   "title": "PixWorld4D: Unified Video Generation and 4D Reconstruction through Gaussian Transport",
+   "url": "http://arxiv.org/abs/2612.34562v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T11:25:53+00:00",
+   "summary": "Video generation and 4D Gaussian reconstruction provide complementary capabilities for modeling dynamic worlds: the former offers strong temporal priors but lacks explicit geometry and cross-view consistency, while the latter recovers a structured, renderable scene but struggles…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Minchao Jiang",
+     "Yuechuan Pu",
+     "Hao Li"
+    ]
+   }
   },
   {
    "id": "2f43432451c7ba3d",
@@ -1501,6 +1602,275 @@
    }
   },
   {
+   "id": "8443bad9b9d82de8",
+   "title": "ViGen: Learning to Navigate Generated Video Trajectories for Dynamic Image Editing",
+   "url": "http://arxiv.org/abs/2612.34284v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T08:31:53+00:00",
+   "summary": "Instruction-guided image editing remains difficult when an instruction describes a process and correctness depends on its completion stage, such as an action milestone, pose transition, camera motion, or staged semantic change. We call this setting dynamic editing and introduce…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Lihui Luo",
+     "Joongwon Chae",
+     "Zichen Liang"
+    ]
+   }
+  },
+  {
+   "id": "b1dd8643ec266ac2",
+   "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+   "url": "http://arxiv.org/abs/2612.34255v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T08:11:29+00:00",
+   "summary": "Visual generative models based on diffusion or flow matching produce high-fidelity images and videos by aligning prompts with visual content in learned latent spaces. These spaces are opaque: when generation or editing fails, the error is difficult to trace directly to its…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-22T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Lai Wei",
+     "Yatai Li",
+     "Junhao Zhou"
+    ]
+   }
+  },
+  {
+   "id": "33d332cf37613bd1",
+   "title": "DemoChain: Decoupled Motion-Chain for Multi-Action Video Generation",
+   "url": "http://arxiv.org/abs/2612.34196v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T07:28:51+00:00",
+   "summary": "Multi-action human video generation aims to produce a video where a character performs a coherent sequence of multiple actions from reference images and textual prompts. Existing Image-to-Video (I2V) models often fail to produce complete, logically ordered motions due to…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xuehan Hou",
+     "Hongyu Zhang",
+     "Ailing Zhang"
+    ]
+   }
+  },
+  {
+   "id": "1420761b616e4bb6",
+   "title": "Motion Planning Before Pixel Synthesis in Image-to-Video Generation",
+   "url": "http://arxiv.org/abs/2612.34189v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T07:23:22+00:00",
+   "summary": "Video diffusion models can render strikingly realistic collisions yet send objects flying, make them vanish, or stop a collision chain early. Existing methods guide denoising with physical supervision or supply external motion controls. We identify motion-state leakage as a…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Qingran Cai",
+     "Huaiyu Wu",
+     "Shaobo Cui"
+    ]
+   }
+  },
+  {
+   "id": "7ddf5e603d6abc40",
+   "title": "WorldState: Scalable Implicit Memory for Interactive Video World Models",
+   "url": "http://arxiv.org/abs/2612.34122v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T06:30:26+00:00",
+   "summary": "Interactive video world models generate videos conditioned on user inputs and camera movements. Long-horizon interaction requires these models to preserve previously generated environments and recover historically consistent content during spatial revisits. Explicit memories…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Wenbo Nie",
+     "Xuanyang Zhang",
+     "Lehan He"
+    ]
+   }
+  },
+  {
+   "id": "b7f31825de4a597c",
+   "title": "Distilling World Understanding from Video Generators for Robot Control",
+   "url": "http://arxiv.org/abs/2612.34092v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T06:07:58+00:00",
+   "summary": "Video generation models have shown promising results in robot control through future scene generation supported by their implicit understanding of the physical world. However, generating realistic textures does not guarantee an accurate representation of physical properties such…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-22T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhijing Cheng",
+     "Xuancheng Zhang",
+     "Jizhe Wang"
+    ]
+   }
+  },
+  {
+   "id": "6ae3be924a67c6ad",
+   "title": "DragAV: Motion-Controllable Joint Audio-Video Generation",
+   "url": "http://arxiv.org/abs/2612.34078v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T05:52:06+00:00",
+   "summary": "We present DragAV, a motion-control framework for joint audio-video generation. Existing motion conditions are aligned only with the video tokens, so in a joint model the audio is constrained only indirectly and its sound timing is often inconsistent with the specified motion…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-22T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Guangzhao Li",
+     "Jiaming Wang",
+     "Huayu Zheng"
+    ]
+   }
+  },
+  {
    "id": "b614a4e2fb46b31c",
    "title": "How Von Dutch’s new owners took the brand from $25 million to $350 million in 2 years",
    "url": "https://www.glossy.co/fashion/how-von-dutchs-new-owners-have-taken-the-brand-from-25-million-to-350-million-in-2-years",
@@ -1550,6 +1920,160 @@
      "retrieved_at": "2026-12-22T00:07:26+00:00"
     }
    ]
+  },
+  {
+   "id": "4d3a8826e2bd8f9d",
+   "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
+   "url": "http://arxiv.org/abs/2612.34022v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T04:52:38+00:00",
+   "summary": "Video generative models hold great promise as visual world models for embodied agents. However, their predictions rely largely on appearance priors from pre-training (e.g., how brittle an object looks in a static image), rather than on the agent's visual experience with the…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zitian Tang",
+     "Jerry Xia",
+     "Yinghua Zhou"
+    ]
+   }
+  },
+  {
+   "id": "76467f5d75788a90",
+   "title": "MultiLive: On-Policy Distillation of Video and Multi-View Priors for Multi-View Video Generation",
+   "url": "http://arxiv.org/abs/2612.33958v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T04:00:42+00:00",
+   "summary": "Multi-view video generation aims to synthesize synchronized videos of the same dynamic scene from different viewpoints. Direct generation methods face a shortage of synchronized training data, while combining monocular videos and static multi-view images provides only separate…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yifan Niu",
+     "Yang-Tian Sun",
+     "Haoran Feng"
+    ]
+   }
+  },
+  {
+   "id": "01e3eb026156cee8",
+   "title": "Agentic MLLM-Centric Video Generation Operating System (Agentic Video OS): Unified Cognitive Orchestration, Composite Hidden State Trajectories, and Decoupled Projection Rendering",
+   "url": "http://arxiv.org/abs/2612.33823v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T01:40:09+00:00",
+   "summary": "Traditional text-to-video (T2V) pipelines use Multimodal Large Language Models (MLLMs) merely as external prompt expanders, distilling rich reasoning into flat 1D text strings that are re-encoded by text encoders before entering Video Diffusion Transformers (DiTs). This paper…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Qianli Chen"
+    ]
+   }
+  },
+  {
+   "id": "bdb09c09bbb8aefc",
+   "title": "CineDirector: Grounding Narrative Progression in Observation for Multi-Shot Video Generation",
+   "url": "http://arxiv.org/abs/2612.33548v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-20T18:26:41+00:00",
+   "summary": "Multi-shot video generation increasingly aims to tell a story across shots like a film scene. Recent generators keep characters and environments recognizable across cuts, but a consistent narrative also requires events to occur in order and their resulting states to persist…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-22T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Anqi Li",
+     "Junhao Du",
+     "Xinyuan Chen"
+    ]
+   }
   },
   {
    "id": "6311cbd6eb92a5a0",
@@ -3590,6 +4114,48 @@
    ]
   },
   {
+   "id": "fc97a86f2d7523bf",
+   "title": "TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video",
+   "url": "http://arxiv.org/abs/2612.16588v3",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-10T11:43:50+00:00",
+   "summary": "Judging a garment means seeing it on a moving person from every side. Current virtual try-on (VTON) delivers only part of this: video VTON is tied to the camera that filmed the person, multi-view VTON is frozen in time, and chaining the two lets the errors of the first stage…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-22T07:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_tryon",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T07:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xiangyu Sai",
+     "Loc-Phat Truong",
+     "Hugo Bertiche"
+    ]
+   },
+   "flags": [
+    "duplicate_title"
+   ]
+  },
+  {
    "id": "54b2272cc97a0218",
    "title": "TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video",
    "url": "http://arxiv.org/abs/2612.16588v2",
@@ -3909,22 +4475,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 0,
-   "error": "http_429",
-   "elapsed_ms": 2233,
-   "runs": 7,
-   "items_run": 40
+   "error": "",
+   "elapsed_ms": 2413,
+   "runs": 8,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 18336,
-   "runs": 7,
-   "items_run": 90
+   "error": "",
+   "elapsed_ms": 4655,
+   "runs": 8,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -3932,9 +4498,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2093,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2247,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -3942,9 +4508,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2015,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1556,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -3952,9 +4518,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6639,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 6961,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -3962,9 +4528,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1060,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -3972,9 +4538,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1415,
-   "runs": 7,
-   "items_run": 133
+   "elapsed_ms": 1414,
+   "runs": 8,
+   "items_run": 152
   },
   {
    "id": "retaildive",
@@ -3982,9 +4548,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1053,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -3992,31 +4558,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1044,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1040,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 130,
+  "items": 145,
   "by_topic": {
+   "research": 24,
    "tooling": 20,
    "fashion": 19,
-   "research": 17,
-   "ai-video": 10,
+   "ai-video": 17,
    "retail": 10,
    "beauty": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 80,
-   "paper": 29,
+   "news": 81,
+   "paper": 43,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 88,
-  "title_duplicates": 0
+  "duplicates_in_run": 98,
+  "title_duplicates": 1
  },
- "updated_at": "2026-12-22T06:07:10+00:00",
+ "updated_at": "2026-12-22T07:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
