@@ -1,0 +1,41 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-22T21:46:20+00:00",
+ "events": [
+  {
+   "subject": "Supreme and Dr. Martens Bring Woven Leather to the 1461 Oxford",
+   "publishers": [
+    "Footwear News",
+    "Hypebeast"
+   ],
+   "publisher_count": 2,
+   "readable_articles": 2,
+   "evidence_strength": "corroborated",
+   "same_event_confirmations": 1,
+   "sources": [
+    {
+     "publisher": "Footwear News",
+     "url": "https://wwd.com/footwear-news/sneaker-news/supreme-dr-martens-1461-woven-release-date-1239508207",
+     "title": "Supreme and Dr. Martens Bring Woven Leather to the 1461 Oxford",
+     "readable": true,
+     "note": "ok"
+    },
+    {
+     "publisher": "Hypebeast",
+     "url": "https://hypebeast.com/2026/12/supreme-dr-martens-1461-woven-leather-upper-fall-2026-release-info",
+     "title": "Supreme and Dr. Martens Rework the 1461 3-Eye Shoe With a Woven Leather Upper",
+     "readable": true,
+     "note": "ok"
+    }
+   ],
+   "checks": []
+  }
+ ],
+ "summary": {
+  "events": 1,
+  "corroborated": 1,
+  "conflicting": 0,
+  "unconfirmed": 0,
+  "unreadable": 1
+ }
+}

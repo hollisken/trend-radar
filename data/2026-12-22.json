@@ -3,6 +3,82 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "7b27857ff0193cf0",
+   "title": "Burmese Workers Win Right to Sue Tesco in London",
+   "url": "https://wwd.com/sourcing-journal/sustainability/tesco-vk-garment-lawsuit-burmese-workers-london-1239510456",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T21:29:06+00:00",
+   "summary": "A U.K. High Court ruling rejects the supermarket chain's bid to move the garment workers' labor abuse claims to Thailand.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T22:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "87ed3715d9efb1c8",
+   "title": "The Best Chanel Red Carpet Looks Throughout History",
+   "url": "https://wwd.com/pop-culture/celebrity-news/chanel-red-carpet-history-1239509442",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T21:26:17+00:00",
+   "summary": "From Coco, Karl to Matthieu Blazy, WWD style director Alex Badia breaks down the French house’s most memorable moments.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T22:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bb1edd61f75da0ea",
+   "title": "This Nike SB Dunk Low Is Inspired By Luke Skywalker’s Flight Suit and an Old Yoda Sneaker",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-sb-dunk-low-mesa-orange-luke-skywalker-release-date-1239510453",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-22T21:13:41+00:00",
+   "summary": "The same color-blocking is expected from the 2004 \"Jedi\" Dunk.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T22:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T22:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "44600454b92aeb16",
    "title": "First Look: Michael Jordan’s Original Air Jordan 3 Is Getting a New Utility Upgrade",
    "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-3-retro-utility-ix0198-001-1239510422",
@@ -6353,9 +6429,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2153,
-   "runs": 21,
-   "items_run": 170
+   "elapsed_ms": 2380,
+   "runs": 22,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -6363,9 +6439,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3466,
-   "runs": 21,
-   "items_run": 300
+   "elapsed_ms": 3565,
+   "runs": 22,
+   "items_run": 315
   },
   {
    "id": "footwearnews",
@@ -6373,9 +6449,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2653,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2700,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -6383,9 +6459,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1566,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1585,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -6393,9 +6469,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7008,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 6985,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "glossy",
@@ -6403,9 +6479,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1084,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1074,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -6413,9 +6489,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1446,
-   "runs": 21,
-   "items_run": 403
+   "elapsed_ms": 1322,
+   "runs": 22,
+   "items_run": 422
   },
   {
    "id": "retaildive",
@@ -6423,9 +6499,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1094,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -6433,13 +6509,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1082,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1069,
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 214,
+  "items": 217,
   "by_topic": {
    "fashion": 31,
    "research": 26,
@@ -6450,14 +6526,14 @@
    "sustainability": 3
   },
   "by_kind": {
-   "news": 142,
+   "news": 145,
    "paper": 48,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-22T21:07:09+00:00",
+ "updated_at": "2026-12-22T22:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
