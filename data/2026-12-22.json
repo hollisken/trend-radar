@@ -3,6 +3,141 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "9cfaef0cd5e1e0ca",
+   "title": "Visa Report: Holiday Retail Sales Up 5 Percent",
+   "url": "https://wwd.com/business-news/retail/holiday-2026-retail-sales-up-5-percent-visa-report-1239508853",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T12:00:00+00:00",
+   "summary": "Michael Brown, Visa's principal U.S. economist, spells out what's driving holiday selling.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-22T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T12:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "55004ca182e8f193",
+   "title": "Drake’s NOCTA x Nike Air Modmax Surfaces in “Volt” and “Black/Light Racer Blue”",
+   "url": "https://hypebeast.com/2026/12/nocta-nike-air-modmax-volt-light-racer-blue-iq6711-700-iq6711-001-first-look",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T11:46:57+00:00",
+   "summary": "Summary Two new colorways of Drake’s NOCTA x Nike Air Modmax have surfaced following November’s “Pink Spell” debut“Volt” carries the neon shade through the sole, while “Black/Light Racer Blue” pairs blue quilting with red Air unitsSneaker Market expects both pairs in Spring 2027…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T12:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "49e5a44340176f6f",
+   "title": "AGNI Packs ‘Kill Bill’ and ‘Perfect Blue’ Incense in VHS-Style Boxes",
+   "url": "https://hypebeast.com/2026/12/agni-kill-bill-perfect-blue-movie-incense-shibuya-parco-pop-up",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T11:46:48+00:00",
+   "summary": "Summary AGNI will release five new Movie Incense scents inspired by films including “Kill Bill,” “Perfect Blue” and “Seven Samurai”Each VHS-style box holds nine handmade incense sticksAll five scents will be available at Shibuya PARCO and online from January 3 to 12, 2027 A…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-22T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T12:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bdb0d8d3d1a7103d",
+   "title": "S.Pellegrino and Ferrari Turn the Everyday Bottle Into a Geometric Centerpiece",
+   "url": "https://hypebeast.com/2026/12/s-pellegrino-ferrari-glass-bottle-unveiling-recap",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T11:14:14+00:00",
+   "summary": "The S.Pellegrino bottle is more than a water vessel. Today, it's a ubiquitous item that brings Italian heritage to dining tables in homes, restaurants and bars. Inspired by its presence in intimate settings, the beverage brand went on to create an exclusive carved version…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-22T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T12:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "14a4065fee9d306f",
+   "title": "The Best (and Most Controversial) Watch Collaborations of 2026",
+   "url": "https://hypebeast.com/2026/12/the-best-and-most-controversial-watch-collaborations-of-2026",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T11:00:45+00:00",
+   "summary": "Over the past 12 months, the watch industry's most talked-about collaboration drew overnight queues, police cordons and heated debates over who luxury watchmaking is really for, all while pushing some of its most established names into unfamiliar territory. From the pop-art…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-22T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T12:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "5432ec7de535d495",
    "title": "Behind the Mother-Daughter Brand Alameda Turquesa Featured in Season After Season of ‘Emily in Paris’",
    "url": "https://wwd.com/footwear-news/shoe-features/alameda-turquesa-shoes-emily-in-paris-season-6-1239501275",
@@ -5079,9 +5214,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2540,
-   "runs": 12,
-   "items_run": 90
+   "elapsed_ms": 2119,
+   "runs": 13,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -5089,9 +5224,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3397,
-   "runs": 12,
-   "items_run": 165
+   "elapsed_ms": 3529,
+   "runs": 13,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -5099,9 +5234,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2164,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2329,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_tryon",
@@ -5109,9 +5244,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1581,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1547,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -5119,9 +5254,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7026,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 6951,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -5129,9 +5264,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1117,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1064,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "hypebeast",
@@ -5139,9 +5274,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1451,
-   "runs": 12,
-   "items_run": 230
+   "elapsed_ms": 1933,
+   "runs": 13,
+   "items_run": 250
   },
   {
    "id": "retaildive",
@@ -5149,9 +5284,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1095,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1098,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "wwd",
@@ -5159,31 +5294,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1083,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1081,
+   "runs": 13,
+   "items_run": 130
   }
  ],
  "stats": {
-  "items": 166,
+  "items": 171,
   "by_topic": {
    "research": 26,
-   "fashion": 23,
-   "tooling": 21,
+   "fashion": 25,
+   "tooling": 22,
    "ai-video": 20,
-   "retail": 11,
+   "retail": 12,
    "beauty": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 96,
+   "news": 101,
    "paper": 48,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-22T11:07:11+00:00",
+ "updated_at": "2026-12-22T12:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
