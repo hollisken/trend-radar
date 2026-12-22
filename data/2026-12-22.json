@@ -3,6 +3,29 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "73ba34d537452db8",
+   "title": "Nike Reportedly Weighed Ending LeBron James’ Lifetime Deal Over Rival Youth League",
+   "url": "https://hypebeast.com/2026/12/nike-lebron-james-lifetime-deal-futures-basketball-league-report",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T22:40:50+00:00",
+   "summary": "Summary Bloomberg reports that Nike considered ending its partnership with LeBron James over his investment in FuturesJames is expected to stay with Nike and withdraw his backing from the league, per ESPNFutures once offered Nike an exclusive apparel deal, according to Front…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T23:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T23:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "7b27857ff0193cf0",
    "title": "Burmese Workers Win Right to Sue Tesco in London",
    "url": "https://wwd.com/sourcing-journal/sustainability/tesco-vk-garment-lawsuit-burmese-workers-london-1239510456",
@@ -6429,9 +6452,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2380,
-   "runs": 22,
-   "items_run": 180
+   "elapsed_ms": 2089,
+   "runs": 23,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -6439,9 +6462,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3565,
-   "runs": 22,
-   "items_run": 315
+   "elapsed_ms": 3484,
+   "runs": 23,
+   "items_run": 330
   },
   {
    "id": "footwearnews",
@@ -6449,9 +6472,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2700,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 2636,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_tryon",
@@ -6459,9 +6482,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1585,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1504,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_video",
@@ -6469,9 +6492,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6985,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 7288,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "glossy",
@@ -6479,9 +6502,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 22,
-   "items_run": 440
+   "elapsed_ms": 1057,
+   "runs": 23,
+   "items_run": 460
   },
   {
    "id": "hypebeast",
@@ -6489,9 +6512,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1322,
-   "runs": 22,
-   "items_run": 422
+   "elapsed_ms": 1415,
+   "runs": 23,
+   "items_run": 441
   },
   {
    "id": "retaildive",
@@ -6499,9 +6522,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1094,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1073,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "wwd",
@@ -6509,13 +6532,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1042,
+   "runs": 23,
+   "items_run": 230
   }
  ],
  "stats": {
-  "items": 217,
+  "items": 218,
   "by_topic": {
    "fashion": 31,
    "research": 26,
@@ -6526,14 +6549,14 @@
    "sustainability": 3
   },
   "by_kind": {
-   "news": 145,
+   "news": 146,
    "paper": 48,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-22T22:07:09+00:00",
+ "updated_at": "2026-12-22T23:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
