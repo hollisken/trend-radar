@@ -3,6 +3,158 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "f4a0090fba215fd1",
+   "title": "Nike ends partnership with Kevin Durant, 3 years after signing lifetime deal",
+   "url": "https://www.retaildive.com/news/nike-kevin-durant-end-partnership-lifetime-deal/886572",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-22T16:55:00+00:00",
+   "summary": "The NBA star blamed his investment in a youth basketball league, though Nike said it would not discuss the specifics of the termination.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T17:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8d235afed917a444",
+   "title": "Mariah Carey Channels Her Gucci Holiday Campaign Look in Aspen",
+   "url": "https://wwd.com/footwear-news/shoe-trends/mariah-carey-gucci-boots-holiday-1239509462",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T16:50:24+00:00",
+   "summary": "Carey stopped by a Gucci store on Monday wearing Gucci stiletto boots and a long fur coat, just as she did in a holiday campaign film for the brand.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T17:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8d4c034bd146801c",
+   "title": "First Look: Michael Jordan’s Classic Air Jordan 8 Is Getting a New Rival-Inspired Release",
+   "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-8-retro-hornets-jf9225-001-1239509731",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-22T16:39:52+00:00",
+   "summary": "The Air Jordan 8 Retro \"Hornets\" is expected to arrive at retail in the coming weeks.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T17:07:12+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T17:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "76a3a300546fdf1a",
+   "title": "Wolverine Adds Former Macy’s Finance Head Felicia Williams to Its Board",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/wolverine-worldwide-felicia-williams-board-appointment-1239509757",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-22T16:27:47+00:00",
+   "summary": "Williams spent nearly two decades at Macy's, Inc.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T17:07:12+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T17:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "631f8eb0359e6bdf",
+   "title": "Tech Tuesday: Voice-Powered Commands, and More",
+   "url": "https://wwd.com/sourcing-journal/industry-news/freight-technologies-launches-voice-powered-commands-tech-1239509671",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T16:27:24+00:00",
+   "summary": "Freight Technologies Inc.’s latest upgrade, while Körber signs a binding agreement to acquire Infios’s Global Solutions business.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T17:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "95d6b1e222bd592f",
+   "title": "The Randall Park-Approved Travel Guide",
+   "url": "https://hypebeast.com/2026/12/randall-park-travel-guide-priceline",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T16:00:38+00:00",
+   "summary": "Randall Park has become pretty familiar with travel. The actor and comedian didn’t grow up travelling often, but since his career has taken off, he’s gotten used to spending lots of time on the plane. He’s got his go-to sneaker on lock (the New Balance 998s), and a…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T17:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T17:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "afb940c7b293380f",
    "title": "Why Regenerative Cotton Practices Benefit Fashion from the Ground Up",
    "url": "https://wwd.com/sourcing-journal/lifestyle-monitor/regenerative-cotton-growing-practices-1239497889",
@@ -5752,12 +5904,12 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 0,
-   "error": "http_429",
-   "elapsed_ms": 2260,
-   "runs": 16,
-   "items_run": 120
+   "error": "",
+   "elapsed_ms": 2632,
+   "runs": 17,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
@@ -5765,9 +5917,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 18282,
-   "runs": 16,
-   "items_run": 225
+   "elapsed_ms": 2935,
+   "runs": 17,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -5775,9 +5927,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2829,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2798,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -5785,9 +5937,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1721,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1569,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -5795,9 +5947,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6870,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 7065,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -5805,9 +5957,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1069,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -5815,9 +5967,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1432,
-   "runs": 16,
-   "items_run": 308
+   "elapsed_ms": 1429,
+   "runs": 17,
+   "items_run": 327
   },
   {
    "id": "retaildive",
@@ -5825,9 +5977,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1068,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -5835,13 +5987,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3049,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1055,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 191,
+  "items": 197,
   "by_topic": {
    "fashion": 30,
    "research": 26,
@@ -5852,14 +6004,14 @@
    "sustainability": 3
   },
   "by_kind": {
-   "news": 119,
+   "news": 125,
    "paper": 48,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 98,
+  "duplicates_in_run": 106,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-22T16:07:17+00:00",
+ "updated_at": "2026-12-22T17:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
