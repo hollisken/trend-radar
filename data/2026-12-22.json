@@ -3,6 +3,159 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "afb940c7b293380f",
+   "title": "Why Regenerative Cotton Practices Benefit Fashion from the Ground Up",
+   "url": "https://wwd.com/sourcing-journal/lifestyle-monitor/regenerative-cotton-growing-practices-1239497889",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T16:00:00+00:00",
+   "summary": "For brands that work with cotton, there is an opportunity to promote authentic storytelling, as more U.S. growers adopt “regenerative agriculture.”",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T16:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T16:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "400c433bce12a746",
+   "title": "CEO Talks: ME+EM",
+   "url": "https://wwd.com/video/ceo-talks-meem",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T15:59:32+00:00",
+   "summary": "Clare Hornby of ME+EM.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T16:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T16:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f31ae54d78c6ec7b",
+   "title": "Luxury Home Sector Braces Itself for 2027 as U.S. Tightens Purse Strings",
+   "url": "https://wwd.com/home-design/furniture/luxury-home-sector-challenges-2027-us-steep-declines-1239509413",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T15:59:29+00:00",
+   "summary": "The last round of earnings for top firms showed that demand in the U.S., the industry's strongest single market, is waning.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T16:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T16:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4aa7adeafd771395",
+   "title": "Canada Goose hires chief commercial officer",
+   "url": "https://www.retaildive.com/news/canada-goose-hires-chief-commercial-officer-guillermo-del-nogal/886197",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-22T15:59:00+00:00",
+   "summary": "Guillermo Del Nogal will start in the new year, succeeding Carrie Baker who has been with the company for 15 years.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T16:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T16:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "50c5266b8d37154d",
+   "title": "Taylor Swift Attends Chiefs Game in Matching Festive Peacoat and Lipstick",
+   "url": "https://wwd.com/pop-culture/celebrity-news/taylor-swift-chiefs-game-matching-red-peacoat-lipstick-1239509463",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T15:31:19+00:00",
+   "summary": "The 37-year-old performer cheered on husband Travis Kelce at his pre-Christmas game.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T16:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T16:07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fbce458e538e399e",
+   "title": "New Era Makes Holiday Gifting Effortless With League-Wide Headwear & Apparel",
+   "url": "https://hypebeast.com/2026/12/new-era-makes-holiday-gifting-effortless-with-league-wide-headwear-apparel",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T15:00:45+00:00",
+   "summary": "With the holiday season in full swing, the New Era Gift Shop has rolled out a seasonal lineup covering every style, budget, and fanbase across the MLB, NBA, NFL, and NHL.In the \"Gifts for Him\" section, the focus is on rich textures and worn-in finishes. Standout headwear…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-22T16:07:17+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T16:07:17+00:00"
+    }
+   ]
+  },
+  {
    "id": "99daee45eec62818",
    "title": "Op-Ed: The Fabric of Well-Being—Why the Apparel Sector in India Must Shift from Speed to Dignity",
    "url": "https://wwd.com/sourcing-journal/industry-news/op-ed-the-fabric-of-well-beinng-apparel-sector-india-speed-to-dignity-1239504170",
@@ -5599,11 +5752,11 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 0,
-   "error": "",
-   "elapsed_ms": 2090,
-   "runs": 15,
+   "error": "http_429",
+   "elapsed_ms": 2260,
+   "runs": 16,
    "items_run": 120
   },
   {
@@ -5612,9 +5765,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3476,
-   "runs": 15,
-   "items_run": 210
+   "elapsed_ms": 18282,
+   "runs": 16,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -5622,9 +5775,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2098,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2829,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -5632,9 +5785,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1655,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1721,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -5642,9 +5795,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 8289,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 6870,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -5652,9 +5805,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1063,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -5662,9 +5815,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1478,
-   "runs": 15,
-   "items_run": 289
+   "elapsed_ms": 1432,
+   "runs": 16,
+   "items_run": 308
   },
   {
    "id": "retaildive",
@@ -5672,9 +5825,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1072,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -5682,15 +5835,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 3049,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 185,
+  "items": 191,
   "by_topic": {
-   "fashion": 27,
+   "fashion": 30,
    "research": 26,
    "tooling": 24,
    "ai-video": 20,
@@ -5699,14 +5852,14 @@
    "sustainability": 3
   },
   "by_kind": {
-   "news": 113,
+   "news": 119,
    "paper": 48,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 98,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-22T15:07:13+00:00",
+ "updated_at": "2026-12-22T16:07:17+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
