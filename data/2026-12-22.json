@@ -3909,21 +3909,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 0,
-   "error": "",
-   "elapsed_ms": 2082,
-   "runs": 6,
+   "error": "http_429",
+   "elapsed_ms": 2233,
+   "runs": 7,
    "items_run": 40
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3476,
-   "runs": 6,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 18336,
+   "runs": 7,
    "items_run": 90
   },
   {
@@ -3932,9 +3932,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2210,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2093,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -3942,9 +3942,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1469,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2015,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -3952,9 +3952,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6956,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 6639,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -3962,9 +3962,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1638,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1059,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -3972,9 +3972,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1408,
-   "runs": 6,
-   "items_run": 114
+   "elapsed_ms": 1415,
+   "runs": 7,
+   "items_run": 133
   },
   {
    "id": "retaildive",
@@ -3982,9 +3982,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1070,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -3992,9 +3992,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1044,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
@@ -4014,9 +4014,9 @@
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 100,
+  "duplicates_in_run": 88,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-22T05:07:09+00:00",
+ "updated_at": "2026-12-22T06:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
