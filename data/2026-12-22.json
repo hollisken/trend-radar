@@ -3,6 +3,85 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "92cd8d5b6486e54e",
+   "title": "Here's Your First Look at the FIDAN NOVRUZOVA x adidas Originals \"STAN SMITH LO PRO\"",
+   "url": "https://hypebeast.com/2026/12/fidan-novruzova-adidas-originals-stan-smith-lo-pro-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T07:53:11+00:00",
+   "summary": "Name: FIDAN NOVRUZOVA x adidas Originals \"STAN SMITH LO PRO\"Colorway: BlackSKU: TBCMSRP: TBCRelease Date: 2027Where to Buy: adidasMoldova-based brand FIDAN NOVRUZOVA and adidas Originals are partnering on a collaborative edition of the \"STAN SMITH LO PRO\". Reconstructing the…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T08:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T08:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f8c4faafbe17e8cf",
+   "title": "WILDSIDE Yohji Yamamoto Gives Rocky Mountain Featherbed’s Classic Vest the Black Denim Treatment",
+   "url": "https://hypebeast.com/2026/12/wildside-yohji-yamamoto-rocky-mountain-featherbed-collaboration-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T07:30:17+00:00",
+   "summary": "WILDSIDE YOHJI YAMAMOTO reunites with Rocky Mountain Featherbed for a fourth collaboration, unveiling the \"Down Vest Denim.\" Drawing directly from the specifications of their earlier denim down jacket, the sleeveless design fuses dark minimalism with utilitarian heritage.The…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-22T08:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T08:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3ff5de6e71084ea9",
+   "title": "5 2027 EVs Finally Giving Gas Cars a Run for Their Money",
+   "url": "https://hypebeast.com/2026/12/5-2027-evs-finally-giving-gas-cars-a-run-for-their-money",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T07:15:06+00:00",
+   "summary": "For years, EVs leaned on the same three tricks: silence, giant screens, and brutal acceleration. In 2027, being fast is no longer special, forcing automakers to finally build real personality. Even for die-hard gas fans, EVs now set the tone for the design and driving feel…",
+   "topics": [],
+   "retrieved_at": "2026-12-22T08:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T08:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "4a08717aaf221135",
    "title": "Stanley Kubrick's Stenciled Director's Chair Leads Bonhams' First Kubrick Archive Sale",
    "url": "https://hypebeast.com/2026/12/stanley-kubricks-directors-chair-bonhams-auction-info",
@@ -4478,9 +4557,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2413,
-   "runs": 8,
-   "items_run": 50
+   "elapsed_ms": 2096,
+   "runs": 9,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -4488,9 +4567,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 4655,
-   "runs": 8,
-   "items_run": 105
+   "elapsed_ms": 3536,
+   "runs": 9,
+   "items_run": 120
   },
   {
    "id": "footwearnews",
@@ -4498,9 +4577,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2247,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2229,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -4508,9 +4587,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1556,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1505,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -4518,9 +4597,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6961,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 7066,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -4528,9 +4607,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1699,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -4538,9 +4617,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1414,
-   "runs": 8,
-   "items_run": 152
+   "elapsed_ms": 1422,
+   "runs": 9,
+   "items_run": 171
   },
   {
    "id": "retaildive",
@@ -4548,9 +4627,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1066,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -4558,31 +4637,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1043,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 145,
+  "items": 148,
   "by_topic": {
    "research": 24,
+   "fashion": 20,
    "tooling": 20,
-   "fashion": 19,
    "ai-video": 17,
-   "retail": 10,
+   "retail": 11,
    "beauty": 7,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 81,
+   "news": 84,
    "paper": 43,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 98,
-  "title_duplicates": 1
+  "duplicates_in_run": 110,
+  "title_duplicates": 0
  },
- "updated_at": "2026-12-22T07:07:13+00:00",
+ "updated_at": "2026-12-22T08:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
