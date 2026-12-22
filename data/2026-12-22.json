@@ -3,6 +3,243 @@
  "date": "2026-12-22",
  "items": [
   {
+   "id": "f50daf8f257ed8c3",
+   "title": "How Target is tailoring its holiday ads to reach last-minute shoppers",
+   "url": "https://www.retaildive.com/news/how-target-is-tailoring-its-holiday-ads-to-reach-last-minute-shoppers/886328",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-22T14:00:00+00:00",
+   "summary": "“Hacks” scribe Pat Regan, who stars in a new spot aimed at procrastinators, shares his thoughts around using humor to connect with consumers.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T14:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T14:07:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a038ba260d095117",
+   "title": "Year in Review: Denim Brands Raise the Bar for Recycled Cotton",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/denim-brands-recycled-cotton-recover-2026-1239508990",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T14:00:00+00:00",
+   "summary": "In 2026, Recover fiber was included in approximately 40 million denim garments sold at retail.",
+   "topics": [
+    {
+     "name": "sustainability",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T14:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T14:07:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2bfd8bdcc3bb69cb",
+   "title": "Shoes from Spain",
+   "url": "https://wwd.com/business-news/business-features/spain-footwear-heritage-craftsmanship-brands-1239502211",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T14:00:00+00:00",
+   "summary": "From a rich fashion heritage to a world-class manufacturing industry, Spain is leveraging its craftsmanship, creativity and cultural influence to strengthen its global footwear profile.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T14:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T14:07:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ea8e4f5122541dc5",
+   "title": "Inside Bangladesh’s Leather Supply Chain, Children Pay the Price",
+   "url": "https://wwd.com/sourcing-journal/sustainability/green-america-bangladesh-child-labor-leather-industry-1239509264",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T13:30:00+00:00",
+   "summary": "A new report finds that children as young as 8 are handling toxic chemicals in tanneries that supply global brands, and that the industry's thin transparency lets the abuses go unseen.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T14:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T14:07:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f3ef69c7f7dcbf27",
+   "title": "Costco Says It’s Sharing Tariff Refunds With Consumers by Lowering Prices",
+   "url": "https://wwd.com/sourcing-journal/industry-news/costco-ieepa-tariff-refunds-consumers-lowering-prices-1239509234",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T13:00:00+00:00",
+   "summary": "Costco executives announced that the company is lowering prices on a number of products as it aims to make consumers whole.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T14:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T14:07:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9fddb5fb09db2260",
+   "title": "Verisk CargoNet Warns Logistics Industry of Holiday Cargo Theft Schemes",
+   "url": "https://wwd.com/sourcing-journal/logistics/verisk-warns-of-holiday-cargo-theft-schemes-1239508444",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T13:00:00+00:00",
+   "summary": "Report reveals criminal tactics being deployed this year.",
+   "topics": [],
+   "retrieved_at": "2026-12-22T14:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T14:07:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2251618b212e2e04",
+   "title": "Year in Review: Denim Deal Builds Global Momentum for Recycled Cotton",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/denim-deal-builds-global-momentum-recycled-cotton-1239508900",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T13:00:00+00:00",
+   "summary": "Brands must prepare for EU ecodesign rules.",
+   "topics": [
+    {
+     "name": "sustainability",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T14:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T14:07:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "06e47fe601e6daaf",
+   "title": "Why Post-Purchase Intelligence Is Becoming the New Frontline of AI-Driven Retail",
+   "url": "https://wwd.com/sourcing-journal/industry-news/narvar-ceo-amit-sharma-post-purchase-intelligence-ai-returns-1239508247",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-22T13:00:00+00:00",
+   "summary": "CEO Amit Sharma discusses how Narvar plans to use 14 years of post-purchase data to help brands influence consumer behavior before a purchase.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-22T14:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T14:07:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "50ebbd3af91bbef5",
+   "title": "Shinpei Goto Takes MASU Underground in Tokyo for FW27",
+   "url": "https://hypebeast.com/2026/12/masu-fall-winter-2027-after-the-party-tokyo-runway-puma",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-22T12:26:27+00:00",
+   "summary": "Summary MASU returned to the Tokyo runway for the first time in over four years with its Fall/Winter 2027 collection“After the Party” took its cue from the walk home at the end of a night outA new PUMA tracksuit featured asymmetrical pockets and micro shorts For MASU’s first…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-22T14:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-22T14:07:18+00:00"
+    }
+   ]
+  },
+  {
    "id": "9cfaef0cd5e1e0ca",
    "title": "Visa Report: Holiday Retail Sales Up 5 Percent",
    "url": "https://wwd.com/business-news/retail/holiday-2026-retail-sales-up-5-percent-visa-report-1239508853",
@@ -136,6 +373,39 @@
      "retrieved_at": "2026-12-22T12:07:11+00:00"
     }
    ]
+  },
+  {
+   "id": "fde48c0239552980",
+   "title": "angelinevioletoxley/styleable-ai",
+   "url": "https://github.com/angelinevioletoxley/styleable-ai",
+   "publisher": "angelinevioletoxley",
+   "kind": "repo",
+   "published_at": "2026-12-22T10:22:21+00:00",
+   "summary": "AI-powered virtual fashion try-on and personalized outfit recommendation platform",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-22T14:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T14:07:18+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": null,
+    "topics": []
+   }
   },
   {
    "id": "5432ec7de535d495",
@@ -2453,6 +2723,45 @@
      "Qingran Cai",
      "Huaiyu Wu",
      "Shaobo Cui"
+    ]
+   }
+  },
+  {
+   "id": "a98a9181ce80fd5c",
+   "title": "gracech0322-cmd/seedance-2-6-api",
+   "url": "https://github.com/gracech0322-cmd/seedance-2-6-api",
+   "publisher": "gracech0322-cmd",
+   "kind": "repo",
+   "published_at": "2026-12-21T07:02:38+00:00",
+   "summary": "Seedance 2.6 & Flash API guide with Python, JavaScript and cURL examples. Native 4K video generation, multimodal references, video editing and extension. Get 200 free trial credits on SeeGen AI.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-22T14:07:18+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-22T14:07:18+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 3,
+    "language": "Python",
+    "topics": [
+     "ai-video-generation-api",
+     "free-ai-video-editor",
+     "free-seedance",
+     "free-video-creation",
+     "free-video-generator"
     ]
    }
   },
@@ -5214,9 +5523,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2119,
-   "runs": 13,
-   "items_run": 100
+   "elapsed_ms": 16683,
+   "runs": 14,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -5224,9 +5533,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3529,
-   "runs": 13,
-   "items_run": 180
+   "elapsed_ms": 15234,
+   "runs": 14,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -5234,9 +5543,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2329,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2094,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -5244,9 +5553,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1547,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1574,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -5254,9 +5563,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6951,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 7051,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -5264,9 +5573,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1056,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -5274,9 +5583,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1933,
-   "runs": 13,
-   "items_run": 250
+   "elapsed_ms": 1697,
+   "runs": 14,
+   "items_run": 270
   },
   {
    "id": "retaildive",
@@ -5284,9 +5593,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1098,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1091,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -5294,31 +5603,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1081,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1047,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 171,
+  "items": 182,
   "by_topic": {
+   "fashion": 26,
    "research": 26,
-   "fashion": 25,
-   "tooling": 22,
+   "tooling": 24,
    "ai-video": 20,
-   "retail": 12,
+   "retail": 15,
    "beauty": 7,
-   "sustainability": 1
+   "sustainability": 3
   },
   "by_kind": {
-   "news": 101,
+   "news": 110,
    "paper": 48,
-   "repo": 22
+   "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 103,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-22T12:07:11+00:00",
+ "updated_at": "2026-12-22T14:07:18+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
