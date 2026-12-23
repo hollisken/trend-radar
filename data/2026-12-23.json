@@ -3,6 +3,182 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "f0195ebcb131d0cf",
+   "title": "Wayman + Micah’s Top 10 Looks of 2026",
+   "url": "https://wwd.com/pop-culture/celebrity-news/wayman-micahs-top-ten-looks-2026-1239510457",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T13:00:00+00:00",
+   "summary": "WWD style director Alex Badia looks back at the Red Carpet Stylists of the Year in womenswear’s best moments.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T13:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T13:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e81734ec2f11e880",
+   "title": "Following US-India Trade Agreement, Growth Catalyst Group Launches Supply Chain ‘Conveyor Belt’",
+   "url": "https://wwd.com/sourcing-journal/trade/us-india-trade-agreement-growth-catalyst-group-supply-chain-conveyor-belt-1239510470",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T13:00:00+00:00",
+   "summary": "The company announced its intention to leverage its existing logistics network to connect producers and manufacturers in India with North American buyers and businesses.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-23T13:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T13:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c4d3f104ac14a9e9",
+   "title": "SMART Calls for Stronger Waste Management, But Without Disruption to Legitimate Trade",
+   "url": "https://wwd.com/sourcing-journal/sustainability/smart-calls-for-stronger-waste-management-1239508718",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T13:00:00+00:00",
+   "summary": "SMART is calling policymakers “to distinguish clearly between reusable used clothing and textile waste before introducing new international controls.”",
+   "topics": [],
+   "retrieved_at": "2026-12-23T13:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T13:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9e617bec6c421a12",
+   "title": "Looking Ahead: Why Cotton Will Be in Demand in 2027",
+   "url": "https://wwd.com/sourcing-journal/lifestyle-monitor/why-cotton-will-be-in-demand-in-2027-1239506007",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T13:00:00+00:00",
+   "summary": "Cotton demand is strong, but less cotton is being grown.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T13:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T13:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "38243034427bcbf9",
+   "title": "Holiday Season’s Biggest Shopping Days Could Be Thwarted by Winter Storm Arabella",
+   "url": "https://wwd.com/sourcing-journal/industry-news/holiday-season-biggest-shopping-days-retail-ecommerce-winter-storm-arabella-1239510291",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T13:00:00+00:00",
+   "summary": "Inclement weather could throw a wrench into shoppers’—and retailers’—plans for this season.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-23T13:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T13:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "21ae9e4009c522ca",
+   "title": "National Air Cargo Opens New Office in Penang, Expanding Southeast Asia Footprint",
+   "url": "https://wwd.com/sourcing-journal/logistics/national-air-cargo-opens-office-in-penang-1239509452",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T13:00:00+00:00",
+   "summary": "The Florida-based global airline and integrated logistics provider establishes its second Malaysian location to support high-value manufacturing and time-critical air freight.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T13:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T13:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c06013cc8a877713",
+   "title": "Vivienne Westwood Puts Its Orb on Ladurée Cookies for Valentine’s Day",
+   "url": "https://hypebeast.com/2026/12/vivienne-westwood-laduree-orb-cookie-tin-japan-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-23T12:48:51+00:00",
+   "summary": "Summary Vivienne Westwood and Ladurée’s first collaboration arrives in Japan on February 5, 2027The ¥5,400 JPY tin contains 19 sablés and rose meringuesIsetan Shinjuku and the Mitsukoshi Isetan online store get a one-day head start Vivienne Westwood’s Orb is easy to spot on the…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-23T13:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T13:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "65f4cab041f9caad",
    "title": "2026 Reflections: How Denim Showed Resilience, Adopted Innovation and Worked Together",
    "url": "https://wwd.com/sourcing-journal/sj-denim/2026-reflections-how-denim-showed-resilience-adopted-innovation-worked-together-1239510042",
@@ -5122,9 +5298,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2550,
-   "runs": 13,
-   "items_run": 100
+   "elapsed_ms": 2099,
+   "runs": 14,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -5132,9 +5308,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3479,
-   "runs": 13,
-   "items_run": 150
+   "elapsed_ms": 3465,
+   "runs": 14,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -5142,9 +5318,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2148,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2232,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -5152,9 +5328,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1630,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1603,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -5162,9 +5338,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6957,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 6886,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -5172,9 +5348,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1082,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1063,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -5182,9 +5358,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1703,
-   "runs": 13,
-   "items_run": 251
+   "elapsed_ms": 1372,
+   "runs": 14,
+   "items_run": 271
   },
   {
    "id": "retaildive",
@@ -5192,9 +5368,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1114,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1071,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -5202,30 +5378,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1095,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1047,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 171,
+  "items": 178,
   "by_topic": {
    "fashion": 27,
    "research": 24,
    "tooling": 24,
    "ai-video": 18,
-   "retail": 9,
+   "retail": 12,
    "beauty": 3
   },
   "by_kind": {
-   "news": 103,
+   "news": 110,
    "paper": 44,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-23T12:07:14+00:00",
+ "updated_at": "2026-12-23T13:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
