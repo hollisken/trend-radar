@@ -3,6 +3,110 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "c6b5570aa3aacd92",
+   "title": "13 Last-Minute New Year’s Eve Looks That Will Deliver Before the Ball Drop",
+   "url": "https://wwd.com/shop/shop-fashion/best-last-minute-new-years-eve-outfit-ideas-2026-buy-online-1239510671",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T20:53:59+00:00",
+   "summary": "Sequins, fringe, and sky-high heels, oh my! These party-ready looks are guaranteed to arrive before 2027.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T21:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c7891bcc0760d9f7",
+   "title": "How the week after Christmas became a sales period that rivals Black Friday",
+   "url": "https://www.glossy.co/fashion/how-the-week-after-christmas-became-a-sales-period-that-rivals-black-friday",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-23T20:33:50+00:00",
+   "summary": "For several years now, brands and retailers alike have kept the holiday sales momentum up in the week between Christmas and New Year's Eve, which some consider their \"Q5.\" Data provided to Glossy by the creator shopping platform LTK found that, last year, nearly two-thirds of…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-23T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T21:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "674cfa24f06e26b7",
+   "title": "Nike’s Cult-favorite Air Bakin Sneaker Is Getting a New Colorway That Could Have Been an Original Style",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-bakin-sp-electro-purple-total-orange-black-release-date-jj6660-500-1239511644",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-23T20:32:45+00:00",
+   "summary": "The sneaker's retro campaign will continue well into 2027.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T21:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T21:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "69e41a4f58d7bb21",
+   "title": "Isabel May Is Ready to Grow Up",
+   "url": "https://wwd.com/eye/people/isabel-may-mr-irrelevant-karoshi-1239509669",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T20:27:57+00:00",
+   "summary": "After years of playing teenagers in “1883” and beyond, the 26-year-old actor is embracing a new chapter of her career with “Mr. Irrelevant,” the story of an unlikely NFL player.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T21:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "e8d091de409a9bfc",
    "title": "FRANK-TITO/ai-photo-studio.",
    "url": "https://github.com/FRANK-TITO/ai-photo-studio.",
@@ -6111,9 +6215,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2505,
-   "runs": 21,
-   "items_run": 170
+   "elapsed_ms": 2095,
+   "runs": 22,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -6121,9 +6225,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3472,
-   "runs": 21,
-   "items_run": 255
+   "elapsed_ms": 3476,
+   "runs": 22,
+   "items_run": 270
   },
   {
    "id": "footwearnews",
@@ -6131,9 +6235,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2672,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2597,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -6141,9 +6245,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1592,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1622,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -6151,9 +6255,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7012,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 6949,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "glossy",
@@ -6161,9 +6265,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1074,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -6171,9 +6275,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1516,
-   "runs": 21,
-   "items_run": 411
+   "elapsed_ms": 1583,
+   "runs": 22,
+   "items_run": 431
   },
   {
    "id": "retaildive",
@@ -6181,9 +6285,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1080,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1076,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -6191,30 +6295,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1420,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1050,
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 209,
+  "items": 213,
   "by_topic": {
    "fashion": 33,
    "tooling": 25,
    "research": 24,
    "ai-video": 18,
-   "retail": 13,
+   "retail": 14,
    "beauty": 5
   },
   "by_kind": {
-   "news": 140,
+   "news": 144,
    "paper": 44,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-23T20:07:09+00:00",
+ "updated_at": "2026-12-23T21:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
