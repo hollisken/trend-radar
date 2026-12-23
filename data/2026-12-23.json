@@ -2349,6 +2349,45 @@
    }
   },
   {
+   "id": "9db9e01842bffd07",
+   "title": "ikawn/virtual-try-on-react",
+   "url": "https://github.com/ikawn/virtual-try-on-react",
+   "publisher": "ikawn",
+   "kind": "repo",
+   "published_at": "2026-12-18T11:37:04+00:00",
+   "summary": "Real-time virtual try-on with React, Node.js and the iKawn Mirror API. Try garments on a live camera feed and switch looks in one session.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-23T01:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-23T01:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "JavaScript",
+    "topics": [
+     "ecommerce",
+     "javascript",
+     "nodejs",
+     "react",
+     "virtual-try-on"
+    ]
+   }
+  },
+  {
    "id": "009a6e80449a2a18",
    "title": "wenc-k/ReCast",
    "url": "https://github.com/wenc-k/ReCast",
@@ -3357,9 +3396,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 4578,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2105,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
@@ -3367,9 +3406,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 5977,
-   "runs": 1,
-   "items_run": 15
+   "elapsed_ms": 3461,
+   "runs": 2,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3378,8 +3417,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 2093,
-   "runs": 1,
-   "items_run": 10
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_tryon",
@@ -3387,9 +3426,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1575,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1527,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_video",
@@ -3397,9 +3436,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6962,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 7010,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "glossy",
@@ -3407,9 +3446,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1057,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "hypebeast",
@@ -3417,9 +3456,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1592,
-   "runs": 1,
-   "items_run": 19
+   "elapsed_ms": 1313,
+   "runs": 2,
+   "items_run": 38
   },
   {
    "id": "retaildive",
@@ -3427,9 +3466,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1050,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "wwd",
@@ -3438,15 +3477,15 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1043,
-   "runs": 1,
-   "items_run": 10
+   "runs": 2,
+   "items_run": 20
   }
  ],
  "stats": {
-  "items": 111,
+  "items": 112,
   "by_topic": {
+   "tooling": 20,
    "fashion": 19,
-   "tooling": 19,
    "research": 15,
    "ai-video": 8,
    "retail": 8,
@@ -3455,12 +3494,12 @@
   "by_kind": {
    "news": 66,
    "paper": 25,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 0,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-23T00:07:09+00:00",
+ "updated_at": "2026-12-23T01:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
