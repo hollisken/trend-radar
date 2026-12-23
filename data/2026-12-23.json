@@ -3,6 +3,52 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "91317f9e91381d04",
+   "title": "Nike Goes Full Monochrome With the Air Max 95 Big Bubble \"Baroque Brown\"",
+   "url": "https://hypebeast.com/2026/12/nike-air-max-95-big-bubble-baroque-brown-jf8764-237-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-23T07:40:55+00:00",
+   "summary": "Name: Nike Air Max 95 Big Bubble \"Baroque Brown/Fauna Brown\"Colorway: Baroque Brown/Fauna BrownSKU: JF8764-237MSRP: ¥25,520 JPY (approx. $158 USD)Release Date: December 2026Where to Buy: NikeNike is refreshing its legendary Air Max 95 Big Bubble with a moody \"Baroque Brown/Fauna…",
+   "topics": [],
+   "retrieved_at": "2026-12-23T08:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T08:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e2a997654b070d0a",
+   "title": "Kith’s &Kin Dresses the New Balance 990v3, 992 and 993 in Nubuck",
+   "url": "https://hypebeast.com/2026/12/kith-kin-new-balance-990v3-992-993-made-in-usa-99x-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-23T07:18:55+00:00",
+   "summary": "Ronnie Fieg has tucked the &Kin mark onto the heel and footbed of three New Balance Made in USA runners, giving Kith’s ready-to-wear line its own take on the 990v3, 992 and 993.For the 99X Series, Fieg has traded the mesh seen on last month’s UNITED ARROWS & SONS 990v3 for tonal…",
+   "topics": [],
+   "retrieved_at": "2026-12-23T08:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T08:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "0a52c113a7d46345",
    "title": "Nike Brings Back the Air Bakin High in \"Phoenix Suns\" Colors",
    "url": "https://hypebeast.com/2026/12/nike-air-bakin-high-phoenix-suns-jj6660-500-release-info",
@@ -4558,9 +4604,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2420,
-   "runs": 8,
-   "items_run": 50
+   "elapsed_ms": 7421,
+   "runs": 9,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -4568,9 +4614,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3611,
-   "runs": 8,
-   "items_run": 75
+   "elapsed_ms": 9408,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -4578,9 +4624,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2213,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2295,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -4588,9 +4634,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1462,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1552,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -4598,9 +4644,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7084,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 6901,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -4608,9 +4654,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1052,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -4618,9 +4664,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1672,
-   "runs": 8,
-   "items_run": 152
+   "elapsed_ms": 1410,
+   "runs": 9,
+   "items_run": 171
   },
   {
    "id": "retaildive",
@@ -4628,9 +4674,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1056,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -4638,13 +4684,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1042,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 148,
+  "items": 150,
   "by_topic": {
    "research": 24,
    "tooling": 24,
@@ -4654,14 +4700,14 @@
    "beauty": 3
   },
   "by_kind": {
-   "news": 80,
+   "news": 82,
    "paper": 44,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 98,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-23T07:07:08+00:00",
+ "updated_at": "2026-12-23T08:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
