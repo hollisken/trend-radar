@@ -3,6 +3,249 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "01dc19a36bad9d7a",
+   "title": "UniUni Placed in Receivership as Holiday Packages Freeze",
+   "url": "https://wwd.com/sourcing-journal/logistics/uniuni-placed-in-receivership-amid-holiday-packages-freeze-1239511179",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T17:06:07+00:00",
+   "summary": "FTI Consulting Canada Inc. was appointed the receiver.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T17:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1114ee600f425f63",
+   "title": "J.C. Penney falls further behind as Q3 sales plummet",
+   "url": "https://www.retaildive.com/news/jc-penney-falls-further-behind-q3-sales-plummet/886692",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-23T17:02:00+00:00",
+   "summary": "The department store said the holiday season started strong, though, with higher Black Friday sales compared to last year.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-23T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T17:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2de4080bc324031e",
+   "title": "Bo Bragason’s Beauty in ‘The Legend of Zelda’ Is Ready for the Big Screen",
+   "url": "https://wwd.com/pop-culture/celebrity-news/bo-bragason-beauty-the-legend-of-zelda-adaptation-trailer-1239510976",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T17:00:40+00:00",
+   "summary": "The popular video game adaptation is set to hit theaters April 30.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-23T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T17:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8b6751dfcd61323f",
+   "title": "How Lumesa Turns ‘Brand DNA’ Into Enterprise Visual Commerce Infrastructure",
+   "url": "https://wwd.com/sourcing-journal/industry-news/how-lumesa-turns-brand-dna-into-enterprise-visual-commerce-1239509496",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T17:00:00+00:00",
+   "summary": "CEO and co-founder Vita Mallela explains why standalone AI tools stall in retail and fashion apparel.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-23T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T17:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7088367e38332843",
+   "title": "Luka Doncic’s Next Jordan Sneaker Delivers a Cleaner Look and Introduces a New Foam",
+   "url": "https://wwd.com/footwear-news/sneaker-news/jordan-luka-6-release-date-1239510568",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-23T17:00:00+00:00",
+   "summary": "ReactX LS foam is used on a basketball sneaker for the first time.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T17:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T17:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7b8b6fdab9a8db85",
+   "title": "Michael Jordan’s Beloved Air Jordan 11 Is Getting a New ‘Chocolate’ Release, but Not Everyone Will Be Able to Wear It",
+   "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-11-retro-chocolate-2027-release-date-1239511123",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-23T16:32:58+00:00",
+   "summary": "Find early info on next year's holiday Air Jordan 11 here.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T17:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T17:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "26c23d555d1ec386",
+   "title": "What Can Be Learned From Nike and Jordan Brand’s Most-wanted Sneakers of 2026",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-jordan-most-wanted-sneakers-2026-1239510993",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-23T16:32:11+00:00",
+   "summary": "Travis Scott and Kobe Bryant remain major forces, while Mind is Nike's new technology leader.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T17:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T17:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4a015eadabbd997e",
+   "title": "Bed Bath & Beyond parent company names CFO",
+   "url": "https://www.retaildive.com/news/bed-bath-beyond-neighborhood-intelligence-names-cfo/886713",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-23T16:30:00+00:00",
+   "summary": "Neighborhood Intelligence has hired Kenneth Walker, who comes with experience from Macy’s, Procter & Gamble and QVC Group.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T17:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2a58bbae4cb40887",
+   "title": "Week of Christmas playing ‘outsized role’ this holiday season",
+   "url": "https://www.retaildive.com/news/retail-holiday-shoppers-christmas-outsized-role-spending/886413",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-23T16:24:00+00:00",
+   "summary": "More than half of shoppers told Circana they wouldn’t finish shopping for the holidays until the month of December.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T17:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "dcf4052e8118cdfe",
    "title": "Livvy Dunne Brings the Bambi-core Trend to Holiday Party Season",
    "url": "https://wwd.com/pop-culture/celebrity-news/livvy-dunne-fawn-print-miss-circle-hoilday-style-1239510947",
@@ -5653,9 +5896,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2436,
-   "runs": 17,
-   "items_run": 130
+   "elapsed_ms": 2103,
+   "runs": 18,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -5663,9 +5906,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 6668,
-   "runs": 17,
-   "items_run": 195
+   "elapsed_ms": 3468,
+   "runs": 18,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -5673,9 +5916,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2331,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2512,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -5683,9 +5926,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1600,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1591,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -5693,9 +5936,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7375,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 6913,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -5703,9 +5946,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1066,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1053,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -5713,9 +5956,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1786,
-   "runs": 17,
-   "items_run": 331
+   "elapsed_ms": 1312,
+   "runs": 18,
+   "items_run": 351
   },
   {
    "id": "retaildive",
@@ -5723,9 +5966,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1126,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1065,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -5733,30 +5976,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1088,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2693,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 192,
+  "items": 201,
   "by_topic": {
-   "fashion": 32,
+   "fashion": 33,
    "research": 24,
    "tooling": 24,
    "ai-video": 18,
-   "retail": 12,
-   "beauty": 4
+   "retail": 13,
+   "beauty": 5
   },
   "by_kind": {
-   "news": 124,
+   "news": 133,
    "paper": 44,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 103,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-23T16:07:14+00:00",
+ "updated_at": "2026-12-23T17:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
