@@ -3,6 +3,85 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "d7d2f4c88bd2e6f9",
+   "title": "mehemmedeli36/Virtual-Try-On",
+   "url": "https://github.com/mehemmedeli36/Virtual-Try-On",
+   "publisher": "mehemmedeli36",
+   "kind": "repo",
+   "published_at": "2026-12-23T05:44:12+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-23T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-23T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "TypeScript",
+    "topics": []
+   }
+  },
+  {
+   "id": "91f0843eeb4805a5",
+   "title": "Kering Takes a €1.2 Billion Write-Down on Valentino Ahead of 2027 Earnings",
+   "url": "https://hypebeast.com/2026/12/kering-1-2-billion-impairment-on-valentino-stakes-ahead-of-2027-earnings",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-23T05:22:08+00:00",
+   "summary": "Summary Kering records a €1.2 billion non-cash impairment on its 30% Valentino stake.The write-down equals roughly 70% of the €1.7 billion EUR Kering originally paid to Mayhoola in July 2023.The accounting adjustment will not impact Kering's cash position, net debt, or dividend…",
+   "topics": [],
+   "retrieved_at": "2026-12-23T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T06:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e2b9360367eb7c28",
+   "title": "RHC Releases Third Custom Model of the Converse All Star Aged OX",
+   "url": "https://hypebeast.com/2026/12/rhc-converse-all-star-aged-ox-3-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-23T05:20:35+00:00",
+   "summary": "RHC Ron Herman, known for its relaxed American casual style, is releasing a third custom model based on the Converse All Star Aged OX.The All Star was born as a basketball shoe in 1917, created by Converse founder Marquis M. Converse. Celebrating its 110th anniversary in 2027…",
+   "topics": [],
+   "retrieved_at": "2026-12-23T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T06:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "b35209c4a926bd86",
    "title": "The Marketplace Mambo: Luxury Fashion Starts Syncing With the Online Giants",
    "url": "https://wwd.com/business-news/business-features/luxury-fashion-marketplace-amazon-walmart-tiktok-1239509458",
@@ -2443,6 +2522,45 @@
    }
   },
   {
+   "id": "a661c59ff3d3569e",
+   "title": "guangzhaoli/DragAV",
+   "url": "https://github.com/guangzhaoli/DragAV",
+   "publisher": "guangzhaoli",
+   "kind": "repo",
+   "published_at": "2026-12-21T04:32:15+00:00",
+   "summary": "Official PyTorch implementation of the paper \"DragAV: Motion-Controllable Joint Audio-Video Generation\"",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-23T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-23T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 4,
+    "language": "Python",
+    "topics": [
+     "audio-generation",
+     "audio-video-generation",
+     "diffusion-models",
+     "image-to-video",
+     "motion-control"
+    ]
+   }
+  },
+  {
    "id": "6dd1d92aad31533c",
    "title": "KlingAIResearch/WorldFlow",
    "url": "https://github.com/KlingAIResearch/WorldFlow",
@@ -3889,8 +4007,8 @@
    "status": "error",
    "items": 10,
    "error": "http_429",
-   "elapsed_ms": 2275,
-   "runs": 6,
+   "elapsed_ms": 2248,
+   "runs": 7,
    "items_run": 40
   },
   {
@@ -3898,9 +4016,9 @@
    "kind": "arxiv",
    "status": "error",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 3446,
-   "runs": 6,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 18310,
+   "runs": 7,
    "items_run": 60
   },
   {
@@ -3909,9 +4027,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2120,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2216,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -3919,9 +4037,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1507,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1525,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -3929,9 +4047,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7088,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 6951,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -3939,9 +4057,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1561,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1051,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -3949,9 +4067,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1412,
-   "runs": 6,
-   "items_run": 114
+   "elapsed_ms": 2005,
+   "runs": 7,
+   "items_run": 133
   },
   {
    "id": "retaildive",
@@ -3959,9 +4077,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1046,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -3969,15 +4087,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1045,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1042,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 129,
+  "items": 133,
   "by_topic": {
-   "tooling": 22,
+   "tooling": 24,
    "fashion": 21,
    "research": 18,
    "ai-video": 10,
@@ -3985,14 +4103,14 @@
    "beauty": 3
   },
   "by_kind": {
-   "news": 77,
+   "news": 79,
    "paper": 30,
-   "repo": 22
+   "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 80,
+  "duplicates_in_run": 84,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-23T05:07:10+00:00",
+ "updated_at": "2026-12-23T06:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
