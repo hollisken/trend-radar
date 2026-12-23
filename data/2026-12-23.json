@@ -3,6 +3,154 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "dcf4052e8118cdfe",
+   "title": "Livvy Dunne Brings the Bambi-core Trend to Holiday Party Season",
+   "url": "https://wwd.com/pop-culture/celebrity-news/livvy-dunne-fawn-print-miss-circle-hoilday-style-1239510947",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T15:41:34+00:00",
+   "summary": "Kylie Jenner and Nicky Hilton Rothschild have also experimented with fawn print in recent weeks.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T16:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T16:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1a9b059e64066085",
+   "title": "Alix Earle References Pamela Anderson With New Wispy Bangs",
+   "url": "https://wwd.com/pop-culture/celebrity-news/alix-earle-references-pamela-anderson-wispy-bangs-1239510905",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T15:38:41+00:00",
+   "summary": "The 26-year-old content creator posted to TikTok clearing up her alloClae allegations and showing off her new hair.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T16:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T16:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4a616de193c7cd99",
+   "title": "Chin Chin Is Back at Selfridges With New Mello Pop-Up",
+   "url": "https://wwd.com/eye/scoops/chin-chin-selfridges-new-mello-pop-up-1239483362",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T15:33:47+00:00",
+   "summary": "Customers can now purchase the squeezable marshmallow cream Mello at the cult-favorite dessert company’s Selfridges Foodhall pop-up.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T16:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T16:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b412182c43f4b05f",
+   "title": "Taika Waititi and Rita Ora Are Having Fun With ‘Clean’ Fragrances",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/taika-waititi-rita-ora-clean-fragrance-lab-atelier-brands-1239510823",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T15:30:47+00:00",
+   "summary": "The celebrity couple, creative cofounders of the clean fragrance house Lab Atelier Brands, talk about the possibilities that await and the many roles that perfume can play in people’s lives. “Every fragrance has a character and the fun is figuring out who that character might…",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-23T16:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T16:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "aeb3dcee7be6640e",
+   "title": "Renzo Rosso, Michelin-Starred Chef Carlo Cracco Team for Ancora Hotel Culinary Experience",
+   "url": "https://wwd.com/eye/lifestyle/renzo-rosso-michelin-chef-carlo-cracco-ancora-hotel-cortina-1239510865",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T15:24:20+00:00",
+   "summary": "Cracco is helming the restaurant and bar of the storied hotel in Cortina d'Ampezzo, which Rosso restored and inaugurated last year.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T16:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T16:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ecbe1509c31da7d8",
+   "title": "New Arrivals From HBX: Rick Owens",
+   "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-rick-owens-7",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-23T15:08:38+00:00",
+   "summary": "Brand Information: California-born, Paris-based designer Rick Owens founded his namesake line in 1994. Owens reinterpreted luxury wear by infusing a dark elegance into his designs. A year after his first Vogue-sponsored runway show in New York, Rick Owens won the 2002 CFDA New…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-23T16:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T16:07:14+00:00"
+    }
+   ]
+  },
+  {
    "id": "48de86f11e250e88",
    "title": "Celebrities Are Giving Classic Denim a Winter Refresh",
    "url": "https://wwd.com/sourcing-journal/sj-denim/celebrities-are-giving-classic-denim-winter-refresh-1239510214",
@@ -5505,9 +5653,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3206,
-   "runs": 16,
-   "items_run": 120
+   "elapsed_ms": 2436,
+   "runs": 17,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
@@ -5515,9 +5663,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 5292,
-   "runs": 16,
-   "items_run": 180
+   "elapsed_ms": 6668,
+   "runs": 17,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -5525,9 +5673,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2092,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2331,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -5535,9 +5683,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1619,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1600,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -5545,9 +5693,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7018,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 7375,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -5555,9 +5703,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1066,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -5565,9 +5713,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1460,
-   "runs": 16,
-   "items_run": 311
+   "elapsed_ms": 1786,
+   "runs": 17,
+   "items_run": 331
   },
   {
    "id": "retaildive",
@@ -5575,9 +5723,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1100,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1126,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -5585,30 +5733,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2833,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1088,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 186,
+  "items": 192,
   "by_topic": {
-   "fashion": 31,
+   "fashion": 32,
    "research": 24,
    "tooling": 24,
    "ai-video": 18,
    "retail": 12,
-   "beauty": 3
+   "beauty": 4
   },
   "by_kind": {
-   "news": 118,
+   "news": 124,
    "paper": 44,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
-  "title_duplicates": 1
+  "duplicates_in_run": 109,
+  "title_duplicates": 0
  },
- "updated_at": "2026-12-23T15:07:10+00:00",
+ "updated_at": "2026-12-23T16:07:14+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
