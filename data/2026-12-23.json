@@ -3,6 +3,60 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "48de86f11e250e88",
+   "title": "Celebrities Are Giving Classic Denim a Winter Refresh",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/celebrities-are-giving-classic-denim-winter-refresh-1239510214",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T15:00:00+00:00",
+   "summary": "Classic denim fits and washes are having a winter moment.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T15:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T15:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e6f7d1b66410d33e",
+   "title": "Inside the Making of Versace’s FW26 Swiss Made Watches",
+   "url": "https://hypebeast.com/2026/12/new-inside-the-making-of-versaces-fw26-swiss-made-watches",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-23T14:38:32+00:00",
+   "summary": "Inside the Making of Versace’s FW26 Swiss Made WatchesFrom Milan to the Swiss workbench, a closer look at how the V-Square Petite, Tolomeo Chrono and V-Arcadis come together.Versace has never been known for restraint. The Medusa, the Greca and a deep fondness for gold are some…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-23T15:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T15:07:10+00:00"
+    }
+   ],
+   "flags": [
+    "duplicate_title"
+   ]
+  },
+  {
    "id": "4585ed591ae91510",
    "title": "These Clothing Subscription Boxes Are a Fashion Lover’s Dream Christmas Gift (and Require No Wrapping)",
    "url": "https://wwd.com/shop/shop-fashion/best-clothing-subscription-boxes-for-women-1239510756",
@@ -5448,22 +5502,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17088,
-   "runs": 15,
-   "items_run": 110
+   "error": "",
+   "elapsed_ms": 3206,
+   "runs": 16,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 12432,
-   "runs": 15,
-   "items_run": 165
+   "error": "",
+   "elapsed_ms": 5292,
+   "runs": 16,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -5471,9 +5525,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2161,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2092,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -5481,9 +5535,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1550,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1619,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -5491,9 +5545,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6967,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 7018,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -5501,9 +5555,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1134,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1056,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -5511,9 +5565,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1485,
-   "runs": 15,
-   "items_run": 291
+   "elapsed_ms": 1460,
+   "runs": 16,
+   "items_run": 311
   },
   {
    "id": "retaildive",
@@ -5521,9 +5575,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1094,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1100,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -5531,15 +5585,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1084,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2833,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 184,
+  "items": 186,
   "by_topic": {
-   "fashion": 30,
+   "fashion": 31,
    "research": 24,
    "tooling": 24,
    "ai-video": 18,
@@ -5547,14 +5601,14 @@
    "beauty": 3
   },
   "by_kind": {
-   "news": 116,
+   "news": 118,
    "paper": 44,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 84,
-  "title_duplicates": 0
+  "duplicates_in_run": 113,
+  "title_duplicates": 1
  },
- "updated_at": "2026-12-23T14:07:19+00:00",
+ "updated_at": "2026-12-23T15:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
