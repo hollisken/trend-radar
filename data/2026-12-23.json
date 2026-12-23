@@ -3,6 +3,75 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "4b1c965801f35d40",
+   "title": "Emmy Rossum Gives the Classic Gray Power Suit a More Sculpted Shape in Aflalo in New York",
+   "url": "https://wwd.com/pop-culture/celebrity-news/emmy-rossum-aflalo-gray-power-suit-tailoring-1239511688",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T22:03:31+00:00",
+   "summary": "Elizabeth Debicki previously stepped out in a nearly identical suit from Yael Aflalo's namesake label in October.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T22:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T22:07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "478b27b5973cc4f6",
+   "title": "Zazie Beetz’s Maternity Shoe Rotation Gets a Sheer Update With Andrea Wazen’s Bow-Trimmed Mules",
+   "url": "https://wwd.com/footwear-news/shoe-trends/zazie-beetz-andrea-wazen-mules-maternity-style-1239511664",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T21:32:09+00:00",
+   "summary": "The actress has also favored ruby red Herbert Levine mules and lacy Christian Louboutin boots during her pregnancy.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T22:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T22:07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "17b9ee6547f4c27b",
+   "title": "Arnault Family Proposes Tender Offer for Shares of Christian Dior",
+   "url": "https://wwd.com/business-news/mergers-acquisitions/arnault-family-proposes-tender-offer-shares-christian-dior-1239511687",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T21:16:12+00:00",
+   "summary": "The move is part of the possible simplification of the family’s group structures.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T22:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T22:07:20+00:00"
+    }
+   ]
+  },
+  {
    "id": "c6b5570aa3aacd92",
    "title": "13 Last-Minute New Year’s Eve Looks That Will Deliver Before the Ball Drop",
    "url": "https://wwd.com/shop/shop-fashion/best-last-minute-new-years-eve-outfit-ideas-2026-buy-online-1239510671",
@@ -166,6 +235,34 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-23T20:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "95bb511cd8f4a588",
+   "title": "JCPenney Narrows Q3 Net Loss but Sales Still Slipping",
+   "url": "https://wwd.com/business-news/retail/jcpenney-q3-bottom-line-gain-sales-slip-1239511500",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T19:17:48+00:00",
+   "summary": "The department store has been doubling down on offering values for its working-class, family-targeted audience.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-23T22:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T22:07:20+00:00"
     }
    ]
   },
@@ -6215,9 +6312,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2095,
-   "runs": 22,
-   "items_run": 180
+   "elapsed_ms": 2408,
+   "runs": 23,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -6225,9 +6322,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3476,
-   "runs": 22,
-   "items_run": 270
+   "elapsed_ms": 3477,
+   "runs": 23,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -6235,9 +6332,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2597,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 2593,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_tryon",
@@ -6245,9 +6342,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1622,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1523,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_video",
@@ -6255,9 +6352,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6949,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 8556,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "glossy",
@@ -6265,9 +6362,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 22,
-   "items_run": 440
+   "elapsed_ms": 1051,
+   "runs": 23,
+   "items_run": 460
   },
   {
    "id": "hypebeast",
@@ -6275,9 +6372,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1583,
-   "runs": 22,
-   "items_run": 431
+   "elapsed_ms": 1444,
+   "runs": 23,
+   "items_run": 451
   },
   {
    "id": "retaildive",
@@ -6285,9 +6382,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1076,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1051,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "wwd",
@@ -6295,30 +6392,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1056,
+   "runs": 23,
+   "items_run": 230
   }
  ],
  "stats": {
-  "items": 213,
+  "items": 217,
   "by_topic": {
    "fashion": 33,
    "tooling": 25,
    "research": 24,
    "ai-video": 18,
-   "retail": 14,
+   "retail": 15,
    "beauty": 5
   },
   "by_kind": {
-   "news": 144,
+   "news": 148,
    "paper": 44,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-23T21:07:08+00:00",
+ "updated_at": "2026-12-23T22:07:20+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }

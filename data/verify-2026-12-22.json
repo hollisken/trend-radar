@@ -1,0 +1,69 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-23T21:45:43+00:00",
+ "events": [
+  {
+   "subject": "Timberland’s Hyper-Limited ‘Sonic the Hedgehog’ 6-Inch Boot Collaboration Is Back — and This Time They Made More Pairs",
+   "publishers": [
+    "Footwear News",
+    "Hypebeast"
+   ],
+   "publisher_count": 2,
+   "readable_articles": 2,
+   "evidence_strength": "corroborated",
+   "same_event_confirmations": 1,
+   "sources": [
+    {
+     "publisher": "Hypebeast",
+     "url": "https://hypebeast.com/2026/12/timberland-sega-3rd-collabo-release-info",
+     "title": "Timberland and SEGA Announce Third Collaboration with Limited-Edition 35th Anniversary Items",
+     "readable": true,
+     "note": "ok"
+    },
+    {
+     "publisher": "Footwear News",
+     "url": "https://wwd.com/footwear-news/sneaker-news/sonic-the-hedgehog-timberland-premium-6-inch-waterproof-boot-tb0a5rnw05j-1239510203",
+     "title": "Timberland’s Hyper-Limited ‘Sonic the Hedgehog’ 6-Inch Boot Collaboration Is Back — and This Time They Made More Pairs",
+     "readable": true,
+     "note": "ok"
+    }
+   ],
+   "checks": []
+  },
+  {
+   "subject": "Fashion’s AI shopping agents need a better brief from brands",
+   "publishers": [
+    "Footwear News",
+    "Glossy"
+   ],
+   "publisher_count": 2,
+   "readable_articles": 2,
+   "evidence_strength": "corroborated",
+   "same_event_confirmations": 1,
+   "sources": [
+    {
+     "publisher": "Footwear News",
+     "url": "https://wwd.com/footwear-news/shoe-industry-news/holiday-ai-research-price-comparisons-shopping-agents-1239504905",
+     "title": "Most Shoppers Don’t Trust AI Agents to Buy Their Shoes — Yet",
+     "readable": true,
+     "note": "ok"
+    },
+    {
+     "publisher": "Glossy",
+     "url": "https://www.glossy.co/fashion/fashion-brands-ai-shopping-agents-styling",
+     "title": "Fashion’s AI shopping agents need a better brief from brands",
+     "readable": true,
+     "note": "ok"
+    }
+   ],
+   "checks": []
+  }
+ ],
+ "summary": {
+  "events": 2,
+  "corroborated": 2,
+  "conflicting": 0,
+  "unconfirmed": 0,
+  "unreadable": 0
+ }
+}
