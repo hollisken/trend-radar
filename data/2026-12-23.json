@@ -3,6 +3,29 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "16917bff34d44078",
+   "title": "Nariaki Obukuro x SSZ x BEAMS T Release First Triple Collaboration",
+   "url": "https://hypebeast.com/2026/12/obukuro-nariaki-ssz-beams-t-collabo-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-23T03:14:46+00:00",
+   "summary": "Approaching its 50th anniversary, BEAMS has announced its first triple collaboration with musician Nariaki Obukuro, SSZ, and BEAMS T. The resulting six-piece capsule collection is set to be released.For this collection, Nariaki Obukuro's unique worldview is expressed from the…",
+   "topics": [],
+   "retrieved_at": "2026-12-23T04:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T04:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "036f68b522020068",
    "title": "Reformation’s Sale Has Entered Dangerous Territory With Cashmere, Dresses, and More Up to 50% Off",
    "url": "https://wwd.com/shop/shop-fashion/reformation-sale-cashmere-deals-buy-online-promo-codes-1239510743",
@@ -2216,6 +2239,43 @@
    }
   },
   {
+   "id": "6dd1d92aad31533c",
+   "title": "KlingAIResearch/WorldFlow",
+   "url": "https://github.com/KlingAIResearch/WorldFlow",
+   "publisher": "KlingAIResearch",
+   "kind": "repo",
+   "published_at": "2026-12-20T20:18:42+00:00",
+   "summary": "[ICLR 2027] States Before Pixels: Large-scale Text-to-Video Generation in Representation Space",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-23T04:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-23T04:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 4,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "6311cbd6eb92a5a0",
    "title": "lsreejith443-gif/virtual-try-on-3.0-beta",
    "url": "https://github.com/lsreejith443-gif/virtual-try-on-3.0-beta",
@@ -3622,21 +3682,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2084,
-   "runs": 4,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17080,
+   "runs": 5,
    "items_run": 40
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3476,
-   "runs": 4,
+   "error": "http_429",
+   "elapsed_ms": 12395,
+   "runs": 5,
    "items_run": 60
   },
   {
@@ -3645,9 +3705,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2215,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2098,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3655,9 +3715,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1531,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1634,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3665,9 +3725,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6936,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 6783,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3675,9 +3735,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1073,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3685,9 +3745,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1762,
-   "runs": 4,
-   "items_run": 76
+   "elapsed_ms": 1542,
+   "runs": 5,
+   "items_run": 95
   },
   {
    "id": "retaildive",
@@ -3695,9 +3755,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1066,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1070,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3705,15 +3765,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1045,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1048,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 119,
+  "items": 121,
   "by_topic": {
-   "tooling": 20,
+   "tooling": 21,
    "fashion": 19,
    "research": 18,
    "ai-video": 10,
@@ -3721,14 +3781,14 @@
    "beauty": 2
   },
   "by_kind": {
-   "news": 68,
+   "news": 69,
    "paper": 30,
-   "repo": 21
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 85,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-23T03:07:10+00:00",
+ "updated_at": "2026-12-23T04:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
