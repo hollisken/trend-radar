@@ -3,6 +3,69 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "e8d091de409a9bfc",
+   "title": "FRANK-TITO/ai-photo-studio.",
+   "url": "https://github.com/FRANK-TITO/ai-photo-studio.",
+   "publisher": "FRANK-TITO",
+   "kind": "repo",
+   "published_at": "2026-12-23T19:56:12+00:00",
+   "summary": "Professional AI-powered photo editing application for Android, featuring advanced image enhancement, background replacement, object editing, virtual clothing try-on, and identity-preserving face editing.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-23T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-23T20:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "JavaScript",
+    "topics": []
+   }
+  },
+  {
+   "id": "b812ab8e9ecf05d1",
+   "title": "Every Air Jordan Sneaker Releasing in January",
+   "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-release-date-calendar-january-2027-1239511257",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-23T19:54:07+00:00",
+   "summary": "Including Free the Youth's Air Jordan 3 collab and an original Air Jordan 12 colorway.",
+   "topics": [],
+   "retrieved_at": "2026-12-23T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T20:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T20:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "e657363bc1e7f472",
    "title": "Material World: Spinnova Delays US IPO, Unifi Refinances Debt",
    "url": "https://wwd.com/sourcing-journal/sustainability/spinnova-ipo-unifi-next-level-sedex-1239509666",
@@ -6048,9 +6111,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2412,
-   "runs": 20,
-   "items_run": 160
+   "elapsed_ms": 2505,
+   "runs": 21,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -6058,9 +6121,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3463,
-   "runs": 20,
-   "items_run": 240
+   "elapsed_ms": 3472,
+   "runs": 21,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -6068,9 +6131,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2645,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2672,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -6078,9 +6141,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1708,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1592,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_video",
@@ -6088,9 +6151,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6915,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 7012,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "glossy",
@@ -6098,9 +6161,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1064,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -6108,9 +6171,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1560,
-   "runs": 20,
-   "items_run": 391
+   "elapsed_ms": 1516,
+   "runs": 21,
+   "items_run": 411
   },
   {
    "id": "retaildive",
@@ -6118,9 +6181,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1080,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -6128,30 +6191,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1420,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 207,
+  "items": 209,
   "by_topic": {
    "fashion": 33,
+   "tooling": 25,
    "research": 24,
-   "tooling": 24,
    "ai-video": 18,
    "retail": 13,
    "beauty": 5
   },
   "by_kind": {
-   "news": 139,
+   "news": 140,
    "paper": 44,
-   "repo": 24
+   "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 105,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-23T19:07:09+00:00",
+ "updated_at": "2026-12-23T20:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
