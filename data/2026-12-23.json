@@ -3,6 +3,34 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "5dfb7b423a3750e0",
+   "title": "Hiromichi Ochiai Appointed as Team Japan's Fashion Director for the 2028 Olympics",
+   "url": "https://hypebeast.com/2026/12/hiromichi-ochiai-appointed-as-team-japan-fashion-director-2028-los-angeles-olympics",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-23T10:35:36+00:00",
+   "summary": "Summary The Japanese Olympic Committee (JOC) names FACETASM and Convenience Wear designer Hiromichi Ochiai as team Japan's Fashion Director.Known for founding FACETASM and directing FamilyMart's Convenience Wear line, Ochiai will oversee concept planning and design supervision…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-23T11:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T11:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "9d69ffa36a32451d",
    "title": "HWA and Automobili Amos Debut a Collaborative Capsule With a Twist",
    "url": "https://hypebeast.com/2026/12/hwa-x-automobili-amos-evo-carpretzel-collaboration-release-info",
@@ -4951,9 +4979,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2416,
-   "runs": 11,
-   "items_run": 80
+   "elapsed_ms": 2504,
+   "runs": 12,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -4961,9 +4989,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3448,
-   "runs": 11,
-   "items_run": 120
+   "elapsed_ms": 3525,
+   "runs": 12,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -4971,9 +4999,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2335,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2095,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -4981,9 +5009,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1532,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1509,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -4991,9 +5019,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6948,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 7063,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -5001,9 +5029,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1061,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -5011,9 +5039,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1415,
-   "runs": 11,
-   "items_run": 211
+   "elapsed_ms": 1313,
+   "runs": 12,
+   "items_run": 231
   },
   {
    "id": "retaildive",
@@ -5021,9 +5049,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1079,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1071,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -5031,15 +5059,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2629,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1369,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 164,
+  "items": 165,
   "by_topic": {
-   "fashion": 26,
+   "fashion": 27,
    "research": 24,
    "tooling": 24,
    "ai-video": 18,
@@ -5047,14 +5075,14 @@
    "beauty": 3
   },
   "by_kind": {
-   "news": 96,
+   "news": 97,
    "paper": 44,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-23T10:07:09+00:00",
+ "updated_at": "2026-12-23T11:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
