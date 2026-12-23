@@ -3,6 +3,29 @@
  "date": "2026-12-23",
  "items": [
   {
+   "id": "3c8294dc9920efcd",
+   "title": "Your Last-Minute Holiday Outfits, Sorted: What To Wear for Christmas, New Year’s Eve, & Everything in Between",
+   "url": "https://wwd.com/shop/shop-fashion/best-new-years-eve-christmas-outfit-ideas-shop-online-1239492013",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-23T01:31:35+00:00",
+   "summary": "A toast to impeccable party dressing, from the first festive invitation to the final Champagne pour of 2026 (with expedited shipping to save the day).",
+   "topics": [],
+   "retrieved_at": "2026-12-23T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-23T02:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "e10104c66e3d436c",
    "title": "Lisa Rinna Pairs Chunky Hoka Sneakers With a Cozy Gray Wrap Coat Ahead of Her Broadway Show",
    "url": "https://wwd.com/footwear-news/shoe-trends/lisa-rinna-hoka-sneakers-broadway-1239510663",
@@ -1118,6 +1141,41 @@
    ]
   },
   {
+   "id": "d9bcbfdcf7c2439c",
+   "title": "CHIME: Camera-Controllable Egocentric Interaction Generation via Dynamic Positional Warping",
+   "url": "http://arxiv.org/abs/2612.36132v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-22T02:14:48+00:00",
+   "summary": "When an egocentric camera moves as a hand manipulates an object, both motions change where the object appears in the frame. CHIME generates egocentric video from an initial image, 3D hand trajectories, and a target camera path. It expresses hand motion in a common reference…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-23T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-23T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhufeng Xu",
+     "Henglei Lv",
+     "Bailin Deng"
+    ]
+   }
+  },
+  {
    "id": "3f6c178e5449c3a3",
    "title": "Nike Abruptly Ends Kevin Durant Partnership After Nearly 20 Years and a Lifetime Deal Inked in 2023",
    "url": "https://wwd.com/footwear-news/sneaker-news/nike-ends-kevin-durant-partnership-1239509143",
@@ -1139,6 +1197,154 @@
      "retrieved_at": "2026-12-23T00:07:09+00:00"
     }
    ]
+  },
+  {
+   "id": "f092d1b3a0e63615",
+   "title": "Image-Space Physical Problem Solving",
+   "url": "http://arxiv.org/abs/2612.35777v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T20:08:04+00:00",
+   "summary": "Can an image editor construct a physical intervention that works when executed? Motivated by studies of video generators and world models, we introduce WISP-Physics, a benchmark that tests static edits by replaying recovered strokes in unchanged original worlds. Eighty pairs of…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-23T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-23T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Misora Sugiyama",
+     "Toya Oyama",
+     "Hirokatsu Kataoka"
+    ]
+   }
+  },
+  {
+   "id": "d484fa86f7a00051",
+   "title": "Joi 1: Real-Time Causal Streaming Avatar Generation and Full-Duplex Interactive Intelligence",
+   "url": "http://arxiv.org/abs/2612.35768v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T20:02:37+00:00",
+   "summary": "Interactive avatars must generate video continuously while accepting speech and action instructions during an ongoing session. Joi 1 is a real-time audiovisual interaction system built around Joi-Avatar-1.0 and Joi-interaction. Joi-Avatar-1.0 converts a bidirectional video…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-23T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-23T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhengjia Li",
+     "Mingjun Zhao",
+     "Xiaopeng Sun"
+    ]
+   }
+  },
+  {
+   "id": "c3db1bc7a65567c6",
+   "title": "The Pygmalion Problem in Video Generation Models",
+   "url": "http://arxiv.org/abs/2612.35704v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T19:24:34+00:00",
+   "summary": "Video generation models used as world models for driving and robotics must determine which visible entities can move. They exhibit the Pygmalion problem, confusing a symbol with its referent. In our study, we find video generators animate depictions of people and animals, such…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-23T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-23T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xujun Che",
+     "Ritabrata Chakraborty",
+     "Rajatsubhra Chakraborty"
+    ]
+   }
+  },
+  {
+   "id": "4420e95de3b54893",
+   "title": "MemoryRoPE: Camera-Ray Rotary Position Embedding with Memory for View-Consistent Video Generation",
+   "url": "http://arxiv.org/abs/2612.35659v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-21T19:01:10+00:00",
+   "summary": "Recent advances in camera-controlled video generation enable synthesis along prescribed camera trajectories. However, adherence to camera motion does not ensure scene consistency: previously observed regions may change in appearance when revisited. We hypothesize that implicit…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-23T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-23T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yangyang Xu",
+     "Chendong Xiang",
+     "Xi Ye"
+    ]
+   }
   },
   {
    "id": "368cdc3ab1744637",
@@ -3396,9 +3602,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2105,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 10620,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3406,9 +3612,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3461,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 11404,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3416,9 +3622,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2093,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2597,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3426,9 +3632,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1527,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1751,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3436,9 +3642,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7010,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6788,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3446,9 +3652,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1075,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3456,9 +3662,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1313,
-   "runs": 2,
-   "items_run": 38
+   "elapsed_ms": 1644,
+   "runs": 3,
+   "items_run": 57
   },
   {
    "id": "retaildive",
@@ -3466,9 +3672,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1053,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3476,30 +3682,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1043,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1046,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 112,
+  "items": 118,
   "by_topic": {
    "tooling": 20,
    "fashion": 19,
-   "research": 15,
-   "ai-video": 8,
+   "research": 18,
+   "ai-video": 10,
    "retail": 8,
    "beauty": 2
   },
   "by_kind": {
-   "news": 66,
-   "paper": 25,
+   "news": 67,
+   "paper": 30,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 106,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-23T01:07:08+00:00",
+ "updated_at": "2026-12-23T02:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
