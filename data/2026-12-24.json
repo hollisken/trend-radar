@@ -3,6 +3,52 @@
  "date": "2026-12-24",
  "items": [
   {
+   "id": "ece06d284b16bf46",
+   "title": "The Air Jordan 1 Mid SE Gets a Premium \"Black Croc Swoosh\"",
+   "url": "https://hypebeast.com/2026/12/air-jordan-1-mid-se-black-croc-swoosh-croc-embossed-jordan-brand-ix3514-001-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-24T03:27:30+00:00",
+   "summary": "Name: Air Jordan 1 Mid SE “Black Croc Swoosh”Colorway: Phantom/White-Metallic SilverSKU: IX3514-001MSRP: $140 USDRelease Date: December 22, 2026Where to Buy: NikeJordan Brand expands its women's footwear lineup with the Air Jordan 1 Mid SE \"Black Croc Swoosh,\" a textured update…",
+   "topics": [],
+   "retrieved_at": "2026-12-24T04:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-24T04:07:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "11ac9b2fbee152a1",
+   "title": "Apple Finally Introduces \"Siri Recap\" in iOS 27.4 and watchOS 27.4 Betas",
+   "url": "https://hypebeast.com/2026/12/apple-prepares-ios-27-4-update-for-expected-early-2027-release",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-24T03:24:11+00:00",
+   "summary": "Summary Apple is testing the iOS 27.4 beta ahead of an expected late January or early February 2027 public release.The update introduces Siri Recap, Safari Image Search, AI-powered Music and App Store search, and Dynamic iPhone Duo wallpapers.Backend code references Siri AI…",
+   "topics": [],
+   "retrieved_at": "2026-12-24T04:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-24T04:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "be9483964d7560ad",
    "title": "Where to Shop Last-Minute Christmas Gift Cards From Our Favorite Shoe Brands",
    "url": "https://wwd.com/shop/shop-shoes/digital-gift-cards-shoes-shop-last-minute-presents-online-1239508550",
@@ -3607,21 +3653,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2086,
-   "runs": 4,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17133,
+   "runs": 5,
    "items_run": 40
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3476,
-   "runs": 4,
+   "error": "http_429",
+   "elapsed_ms": 2268,
+   "runs": 5,
    "items_run": 60
   },
   {
@@ -3630,9 +3676,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2089,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2181,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3640,9 +3686,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1537,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1523,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3650,9 +3696,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6970,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 7277,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3660,9 +3706,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1053,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3670,9 +3716,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1353,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1430,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "retaildive",
@@ -3680,9 +3726,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1050,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3690,13 +3736,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1041,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1045,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 120,
+  "items": 122,
   "by_topic": {
    "tooling": 20,
    "fashion": 19,
@@ -3706,14 +3752,14 @@
    "beauty": 2
   },
   "by_kind": {
-   "news": 70,
+   "news": 72,
    "paper": 29,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 86,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-24T03:07:10+00:00",
+ "updated_at": "2026-12-24T04:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
