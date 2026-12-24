@@ -3,6 +3,150 @@
  "date": "2026-12-24",
  "items": [
   {
+   "id": "961e02c74904cebf",
+   "title": "EXCLUSIVE: Saltyface Enters Ulta Beauty Nationwide",
+   "url": "https://wwd.com/beauty-industry-news/skin-care/saltyface-enters-ulta-beauty-nationwide-1239502880",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-24T05:01:00+00:00",
+   "summary": "Vancouver-based self-tanning brand Saltyface is set to launch its bestselling Face Set at all Ulta Beauty locations and online Saturday, with the broader collection debuting Feb. 21.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-24T05:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-24T05:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2ff59b2f1714157a",
+   "title": "Celebrity Makeup Artist Hung Vanngo’s Best Red Carpet Beauty Looks Throughout the Years",
+   "url": "https://wwd.com/pop-culture/celebrity-news/best-red-carpet-beauty-hung-vanngo-makeup-artist-1239511156",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-24T05:01:00+00:00",
+   "summary": "Named the Red Carpet Makeup Artist of the Year at WWD’s upcoming Style Awards, Vanngo has prepped A-listers from Anne Hathaway to Selena Gomez and beyond.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-24T05:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-24T05:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d28ffc0cabe8a258",
+   "title": "The 7 biggest fashion and luxury business stories of 2026",
+   "url": "https://www.glossy.co/fashion/luxury/biggest-fashion-luxury-business-stories-2026",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-24T05:00:00+00:00",
+   "summary": "Including Saks Global’s bankruptcy, luxury acquisitions and Vinted’s U.S. expansion, 2026 reshaped how fashion brands manufacture, distribute and sell their products.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-24T05:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-24T05:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2c74d97ff11ce8a4",
+   "title": "The year beauty won the mall through white labeling, co-branding and Gen Z-focused third-party curation",
+   "url": "https://www.glossy.co/beauty/the-year-beauty-won-the-mall-through-white-labeling-co-branding-and-gen-z-focused-third-party-curation",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-24T05:00:00+00:00",
+   "summary": "There was a beauty bumrush to the mall in 2026 that included white labeling at Express and Gap, co-rebranding at Victoria's Secret, and Gen-Z-coded curation for standalone newcomer Happy Beauty. Here’s what it means for 2027.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-24T05:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-24T05:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eb8ec81f9ff5e857",
+   "title": "‘JoJo’s Bizarre Adventure’ Takes Over PARCO’s Winter GRAND BAZAR",
+   "url": "https://hypebeast.com/2026/12/jojos-bizarre-adventure-takes-over-parcos-winter-grand-bazar",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-24T04:06:34+00:00",
+   "summary": "PARCO has long worked across fashion, art, music and anime, and for its annual winter sale, PARCO GRAND BAZAR, it is teaming up with JoJo's Bizarre Adventure. Gearing up for the anime franchise's 15th anniversary next year, this special campaign will run from January 2 to 11…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-24T05:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-24T05:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "ece06d284b16bf46",
    "title": "The Air Jordan 1 Mid SE Gets a Premium \"Black Croc Swoosh\"",
    "url": "https://hypebeast.com/2026/12/air-jordan-1-mid-se-black-croc-swoosh-croc-embossed-jordan-brand-ix3514-001-release-info",
@@ -3653,21 +3797,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17133,
-   "runs": 5,
-   "items_run": 40
+   "error": "",
+   "elapsed_ms": 11667,
+   "runs": 6,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
    "status": "error",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 2268,
-   "runs": 5,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17078,
+   "runs": 6,
    "items_run": 60
   },
   {
@@ -3676,9 +3820,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2181,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2230,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3686,9 +3830,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1523,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1516,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3696,9 +3840,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7277,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 7027,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3706,9 +3850,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1071,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3716,9 +3860,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1430,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1702,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "retaildive",
@@ -3726,9 +3870,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1060,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3736,30 +3880,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1045,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1050,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 122,
+  "items": 127,
   "by_topic": {
+   "fashion": 21,
    "tooling": 20,
-   "fashion": 19,
    "research": 15,
    "ai-video": 11,
    "retail": 8,
-   "beauty": 2
+   "beauty": 5
   },
   "by_kind": {
-   "news": 72,
+   "news": 77,
    "paper": 29,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 86,
+  "duplicates_in_run": 93,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-24T04:07:07+00:00",
+ "updated_at": "2026-12-24T05:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
