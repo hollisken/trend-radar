@@ -3,6 +3,34 @@
  "date": "2026-12-24",
  "items": [
   {
+   "id": "82d825834b39d329",
+   "title": "Massive Storm Doesn’t Dampen Positive Holiday Outlook",
+   "url": "https://wwd.com/business-news/retail/massive-storm-positive-holiday-outlook-christmas-retail-1239511761",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-24T21:37:00+00:00",
+   "summary": "Storm Arabella cause floods, power outages and wrecked havoc on travel but is seen having little impact on holiday retail sales overall.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-24T22:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-24T22:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "c5d7e5dde2ebc2c0",
    "title": "Jaylen Brown Plans To Take 741 Global With ANTA While Keeping Full Ownership",
    "url": "https://hypebeast.com/2026/12/jaylen-brown-anta-741-performance-ownership-partnership",
@@ -4799,9 +4827,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2461,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 2103,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -4809,9 +4837,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3527,
-   "runs": 14,
-   "items_run": 180
+   "elapsed_ms": 3480,
+   "runs": 15,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -4819,9 +4847,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2287,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2130,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -4829,9 +4857,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1467,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 1528,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -4839,9 +4867,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7113,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 6991,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -4849,9 +4877,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1076,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1074,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -4859,9 +4887,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1400,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1401,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "retaildive",
@@ -4869,9 +4897,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1099,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -4879,30 +4907,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1052,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 165,
+  "items": 166,
   "by_topic": {
    "fashion": 25,
    "tooling": 23,
    "research": 17,
    "ai-video": 13,
-   "retail": 9,
+   "retail": 10,
    "beauty": 5
   },
   "by_kind": {
-   "news": 108,
+   "news": 109,
    "paper": 33,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 115,
+  "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-24T21:07:09+00:00",
+ "updated_at": "2026-12-24T22:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }

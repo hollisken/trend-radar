@@ -6417,5 +6417,45 @@
   "title_duplicates": 0
  },
  "updated_at": "2026-12-23T23:07:08+00:00",
- "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
+ "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md.",
+ "verification": {
+  "generated_at": "2026-12-24T21:47:05+00:00",
+  "summary": {
+   "events": 1,
+   "corroborated": 1,
+   "conflicting": 0,
+   "unconfirmed": 0,
+   "unreadable": 2
+  },
+  "events": [
+   {
+    "subject": "Bo Bragason’s Beauty in ‘The Legend of Zelda’ Is Ready for the Big Screen",
+    "publishers": [
+     "Hypebeast",
+     "WWD"
+    ],
+    "publisher_count": 2,
+    "readable_articles": 2,
+    "evidence_strength": "corroborated",
+    "same_event_confirmations": 1,
+    "sources": [
+     {
+      "publisher": "Hypebeast",
+      "url": "https://hypebeast.com/2026/12/the-legend-of-zelda-live-action-movie-first-trailer-ganondorf-cast-release-date",
+      "title": "‘The Legend of Zelda’ Reveals Ganondorf in Its First Live-Action Trailer",
+      "readable": true,
+      "note": "ok"
+     },
+     {
+      "publisher": "WWD",
+      "url": "https://wwd.com/pop-culture/celebrity-news/bo-bragason-beauty-the-legend-of-zelda-adaptation-trailer-1239510976",
+      "title": "Bo Bragason’s Beauty in ‘The Legend of Zelda’ Is Ready for the Big Screen",
+      "readable": true,
+      "note": "ok"
+     }
+    ],
+    "checks": []
+   }
+  ]
+ }
 }
