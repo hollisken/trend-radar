@@ -3,6 +3,57 @@
  "date": "2026-12-24",
  "items": [
   {
+   "id": "2b21a4de97633178",
+   "title": "Mountain Research and wander .etc Lace Up the “Wannabe Hiker”",
+   "url": "https://hypebeast.com/2026/12/mountain-research-wander-etc-wannabe-hiker-shoes-brown-mtr4536-release",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-24T17:03:39+00:00",
+   "summary": "Summary Mountain Research by A.M. teamed up with Indonesia’s wander .etc for the first time.The shoe combines metal D-rings and a fringed tongue with a curved sneaker sole.Each pair comes with flat red laces and round blue ones. Name: Mountain Research by A.M. x wander .etc…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-24T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-24T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "14b30cb26b46c1fc",
+   "title": "The Alchemist Brings 'Museum Of Sound' to Streaming With Prodigy and Earl Sweatshirt",
+   "url": "https://hypebeast.com/2026/12/the-alchemist-museum-of-sound-prodigy-earl-sweatshirt-streaming-release",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-24T17:03:39+00:00",
+   "summary": "Summary The Alchemist’s eight-track project is rolling out on Apple Music on December 25.Larry June and 2 Chainz open the record with “Big Sur.”The second half revisits all four songs without vocals. The Alchemist is giving listeners two passes through The Alchemist Museum Of…",
+   "topics": [],
+   "retrieved_at": "2026-12-24T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-24T18:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "1268e623dad65d3e",
    "title": "Yuji Itadori Takes the Lead in a New 'Jujutsu Kaisen' Video for jo0ji’s “Yoake no Uta”",
    "url": "https://hypebeast.com/2026/12/jujutsu-kaisen-yuji-itadori-jo0ji-yoake-no-uta-jump-music-video",
@@ -911,6 +962,45 @@
      "retrieved_at": "2026-12-24T03:07:10+00:00"
     }
    ]
+  },
+  {
+   "id": "0276744850db8d3a",
+   "title": "Wauplin/hf-blender",
+   "url": "https://github.com/Wauplin/hf-blender",
+   "publisher": "Wauplin",
+   "kind": "repo",
+   "published_at": "2026-12-23T22:08:18+00:00",
+   "summary": "Agent-first video generation: Blender scenes rendered on Hugging Face Jobs, stored in HF buckets. Measured costs, hardware picker, fleet orchestrator, film framework.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-24T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-24T18:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 4,
+    "language": "Python",
+    "topics": [
+     "ai-agents",
+     "blender",
+     "hf-extension",
+     "huggingface",
+     "video-generation"
+    ]
+   }
   },
   {
    "id": "4b1c965801f35d40",
@@ -4686,9 +4776,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2166,
-   "runs": 10,
-   "items_run": 90
+   "elapsed_ms": 2588,
+   "runs": 11,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -4696,9 +4786,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3430,
-   "runs": 10,
-   "items_run": 120
+   "elapsed_ms": 3433,
+   "runs": 11,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -4706,19 +4796,19 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2283,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2240,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 1041,
-   "runs": 10,
-   "items_run": 90
+   "error": "",
+   "elapsed_ms": 1526,
+   "runs": 11,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -4726,9 +4816,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7458,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 6913,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -4736,9 +4826,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1066,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1074,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -4747,8 +4837,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1420,
-   "runs": 10,
-   "items_run": 200
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "retaildive",
@@ -4756,9 +4846,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1087,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1091,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -4766,30 +4856,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1053,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 161,
+  "items": 164,
   "by_topic": {
    "fashion": 25,
-   "tooling": 22,
+   "tooling": 23,
    "research": 17,
    "ai-video": 13,
-   "retail": 8,
+   "retail": 9,
    "beauty": 5
   },
   "by_kind": {
-   "news": 105,
+   "news": 107,
    "paper": 33,
-   "repo": 23
+   "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 104,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-24T17:07:10+00:00",
+ "updated_at": "2026-12-24T18:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
