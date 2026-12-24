@@ -3,6 +3,85 @@
  "date": "2026-12-24",
  "items": [
   {
+   "id": "30fd43e8406ddf1c",
+   "title": "Known for Collectible Design and Interiors, Achille Salvagni Makes His Hospitality Debut",
+   "url": "https://wwd.com/home-design/interior-design/achille-salvagni-makes-hospitality-debut-le-graal-1239507811",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-24T06:01:00+00:00",
+   "summary": "The Rome-based designer and architect, who is known for making couture furniture and lighting with the same artisans that maintain the masterpieces of Vatican City, talks to WWD about Le Graal Cortina and more.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-24T06:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-24T06:07:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5689b6749c74b82c",
+   "title": "5 Hybrid Supercars Going Against the Current to Stay Analog in 2027",
+   "url": "https://hypebeast.com/2026/12/5-hybrid-supercars-going-against-the-current-to-stay-analog-2027",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-24T05:25:41+00:00",
+   "summary": "Culture has hit screen fatigue. Vinyl outsells CDs, film cameras sit in every studio bag, and mechanical watches carry more weight than anything strapped to a charger. Now that same craving for objects with real physical presence is reshaping the fastest cars on earth. While…",
+   "topics": [],
+   "retrieved_at": "2026-12-24T06:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-24T06:07:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d4c1b01c738f8232",
+   "title": "Inside Burberry's Largest-Ever Archive Exhibition ‘Ever Forward: The Archive on Stage’",
+   "url": "https://hypebeast.com/2026/12/inside-burberrys-largest-ever-archive-exhibition-ever-forward-the-archive-on-stage-shanghai",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-24T05:02:19+00:00",
+   "summary": "Summary Burberry marks its 170th anniversary with ‘Ever Forward: The Archive on Stage,’ its largest archival exhibition to date at Shanghai's West Bund Dome.Designed by CLOSER and inspired by Shakespeare's Globe Theatre, the show spans six theatrical chapters featuring a 1917…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-24T06:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-24T06:07:16+00:00"
+    }
+   ]
+  },
+  {
    "id": "961e02c74904cebf",
    "title": "EXCLUSIVE: Saltyface Enters Ulta Beauty Nationwide",
    "url": "https://wwd.com/beauty-industry-news/skin-care/saltyface-enters-ulta-beauty-nationwide-1239502880",
@@ -595,6 +674,41 @@
    ]
   },
   {
+   "id": "e84ac7c0794a64f5",
+   "title": "Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs",
+   "url": "http://arxiv.org/abs/2612.39604v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-23T17:47:33+00:00",
+   "summary": "Instruction-guided video editing requires modifying target content while preserving unrelated structure and motion across time. Existing methods edit directly in pixel or latent space, packing 3D geometry, physical dynamics, and multi-step planning implicitly into neural…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-24T06:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-24T06:07:16+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zhengxuan Wei",
+     "Hanzhuo Huang",
+     "Xinghui Li"
+    ]
+   }
+  },
+  {
    "id": "26ae14a2ddfbfbc7",
    "title": "Foot Locker’s New AI Shopping Tool Lets Consumers Pair New Sneakers to What’s Already in Their Closets",
    "url": "https://wwd.com/footwear-news/shoe-industry-news/foot-locker-fits-ai-shopping-tool-details-1239511276",
@@ -817,6 +931,45 @@
    ]
   },
   {
+   "id": "cdbaa3c1416706c0",
+   "title": "CineRef: Cinematic Reference-Guided Video Generation",
+   "url": "http://arxiv.org/abs/2612.39190v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-23T14:24:44+00:00",
+   "summary": "Cinematic reference-guided video generation synthesizes videos conditioned on reference images and audio under complex cinematic scenarios. A key challenge lies in establishing strong and persistent connections between references and generated content, particularly under large…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-24T06:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-24T06:07:16+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Qihang Zhou",
+     "Chuming Lin",
+     "Bin-Bin Gao"
+    ]
+   }
+  },
+  {
    "id": "f686d7c57809980f",
    "title": "Walmart weds creator network, Connect to turn social content into ads",
    "url": "https://www.retaildive.com/news/walmart-weds-creator-network-connect-to-turn-social-content-into-ads/886454",
@@ -912,6 +1065,45 @@
      "retrieved_at": "2026-12-24T00:07:13+00:00"
     }
    ]
+  },
+  {
+   "id": "c217d884b56e400f",
+   "title": "TES-Attn: Sparse Attention via Spatial Tessellation and Moment Matching",
+   "url": "http://arxiv.org/abs/2612.39026v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-23T12:49:24+00:00",
+   "summary": "Diffusion transformers enable detailed 3D and video generation, but long token sequences make dense attention a major inference bottleneck. Training-free sparse attention reduces computation by retaining selected interactions, yet existing methods face a tradeoff between…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-24T06:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-24T06:07:16+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hanxiao Sun",
+     "Mingxin Yang",
+     "Zebin He"
+    ]
+   }
   },
   {
    "id": "c06013cc8a877713",
@@ -1264,6 +1456,45 @@
      "retrieved_at": "2026-12-24T03:07:10+00:00"
     }
    ]
+  },
+  {
+   "id": "ce129c524f8b4554",
+   "title": "PhyMem: Retrieved Predictive Memories for Physically Plausible Video Generation",
+   "url": "http://arxiv.org/abs/2612.38532v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-23T08:03:59+00:00",
+   "summary": "Text-to-video diffusion models can produce visually convincing scenes in which objects move or interact implausibly. A prompt may specify that two objects collide without describing how they move after impact. We introduce PhyMem, a plug-in interface that guides a frozen video…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-24T06:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-24T06:07:16+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Tianyi Li",
+     "Zhengyu Fang",
+     "Xiaoge Zhang"
+    ]
+   }
   },
   {
    "id": "d7d2f4c88bd2e6f9",
@@ -3800,19 +4031,19 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 11667,
-   "runs": 6,
-   "items_run": 50
+   "elapsed_ms": 2085,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17078,
-   "runs": 6,
-   "items_run": 60
+   "error": "",
+   "elapsed_ms": 3829,
+   "runs": 7,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3820,9 +4051,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2230,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2094,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -3830,9 +4061,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1516,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1626,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -3840,9 +4071,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7027,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 6845,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -3850,9 +4081,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1071,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1053,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -3860,9 +4091,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1702,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1390,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "retaildive",
@@ -3870,9 +4101,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1064,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -3880,30 +4111,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1049,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 127,
+  "items": 134,
   "by_topic": {
-   "fashion": 21,
+   "fashion": 23,
    "tooling": 20,
-   "research": 15,
-   "ai-video": 11,
+   "research": 17,
+   "ai-video": 13,
    "retail": 8,
    "beauty": 5
   },
   "by_kind": {
-   "news": 77,
-   "paper": 29,
+   "news": 80,
+   "paper": 33,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 93,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-24T05:07:12+00:00",
+ "updated_at": "2026-12-24T06:07:16+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
