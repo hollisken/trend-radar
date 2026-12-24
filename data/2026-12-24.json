@@ -3,6 +3,29 @@
  "date": "2026-12-24",
  "items": [
   {
+   "id": "be9483964d7560ad",
+   "title": "Where to Shop Last-Minute Christmas Gift Cards From Our Favorite Shoe Brands",
+   "url": "https://wwd.com/shop/shop-shoes/digital-gift-cards-shoes-shop-last-minute-presents-online-1239508550",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-24T02:08:01+00:00",
+   "summary": "For those who have taken holiday procrastination to new heights, these digital gift cards can arrive as late as Christmas morning and accommodate budgets big and small.",
+   "topics": [],
+   "retrieved_at": "2026-12-24T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-24T03:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "4b1c965801f35d40",
    "title": "Emmy Rossum Gives the Classic Gray Power Suit a More Sculpted Shape in Aflalo in New York",
    "url": "https://wwd.com/pop-culture/celebrity-news/emmy-rossum-aflalo-gray-power-suit-tailoring-1239511688",
@@ -1026,6 +1049,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-24T00:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1ab8343ee9fd3092",
+   "title": "It's Official, Las Vegas Has an NBA Team",
+   "url": "https://hypebeast.com/2026/12/its-official-las-vegas-has-an-nba-team",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-23T08:43:08+00:00",
+   "summary": "Summary The NBA Board of Governors has unanimously voted to award a Las Vegas expansion team to an ownership group led by Nancy and Bill LaurieThe franchise will become the 31st team in the league and is set to begin play in the 2029-30 seasonA new arena will be built in Las…",
+   "topics": [],
+   "retrieved_at": "2026-12-24T03:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-24T03:07:10+00:00"
     }
    ]
   },
@@ -3564,9 +3610,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 15690,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2086,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3574,9 +3620,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 16943,
-   "runs": 3,
-   "items_run": 45
+   "elapsed_ms": 3476,
+   "runs": 4,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3584,9 +3630,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2228,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2089,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3594,9 +3640,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1530,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1537,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3605,8 +3651,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 6970,
-   "runs": 3,
-   "items_run": 30
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3614,9 +3660,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1097,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1056,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3624,9 +3670,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1991,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1353,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "retaildive",
@@ -3634,9 +3680,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1103,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1062,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3644,13 +3690,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1087,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1041,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 118,
+  "items": 120,
   "by_topic": {
    "tooling": 20,
    "fashion": 19,
@@ -3660,14 +3706,14 @@
    "beauty": 2
   },
   "by_kind": {
-   "news": 68,
+   "news": 70,
    "paper": 29,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-24T02:07:08+00:00",
+ "updated_at": "2026-12-24T03:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
