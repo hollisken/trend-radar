@@ -1109,6 +1109,84 @@
    ]
   },
   {
+   "id": "91c05af9d0ba90b1",
+   "title": "MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation",
+   "url": "http://arxiv.org/abs/2612.38307v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-23T04:39:37+00:00",
+   "summary": "Video world models must preserve scene identity and physical state evolution even when a scene is temporarily unobserved. Current video generators often freeze or reset hidden processes, while memories of past observations do not explicitly specify how those processes should…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-24T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-24T02:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Pin-Yen Chiu",
+     "Jiang Liu",
+     "Jun-Cheng Chen"
+    ]
+   }
+  },
+  {
+   "id": "9925bd97ff800bd9",
+   "title": "Anchor Frame Bridging for Coherent First-Last Frame Video Generation",
+   "url": "http://arxiv.org/abs/2612.38254v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-23T03:37:58+00:00",
+   "summary": "First-last frame video generation has recently gained significant attention. It enables coherent motion generation between specified first and last frames. However, this approach suffers from semantic degradation in intermediate frames, causing scene distortion and subject…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-24T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-24T02:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xuehan Hou",
+     "Meng Fan",
+     "Pengchong Qiao"
+    ]
+   }
+  },
+  {
    "id": "bb1edd61f75da0ea",
    "title": "This Nike SB Dunk Low Is Inspired By Luke Skywalker’s Flight Suit and an Old Yoda Sneaker",
    "url": "https://wwd.com/footwear-news/sneaker-news/nike-sb-dunk-low-mesa-orange-luke-skywalker-release-date-1239510453",
@@ -1153,6 +1231,45 @@
      "retrieved_at": "2026-12-24T00:07:13+00:00"
     }
    ]
+  },
+  {
+   "id": "492346c6db4f7e7a",
+   "title": "PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model",
+   "url": "http://arxiv.org/abs/2612.37847v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-22T19:32:55+00:00",
+   "summary": "Generating explorable photorealistic worlds that faithfully follow text instructions while remaining consistent over long camera trajectories is essential for interactive world generation. Explicit 3D methods coupled with inpainting offer strong geometric grounding, camera…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-24T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-24T02:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Cheng Yang",
+     "Chen Shi",
+     "Li Jiang"
+    ]
+   }
   },
   {
    "id": "004216b9ba3602a1",
@@ -1209,6 +1326,49 @@
      "Kyungwon Cho",
      "Byungjun Kim",
      "Shengze Wang"
+    ]
+   }
+  },
+  {
+   "id": "c1e41d711f8895d4",
+   "title": "EverMem: Online Updating and Evolving World States for Long Video Generation",
+   "url": "http://arxiv.org/abs/2612.37775v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-22T18:59:44+00:00",
+   "summary": "Long-video generation requires a persistent world state, meaning that previously realized changes should be preserved, while ongoing dynamic processes should evolve even when they are not observed. However, maintaining both behaviors is challenging. Previous memory schemes such…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-24T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-24T02:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yukai Shi",
+     "Xiaohang Zhan",
+     "Soo Ye Kim"
     ]
    }
   },
@@ -3404,9 +3564,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2141,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 15690,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3414,9 +3574,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3523,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 16943,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3424,9 +3584,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2206,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2228,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3434,9 +3594,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1791,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1530,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3444,9 +3604,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6871,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6970,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3454,9 +3614,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1106,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1097,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3464,9 +3624,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1614,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1991,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "retaildive",
@@ -3474,9 +3634,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1093,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1103,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3484,30 +3644,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1088,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1087,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 114,
+  "items": 118,
   "by_topic": {
    "tooling": 20,
    "fashion": 19,
-   "research": 14,
-   "ai-video": 8,
+   "research": 15,
+   "ai-video": 11,
    "retail": 8,
    "beauty": 2
   },
   "by_kind": {
    "news": 68,
-   "paper": 25,
+   "paper": 29,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-24T01:07:11+00:00",
+ "updated_at": "2026-12-24T02:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
