@@ -2550,6 +2550,45 @@
    }
   },
   {
+   "id": "3f99dac659d893da",
+   "title": "Donatello-dev1/rust-video-player",
+   "url": "https://github.com/Donatello-dev1/rust-video-player",
+   "publisher": "Donatello-dev1",
+   "kind": "repo",
+   "published_at": "2026-12-18T13:56:43+00:00",
+   "summary": "A free video player for Windows, written in Rust: AI upscaling, frame generation, a series library and subtitles that time themselves.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-24T01:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-24T01:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "Rust",
+    "topics": [
+     "anime",
+     "frame-interpolation",
+     "rust",
+     "upscaling",
+     "video-player"
+    ]
+   }
+  },
+  {
    "id": "1d9d284852d99897",
    "title": "tomh500/ChihayaScaling",
    "url": "https://github.com/tomh500/ChihayaScaling",
@@ -3365,9 +3404,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 9802,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2141,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
@@ -3375,9 +3414,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 8210,
-   "runs": 1,
-   "items_run": 15
+   "elapsed_ms": 3523,
+   "runs": 2,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3385,9 +3424,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2235,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2206,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_tryon",
@@ -3395,9 +3434,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1518,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1791,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_video",
@@ -3405,9 +3444,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7012,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 6871,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "glossy",
@@ -3415,9 +3454,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1106,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "hypebeast",
@@ -3425,9 +3464,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1406,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1614,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "retaildive",
@@ -3435,9 +3474,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1077,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1093,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "wwd",
@@ -3445,16 +3484,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1084,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1088,
+   "runs": 2,
+   "items_run": 20
   }
  ],
  "stats": {
-  "items": 113,
+  "items": 114,
   "by_topic": {
+   "tooling": 20,
    "fashion": 19,
-   "tooling": 19,
    "research": 14,
    "ai-video": 8,
    "retail": 8,
@@ -3463,12 +3502,12 @@
   "by_kind": {
    "news": 68,
    "paper": 25,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 0,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-24T00:07:13+00:00",
+ "updated_at": "2026-12-24T01:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
