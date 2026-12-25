@@ -3,6 +3,29 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "b260058d6b7477db",
+   "title": "LEGO Art Reimagines Van Gogh's 'Almond Blossom' as a 2,903-Piece Triptych",
+   "url": "https://hypebeast.com/2026/12/lego-van-gogh-almond-blossom-2903-piece-triptych-set-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T06:22:40+00:00",
+   "summary": "Summary LEGO Art has collaborated with the Van Gogh Museum in Amsterdam to reimagine Vincent van Gogh's 'Almond Blossom' as a 2,903-piece building set for adultsThe triptych wall art spans three square panels that each incorporate two hooks for vertical or horizontal hangingAn…",
+   "topics": [],
+   "retrieved_at": "2026-12-25T07:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T07:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "3eda2e664b76d698",
    "title": "Emma Stone, Zoe Saldaña and More of Mara Roszak’s Celebrity Clients on the Red Carpet",
    "url": "https://wwd.com/beauty-industry-news/hair/mara-roszak-emma-stone-zoe-saldana-red-carpet-hair-1239507404",
@@ -3952,9 +3975,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2452,
-   "runs": 7,
-   "items_run": 60
+   "elapsed_ms": 2116,
+   "runs": 8,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -3962,9 +3985,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3132,
-   "runs": 7,
-   "items_run": 90
+   "elapsed_ms": 3793,
+   "runs": 8,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -3972,9 +3995,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2123,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2276,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -3982,9 +4005,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1508,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1568,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -3992,9 +4015,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6970,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 6962,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -4002,9 +4025,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1075,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -4012,9 +4035,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1448,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1640,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "retaildive",
@@ -4022,9 +4045,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1072,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -4032,13 +4055,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1060,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 133,
+  "items": 134,
   "by_topic": {
    "tooling": 20,
    "research": 18,
@@ -4048,14 +4071,14 @@
    "beauty": 5
   },
   "by_kind": {
-   "news": 79,
+   "news": 80,
    "paper": 34,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 115,
+  "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-25T06:07:09+00:00",
+ "updated_at": "2026-12-25T07:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
