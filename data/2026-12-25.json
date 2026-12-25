@@ -3,6 +3,57 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "9871e0b2c2e1584b",
+   "title": "The Breakup of a Lifetime: What’s Next for Kevin Durant After His Sudden Nike Split?",
+   "url": "https://hypebeast.com/2026/12/breakup-of-a-lifetime-whats-next-for-kevin-durant-after-his-sudden-nike-split-feature",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T09:35:34+00:00",
+   "summary": "Suiting up for the Houston Rockets on Wednesday night, Kevin Durant steps onto an NBA floor in unfamiliar territory: for the first time since his 2007 rookie debut, the 19-year veteran is playing without a sneaker contract.Nike’s abrupt termination of Kevin Durant’s nearly…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-25T10:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T10:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "84a308ad532ef9f7",
+   "title": "M. Night Shyamalan Sets Next Blockbuster Event Film at Warner Bros. for September 2028",
+   "url": "https://hypebeast.com/2026/12/m-night-shyamalan-sets-next-blockbuster-film-warner-bros-september-2028-release-date-news",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T09:05:08+00:00",
+   "summary": "Summary Warner Bros. Pictures has dated an untitled M. Night Shyamalan blockbuster event picture for September 2028The broader studio reshuffle slates Mary Bronstein's 'Nasty' for September 2027 at Clockwork and moves New Line's 'The Revenge of La Llorona' to May 2027Warner…",
+   "topics": [],
+   "retrieved_at": "2026-12-25T10:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T10:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "b25368e2cd421108",
    "title": "Nike Goes Heavy on \"Challenge Red\" for the Air Max Plus",
    "url": "https://hypebeast.com/2026/12/nike-air-max-plus-challenge-red-black-dm0032-047-official-look-release-info",
@@ -4021,9 +4072,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2418,
-   "runs": 10,
-   "items_run": 80
+   "elapsed_ms": 2582,
+   "runs": 11,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -4031,9 +4082,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3546,
-   "runs": 10,
-   "items_run": 120
+   "elapsed_ms": 3423,
+   "runs": 11,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -4041,19 +4092,19 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2186,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2159,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 1065,
-   "runs": 10,
-   "items_run": 90
+   "error": "",
+   "elapsed_ms": 1577,
+   "runs": 11,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -4061,9 +4112,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7472,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 7227,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -4071,9 +4122,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1089,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1074,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -4081,9 +4132,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1671,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1430,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "retaildive",
@@ -4091,9 +4142,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1104,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1113,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -4101,30 +4152,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1061,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1063,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 136,
+  "items": 138,
   "by_topic": {
    "tooling": 20,
    "research": 18,
    "fashion": 15,
    "ai-video": 13,
-   "retail": 9,
+   "retail": 10,
    "beauty": 5
   },
   "by_kind": {
-   "news": 82,
+   "news": 84,
    "paper": 34,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 104,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-25T09:07:09+00:00",
+ "updated_at": "2026-12-25T10:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
