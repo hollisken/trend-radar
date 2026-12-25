@@ -3,6 +3,29 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "b25368e2cd421108",
+   "title": "Nike Goes Heavy on \"Challenge Red\" for the Air Max Plus",
+   "url": "https://hypebeast.com/2026/12/nike-air-max-plus-challenge-red-black-dm0032-047-official-look-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T08:32:15+00:00",
+   "summary": "Summary Nike is revisiting a familiar red-and-black palette on the Air Max Plus with a \"Challenge Red\" and black colorway set for Spring 2027Nearly every inch of the textile upper comes covered in \"Challenge Red,\" balanced by black wavy TPU overlays and a mostly black sole unit…",
+   "topics": [],
+   "retrieved_at": "2026-12-25T09:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T09:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "46af8efbfd93deb6",
    "title": "NOCTA and Nike Expand Their Footwear Lineup With the Air Modmax \"Volt\"",
    "url": "https://hypebeast.com/2026/12/nocta-nike-air-modmax-volt-iq6711-700-first-look-release-info",
@@ -3995,22 +4018,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_429",
-   "elapsed_ms": 2262,
-   "runs": 9,
-   "items_run": 70
+   "error": "",
+   "elapsed_ms": 2418,
+   "runs": 10,
+   "items_run": 80
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 3487,
-   "runs": 9,
-   "items_run": 105
+   "error": "",
+   "elapsed_ms": 3546,
+   "runs": 10,
+   "items_run": 120
   },
   {
    "id": "footwearnews",
@@ -4018,18 +4041,18 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2260,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2186,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 1586,
-   "runs": 9,
+   "error": "http_403",
+   "elapsed_ms": 1065,
+   "runs": 10,
    "items_run": 90
   },
   {
@@ -4038,9 +4061,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7160,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 7472,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -4048,9 +4071,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1090,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1089,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -4058,9 +4081,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1428,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1671,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "retaildive",
@@ -4068,9 +4091,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1111,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1104,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -4078,13 +4101,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1061,
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 135,
+  "items": 136,
   "by_topic": {
    "tooling": 20,
    "research": 18,
@@ -4094,14 +4117,14 @@
    "beauty": 5
   },
   "by_kind": {
-   "news": 81,
+   "news": 82,
    "paper": 34,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 89,
+  "duplicates_in_run": 104,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-25T08:07:11+00:00",
+ "updated_at": "2026-12-25T09:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
