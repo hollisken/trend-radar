@@ -3,6 +3,34 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "4aaedf721ec62b7f",
+   "title": "The 170-Year-Old BHV Department Store Is Closing",
+   "url": "https://wwd.com/business-news/retail/170-year-old-bhv-department-store-close-1239512228",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-25T22:31:03+00:00",
+   "summary": "Its Paris and Yvelines locations will shutter definitively on Dec. 27.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-25T23:07:23+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T23:07:23+00:00"
+    }
+   ]
+  },
+  {
    "id": "b2a8239698ac63d7",
    "title": "Shai Gilgeous-Alexander’s First Nike Sneaker Is Inspired by Steel Toe Boots and Soccer Cleats",
    "url": "https://wwd.com/footwear-news/sneaker-news/nike-shai-002-release-date-1239511697",
@@ -4533,9 +4561,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2536,
-   "runs": 23,
-   "items_run": 200
+   "elapsed_ms": 4963,
+   "runs": 24,
+   "items_run": 210
   },
   {
    "id": "arxiv_video",
@@ -4543,9 +4571,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3506,
-   "runs": 23,
-   "items_run": 300
+   "elapsed_ms": 5411,
+   "runs": 24,
+   "items_run": 315
   },
   {
    "id": "footwearnews",
@@ -4553,28 +4581,28 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2786,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 2804,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 1551,
-   "runs": 23,
+   "error": "http_403",
+   "elapsed_ms": 1054,
+   "runs": 24,
    "items_run": 210
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 6863,
-   "runs": 23,
+   "error": "http_403",
+   "elapsed_ms": 6998,
+   "runs": 24,
    "items_run": 220
   },
   {
@@ -4583,9 +4611,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1061,
-   "runs": 23,
-   "items_run": 460
+   "elapsed_ms": 1099,
+   "runs": 24,
+   "items_run": 480
   },
   {
    "id": "hypebeast",
@@ -4593,9 +4621,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1928,
-   "runs": 23,
-   "items_run": 460
+   "elapsed_ms": 1671,
+   "runs": 24,
+   "items_run": 480
   },
   {
    "id": "retaildive",
@@ -4603,9 +4631,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1100,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 1097,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "wwd",
@@ -4613,30 +4641,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 2857,
+   "runs": 24,
+   "items_run": 240
   }
  ],
  "stats": {
-  "items": 156,
+  "items": 157,
   "by_topic": {
    "tooling": 23,
    "research": 18,
    "fashion": 16,
    "ai-video": 13,
-   "retail": 12,
+   "retail": 13,
    "beauty": 5
   },
   "by_kind": {
-   "news": 100,
+   "news": 101,
    "paper": 34,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 94,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-25T22:07:08+00:00",
+ "updated_at": "2026-12-25T23:07:23+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
