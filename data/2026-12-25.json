@@ -3,6 +3,75 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "e15f3adabe7cad50",
+   "title": "Robert Downey Jr. Puts Three Peter Parkers on Doctor Doom’s Christmas List",
+   "url": "https://hypebeast.com/2026/12/robert-downey-jr-doctor-doom-christmas-list-three-spider-men",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T17:11:52+00:00",
+   "summary": "Summary Robert Downey Jr. shared four pieces of Doctor Doom artwork on Christmas DayThe names “Peter 1,” “Peter 2” and “Peter 3” appear together on the second slide, a callback to Spider-Man: No Way Home On the second slide of Robert Downey Jr.’s Christmas post, Doctor Doom has…",
+   "topics": [],
+   "retrieved_at": "2026-12-25T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bdd564d48fc9a850",
+   "title": "Naoto Fukasawa’s INFOBAR Returns After Eight Years, This Time Without a Browser",
+   "url": "https://hypebeast.com/2026/12/naoto-fukasawa-kddi-infobar-zero-japan-release-price",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T17:11:48+00:00",
+   "summary": "Summary KDDI released Naoto Fukasawa’s INFOBAR ZERO in Japan on December 25, with the au Online Shop pricing it at ¥32,780 JPYThe first new INFOBAR in eight years pairs a physical keypad with calls, SMS, a camera and a music player, leaving out web browsing and social media Take…",
+   "topics": [],
+   "retrieved_at": "2026-12-25T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "729c8a5bb0a4e7e6",
+   "title": "Wham! Make UK Chart History With a Third Christmas No. 1 for “Last Christmas”",
+   "url": "https://hypebeast.com/2026/12/wham-last-christmas-third-uk-christmas-number-one-record",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T17:11:42+00:00",
+   "summary": "Summary Wham! became the first act to earn three UK Christmas No. 1s with the same recording, following wins in 2023 and 2024“Last Christmas” drew 19.8 million UK streams in the past week, bringing its total to 662.7 million It took Wham! 39 years to get “Last Christmas” to the…",
+   "topics": [],
+   "retrieved_at": "2026-12-25T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T18:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "ef72900482633653",
    "title": "New Arrivals From HBX: Maison Margiela",
    "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-maison-margiela-2",
@@ -4365,9 +4434,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2527,
-   "runs": 18,
-   "items_run": 150
+   "elapsed_ms": 2150,
+   "runs": 19,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -4375,9 +4444,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3426,
-   "runs": 18,
-   "items_run": 225
+   "elapsed_ms": 3444,
+   "runs": 19,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -4385,9 +4454,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2260,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2130,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -4395,9 +4464,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1507,
-   "runs": 18,
-   "items_run": 170
+   "elapsed_ms": 1500,
+   "runs": 19,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -4405,9 +4474,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7075,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 6989,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -4415,9 +4484,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1081,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1059,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -4425,9 +4494,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1689,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1673,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "retaildive",
@@ -4435,9 +4504,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1106,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1083,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -4445,13 +4514,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1065,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1055,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 149,
+  "items": 152,
   "by_topic": {
    "tooling": 23,
    "research": 18,
@@ -4461,14 +4530,14 @@
    "beauty": 5
   },
   "by_kind": {
-   "news": 93,
+   "news": 96,
    "paper": 34,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 115,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-25T17:07:11+00:00",
+ "updated_at": "2026-12-25T18:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
