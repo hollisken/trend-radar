@@ -3,6 +3,29 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "af3fac43f85712b6",
+   "title": "Princess of Wales Dons Spanish Label Maria de la Orden for Christmas Day Walk to Church in Norfolk",
+   "url": "https://wwd.com/fashion-news/fashion-features/princess-wales-spanish-label-maria-de-la-orden-christmas-1239512164",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-25T13:17:30+00:00",
+   "summary": "The royal family made their way to Christmas service on the Sandringham estate in Norfolk, England on Friday morning, dressed in a wintry shades of cinnamon, navy blue and burgundy.",
+   "topics": [],
+   "retrieved_at": "2026-12-25T14:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T14:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "c3387e994a008841",
    "title": "Hiroshi Fujiwara’s fragment and Pokémon Center Tease “Pokémon Yarn Shop”",
    "url": "https://hypebeast.com/2026/12/hiroshi-fujiwara-fragment-pokemon-center-yarn-shop-japan-release-date",
@@ -4311,21 +4334,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2114,
-   "runs": 14,
+   "error": "http_429",
+   "elapsed_ms": 2269,
+   "runs": 15,
    "items_run": 120
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3503,
-   "runs": 14,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 18327,
+   "runs": 15,
    "items_run": 180
   },
   {
@@ -4334,9 +4357,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2136,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2130,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -4344,9 +4367,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1554,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 2276,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -4354,9 +4377,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6985,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 6182,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -4364,9 +4387,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1077,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1076,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -4374,9 +4397,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1439,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1935,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "retaildive",
@@ -4384,9 +4407,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1084,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1085,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -4394,13 +4417,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1054,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 147,
+  "items": 148,
   "by_topic": {
    "tooling": 23,
    "research": 18,
@@ -4410,14 +4433,14 @@
    "beauty": 5
   },
   "by_kind": {
-   "news": 91,
+   "news": 92,
    "paper": 34,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 115,
+  "duplicates_in_run": 89,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-25T13:07:10+00:00",
+ "updated_at": "2026-12-25T14:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
