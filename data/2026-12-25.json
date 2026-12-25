@@ -3,6 +3,90 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "3eda2e664b76d698",
+   "title": "Emma Stone, Zoe Saldaña and More of Mara Roszak’s Celebrity Clients on the Red Carpet",
+   "url": "https://wwd.com/beauty-industry-news/hair/mara-roszak-emma-stone-zoe-saldana-red-carpet-hair-1239507404",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-25T05:01:00+00:00",
+   "summary": "As Roszak is named Red Carpet Hair Stylist of the Year at WWD’s Style Awards, a look back at her clients’ standout hair moments.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-25T05:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T05:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2f240ae4db6fc19a",
+   "title": "Luxurious Makeup Packages for the Holiday Season",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/makeup-packages-victoria-beckham-charlotte-tilbury-dior-1239507824",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-25T05:01:00+00:00",
+   "summary": "A breakdown of makeup gifting sets to spice up holiday gift-giving or upgrade a makeup routine for the New Year from Victoria Beckham, Charlotte Tilbury and Dior to Estée Lauder and Lancôme.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-25T05:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T05:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bd5a5d6774bf186d",
+   "title": "Nike Reportedly Sets Fall 2027 Debut for Victor Wembanyama's Wemby 1 Totality",
+   "url": "https://hypebeast.com/2026/12/nike-sets-fall-2027-debut-victor-wembanyamas-wemby-1-totality-reports",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T04:29:27+00:00",
+   "summary": "Summary Nike is launching Victor Wembanyama's inaugural signature shoe, the Nike Wemby 1 Totality, in Fall 2027Priced at $180 USD, the silhouette debuts in \"Black/Light Curry\" and \"Black/Metallic Silver\" colorwaysThe \"Totality\" moniker breaks from recent signature naming…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-25T05:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T05:07:13+00:00"
+    }
+   ]
+  },
+  {
    "id": "205a2b3eb3c8d285",
    "title": "Nike Brings the Air Max 90 Golf \"Infrared\" Back to the Course",
    "url": "https://hypebeast.com/2026/12/nike-air-max-90-golf-infrared-hv9305-110-release-info",
@@ -197,6 +281,80 @@
    ]
   },
   {
+   "id": "cec45eea93b95eb9",
+   "title": "Strongly Language-Centric Causal World Models",
+   "url": "http://arxiv.org/abs/2612.41447v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-24T18:59:21+00:00",
+   "summary": "World models predict how a scene progresses given actions, instructions, or goals. Much of this progression can be effectively modeled in text, yet today's video world models mostly use language as a shallow prompt or a plan written once per clip. We define language centricity…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-25T05:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-25T05:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Shengqu Cai",
+     "Jiuhai Chen",
+     "Zhiyang Xu"
+    ]
+   }
+  },
+  {
+   "id": "8729cfb3fe100f84",
+   "title": "VideoGEAR: Do Video Generation and Editing Models Obey the Algebra of Their Instructions?",
+   "url": "http://arxiv.org/abs/2612.41416v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-24T18:50:09+00:00",
+   "summary": "Video generation and editing models now take text, reference images, and source videos as input, yet benchmarks still judge each output in isolation. Many instructions instead define a relation: a no-op should change nothing, a repeated edit should add nothing, an undo should…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-25T05:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-25T05:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Tafheem Ul Islam Malik",
+     "Iram Naseer",
+     "Tajamul Ashraf"
+    ]
+   }
+  },
+  {
    "id": "c5d7e5dde2ebc2c0",
    "title": "Jaylen Brown Plans To Take 741 Global With ANTA While Keeping Full Ownership",
    "url": "https://hypebeast.com/2026/12/jaylen-brown-anta-741-performance-ownership-partnership",
@@ -294,6 +452,45 @@
    ]
   },
   {
+   "id": "9631060491f1b532",
+   "title": "EcoVideo++: Characterizing and Exploiting Tri-dimensional Capability Boundaries for Collaborative Video Diffusion",
+   "url": "http://arxiv.org/abs/2612.41193v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-24T16:09:08+00:00",
+   "summary": "Diffusion Transformers (DiTs) achieve strong video generation quality but incur substantial inference costs due to repeated processing of dense spatiotemporal tokens. Existing large--small model collaboration methods reduce this cost by assigning different denoising stages to…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-25T05:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-25T05:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Hengyi Zhang",
+     "Jiayu Chen",
+     "Minyu Li"
+    ]
+   }
+  },
+  {
    "id": "9507c63ac206fec5",
    "title": "EssilorLuxottica Agrees to Acquire New Look Vision Group",
    "url": "https://wwd.com/business-news/mergers-acquisitions/essilorluxottica-acquiring-new-look-vision-group-1239511898",
@@ -317,6 +514,84 @@
    ]
   },
   {
+   "id": "e16cf41d0dbc42bc",
+   "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+   "url": "http://arxiv.org/abs/2612.41084v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-24T14:54:24+00:00",
+   "summary": "Video world models leverage video diffusion models to generate dynamic and interactive virtual worlds, yet struggle to maintain persistent world states and causal consistency. Code World Models (CWMs) address these challenges through executable code and explicit 3D proxies…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-25T05:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-25T05:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xuechen Wang",
+     "Yangguang Zhang",
+     "Yanming Yang"
+    ]
+   }
+  },
+  {
+   "id": "6d2e477a7b83ff12",
+   "title": "Plan Where You Can Predict: Continuous Visual Semantics for Video Generation",
+   "url": "http://arxiv.org/abs/2612.41068v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-24T14:43:31+00:00",
+   "summary": "Text-to-video diffusion models rely on prompts that often leave scene layout and motion underspecified. We propose Prax, a framework where a multimodal large language model (MLLM) autoregressively predicts continuous visual tokens as direct conditioning for a video diffusion…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-25T05:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-25T05:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Ye Tian",
+     "Chao Tang",
+     "Qingyu Shi"
+    ]
+   }
+  },
+  {
    "id": "928020ee33103588",
    "title": "HBO’s New ‘Harry Potter’ Series Is Giving Us an Excuse to Revisit Our Potterhead Era (Stylishly, of Course)",
    "url": "https://wwd.com/shop/shop-fashion/harry-potter-tv-show-fashion-accessories-merchandise-online-1239511815",
@@ -338,6 +613,41 @@
      "retrieved_at": "2026-12-25T00:07:10+00:00"
     }
    ]
+  },
+  {
+   "id": "eef00c511388ec23",
+   "title": "MoRA-World: A World Robots Can Practice In",
+   "url": "http://arxiv.org/abs/2612.40964v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-24T13:25:18+00:00",
+   "summary": "Robot learning depends on environments in which to collect data, train policies, and evaluate their performance. On real robots, hardware costs and repeated scene resets make it difficult to run many trials in parallel. We present MoRA-World, a hybrid neural simulator that…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-25T05:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-25T05:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Ye Fang",
+     "Shuai Yang",
+     "Xin Ma"
+    ]
+   }
   },
   {
    "id": "dbcb35fb0b9b58a8",
@@ -670,6 +980,45 @@
    }
   },
   {
+   "id": "293030382af9dabc",
+   "title": "Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model",
+   "url": "http://arxiv.org/abs/2612.40652v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-24T09:20:11+00:00",
+   "summary": "World models enable closed-loop safety testing for autonomous driving, yet many video-oriented approaches do not explicitly model endogenous multi-agent interactions and persistent driving style heterogeneity, limiting authentic interaction diversity. We propose the Diverse…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-25T05:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-25T05:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jipu Li",
+     "Shan Tian",
+     "Marco Diana"
+    ]
+   }
+  },
+  {
    "id": "1c614b2e417c6f3c",
    "title": "ICEHOTEL 37 Transforms 950 Tons of Swedish River Ice Into an Inhabitable Art Exhibition",
    "url": "https://hypebeast.com/2026/12/icehotel-37-opens-in-jukkasjarvi-with-12-art-suites",
@@ -834,6 +1183,45 @@
      "retrieved_at": "2026-12-25T00:07:10+00:00"
     }
    ]
+  },
+  {
+   "id": "48dc549da73582c4",
+   "title": "HOI-World: Joint Video and 4D Geometry Generation for Hand-Object Interaction",
+   "url": "http://arxiv.org/abs/2612.40471v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-24T07:21:20+00:00",
+   "summary": "Forecasting hand-object interaction (HOI) in 4D is challenging because severe occlusion and limited HOI annotations make it difficult to learn broad interaction priors from task-specific datasets alone. Meanwhile, large-scale video generation models encode rich semantic and…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-25T05:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-25T05:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Shaocong Dong",
+     "Lihe Ding",
+     "Feiyu Yao"
+    ]
+   }
   },
   {
    "id": "f3022a4a3f82430a",
@@ -1472,6 +1860,48 @@
      "Bin-Bin Gao"
     ]
    }
+  },
+  {
+   "id": "0e83c6a2cbd99e2e",
+   "title": "CineRef: Cinematic Reference-Guided Video Generation",
+   "url": "http://arxiv.org/abs/2612.39190v2",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-23T14:24:44+00:00",
+   "summary": "Cinematic reference-guided video generation synthesizes videos conditioned on reference images and audio under complex cinematic scenarios. A key challenge lies in establishing strong and persistent connections between references and generated content, particularly under large…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 1.0
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-25T05:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-25T05:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Qihang Zhou",
+     "Chuming Lin",
+     "Bin-Bin Gao"
+    ]
+   },
+   "flags": [
+    "duplicate_title"
+   ]
   },
   {
    "id": "f686d7c57809980f",
@@ -3519,22 +3949,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17109,
-   "runs": 5,
-   "items_run": 40
+   "error": "",
+   "elapsed_ms": 2129,
+   "runs": 6,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 2216,
-   "runs": 5,
-   "items_run": 60
+   "error": "",
+   "elapsed_ms": 18248,
+   "runs": 6,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3542,9 +3972,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2133,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2340,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3552,9 +3982,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1557,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1584,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3562,9 +3992,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6976,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 6903,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3572,9 +4002,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1082,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1077,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3582,9 +4012,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1924,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1402,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "retaildive",
@@ -3592,9 +4022,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1093,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1080,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3602,30 +4032,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1052,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 121,
+  "items": 133,
   "by_topic": {
-   "tooling": 19,
+   "tooling": 20,
+   "research": 18,
    "fashion": 15,
-   "research": 14,
-   "ai-video": 8,
-   "retail": 8,
-   "beauty": 4
+   "ai-video": 13,
+   "retail": 9,
+   "beauty": 5
   },
   "by_kind": {
-   "news": 76,
-   "paper": 25,
+   "news": 79,
+   "paper": 34,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 88,
-  "title_duplicates": 0
+  "duplicates_in_run": 103,
+  "title_duplicates": 1
  },
- "updated_at": "2026-12-25T04:07:11+00:00",
+ "updated_at": "2026-12-25T05:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
