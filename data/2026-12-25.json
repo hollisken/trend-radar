@@ -3,6 +3,85 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "c3387e994a008841",
+   "title": "Hiroshi Fujiwara’s fragment and Pokémon Center Tease “Pokémon Yarn Shop”",
+   "url": "https://hypebeast.com/2026/12/hiroshi-fujiwara-fragment-pokemon-center-yarn-shop-japan-release-date",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T11:18:06+00:00",
+   "summary": "Summary Hiroshi Fujiwara’s fragment and Pokémon Center will release yarn-themed merchandise in Japan on January 16, 2027.The first Pokémon Yarn Shop film shows yellow yarn on the needles, but keeps the finished pieces under wraps. A pair of knitting needles is the first clue to…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-25T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T12:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a82140c0bd897393",
+   "title": "INNERRAUM Wraps the Nike Air Force 1 Low in Black Armor",
+   "url": "https://hypebeast.com/2026/12/innerraum-nike-air-force-1-low-black-ir2889-001-first-look",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T11:18:02+00:00",
+   "summary": "Summary New images show the INNERRAUM x Nike Air Force 1 Low in black with an open framework around the heel and toe.Sneaker Market reports a January 19, 2027 release at $200 USD. Nike has yet to confirm those details. On INNERRAUM’s take on the Nike Air Force 1 Low, the Swoosh…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-25T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T12:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6c7a9ebf69849463",
+   "title": "HUMAN MADE Turns Its Heart Logo Into a Japanese New Year Offering",
+   "url": "https://hypebeast.com/2026/12/human-made-a-ke-o-made-2027-kagami-mochi-daruma-otoshi-release",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T11:17:57+00:00",
+   "summary": "Summary HUMAN MADE’s A-KE-O MADE collection includes a wooden kagami mochi, a Daruma Otoshi game and hinoki cypress cups.All seven pieces go on sale December 26 at 11 a.m. JST, or December 25 at 9 p.m. EST. For its 2027 New Year collection, HUMAN MADE has reimagined the…",
+   "topics": [],
+   "retrieved_at": "2026-12-25T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T12:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "d35210e121f8d02c",
    "title": "WTAPS Puts Eric Haze’s Handstyle Across a Black Varsity Jacket",
    "url": "https://hypebeast.com/2026/12/wtaps-eric-haze-varsity-jacket-re-haze-january-2027-release",
@@ -98,6 +177,39 @@
      "retrieved_at": "2026-12-25T11:07:09+00:00"
     }
    ]
+  },
+  {
+   "id": "a1732e424536ab47",
+   "title": "Zanue/Dropout-Forcing",
+   "url": "https://github.com/Zanue/Dropout-Forcing",
+   "publisher": "Zanue",
+   "kind": "repo",
+   "published_at": "2026-12-25T09:51:04+00:00",
+   "summary": "[ICLR2027] Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-25T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-25T12:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 5,
+    "language": "Python",
+    "topics": []
+   }
   },
   {
    "id": "9871e0b2c2e1584b",
@@ -3034,6 +3146,39 @@
    }
   },
   {
+   "id": "e632665dc9bb209d",
+   "title": "Peekaboo2023/taobao-virtual-try-on",
+   "url": "https://github.com/Peekaboo2023/taobao-virtual-try-on",
+   "publisher": "Peekaboo2023",
+   "kind": "repo",
+   "published_at": "2026-12-22T09:49:42+00:00",
+   "summary": "淘宝与天猫虚拟试穿助手 | CatVTON 本地试穿、商品图预览、服装提取与参数对比，含浏览器扩展。",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-25T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-25T12:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "HTML",
+    "topics": []
+   }
+  },
+  {
    "id": "8b6dea3b5521ff47",
    "title": "Beauty Briefing: What luxury beauty shoppers are buying for the holidays",
    "url": "https://www.glossy.co/beauty/beauty-briefing-what-luxury-beauty-shoppers-are-buying-for-the-holidays",
@@ -4169,9 +4314,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2118,
-   "runs": 12,
-   "items_run": 100
+   "elapsed_ms": 2434,
+   "runs": 13,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -4179,9 +4324,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3490,
-   "runs": 12,
-   "items_run": 150
+   "elapsed_ms": 4067,
+   "runs": 13,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -4189,9 +4334,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2154,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2120,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_tryon",
@@ -4199,9 +4344,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1587,
-   "runs": 12,
-   "items_run": 110
+   "elapsed_ms": 1487,
+   "runs": 13,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -4209,9 +4354,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6933,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 7053,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -4219,9 +4364,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1084,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "hypebeast",
@@ -4229,9 +4374,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1545,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1446,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "retaildive",
@@ -4239,9 +4384,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1077,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1079,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "wwd",
@@ -4249,30 +4394,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1060,
+   "runs": 13,
+   "items_run": 130
   }
  ],
  "stats": {
-  "items": 142,
+  "items": 147,
   "by_topic": {
-   "tooling": 20,
+   "tooling": 23,
    "research": 18,
    "fashion": 15,
    "ai-video": 13,
-   "retail": 11,
+   "retail": 12,
    "beauty": 5
   },
   "by_kind": {
-   "news": 88,
+   "news": 91,
    "paper": 34,
-   "repo": 20
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-25T11:07:09+00:00",
+ "updated_at": "2026-12-25T12:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
