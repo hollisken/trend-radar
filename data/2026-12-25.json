@@ -3,6 +3,52 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "45dd15763332ff8e",
+   "title": "New York Knicks Sign Karl-Anthony Towns to Four-Year, $220 Million USD Extension",
+   "url": "https://hypebeast.com/2026/12/nba-new-york-knicks-karl-anthony-towns-four-year-220-million-usd-extension-news",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T02:15:51+00:00",
+   "summary": "Summary Karl-Anthony Towns has agreed to a four-year, $220 million USD contract extension with the New York Knicks on Christmas EveTaking about $50 million USD less than the maximum gives the franchise financial flexibility moving forward and takes a potential trade off the…",
+   "topics": [],
+   "retrieved_at": "2026-12-25T03:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T03:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a3d16b183fef2a96",
+   "title": "Moviegoing Makes Its Big Comeback as Theaters Cross $10 Billion USD for the First Time Since 2019",
+   "url": "https://hypebeast.com/2026/12/moviegoing-makes-big-comeback-theaters-cross-10-billion-usd-first-time-since-2019-avengers-doomsday-dune-part-three-the-odyssey-spider-man-brand-new-day",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T02:10:16+00:00",
+   "summary": "Summary The North American domestic box office surpassed $10 billion USD on December 22, crossing the benchmark for the first time since reaching $11.3 billion USD in 2019'Avengers: Doomsday' and 'Dune: Part Three' delivered a record $465 million USD collective weekend, passing…",
+   "topics": [],
+   "retrieved_at": "2026-12-25T03:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T03:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "f535e74c1b352e64",
    "title": "'Obsession' Director Curry Barker Unveils Trailer for Horror Comedy 'Anything but Ghosts'",
    "url": "https://hypebeast.com/2026/12/obsession-director-curry-barker-new-horror-comedy-anything-but-ghosts-david-harbour-aaron-paul-matthew-lillard-bryce-dallas-howard-official-trailer-release-info",
@@ -3425,9 +3471,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3014,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2102,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3435,9 +3481,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 7108,
-   "runs": 3,
-   "items_run": 45
+   "elapsed_ms": 3491,
+   "runs": 4,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3445,9 +3491,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2309,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2117,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3455,9 +3501,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1562,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1483,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3465,9 +3511,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6938,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 7160,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3475,9 +3521,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1076,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1090,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3485,9 +3531,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1811,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1681,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "retaildive",
@@ -3495,9 +3541,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1101,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3506,12 +3552,12 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1057,
-   "runs": 3,
-   "items_run": 30
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 117,
+  "items": 119,
   "by_topic": {
    "tooling": 19,
    "fashion": 14,
@@ -3521,14 +3567,14 @@
    "beauty": 4
   },
   "by_kind": {
-   "news": 72,
+   "news": 74,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-25T02:07:11+00:00",
+ "updated_at": "2026-12-25T03:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
