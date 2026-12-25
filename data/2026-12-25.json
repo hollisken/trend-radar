@@ -3,6 +3,36 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "b2a8239698ac63d7",
+   "title": "Shai Gilgeous-Alexander’s First Nike Sneaker Is Inspired by Steel Toe Boots and Soccer Cleats",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-shai-002-release-date-1239511697",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-25T22:00:00+00:00",
+   "summary": "The Nike Shai 002 comes after SGA's move from Converse.",
+   "topics": [],
+   "retrieved_at": "2026-12-25T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T22:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T22:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "218d371bafef9729",
    "title": "Gandalf, Aragorn and Legolas Are Coming to ‘Fortnite’",
    "url": "https://hypebeast.com/2026/12/fortnite-the-lord-of-the-rings-gandalf-aragorn-legolas-outfits-trailer",
@@ -4503,9 +4533,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2129,
-   "runs": 22,
-   "items_run": 190
+   "elapsed_ms": 2536,
+   "runs": 23,
+   "items_run": 200
   },
   {
    "id": "arxiv_video",
@@ -4513,9 +4543,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3455,
-   "runs": 22,
-   "items_run": 285
+   "elapsed_ms": 3506,
+   "runs": 23,
+   "items_run": 300
   },
   {
    "id": "footwearnews",
@@ -4523,29 +4553,29 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2255,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 2786,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 1034,
-   "runs": 22,
-   "items_run": 200
+   "error": "",
+   "elapsed_ms": 1551,
+   "runs": 23,
+   "items_run": 210
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 7003,
-   "runs": 22,
-   "items_run": 210
+   "error": "",
+   "elapsed_ms": 6863,
+   "runs": 23,
+   "items_run": 220
   },
   {
    "id": "glossy",
@@ -4553,9 +4583,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1066,
-   "runs": 22,
-   "items_run": 440
+   "elapsed_ms": 1061,
+   "runs": 23,
+   "items_run": 460
   },
   {
    "id": "hypebeast",
@@ -4563,9 +4593,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1659,
-   "runs": 22,
-   "items_run": 440
+   "elapsed_ms": 1928,
+   "runs": 23,
+   "items_run": 460
   },
   {
    "id": "retaildive",
@@ -4573,9 +4603,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1095,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1100,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "wwd",
@@ -4583,13 +4613,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1054,
+   "runs": 23,
+   "items_run": 230
   }
  ],
  "stats": {
-  "items": 155,
+  "items": 156,
   "by_topic": {
    "tooling": 23,
    "research": 18,
@@ -4599,14 +4629,14 @@
    "beauty": 5
   },
   "by_kind": {
-   "news": 99,
+   "news": 100,
    "paper": 34,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 93,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-25T21:07:09+00:00",
+ "updated_at": "2026-12-25T22:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
