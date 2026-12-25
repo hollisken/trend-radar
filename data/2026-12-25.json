@@ -3,6 +3,52 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "218d371bafef9729",
+   "title": "Gandalf, Aragorn and Legolas Are Coming to ‘Fortnite’",
+   "url": "https://hypebeast.com/2026/12/fortnite-the-lord-of-the-rings-gandalf-aragorn-legolas-outfits-trailer",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T20:11:39+00:00",
+   "summary": "Summary Epic Games unveiled its ‘Lord of the Rings’ crossover in a Christmas Day trailer for ‘Fortnite’The official fan club lists Aragorn, Gandalf the Grey and Legolas as outfitsEpic has yet to announce a shop date or V-Bucks prices Three members of the Fellowship are headed to…",
+   "topics": [],
+   "retrieved_at": "2026-12-25T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T21:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "69ba2d69f42ac485",
+   "title": "Ken Carson and Playboi Carti Reunite for the “deaf note” Video",
+   "url": "https://hypebeast.com/2026/12/ken-carson-playboi-carti-deaf-note-music-video-gunner-stahl",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T20:11:33+00:00",
+   "summary": "Summary Ken Carson released the video for “deaf note” featuring Playboi Carti on Christmas DayGunner Stahl directed the warehouse shoot, cutting between grainy black-and-white footage and close-ups of Carson’s jewelryThe skai-produced track appeared on Carson’s fifth studio…",
+   "topics": [],
+   "retrieved_at": "2026-12-25T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T21:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "afb98e035672dc9f",
    "title": "Have a Look at London’s Coolest Hipster Hangouts",
    "url": "https://wwd.com/eye/lifestyle/london-coolest-hipster-hangouts-neighborhood-bars-plates-1239511438",
@@ -4457,9 +4503,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2914,
-   "runs": 21,
-   "items_run": 180
+   "elapsed_ms": 2129,
+   "runs": 22,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -4467,9 +4513,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3008,
-   "runs": 21,
-   "items_run": 270
+   "elapsed_ms": 3455,
+   "runs": 22,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -4477,28 +4523,28 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2140,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2255,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 1529,
-   "runs": 21,
+   "error": "http_403",
+   "elapsed_ms": 1034,
+   "runs": 22,
    "items_run": 200
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 6984,
-   "runs": 21,
+   "error": "http_403",
+   "elapsed_ms": 7003,
+   "runs": 22,
    "items_run": 210
   },
   {
@@ -4507,9 +4553,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1076,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1066,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -4517,9 +4563,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1577,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1659,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "retaildive",
@@ -4527,9 +4573,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1082,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1095,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -4537,13 +4583,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2067,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1055,
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 153,
+  "items": 155,
   "by_topic": {
    "tooling": 23,
    "research": 18,
@@ -4553,14 +4599,14 @@
    "beauty": 5
   },
   "by_kind": {
-   "news": 97,
+   "news": 99,
    "paper": 34,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 115,
+  "duplicates_in_run": 93,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-25T20:07:09+00:00",
+ "updated_at": "2026-12-25T21:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
