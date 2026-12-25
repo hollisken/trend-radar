@@ -3,6 +3,29 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "afb98e035672dc9f",
+   "title": "Have a Look at London’s Coolest Hipster Hangouts",
+   "url": "https://wwd.com/eye/lifestyle/london-coolest-hipster-hangouts-neighborhood-bars-plates-1239511438",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-25T18:53:50+00:00",
+   "summary": "From natural wine bars to subterranean spots, here are six London addresses worth visiting.",
+   "topics": [],
+   "retrieved_at": "2026-12-25T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T19:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "e15f3adabe7cad50",
    "title": "Robert Downey Jr. Puts Three Peter Parkers on Doctor Doom’s Christmas List",
    "url": "https://hypebeast.com/2026/12/robert-downey-jr-doctor-doom-christmas-list-three-spider-men",
@@ -4434,9 +4457,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2150,
-   "runs": 19,
-   "items_run": 160
+   "elapsed_ms": 2426,
+   "runs": 20,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -4444,9 +4467,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3444,
-   "runs": 19,
-   "items_run": 240
+   "elapsed_ms": 3502,
+   "runs": 20,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -4454,9 +4477,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2130,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2252,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -4464,9 +4487,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1500,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 1448,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "github_video",
@@ -4474,9 +4497,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6989,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 7061,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -4484,9 +4507,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1099,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -4494,9 +4517,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1673,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1594,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "retaildive",
@@ -4504,9 +4527,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1083,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1100,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -4514,13 +4537,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1059,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 152,
+  "items": 153,
   "by_topic": {
    "tooling": 23,
    "research": 18,
@@ -4530,14 +4553,14 @@
    "beauty": 5
   },
   "by_kind": {
-   "news": 96,
+   "news": 97,
    "paper": 34,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-25T18:07:09+00:00",
+ "updated_at": "2026-12-25T19:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
