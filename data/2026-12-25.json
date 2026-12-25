@@ -3,6 +3,57 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "205a2b3eb3c8d285",
+   "title": "Nike Brings the Air Max 90 Golf \"Infrared\" Back to the Course",
+   "url": "https://hypebeast.com/2026/12/nike-air-max-90-golf-infrared-hv9305-110-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T03:44:59+00:00",
+   "summary": "Summary Nike is bringing the original 1990 \"Infrared\" aesthetic back to the golf course with the Air Max 90 Golf for Spring 2027Officially listed in White, Hot Lava, Black, and Cool Grey, the shoe pairs recognizable OG color blocking with a lighter, sleeker upperEquipped with a…",
+   "topics": [],
+   "retrieved_at": "2026-12-25T04:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T04:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d486c3dd2cb0f8d2",
+   "title": "Kith and Columbia Sportswear Celebrate 40 Years of the Bugaboo Jacket",
+   "url": "https://hypebeast.com/2026/12/kith-columbia-sportswear-celebrate-40-years-bugaboo-jacket-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T03:09:46+00:00",
+   "summary": "Summary Kith and Columbia Sportswear are celebrating the 40th anniversary of the 1986 Bugaboo Jacket with four decade-dedicated reiterations and a new 2026 edition designed by KithThe lineup expands into Omni-Tech accessories and the insulated Bugaboot II in Black and Light…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-25T04:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T04:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "45dd15763332ff8e",
    "title": "New York Knicks Sign Karl-Anthony Towns to Four-Year, $220 Million USD Extension",
    "url": "https://hypebeast.com/2026/12/nba-new-york-knicks-karl-anthony-towns-four-year-220-million-usd-extension-news",
@@ -3468,21 +3519,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2102,
-   "runs": 4,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17109,
+   "runs": 5,
    "items_run": 40
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3491,
-   "runs": 4,
+   "error": "http_429",
+   "elapsed_ms": 2216,
+   "runs": 5,
    "items_run": 60
   },
   {
@@ -3491,9 +3542,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2117,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2133,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3501,9 +3552,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1483,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1557,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3511,9 +3562,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7160,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 6976,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3521,9 +3572,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1090,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1082,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3531,9 +3582,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1681,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1924,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "retaildive",
@@ -3541,9 +3592,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1101,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1093,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3551,30 +3602,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1054,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 119,
+  "items": 121,
   "by_topic": {
    "tooling": 19,
-   "fashion": 14,
+   "fashion": 15,
    "research": 14,
    "ai-video": 8,
    "retail": 8,
    "beauty": 4
   },
   "by_kind": {
-   "news": 74,
+   "news": 76,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 88,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-25T03:07:09+00:00",
+ "updated_at": "2026-12-25T04:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
