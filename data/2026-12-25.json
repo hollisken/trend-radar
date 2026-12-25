@@ -3,6 +3,34 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "ef72900482633653",
+   "title": "New Arrivals From HBX: Maison Margiela",
+   "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-maison-margiela-2",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T15:22:49+00:00",
+   "summary": "Brand Information: Maison Margiela is a Paris-based fashion house founded in 1988 by Martin Margiela. The brand is best known for its progressive aesthetic and unique approach to deconstructing, reinventing, and redefining men’s and womenswear. It is a design philosophy that…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-25T16:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T16:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "af3fac43f85712b6",
    "title": "Princess of Wales Dons Spanish Label Maria de la Orden for Christmas Day Walk to Church in Norfolk",
    "url": "https://wwd.com/fashion-news/fashion-features/princess-wales-spanish-label-maria-de-la-orden-christmas-1239512164",
@@ -4337,9 +4365,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2472,
-   "runs": 16,
-   "items_run": 130
+   "elapsed_ms": 2111,
+   "runs": 17,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -4347,9 +4375,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3486,
-   "runs": 16,
-   "items_run": 195
+   "elapsed_ms": 3494,
+   "runs": 17,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -4357,9 +4385,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2138,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2130,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -4367,9 +4395,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1443,
-   "runs": 16,
-   "items_run": 150
+   "elapsed_ms": 1490,
+   "runs": 17,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -4377,9 +4405,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7047,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 7026,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -4387,9 +4415,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1081,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1060,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -4397,9 +4425,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1405,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1683,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "retaildive",
@@ -4407,9 +4435,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1100,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1081,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -4417,30 +4445,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1052,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 148,
+  "items": 149,
   "by_topic": {
    "tooling": 23,
    "research": 18,
-   "fashion": 15,
+   "fashion": 16,
    "ai-video": 13,
    "retail": 12,
    "beauty": 5
   },
   "by_kind": {
-   "news": 92,
+   "news": 93,
    "paper": 34,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 115,
+  "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-25T15:07:19+00:00",
+ "updated_at": "2026-12-25T16:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
