@@ -3,6 +3,29 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "46af8efbfd93deb6",
+   "title": "NOCTA and Nike Expand Their Footwear Lineup With the Air Modmax \"Volt\"",
+   "url": "https://hypebeast.com/2026/12/nocta-nike-air-modmax-volt-iq6711-700-first-look-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T07:18:04+00:00",
+   "summary": "Summary Drake and Nike are adding a brand-new Air Modmax silhouette to the growing NOCTA footwear rangeCovered in Volt aside from a small silver area at the toe, the design pairs VaporMax and Liquid Max outsole cups with a wavy padded upperThe NOCTA x Nike Air Modmax \"Volt\"…",
+   "topics": [],
+   "retrieved_at": "2026-12-25T08:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T08:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "b260058d6b7477db",
    "title": "LEGO Art Reimagines Van Gogh's 'Almond Blossom' as a 2,903-Piece Triptych",
    "url": "https://hypebeast.com/2026/12/lego-van-gogh-almond-blossom-2903-piece-triptych-set-release-info",
@@ -3972,21 +3995,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2116,
-   "runs": 8,
+   "error": "http_429",
+   "elapsed_ms": 2262,
+   "runs": 9,
    "items_run": 70
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3793,
-   "runs": 8,
+   "error": "http_429",
+   "elapsed_ms": 3487,
+   "runs": 9,
    "items_run": 105
   },
   {
@@ -3995,9 +4018,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2276,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2260,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -4005,9 +4028,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1568,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1586,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -4015,9 +4038,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6962,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 7160,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -4025,9 +4048,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1090,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -4035,9 +4058,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1640,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1428,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "retaildive",
@@ -4045,9 +4068,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1111,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -4055,13 +4078,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1063,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 134,
+  "items": 135,
   "by_topic": {
    "tooling": 20,
    "research": 18,
@@ -4071,14 +4094,14 @@
    "beauty": 5
   },
   "by_kind": {
-   "news": 80,
+   "news": 81,
    "paper": 34,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 89,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-25T07:07:09+00:00",
+ "updated_at": "2026-12-25T08:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
