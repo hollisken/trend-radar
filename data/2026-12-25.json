@@ -3,6 +3,103 @@
  "date": "2026-12-25",
  "items": [
   {
+   "id": "d35210e121f8d02c",
+   "title": "WTAPS Puts Eric Haze’s Handstyle Across a Black Varsity Jacket",
+   "url": "https://hypebeast.com/2026/12/wtaps-eric-haze-varsity-jacket-re-haze-january-2027-release",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T10:39:09+00:00",
+   "summary": "Summary WTAPS is releasing a varsity jacket, T-shirt and sweatshirt featuring graphics Eric Haze drew for his 2024 RE.HAZE exhibition.The collection launches online at noon JST on January 2, 2027, with the Aoyama store following on January 6. From the front, the first hint of…",
+   "topics": [],
+   "retrieved_at": "2026-12-25T11:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T11:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8e97aceab511f277",
+   "title": "A Camo Prada America’s Cup With Frank Ocean’s Homer Branding Surfaces",
+   "url": "https://hypebeast.com/2026/12/frank-ocean-homer-prada-americas-cup-camo-sneaker-first-look",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T10:38:55+00:00",
+   "summary": "Summary An unboxing video shows a camouflage Prada America’s Cup with Homer branding on the box and insole.Neither label has announced a retail release for the pair. The first sign of Frank Ocean’s Homer is on the shoebox. Just below Prada’s familiar red stripe, the label’s…",
+   "topics": [],
+   "retrieved_at": "2026-12-25T11:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T11:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fc75a15d601b5e5c",
+   "title": "BALMUDA Plans To Pause North American Sales in April",
+   "url": "https://hypebeast.com/2026/12/balmuda-north-america-sales-pause-april-2027-service",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T10:38:10+00:00",
+   "summary": "Summary BALMUDA plans to pause North American sales around the end of April 2027, citing rising material costs and US tariff policy.The company will continue to service products it has already sold. BALMUDA plans to stop selling its appliances in North America around the end of…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-25T11:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T11:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "76c06b807bf6fd48",
+   "title": "Sofia Coppola Takes Her Important Flowers Planner to UNIQLO UT",
+   "url": "https://hypebeast.com/2026/12/sofia-coppola-uniqlo-ut-important-flowers-t-shirts-japan-release",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-25T10:38:09+00:00",
+   "summary": "Summary UNIQLO has previewed four graphic tees with Important Flowers, Sofia Coppola’s publishing imprint.The women’s UT collection is due in Japan in March 2027. One of the prints in Sofia Coppola’s new UNIQLO UT collection looks like a snapshot tucked into a notebook. A white…",
+   "topics": [],
+   "retrieved_at": "2026-12-25T11:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-25T11:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "9871e0b2c2e1584b",
    "title": "The Breakup of a Lifetime: What’s Next for Kevin Durant After His Sudden Nike Split?",
    "url": "https://hypebeast.com/2026/12/breakup-of-a-lifetime-whats-next-for-kevin-durant-after-his-sudden-nike-split-feature",
@@ -4072,9 +4169,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2582,
-   "runs": 11,
-   "items_run": 90
+   "elapsed_ms": 2118,
+   "runs": 12,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -4082,9 +4179,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3423,
-   "runs": 11,
-   "items_run": 135
+   "elapsed_ms": 3490,
+   "runs": 12,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -4092,9 +4189,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2159,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2154,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -4102,9 +4199,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1577,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 1587,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -4112,9 +4209,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7227,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 6933,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -4122,9 +4219,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1075,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -4132,9 +4229,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1430,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1545,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "retaildive",
@@ -4142,9 +4239,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1113,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1077,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -4152,30 +4249,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1054,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 138,
+  "items": 142,
   "by_topic": {
    "tooling": 20,
    "research": 18,
    "fashion": 15,
    "ai-video": 13,
-   "retail": 10,
+   "retail": 11,
    "beauty": 5
   },
   "by_kind": {
-   "news": 84,
+   "news": 88,
    "paper": 34,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-25T10:07:11+00:00",
+ "updated_at": "2026-12-25T11:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
