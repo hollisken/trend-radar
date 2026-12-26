@@ -3,6 +3,52 @@
  "date": "2026-12-26",
  "items": [
   {
+   "id": "cd6ac11bbc914ab2",
+   "title": "Barbour and EDWIN Revisit Three Decades of Vintage Denim",
+   "url": "https://hypebeast.com/2026/12/barbour-x-edwin-denim-jeans-collab-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-26T08:00:51+00:00",
+   "summary": "Summary Barbour and EDWIN debut 505 Series denim sewn in Tohoku.Shuttle-loom selvedge features minimal processing, green accents, and cowhide patches.Wide, Loose, and Regular cuts launch December 26 at approx. $197 USD each. British lifestyle label Barbour is teaming up with…",
+   "topics": [],
+   "retrieved_at": "2026-12-26T08:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T08:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5ac396f8d732a1b7",
+   "title": "Olivia Wilde’s Golden Globes Red Carpet Style Has Had a Glittering Streak Since Her ‘House’ Days",
+   "url": "https://wwd.com/pop-culture/celebrity-news/olivia-wilde-golden-globes-red-carpet-style-1239509146",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-26T07:00:00+00:00",
+   "summary": "The two-time 2027 Golden Globe nominee has brought designs by Gucci, Marchesa, Michael Kors Collection and more to the awards ceremony.",
+   "topics": [],
+   "retrieved_at": "2026-12-26T08:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T08:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "2f04f26548fb16ec",
    "title": "Nike Wraps the Air Foamposite One in Pink \"Realtree Camo\"",
    "url": "https://hypebeast.com/2026/12/nike-air-foamposite-one-pink-grapefruit-realtree-camo-jf4136-600-release-info",
@@ -2666,6 +2712,45 @@
    }
   },
   {
+   "id": "87bfe44d23a8d623",
+   "title": "Jiaranbb/ootd",
+   "url": "https://github.com/Jiaranbb/ootd",
+   "publisher": "Jiaranbb",
+   "kind": "repo",
+   "published_at": "2026-12-21T09:58:47+00:00",
+   "summary": "嗷嗷衣橱 · 免费的 Mac 衣橱管理应用，支持自定义模特上身试穿、一键生成平铺图、实景衣橱、OOTD 海报和穿搭日历。 Free digital wardrobe for macOS with AI virtual try-on using custom models, one-click flat lays and an outfit planner.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-26T08:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-26T08:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": null,
+    "topics": [
+     "ai-try-on",
+     "background-removal",
+     "digital-closet",
+     "digital-wardrobe",
+     "fashion-tech"
+    ]
+   }
+  },
+  {
    "id": "a6c9a8ef81c864c7",
    "title": "luoyongkai/fashion-tryon-site",
    "url": "https://github.com/luoyongkai/fashion-tryon-site",
@@ -3634,9 +3719,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2459,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2437,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -3644,9 +3729,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3496,
-   "runs": 6,
-   "items_run": 90
+   "elapsed_ms": 3500,
+   "runs": 7,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -3654,9 +3739,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2121,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2138,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -3664,9 +3749,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1463,
-   "runs": 6,
-   "items_run": 50
+   "elapsed_ms": 1860,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3674,9 +3759,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6938,
-   "runs": 6,
-   "items_run": 50
+   "elapsed_ms": 6736,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3684,9 +3769,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1062,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -3694,9 +3779,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1294,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1548,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "retaildive",
@@ -3704,9 +3789,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1111,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1085,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -3714,15 +3799,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1054,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1058,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 123,
+  "items": 126,
   "by_topic": {
-   "tooling": 22,
+   "tooling": 23,
    "fashion": 16,
    "research": 14,
    "retail": 13,
@@ -3730,14 +3815,14 @@
    "beauty": 3
   },
   "by_kind": {
-   "news": 77,
+   "news": 79,
    "paper": 25,
-   "repo": 21
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-26T06:07:12+00:00",
+ "updated_at": "2026-12-26T08:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
