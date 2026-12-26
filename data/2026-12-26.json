@@ -3,6 +3,64 @@
  "date": "2026-12-26",
  "items": [
   {
+   "id": "2f04f26548fb16ec",
+   "title": "Nike Wraps the Air Foamposite One in Pink \"Realtree Camo\"",
+   "url": "https://hypebeast.com/2026/12/nike-air-foamposite-one-pink-grapefruit-realtree-camo-jf4136-600-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-26T06:00:36+00:00",
+   "summary": "Name: Nike Air Foamposite One “Realtree Camo”Colorway: Pink Grapefruit/BlackSKU: JF4136-600MSRP: $250 USDRelease Date: March 12, 2027Where to Buy: NikeNike is taking one of its most recognizable basketball silhouettes deep into the woods with the Air Foamposite One \"Realtree…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-26T06:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T06:07:12+00:00"
+    }
+   ],
+   "title_zh": "Nike 将 Air Foamposite One 换上粉色\"Realtree 迷彩\""
+  },
+  {
+   "id": "7adfdc4ac2827a3f",
+   "title": "How Fashion Looked to Its Own Archives in 2026",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/fashion-looked-to-its-own-archives-2026-1239510793",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-26T05:01:00+00:00",
+   "summary": "This year, archival items became uber-covetable commodities on social media and on the red carpet.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-26T06:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T06:07:12+00:00"
+    }
+   ],
+   "title_zh": "2026年时尚如何审视自身的档案库"
+  },
+  {
    "id": "8d757460afbff265",
    "title": "Harry Nuriev Covers Silence Please’s “Whisper” Speaker in Freehand Scribbles",
    "url": "https://hypebeast.com/2026/12/harry-nuriev-crosby-studios-silence-please-whisper-speaker-info",
@@ -3576,9 +3634,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2130,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2459,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -3586,9 +3644,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3491,
-   "runs": 5,
-   "items_run": 75
+   "elapsed_ms": 3496,
+   "runs": 6,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -3596,9 +3654,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2288,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2121,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3606,9 +3664,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1524,
-   "runs": 5,
-   "items_run": 40
+   "elapsed_ms": 1463,
+   "runs": 6,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3616,9 +3674,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6980,
-   "runs": 5,
-   "items_run": 40
+   "elapsed_ms": 6938,
+   "runs": 6,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3626,9 +3684,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1074,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3636,9 +3694,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1683,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1294,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "retaildive",
@@ -3646,9 +3704,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1086,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1111,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3657,29 +3715,29 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1054,
-   "runs": 5,
-   "items_run": 50
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 121,
+  "items": 123,
   "by_topic": {
    "tooling": 22,
-   "fashion": 15,
+   "fashion": 16,
    "research": 14,
-   "retail": 12,
+   "retail": 13,
    "ai-video": 8,
    "beauty": 3
   },
   "by_kind": {
-   "news": 75,
+   "news": 77,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-26T04:07:11+00:00",
+ "updated_at": "2026-12-26T06:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
