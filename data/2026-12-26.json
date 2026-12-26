@@ -3,6 +3,113 @@
  "date": "2026-12-26",
  "items": [
   {
+   "id": "6ff6e48c6f8356ca",
+   "title": "“1-0 Bronny”: LeBron James Gives His Son the Stop in the NBA’s First Father-Son Matchup",
+   "url": "https://hypebeast.com/2026/12/lebron-bronny-james-first-nba-father-son-matchup-lakers-76ers-christmas",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-26T10:02:03+00:00",
+   "summary": "Summary LeBron and Bronny James became the first father and son to play against each other in an NBA gameBronny forced a miss on a fourth-quarter jumper in Los AngelesPhiladelphia beat the Lakers 126-104 in LeBron’s return to LA With 4:28 left on the clock, LeBron James pulled…",
+   "topics": [],
+   "retrieved_at": "2026-12-26T10:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T10:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4c327b5aa1518d5e",
+   "title": "Studio Ghibli Turns the Spinning Wheel From ‘Spirited Away’ Into a Working Tape Dispenser",
+   "url": "https://hypebeast.com/2026/12/studio-ghibli-spirited-away-boh-spinning-wheel-tape-dispenser-donguri-republic",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-26T10:02:03+00:00",
+   "summary": "One of the smallest jobs in Hayao Miyazaki’s Spirited Away has found its way onto the desktop. Studio Ghibli’s Donguri Republic has turned the spinning wheel at Zeniba’s cottage into a tape dispenser, complete with the tiny mouse who helps keep it moving.The roll sits behind the…",
+   "topics": [],
+   "retrieved_at": "2026-12-26T10:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T10:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "de16fe1443458ef5",
+   "title": "Our Pick of the 10 Best Pokémon 30th Anniversary Collaborations of 2026",
+   "url": "https://hypebeast.com/2026/12/our-pick-10-best-pokemon-30th-anniversary-2026-collaborations-round-up",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-26T10:00:45+00:00",
+   "summary": "30 years after Pokémon Red and Green first booted up on Japanese Game Boys in February 1996, The Pokémon Company turned 2026 into a showcase of cross-cultural reach. What kicked off in February with a star-packed Super Bowl LX campaign uniting Charles Leclerc, Lady Gaga…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-26T10:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T10:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "313dd720165200fe",
+   "title": "1firatyildirim/virtual-try-on",
+   "url": "https://github.com/1firatyildirim/virtual-try-on",
+   "publisher": "1firatyildirim",
+   "kind": "repo",
+   "published_at": "2026-12-26T09:24:30+00:00",
+   "summary": "Fotoğraftan 3D avatar ile sanal kıyafet deneme uygulaması (Flutter + Python) - kod gizli",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-26T10:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-26T10:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": null,
+    "topics": []
+   }
+  },
+  {
    "id": "cd6ac11bbc914ab2",
    "title": "Barbour and EDWIN Revisit Three Decades of Vintage Denim",
    "url": "https://hypebeast.com/2026/12/barbour-x-edwin-denim-jeans-collab-release-info",
@@ -3719,9 +3826,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2466,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2115,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -3729,9 +3836,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3507,
-   "runs": 8,
-   "items_run": 120
+   "elapsed_ms": 3481,
+   "runs": 9,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -3739,9 +3846,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2484,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2122,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -3749,9 +3856,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1537,
-   "runs": 8,
-   "items_run": 70
+   "elapsed_ms": 1464,
+   "runs": 9,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -3759,9 +3866,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7009,
-   "runs": 8,
-   "items_run": 70
+   "elapsed_ms": 7141,
+   "runs": 9,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -3769,9 +3876,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1065,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1078,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -3779,9 +3886,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1794,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1385,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "retaildive",
@@ -3789,9 +3896,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1082,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1089,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -3799,30 +3906,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1059,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 126,
+  "items": 130,
   "by_topic": {
-   "tooling": 23,
-   "fashion": 16,
+   "tooling": 24,
+   "fashion": 17,
    "research": 14,
    "retail": 13,
    "ai-video": 8,
    "beauty": 3
   },
   "by_kind": {
-   "news": 79,
+   "news": 82,
    "paper": 25,
-   "repo": 22
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-26T09:07:10+00:00",
+ "updated_at": "2026-12-26T10:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
