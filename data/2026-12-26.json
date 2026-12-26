@@ -3,6 +3,29 @@
  "date": "2026-12-26",
  "items": [
   {
+   "id": "7b337c4400ddaf7a",
+   "title": "How to Watch the 2026 AKC National Championship Dog Show Special Streaming Online for Free",
+   "url": "https://wwd.com/shop/shop-home/watch-akc-national-championship-dog-show-2026-online-stream-1239509851",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-26T20:52:00+00:00",
+   "summary": "The three-hour broadcast airs on ABC on Dec. 27, but you can also stream the event online without cable.",
+   "topics": [],
+   "retrieved_at": "2026-12-26T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T21:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "2f8740e0e5eff85b",
    "title": "From Asics Sneakers to Timberland Boots, These Boxing Day Deals and Promo Codes Offer Up to 60% Off Shoes Online",
    "url": "https://wwd.com/shop/shop-shoes/best-boxing-day-2026-sneaker-shoe-deals-discount-code-sales-1239512386",
@@ -105,6 +128,45 @@
     }
    ],
    "title_zh": "2026年日本五家球鞋店实际售出的鞋款"
+  },
+  {
+   "id": "4979c22fc6028c69",
+   "title": "imagine-art/OpenHiggsfield",
+   "url": "https://github.com/imagine-art/OpenHiggsfield",
+   "publisher": "imagine-art",
+   "kind": "repo",
+   "published_at": "2026-12-26T10:56:25+00:00",
+   "summary": "Open-source Higgsfield AI alternative: cinematic AI video studio with camera motion control, director presets, character consistency and multi-shot generation using local models or bring-your-own API keys.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-26T21:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-26T21:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 8,
+    "language": null,
+    "topics": [
+     "ai-video",
+     "ai-video-generator",
+     "byok",
+     "camera-control",
+     "character-consistency"
+    ]
+   }
   },
   {
    "id": "3098ec93be3465e4",
@@ -4042,9 +4104,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2478,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 2104,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -4052,9 +4114,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3461,
-   "runs": 19,
-   "items_run": 285
+   "elapsed_ms": 3485,
+   "runs": 20,
+   "items_run": 300
   },
   {
    "id": "footwearnews",
@@ -4062,9 +4124,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2153,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2268,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -4072,19 +4134,19 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1570,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 1452,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 6490,
-   "runs": 19,
-   "items_run": 170
+   "error": "",
+   "elapsed_ms": 7079,
+   "runs": 20,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -4092,9 +4154,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1073,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -4102,9 +4164,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1677,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1688,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "retaildive",
@@ -4112,9 +4174,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1082,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -4122,15 +4184,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1056,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1052,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 137,
+  "items": 139,
   "by_topic": {
-   "tooling": 26,
+   "tooling": 27,
    "fashion": 18,
    "retail": 15,
    "research": 14,
@@ -4138,14 +4200,14 @@
    "beauty": 3
   },
   "by_kind": {
-   "news": 87,
+   "news": 88,
    "paper": 25,
-   "repo": 25
+   "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 103,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-26T20:07:09+00:00",
+ "updated_at": "2026-12-26T21:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
