@@ -3,6 +3,58 @@
  "date": "2026-12-26",
  "items": [
   {
+   "id": "fde459cf91e994db",
+   "title": "ssstein Gives a Vintage Flight Jacket a Hidden Zip for BEAMS’ 50th Anniversary",
+   "url": "https://hypebeast.com/2026/12/ssstein-international-gallery-beams-50th-anniversary-calf-leather-flight-jacket-release-date",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-26T11:48:51+00:00",
+   "summary": "Summary International Gallery BEAMS commissioned ssstein to rework a vintage flight jacket for BEAMS’ 50th anniversaryThe black calfskin jacket features concealed zipper teeth, forward-curving sleeves and suede inside the cuffsIt releases January 2, 2027, in Tokyo and online for…",
+   "topics": [],
+   "retrieved_at": "2026-12-26T12:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T12:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cccdcb326475d348",
+   "title": "What Actually Sold at Five Japanese Sneaker Shops in 2026",
+   "url": "https://hypebeast.com/2026/12/japan-best-selling-sneakers-2026-atmos-mita-billys-air-max-95",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-26T11:48:51+00:00",
+   "summary": "Summary Nike’s Air Max 95 “Comet” topped men’s sales at atmos, while the Air Jordan 1 Triple Stack led at atmos pinkmita sneakers named its own three-way collaboration with MAGIC STICK and Mizuno as its bestsellerBoth BILLY’S ENT and ABC-MART GRAND STAGE are watching the adidas…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-26T12:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T12:07:10+00:00"
+    }
+   ],
+   "title_zh": "2026年日本五家球鞋店实际售出的鞋款"
+  },
+  {
    "id": "3098ec93be3465e4",
    "title": "Nike Unveils the SHAI 002 With a Work Boot-Inspired Toe",
    "url": "https://hypebeast.com/2026/9/nike-shai-002-expected-to-release-in-february-2027-reports",
@@ -945,6 +997,49 @@
      "retrieved_at": "2026-12-26T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "5ae9a8b189516501",
+   "title": "KaneQuah/gpu-inference-tuning",
+   "url": "https://github.com/KaneQuah/gpu-inference-tuning",
+   "publisher": "KaneQuah",
+   "kind": "repo",
+   "published_at": "2026-12-25T06:20:54+00:00",
+   "summary": "Agent skill for porting ML inference (LLM serving, diffusion/video generation) to older or constrained GPUs and speeding it up in measured, accuracy-checked steps.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-26T12:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-26T12:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 3,
+    "language": "Python",
+    "topics": [
+     "agent-skills",
+     "cuda",
+     "diffusion",
+     "gpu",
+     "inference"
+    ]
+   }
   },
   {
    "id": "3eda2e664b76d698",
@@ -3856,9 +3951,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2422,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2127,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -3866,9 +3961,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3515,
-   "runs": 10,
-   "items_run": 150
+   "elapsed_ms": 3468,
+   "runs": 11,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -3876,9 +3971,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2121,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2257,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
@@ -3886,9 +3981,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1525,
-   "runs": 10,
-   "items_run": 90
+   "elapsed_ms": 1546,
+   "runs": 11,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -3896,9 +3991,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7000,
-   "runs": 10,
-   "items_run": 90
+   "elapsed_ms": 6998,
+   "runs": 11,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -3906,9 +4001,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1080,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1087,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -3916,9 +4011,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1996,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1703,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "retaildive",
@@ -3926,9 +4021,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1090,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1080,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -3936,30 +4031,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1050,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 131,
+  "items": 134,
   "by_topic": {
-   "tooling": 24,
+   "tooling": 25,
    "fashion": 17,
+   "retail": 15,
    "research": 14,
-   "retail": 14,
    "ai-video": 8,
    "beauty": 3
   },
   "by_kind": {
-   "news": 83,
+   "news": 85,
    "paper": 25,
-   "repo": 23
+   "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-26T11:07:11+00:00",
+ "updated_at": "2026-12-26T12:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
