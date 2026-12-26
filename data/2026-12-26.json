@@ -3,6 +3,35 @@
  "date": "2026-12-26",
  "items": [
   {
+   "id": "3098ec93be3465e4",
+   "title": "Nike Unveils the SHAI 002 With a Work Boot-Inspired Toe",
+   "url": "https://hypebeast.com/2026/9/nike-shai-002-expected-to-release-in-february-2027-reports",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-26T10:02:38+00:00",
+   "summary": "Summary Nike has confirmed a March 12, 2027 global release for the SHAI 002The molded upper takes its shape from work boots, while the lacing system borrows from soccer cleatsCushlon foam sits underfoot with an Air Zoom unit in the forefoot Name: Nike SHAI 002Release Date: March…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-26T11:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T11:07:11+00:00"
+    }
+   ],
+   "title_zh": "Nike发布SHAI 002，鞋头设计灵感源自工装靴"
+  },
+  {
    "id": "6ff6e48c6f8356ca",
    "title": "“1-0 Bronny”: LeBron James Gives His Son the Stop in the NBA’s First Father-Son Matchup",
    "url": "https://hypebeast.com/2026/12/lebron-bronny-james-first-nba-father-son-matchup-lakers-76ers-christmas",
@@ -74,7 +103,8 @@
      "engine": "",
      "retrieved_at": "2026-12-26T10:07:09+00:00"
     }
-   ]
+   ],
+   "title_zh": "我们评选的2026年10大宝可梦30周年联名合作精选"
   },
   {
    "id": "313dd720165200fe",
@@ -3826,9 +3856,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2115,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2422,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -3836,9 +3866,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3481,
-   "runs": 9,
-   "items_run": 135
+   "elapsed_ms": 3515,
+   "runs": 10,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -3846,9 +3876,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2122,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2121,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
@@ -3856,9 +3886,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1464,
-   "runs": 9,
-   "items_run": 80
+   "elapsed_ms": 1525,
+   "runs": 10,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -3866,9 +3896,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7141,
-   "runs": 9,
-   "items_run": 80
+   "elapsed_ms": 7000,
+   "runs": 10,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -3876,9 +3906,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1078,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1080,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -3886,9 +3916,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1385,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1996,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "retaildive",
@@ -3896,9 +3926,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1089,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1090,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -3906,30 +3936,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1059,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1055,
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 130,
+  "items": 131,
   "by_topic": {
    "tooling": 24,
    "fashion": 17,
    "research": 14,
-   "retail": 13,
+   "retail": 14,
    "ai-video": 8,
    "beauty": 3
   },
   "by_kind": {
-   "news": 82,
+   "news": 83,
    "paper": 25,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-26T10:07:09+00:00",
+ "updated_at": "2026-12-26T11:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
