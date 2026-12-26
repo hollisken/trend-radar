@@ -3,6 +3,92 @@
  "date": "2026-12-26",
  "items": [
   {
+   "id": "b2a8239698ac63d7",
+   "title": "Shai Gilgeous-Alexander’s First Nike Sneaker Is Inspired by Steel Toe Boots and Soccer Cleats",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-shai-002-release-date-1239511697",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-26T01:00:00+00:00",
+   "summary": "The Nike Shai 002 comes after SGA's move from Converse.",
+   "topics": [],
+   "retrieved_at": "2026-12-26T01:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T01:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T01:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f80ada84fe0a5bc5",
+   "title": "Nike Reportedly Taps CPFM, CDG PLAY and POP MART for the 2027 Women’s World Cup",
+   "url": "https://hypebeast.com/2026/12/nike-2027-womens-world-cup-cpfm-cdg-play-pop-mart-martine-rose-report",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-26T00:33:17+00:00",
+   "summary": "Summary Nike is reportedly planning six apparel and footwear capsules for the 2027 FIFA Women’s World Cup in BrazilThe proposed pairings include Cactus Plant Flea Market for the US, CDG PLAY for France and POP MART for ChinaNike has yet to announce the collaborations or release…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-26T01:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T01:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "904d5e666a922b3f",
+   "title": "HOMME PLISSÉ ISSEY MIYAKE Turns Paper Cutouts Into Pleats for SS27",
+   "url": "https://hypebeast.com/2026/12/homme-plisse-issey-miyake-spring-summer-2027-lookbook-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-26T00:32:17+00:00",
+   "summary": "Summary HOMME PLISSÉ ISSEY MIYAKE drew on paper cutouts and the colors of Nice for Spring/Summer 2027The collection includes a pleated coat with an overlapping collar and knits inspired by cactiThe first pieces arrive in Japan on January 5, with monthly drops through June On a…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-26T01:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T01:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "765c094323d02cec",
    "title": "50 Cent Teases Floyd Mayweather Documentary ‘The GOAT’",
    "url": "https://hypebeast.com/2026/12/50-cent-floyd-mayweather-the-goat-documentary-teaser-2027",
@@ -1390,6 +1476,45 @@
      "retrieved_at": "2026-12-26T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "405844ea77e18445",
+   "title": "awarenesspilotkiln/Uncensored-AI-Porn-Generation",
+   "url": "https://github.com/awarenesspilotkiln/Uncensored-AI-Porn-Generation",
+   "publisher": "awarenesspilotkiln",
+   "kind": "repo",
+   "published_at": "2026-12-23T18:28:59+00:00",
+   "summary": "Open-source AI platform for generating adult-oriented images and videos with customizable models and local generation support.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-26T01:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-26T01:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": null,
+    "topics": [
+     "adult-api",
+     "ai-art-generator",
+     "ai-generator-tools",
+     "ai-image-generator-free",
+     "ai-no-restrictions"
+    ]
+   }
   },
   {
    "id": "e20ae1d43519a0be",
@@ -3403,9 +3528,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2116,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2449,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
@@ -3413,9 +3538,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3477,
-   "runs": 1,
-   "items_run": 15
+   "elapsed_ms": 3695,
+   "runs": 2,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3423,9 +3548,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2295,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2713,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_tryon",
@@ -3433,9 +3558,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1579,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1543,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_video",
@@ -3443,9 +3568,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6929,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 6968,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "glossy",
@@ -3453,9 +3578,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1080,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "hypebeast",
@@ -3463,9 +3588,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1565,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1955,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "retaildive",
@@ -3473,9 +3598,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1095,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1076,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "wwd",
@@ -3483,30 +3608,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1055,
+   "runs": 2,
+   "items_run": 20
   }
  ],
  "stats": {
-  "items": 115,
+  "items": 119,
   "by_topic": {
-   "tooling": 21,
+   "tooling": 22,
+   "fashion": 15,
    "research": 14,
-   "fashion": 13,
    "retail": 12,
    "ai-video": 8,
    "beauty": 3
   },
   "by_kind": {
-   "news": 70,
+   "news": 73,
    "paper": 25,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 0,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-26T00:07:08+00:00",
+ "updated_at": "2026-12-26T01:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
