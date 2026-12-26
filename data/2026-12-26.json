@@ -3,6 +3,29 @@
  "date": "2026-12-26",
  "items": [
   {
+   "id": "2cabac042cdc6742",
+   "title": "Bottega Veneta's Snuggle Ankle Boot Flaunts a Fold-Over Intrecciato Collar",
+   "url": "https://hypebeast.com/2026/12/bottega-veneta-snuggle-ankle-boots-light-cocoa-obsidian-blue-a00j5rv7je11687-a00j5rv7je12481-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-26T02:00:32+00:00",
+   "summary": "Name: Bottega Veneta Snuggle Ankle BootsColorway: Light Cocoa/Bark/Bark, Obsidian Blue/Black/BlackSKU: A00J5RV7JE11687, A00J5RV7JE12481MSRP: $1,500 USDRelease Date: Available nowWhere to Buy: Bottega VenetaBottega Veneta's Snuggle Ankle Boot lives up to its name, putting feather…",
+   "topics": [],
+   "retrieved_at": "2026-12-26T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T02:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "b2a8239698ac63d7",
    "title": "Shai Gilgeous-Alexander’s First Nike Sneaker Is Inspired by Steel Toe Boots and Soccer Cleats",
    "url": "https://wwd.com/footwear-news/sneaker-news/nike-shai-002-release-date-1239511697",
@@ -58,7 +81,8 @@
      "engine": "",
      "retrieved_at": "2026-12-26T01:07:08+00:00"
     }
-   ]
+   ],
+   "title_zh": "据传 Nike 将为 2027 年女足世界杯联手 CPFM、CDG PLAY 和 POP MART"
   },
   {
    "id": "904d5e666a922b3f",
@@ -86,7 +110,8 @@
      "engine": "",
      "retrieved_at": "2026-12-26T01:07:08+00:00"
     }
-   ]
+   ],
+   "title_zh": "HOMME PLISSÉ ISSEY MIYAKE 将纸艺镂空转化为褶皱设计，亮相 2027 春夏系列"
   },
   {
    "id": "765c094323d02cec",
@@ -3528,9 +3553,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2449,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2665,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3538,9 +3563,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3695,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 3324,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3548,9 +3573,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2713,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2750,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3558,9 +3583,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1543,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1493,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3568,9 +3593,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6968,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 7063,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3578,9 +3603,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1080,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1087,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3588,9 +3613,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1955,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1969,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "retaildive",
@@ -3598,9 +3623,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1076,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1068,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3608,13 +3633,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1061,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 119,
+  "items": 120,
   "by_topic": {
    "tooling": 22,
    "fashion": 15,
@@ -3624,14 +3649,14 @@
    "beauty": 3
   },
   "by_kind": {
-   "news": 73,
+   "news": 74,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-26T01:07:08+00:00",
+ "updated_at": "2026-12-26T02:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
