@@ -3,6 +3,35 @@
  "date": "2026-12-26",
  "items": [
   {
+   "id": "2294f9318ce09992",
+   "title": "New Arrivals From HBX: Human Made",
+   "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-human-made-13",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-26T15:01:49+00:00",
+   "summary": "Brand Information: In 2010, Japanese DJ and fashion designer NIGO® launched “HUMAN MADE” in partnership with Pharrell Williams. A lifestyle brand based on the concept of “The Future is in the Past,” HUMAN MADE products combine the best of vintage and street culture with…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-26T15:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T15:07:13+00:00"
+    }
+   ],
+   "title_zh": "HBX 新品上架：Human Made"
+  },
+  {
    "id": "fde459cf91e994db",
    "title": "ssstein Gives a Vintage Flight Jacket a Hidden Zip for BEAMS’ 50th Anniversary",
    "url": "https://hypebeast.com/2026/12/ssstein-international-gallery-beams-50th-anniversary-calf-leather-flight-jacket-release-date",
@@ -157,6 +186,45 @@
     }
    ],
    "title_zh": "我们评选的2026年10大宝可梦30周年联名合作精选"
+  },
+  {
+   "id": "cc7a5697d8926371",
+   "title": "Evelynn226/GlassPlayer",
+   "url": "https://github.com/Evelynn226/GlassPlayer",
+   "publisher": "Evelynn226",
+   "kind": "repo",
+   "published_at": "2026-12-26T09:24:55+00:00",
+   "summary": "用Rust编写的 Windows 本地视频播放器。支持实时玻璃界面、硬件解码、原生 HDR 输出与 Dolby Vision 色调映射，可选 NVIDIA RTX 超分辨率、视频 HDR 和 VFG 插帧。A Rust-based Windows video player with a real-time glass UI, hardware decoding, native HDR, Dolby Vision tone mapping, and optional NVIDIA RTX upscaling, Video HDR, and frame…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-26T15:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-26T15:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 4,
+    "language": "Rust",
+    "topics": [
+     "av1",
+     "d3d11",
+     "dolby-vision",
+     "frame-interpolation",
+     "glassmorphism"
+    ]
+   }
   },
   {
    "id": "313dd720165200fe",
@@ -3951,9 +4019,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 4838,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 2174,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
@@ -3961,9 +4029,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2104,
-   "runs": 13,
-   "items_run": 195
+   "elapsed_ms": 3768,
+   "runs": 14,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -3971,9 +4039,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2131,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2124,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -3981,9 +4049,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1534,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 1483,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -3991,9 +4059,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6954,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 7065,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -4001,9 +4069,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1079,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1070,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -4011,9 +4079,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1547,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1565,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "retaildive",
@@ -4021,9 +4089,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1100,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -4031,30 +4099,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1049,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 134,
+  "items": 136,
   "by_topic": {
-   "tooling": 25,
-   "fashion": 17,
+   "tooling": 26,
+   "fashion": 18,
    "retail": 15,
    "research": 14,
    "ai-video": 8,
    "beauty": 3
   },
   "by_kind": {
-   "news": 85,
+   "news": 86,
    "paper": 25,
-   "repo": 24
+   "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-26T14:07:10+00:00",
+ "updated_at": "2026-12-26T15:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
