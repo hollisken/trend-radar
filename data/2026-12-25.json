@@ -4675,5 +4675,16 @@
   "title_duplicates": 0
  },
  "updated_at": "2026-12-25T23:07:23+00:00",
- "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
+ "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md.",
+ "verification": {
+  "generated_at": "2026-12-26T21:45:02+00:00",
+  "summary": {
+   "events": 0,
+   "corroborated": 0,
+   "conflicting": 0,
+   "unconfirmed": 0,
+   "unreadable": 0
+  },
+  "events": []
+ }
 }
