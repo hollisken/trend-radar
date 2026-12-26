@@ -3,6 +3,29 @@
  "date": "2026-12-26",
  "items": [
   {
+   "id": "8d757460afbff265",
+   "title": "Harry Nuriev Covers Silence Please’s “Whisper” Speaker in Freehand Scribbles",
+   "url": "https://hypebeast.com/2026/12/harry-nuriev-crosby-studios-silence-please-whisper-speaker-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-26T04:00:35+00:00",
+   "summary": "Summary Silence Please and Harry Nuriev’s Crosby Studios unveiled a custom Whisper speaker.Glossy black horns top a translucent cabinet covered in Nuriev’s white scribbles.The sculptural, made-to-order audio pair retails for $25,000 USD at silenceplease.com. New York-based sound…",
+   "topics": [],
+   "retrieved_at": "2026-12-26T04:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T04:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "2cabac042cdc6742",
    "title": "Bottega Veneta's Snuggle Ankle Boot Flaunts a Fold-Over Intrecciato Collar",
    "url": "https://hypebeast.com/2026/12/bottega-veneta-snuggle-ankle-boots-light-cocoa-obsidian-blue-a00j5rv7je11687-a00j5rv7je12481-release-info",
@@ -3553,9 +3576,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2832,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2130,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
@@ -3563,9 +3586,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3119,
-   "runs": 4,
-   "items_run": 60
+   "elapsed_ms": 3491,
+   "runs": 5,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3573,29 +3596,29 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2295,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2288,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 1042,
-   "runs": 4,
-   "items_run": 30
+   "error": "",
+   "elapsed_ms": 1524,
+   "runs": 5,
+   "items_run": 40
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 7016,
-   "runs": 4,
-   "items_run": 30
+   "error": "",
+   "elapsed_ms": 6980,
+   "runs": 5,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3603,9 +3626,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1078,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1064,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3613,9 +3636,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1941,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1683,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "retaildive",
@@ -3623,9 +3646,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1084,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1086,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3633,13 +3656,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1054,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 120,
+  "items": 121,
   "by_topic": {
    "tooling": 22,
    "fashion": 15,
@@ -3649,14 +3672,14 @@
    "beauty": 3
   },
   "by_kind": {
-   "news": 74,
+   "news": 75,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 94,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-26T03:07:10+00:00",
+ "updated_at": "2026-12-26T04:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
