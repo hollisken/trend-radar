@@ -3,6 +3,29 @@
  "date": "2026-12-26",
  "items": [
   {
+   "id": "2f8740e0e5eff85b",
+   "title": "From Asics Sneakers to Timberland Boots, These Boxing Day Deals and Promo Codes Offer Up to 60% Off Shoes Online",
+   "url": "https://wwd.com/shop/shop-shoes/best-boxing-day-2026-sneaker-shoe-deals-discount-code-sales-1239512386",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-26T19:51:39+00:00",
+   "summary": "While Boxing Day was once known for its doorbuster deals at the mall, you don't have to line up to take advantage of this year's sales.",
+   "topics": [],
+   "retrieved_at": "2026-12-26T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-26T20:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "2294f9318ce09992",
    "title": "New Arrivals From HBX: Human Made",
    "url": "https://hypebeast.com/2026/12/new-arrivals-from-hbx-human-made-13",
@@ -4019,9 +4042,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2135,
-   "runs": 18,
-   "items_run": 170
+   "elapsed_ms": 2478,
+   "runs": 19,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -4029,9 +4052,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3458,
-   "runs": 18,
-   "items_run": 270
+   "elapsed_ms": 3461,
+   "runs": 19,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -4039,9 +4062,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2122,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2153,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -4049,18 +4072,18 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1512,
-   "runs": 18,
-   "items_run": 170
+   "elapsed_ms": 1570,
+   "runs": 19,
+   "items_run": 180
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 7023,
-   "runs": 18,
+   "error": "http_403",
+   "elapsed_ms": 6490,
+   "runs": 19,
    "items_run": 170
   },
   {
@@ -4069,9 +4092,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1080,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1085,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -4079,9 +4102,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1397,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1677,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "retaildive",
@@ -4089,9 +4112,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1090,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1072,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -4099,13 +4122,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1056,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 136,
+  "items": 137,
   "by_topic": {
    "tooling": 26,
    "fashion": 18,
@@ -4115,14 +4138,14 @@
    "beauty": 3
   },
   "by_kind": {
-   "news": 86,
+   "news": 87,
    "paper": 25,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 103,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-26T19:07:09+00:00",
+ "updated_at": "2026-12-26T20:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
