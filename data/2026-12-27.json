@@ -3,6 +3,29 @@
  "date": "2026-12-27",
  "items": [
   {
+   "id": "f26b3cec369c930e",
+   "title": "Frank Ocean Woke Up the Internet With a New Christmas Song",
+   "url": "https://hypebeast.com/2026/12/frank-ocean-debuts-new-song-instagram-taylor-russell",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-27T13:46:24+00:00",
+   "summary": "Summary Frank Ocean posted an untitled Christmas song to Instagram early on Sunday, December 27, 2026His representative confirmed that actress Taylor Russell is the voice heard at the start of the trackRussell has also been linked to Ocean's first feature film, though his team…",
+   "topics": [],
+   "retrieved_at": "2026-12-27T15:07:06+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T15:07:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "7da7d24ba92ce1bf",
    "title": "NEIGHBORHOOD and NANGA Take Spiderweb Quilting From a Puffer to SUBU Slippers",
    "url": "https://hypebeast.com/2026/12/neighborhood-nanga-subu-spiderweb-down-jacket-sw-vamp-release-date",
@@ -4018,22 +4041,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17163,
-   "runs": 15,
-   "items_run": 120
+   "error": "",
+   "elapsed_ms": 2488,
+   "runs": 16,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17100,
-   "runs": 15,
-   "items_run": 180
+   "error": "",
+   "elapsed_ms": 3115,
+   "runs": 16,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -4041,9 +4064,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2296,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2262,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -4051,19 +4074,19 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1525,
-   "runs": 15,
-   "items_run": 130
+   "elapsed_ms": 1508,
+   "runs": 16,
+   "items_run": 140
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 6528,
-   "runs": 15,
-   "items_run": 130
+   "error": "",
+   "elapsed_ms": 6955,
+   "runs": 16,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -4071,9 +4094,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1070,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -4081,9 +4104,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 2054,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1287,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "retaildive",
@@ -4091,9 +4114,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1094,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1084,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -4101,13 +4124,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1061,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1053,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 137,
+  "items": 138,
   "by_topic": {
    "tooling": 23,
    "fashion": 21,
@@ -4117,14 +4140,14 @@
    "beauty": 3
   },
   "by_kind": {
-   "news": 90,
+   "news": 91,
    "paper": 25,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 79,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-27T14:07:12+00:00",
+ "updated_at": "2026-12-27T15:07:06+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
