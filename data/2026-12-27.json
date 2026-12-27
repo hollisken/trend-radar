@@ -3,6 +3,81 @@
  "date": "2026-12-27",
  "items": [
   {
+   "id": "7da7d24ba92ce1bf",
+   "title": "NEIGHBORHOOD and NANGA Take Spiderweb Quilting From a Puffer to SUBU Slippers",
+   "url": "https://hypebeast.com/2026/12/neighborhood-nanga-subu-spiderweb-down-jacket-sw-vamp-release-date",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-27T10:24:47+00:00",
+   "summary": "Summary NEIGHBORHOOD and NANGA will release five pieces on January 2 in JapanThe Down SW Jacket features spiderweb stitching across its CORDURA nylon shellSUBU joins the pair for the fleece-lined SW Vamp, priced at ¥15,400 JPY The spiderwebs on NEIGHBORHOOD and NANGA’s new down…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-27T11:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T11:07:11+00:00"
+    }
+   ],
+   "title_zh": "NEIGHBORHOOD与NANGA将蜘蛛网拼布工艺从羽绒服带到SUBU拖鞋"
+  },
+  {
+   "id": "5d4f28262cd800a2",
+   "title": "GDC and Tailor Toyo’s Reversible Sukajan Swaps a Polar Bear for a Tiger",
+   "url": "https://hypebeast.com/2026/12/gdc-tailor-toyo-polar-bear-tiger-souvenir-jacket-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-27T10:20:21+00:00",
+   "summary": "Summary GDC and Tailor Toyo revisit a 1950s souvenir jacket made for US military bases in AlaskaThe reversible jacket pairs black velveteen with glossy acetateGDC will release it online on January 2 for ¥148,500 JPY A polar bear stands on the black velveteen back of GDC and…",
+   "topics": [],
+   "retrieved_at": "2026-12-27T11:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T11:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3ed3d2113059bbf0",
+   "title": "Sony Wants Your PlayStation Controller To Know Your Next Move Before You Press the Button",
+   "url": "https://hypebeast.com/2026/12/sony-new-patent-playstation-controller-predicts-next-player-move",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-27T10:00:16+00:00",
+   "summary": "Summary Sony has filed a patent application for a PlayStation controller system that could predict button presses before they are completedMagnetic or capacitive sensors would follow a finger as it approaches a button, with a machine learning model interpreting the movementThe…",
+   "topics": [],
+   "retrieved_at": "2026-12-27T11:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T11:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "c09af50b2f67b737",
    "title": "'One-Punch Man' Season 3 Part 2 Lands on Netflix, Hulu, Disney+ and Crunchyroll the Same Day as Japan",
    "url": "https://hypebeast.com/2026/12/one-punch-man-season-3-part-2-global-streaming-crunchyroll-disney-plus-hulu-netflix-date-announcement",
@@ -3943,21 +4018,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2127,
-   "runs": 11,
+   "error": "http_429",
+   "elapsed_ms": 2277,
+   "runs": 12,
    "items_run": 100
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3478,
-   "runs": 11,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 18315,
+   "runs": 12,
    "items_run": 150
   },
   {
@@ -3966,9 +4041,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2270,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2284,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -3976,9 +4051,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1516,
-   "runs": 11,
-   "items_run": 90
+   "elapsed_ms": 1575,
+   "runs": 12,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -3986,9 +4061,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6967,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 6903,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -3996,9 +4071,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1081,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1084,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -4006,9 +4081,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 2035,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1953,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "retaildive",
@@ -4016,9 +4091,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1074,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -4027,29 +4102,29 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1059,
-   "runs": 11,
-   "items_run": 110
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 134,
+  "items": 137,
   "by_topic": {
    "tooling": 23,
-   "fashion": 20,
+   "fashion": 21,
    "research": 14,
    "retail": 11,
    "ai-video": 8,
    "beauty": 3
   },
   "by_kind": {
-   "news": 87,
+   "news": 90,
    "paper": 25,
    "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 86,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-27T10:07:10+00:00",
+ "updated_at": "2026-12-27T11:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
