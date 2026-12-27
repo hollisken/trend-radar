@@ -3,6 +3,29 @@
  "date": "2026-12-27",
  "items": [
   {
+   "id": "257c21d291aad947",
+   "title": "A24’s ‘PRIMETIME’ Is Getting Its HBO Max Streaming Premiere",
+   "url": "https://hypebeast.com/2026/12/a24s-primetime-is-getting-its-hbo-max-streaming-premiere",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-27T06:00:27+00:00",
+   "summary": "Summary A24's 'PRIMETIME' makes its streaming debut exclusively on HBO Max in the US on January 29, 2027The film follows 'To Catch a Predator' host Chris Hansen as he chases television history in 2006Robert Pattinson stars alongside Merritt Wever, Skyler Gisondo, Phoebe…",
+   "topics": [],
+   "retrieved_at": "2026-12-27T07:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T07:07:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "1c7c316c8e069fc4",
    "title": "Six Luxury Shoe Collaborations That Defined 2026",
    "url": "https://wwd.com/footwear-news/shoe-trends/luxury-shoe-collaborations-2026-celine-reebok-1239506189",
@@ -3798,9 +3821,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 3206,
-   "runs": 7,
-   "items_run": 60
+   "elapsed_ms": 2156,
+   "runs": 8,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -3808,9 +3831,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2782,
-   "runs": 7,
-   "items_run": 90
+   "elapsed_ms": 3430,
+   "runs": 8,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -3818,9 +3841,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2110,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2128,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -3828,9 +3851,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1530,
-   "runs": 7,
-   "items_run": 50
+   "elapsed_ms": 1871,
+   "runs": 8,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3838,9 +3861,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6965,
-   "runs": 7,
-   "items_run": 60
+   "elapsed_ms": 6705,
+   "runs": 8,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -3848,9 +3871,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1069,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1065,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -3858,9 +3881,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1691,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1936,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "retaildive",
@@ -3868,9 +3891,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1072,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -3878,13 +3901,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1055,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1057,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 128,
+  "items": 129,
   "by_topic": {
    "tooling": 22,
    "fashion": 20,
@@ -3894,14 +3917,14 @@
    "beauty": 3
   },
   "by_kind": {
-   "news": 82,
+   "news": 83,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-27T06:07:11+00:00",
+ "updated_at": "2026-12-27T07:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
