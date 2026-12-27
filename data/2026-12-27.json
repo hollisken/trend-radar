@@ -3,6 +3,81 @@
  "date": "2026-12-27",
  "items": [
   {
+   "id": "35b05c43f1d403ed",
+   "title": "Explora Journeys Makes Debut on ‘Emily in Paris’ Final Season",
+   "url": "https://wwd.com/eye/lifestyle/explora-journeys-emily-in-paris-final-season-1239511946",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-27T18:43:42+00:00",
+   "summary": "The luxury liner's Explora I was written into the sixth and final season as the fictional “Heatherton Explora.\"",
+   "topics": [],
+   "retrieved_at": "2026-12-27T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "49a41574ea5fe5d3",
+   "title": "Mariah Carey Breaks Out a Myriad of Dramatic Fur Coats for Christmas Vacation in Aspen",
+   "url": "https://wwd.com/pop-culture/celebrity-news/mariah-carey-dramatic-fur-coats-christmas-aspen-1239512607",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-27T18:23:29+00:00",
+   "summary": "Carey and her family have made their Aspen trip an annual tradition.",
+   "topics": [],
+   "retrieved_at": "2026-12-27T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "06a4c8857c62c4e2",
+   "title": "Riize’s Wonbin Drips in Gold Wearing Bulgari’s B.zero1 Collection at the Brand’s Seoul Pop-Up",
+   "url": "https://wwd.com/pop-culture/celebrity-news/riizes-wonbin-bulgaris-b-zero1-seoul-pop-up-1239512624",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-27T18:21:31+00:00",
+   "summary": "The Christmas Eve pop-up was held in celebration of the brand's 1999 jewelry collection inspired by Rome’s Colosseum",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-27T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T19:07:09+00:00"
+    }
+   ],
+   "title_zh": "Riize成员Wonbin全身金饰，佩戴Bulgari B.zero1系列亮相品牌首尔快闪店"
+  },
+  {
    "id": "abb34f6e16378a22",
    "title": "tryiton-now/virtual-try-on-examples",
    "url": "https://github.com/tryiton-now/virtual-try-on-examples",
@@ -4116,9 +4191,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2570,
-   "runs": 19,
-   "items_run": 160
+   "elapsed_ms": 2539,
+   "runs": 20,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -4126,9 +4201,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3474,
-   "runs": 19,
-   "items_run": 240
+   "elapsed_ms": 3409,
+   "runs": 20,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -4136,9 +4211,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2777,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2114,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -4146,9 +4221,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1530,
-   "runs": 19,
-   "items_run": 170
+   "elapsed_ms": 1602,
+   "runs": 20,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -4156,9 +4231,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6933,
-   "runs": 19,
-   "items_run": 170
+   "elapsed_ms": 6932,
+   "runs": 20,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -4166,9 +4241,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1082,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1092,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -4176,9 +4251,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1309,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1300,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "retaildive",
@@ -4186,9 +4261,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1091,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1087,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -4196,30 +4271,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1052,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 140,
+  "items": 143,
   "by_topic": {
    "tooling": 25,
-   "fashion": 21,
+   "fashion": 22,
    "research": 14,
    "retail": 11,
    "ai-video": 8,
    "beauty": 3
   },
   "by_kind": {
-   "news": 91,
+   "news": 94,
    "paper": 25,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-27T18:07:08+00:00",
+ "updated_at": "2026-12-27T19:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
