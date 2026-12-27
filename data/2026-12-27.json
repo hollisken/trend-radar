@@ -3,6 +3,45 @@
  "date": "2026-12-27",
  "items": [
   {
+   "id": "abb34f6e16378a22",
+   "title": "tryiton-now/virtual-try-on-examples",
+   "url": "https://github.com/tryiton-now/virtual-try-on-examples",
+   "publisher": "tryiton-now",
+   "kind": "repo",
+   "published_at": "2026-12-27T15:45:15+00:00",
+   "summary": "Virtual try-on API examples for Next.js: product page, live webcam try-on, smart mirror and AI voice stylist.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-27T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-27T18:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": null,
+    "topics": [
+     "ai-stylist",
+     "ecommerce",
+     "fashion-ai",
+     "nextjs",
+     "react"
+    ]
+   }
+  },
+  {
    "id": "f26b3cec369c930e",
    "title": "Frank Ocean Woke Up the Internet With a New Christmas Song",
    "url": "https://hypebeast.com/2026/12/frank-ocean-debuts-new-song-instagram-taylor-russell",
@@ -3107,6 +3146,39 @@
    ]
   },
   {
+   "id": "76494106d2f32505",
+   "title": "The-Anthropocene/crafty-studio",
+   "url": "https://github.com/The-Anthropocene/crafty-studio",
+   "publisher": "The-Anthropocene",
+   "kind": "repo",
+   "published_at": "2026-12-21T21:23:39+00:00",
+   "summary": "Craftily Optimised nodes and workflows for low VRAM video generation on ComfyUI via Minimax H3",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-27T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-27T18:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 4,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "01b296726d717ee1",
    "title": "SuryaPranav2007/Virtual-Shirt-try-on",
    "url": "https://github.com/SuryaPranav2007/Virtual-Shirt-try-on",
@@ -4044,9 +4116,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2095,
-   "runs": 18,
-   "items_run": 150
+   "elapsed_ms": 2570,
+   "runs": 19,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -4054,9 +4126,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3487,
-   "runs": 18,
-   "items_run": 225
+   "elapsed_ms": 3474,
+   "runs": 19,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -4064,9 +4136,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2553,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2777,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -4074,9 +4146,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1508,
-   "runs": 18,
-   "items_run": 160
+   "elapsed_ms": 1530,
+   "runs": 19,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -4084,9 +4156,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6971,
-   "runs": 18,
-   "items_run": 160
+   "elapsed_ms": 6933,
+   "runs": 19,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -4094,9 +4166,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1062,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1082,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -4104,9 +4176,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1537,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1309,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "retaildive",
@@ -4114,9 +4186,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1081,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1091,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -4124,15 +4196,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1053,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1046,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 138,
+  "items": 140,
   "by_topic": {
-   "tooling": 23,
+   "tooling": 25,
    "fashion": 21,
    "research": 14,
    "retail": 11,
@@ -4142,12 +4214,12 @@
   "by_kind": {
    "news": 91,
    "paper": 25,
-   "repo": 22
+   "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-27T17:07:08+00:00",
+ "updated_at": "2026-12-27T18:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
