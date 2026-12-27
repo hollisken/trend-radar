@@ -3,6 +3,133 @@
  "date": "2026-12-27",
  "items": [
   {
+   "id": "1b487dd3b60dcbdd",
+   "title": "Kate Middleton Re-Wears Signature Gianvito Rossi Brown Suede Boots for Christmas Day Celebration",
+   "url": "https://wwd.com/footwear-news/shoe-trends/kate-middleton-gianvito-rossi-suede-boots-christmas-day-1239512482",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-27T01:52:22+00:00",
+   "summary": "The Princess and her family dressed warmly for the celebration, breaking out practical but stylish footwear.",
+   "topics": [],
+   "retrieved_at": "2026-12-27T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T02:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d6eb0eef31d288b6",
+   "title": "This Game Boy Cartridge Turns Your Own Songs Into a Rhythm Game",
+   "url": "https://hypebeast.com/2026/12/nanu-anyway-nintendo-game-boy-music-cartridge-rhythm-game-kickstarter",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-27T01:30:04+00:00",
+   "summary": "Summary nanu’s anyway cartridge plays music from a microSD card on the Game Boy and Game Boy ColorIts rhythm mode builds a playable chart from the track you pickA single cartridge costs ¥16,000 JPY on Kickstarter, with delivery estimated for March 2027 Pick a song with the D-pad…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-27T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T02:07:09+00:00"
+    }
+   ],
+   "title_zh": "这款Game Boy卡带能把你自己创作的歌曲变成音乐节奏游戏"
+  },
+  {
+   "id": "60eceb4e3053d79b",
+   "title": "Doja Cat Makes Her Leaks Official With ‘GIRLJUNK MIXTAPE’",
+   "url": "https://hypebeast.com/2026/12/doja-cat-girljunk-mixtape-leaked-songs-stream",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-27T01:30:04+00:00",
+   "summary": "Summary Doja Cat released GIRLJUNK MIXTAPE on December 26 through RCA RecordsThe collection brings together 20 songs, including one she previewed in 2022Sully10x joins her on “chrome hearts” Four years after Doja Cat previewed “what you wanting” on Instagram Live, the song has…",
+   "topics": [],
+   "retrieved_at": "2026-12-27T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T02:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0eb6fc4dd629a775",
+   "title": "Lush’s Once-a-Year Boxing Day Sale Is Here With 50% Off Bathroom Luxuries",
+   "url": "https://wwd.com/shop/shop-beauty/lush-boxing-day-sale-beauty-deals-discounts-1239512450",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-27T01:21:00+00:00",
+   "summary": "If there's ever a time to be generous with your bath bomb budget, it's now.",
+   "topics": [],
+   "retrieved_at": "2026-12-27T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T02:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "da593053232c9bdf",
+   "title": "Kevin & Eniko Hart Bring Their Fashion A-Game Courtside with Their Children at Los Angeles Lakers Game",
+   "url": "https://wwd.com/pop-culture/celebrity-news/kevin-eniko-hart-courtside-los-angeles-lakers-game-1239512447",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-27T01:14:48+00:00",
+   "summary": "The couple went for flashy fashion, flaunting a Hermès Birkin that sat on Eniko's lap during the game.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-27T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T02:07:09+00:00"
+    }
+   ],
+   "title_zh": "凯文与伊妮科·哈特携子女盛装现身洛杉矶湖人队比赛场边"
+  },
+  {
    "id": "1c4f61f2155dfd4d",
    "title": "Nordstrom’s Boxing Day Sale Has Everything You Didn’t Get for Christmas at Up to 60% Off",
    "url": "https://wwd.com/shop/shop-fashion/nordstrom-boxing-day-sale-designer-deals-discounts-1239512431",
@@ -400,6 +527,39 @@
      "frame-interpolation",
      "glassmorphism"
     ]
+   }
+  },
+  {
+   "id": "313dd720165200fe",
+   "title": "1firatyildirim/virtual-try-on",
+   "url": "https://github.com/1firatyildirim/virtual-try-on",
+   "publisher": "1firatyildirim",
+   "kind": "repo",
+   "published_at": "2026-12-26T09:24:30+00:00",
+   "summary": "Fotoğraftan 3D avatar ile sanal kıyafet deneme uygulaması (Flutter + Python) - kod gizli",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-27T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-27T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": null,
+    "topics": []
    }
   },
   {
@@ -1207,6 +1367,78 @@
    }
   },
   {
+   "id": "e7db8000b9ecc6fe",
+   "title": "Abhaytiwari321/ai-virtual-try-on",
+   "url": "https://github.com/Abhaytiwari321/ai-virtual-try-on",
+   "publisher": "Abhaytiwari321",
+   "kind": "repo",
+   "published_at": "2026-12-24T10:10:30+00:00",
+   "summary": "AI virtual try-on: turns a garment photo into a catalogue-ready model image with strict design replication. Python, Streamlit, Gemini image generation.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-27T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-27T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
+   "id": "9806ff2475db767f",
+   "title": "tryonvirtual/tryon-virtual-try-on",
+   "url": "https://github.com/tryonvirtual/tryon-virtual-try-on",
+   "publisher": "tryonvirtual",
+   "kind": "repo",
+   "published_at": "2026-12-24T09:44:54+00:00",
+   "summary": "TryOn Virtual – AI virtual try-on for WooCommerce. Shoppers upload a photo and see your product on themselves.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-27T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-27T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "PHP",
+    "topics": [
+     "ai",
+     "ecommerce",
+     "fashion",
+     "virtual-try-on",
+     "woocommerce"
+    ]
+   }
+  },
+  {
    "id": "293030382af9dabc",
    "title": "Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model",
    "url": "http://arxiv.org/abs/2612.40652v1",
@@ -1282,6 +1514,39 @@
      "Lihe Ding",
      "Feiyu Yao"
     ]
+   }
+  },
+  {
+   "id": "f3022a4a3f82430a",
+   "title": "hidirbek/virtual-try-on",
+   "url": "https://github.com/hidirbek/virtual-try-on",
+   "publisher": "hidirbek",
+   "kind": "repo",
+   "published_at": "2026-12-24T07:19:11+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-27T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-27T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Python",
+    "topics": []
    }
   },
   {
@@ -1390,6 +1655,39 @@
      "retrieved_at": "2026-12-27T00:07:09+00:00"
     }
    ]
+  },
+  {
+   "id": "e8d091de409a9bfc",
+   "title": "FRANK-TITO/ai-photo-studio.",
+   "url": "https://github.com/FRANK-TITO/ai-photo-studio.",
+   "publisher": "FRANK-TITO",
+   "kind": "repo",
+   "published_at": "2026-12-23T19:56:12+00:00",
+   "summary": "Professional AI-powered photo editing application for Android, featuring advanced image enhancement, background replacement, object editing, virtual clothing try-on, and identity-preserving face editing.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-27T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-27T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "JavaScript",
+    "topics": []
+   }
   },
   {
    "id": "b812ab8e9ecf05d1",
@@ -1818,6 +2116,39 @@
    }
   },
   {
+   "id": "d7d2f4c88bd2e6f9",
+   "title": "mehemmedeli36/Virtual-Try-On",
+   "url": "https://github.com/mehemmedeli36/Virtual-Try-On",
+   "publisher": "mehemmedeli36",
+   "kind": "repo",
+   "published_at": "2026-12-23T05:44:12+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-27T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-27T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "TypeScript",
+    "topics": []
+   }
+  },
+  {
    "id": "ea8672d56b011d5e",
    "title": "‘We’re getting our Gap back’: How CEO Richard Dickson is making Gap cool again",
    "url": "https://www.glossy.co/fashion/were-getting-our-gap-back-how-ceo-richard-dickson-is-making-gap-cool-again",
@@ -2175,6 +2506,39 @@
    ]
   },
   {
+   "id": "fde48c0239552980",
+   "title": "angelinevioletoxley/styleable-ai",
+   "url": "https://github.com/angelinevioletoxley/styleable-ai",
+   "publisher": "angelinevioletoxley",
+   "kind": "repo",
+   "published_at": "2026-12-22T10:22:21+00:00",
+   "summary": "AI-powered virtual fashion try-on and personalized outfit recommendation platform",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-27T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-27T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": null,
+    "topics": []
+   }
+  },
+  {
    "id": "8b6dea3b5521ff47",
    "title": "Beauty Briefing: What luxury beauty shoppers are buying for the holidays",
    "url": "https://www.glossy.co/beauty/beauty-briefing-what-luxury-beauty-shoppers-are-buying-for-the-holidays",
@@ -2241,6 +2605,115 @@
      "retrieved_at": "2026-12-27T00:07:09+00:00"
     }
    ]
+  },
+  {
+   "id": "01b296726d717ee1",
+   "title": "SuryaPranav2007/Virtual-Shirt-try-on",
+   "url": "https://github.com/SuryaPranav2007/Virtual-Shirt-try-on",
+   "publisher": "SuryaPranav2007",
+   "kind": "repo",
+   "published_at": "2026-12-21T15:05:09+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-27T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-27T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
+   "id": "87bfe44d23a8d623",
+   "title": "Jiaranbb/ootd",
+   "url": "https://github.com/Jiaranbb/ootd",
+   "publisher": "Jiaranbb",
+   "kind": "repo",
+   "published_at": "2026-12-21T09:58:47+00:00",
+   "summary": "嗷嗷衣橱 · Mac 衣橱管理应用，支持自定义模特上身试穿、一键生成平铺图、实景衣橱、OOTD 海报和穿搭日历。个人使用免费，商用需授权。 Digital wardrobe for macOS with AI virtual try-on using custom models, one-click flat lays and an outfit planner. Free for personal use. Commercial use requires authorization.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-27T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-27T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 3,
+    "language": null,
+    "topics": [
+     "ai-try-on",
+     "background-removal",
+     "digital-closet",
+     "digital-wardrobe",
+     "fashion-tech"
+    ]
+   }
+  },
+  {
+   "id": "a6c9a8ef81c864c7",
+   "title": "luoyongkai/fashion-tryon-site",
+   "url": "https://github.com/luoyongkai/fashion-tryon-site",
+   "publisher": "luoyongkai",
+   "kind": "repo",
+   "published_at": "2026-12-21T09:11:16+00:00",
+   "summary": "Agent skill for building a self-contained women's virtual try-on site. Works with Cursor, Claude Code, Codex, and other tools that read SKILL.md.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    },
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-27T02:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-27T02:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "Python",
+    "topics": []
+   }
   },
   {
    "id": "a98a9181ce80fd5c",
@@ -3071,9 +3544,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2510,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2124,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3081,9 +3554,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 5787,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 3465,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3091,29 +3564,29 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2136,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2727,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 0,
-   "error": "http_403",
-   "elapsed_ms": 1038,
-   "runs": 2,
-   "items_run": 0
+   "error": "",
+   "elapsed_ms": 1489,
+   "runs": 3,
+   "items_run": 10
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 7017,
-   "runs": 2,
-   "items_run": 10
+   "error": "",
+   "elapsed_ms": 7030,
+   "runs": 3,
+   "items_run": 20
   },
   {
    "id": "glossy",
@@ -3121,9 +3594,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1082,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3131,9 +3604,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1632,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1425,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "retaildive",
@@ -3141,9 +3614,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1090,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1079,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3151,30 +3624,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1061,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 104,
+  "items": 119,
   "by_topic": {
-   "fashion": 16,
+   "tooling": 20,
+   "fashion": 18,
    "research": 14,
    "retail": 10,
-   "tooling": 10,
    "ai-video": 8,
    "beauty": 3
   },
   "by_kind": {
-   "news": 69,
+   "news": 74,
    "paper": 25,
-   "repo": 10
+   "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 94,
+  "duplicates_in_run": 99,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-27T01:07:10+00:00",
+ "updated_at": "2026-12-27T02:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
