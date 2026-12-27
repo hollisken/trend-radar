@@ -3,6 +3,81 @@
  "date": "2026-12-27",
  "items": [
   {
+   "id": "1c7c316c8e069fc4",
+   "title": "Six Luxury Shoe Collaborations That Defined 2026",
+   "url": "https://wwd.com/footwear-news/shoe-trends/luxury-shoe-collaborations-2026-celine-reebok-1239506189",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-27T06:00:00+00:00",
+   "summary": "Celine and Reebok won the Collaboration of the Year Award at the 2026 FNAAs for their sold-out Freestyle Lo sneaker, one of many high-fashion footwear crossovers released this year.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-27T06:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T06:07:11+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T06:07:11+00:00"
+    }
+   ],
+   "title_zh": "定义2026年的六大奢华鞋履联名"
+  },
+  {
+   "id": "0e0c12b38da7f4af",
+   "title": "saifullahjalwathee/lipcognito",
+   "url": "https://github.com/saifullahjalwathee/lipcognito",
+   "publisher": "saifullahjalwathee",
+   "kind": "repo",
+   "published_at": "2026-12-27T05:45:00+00:00",
+   "summary": "Try on lipstick with your camera, privately. Lipcognito is an offline virtual lipstick try-on app for Android: no ads, no telemetry, no internet permission, so it can't upload your photos. Live camera, gallery photos and group shots, with 24 shades plus your own colours.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-27T06:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-27T06:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "Kotlin",
+    "topics": [
+     "android",
+     "android-app",
+     "augmented-reality",
+     "beauty",
+     "camerax"
+    ]
+   }
+  },
+  {
    "id": "223956580996548e",
    "title": "Everybody Wants a Bite of the Big Apple",
    "url": "https://wwd.com/fashion-news/fashion-scoops/everybody-wants-a-bite-of-the-big-apple-in-fashion-2026-1239510806",
@@ -51,7 +126,8 @@
      "engine": "",
      "retrieved_at": "2026-12-27T05:07:09+00:00"
     }
-   ]
+   ],
+   "title_zh": "尾田荣一郎将草帽一伙带到熊本，推出全新《海贼王》x 优衣库T恤"
   },
   {
    "id": "662cd63fd7ffc6c5",
@@ -3722,9 +3798,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2467,
-   "runs": 6,
-   "items_run": 50
+   "elapsed_ms": 3206,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -3732,9 +3808,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3527,
-   "runs": 6,
-   "items_run": 75
+   "elapsed_ms": 2782,
+   "runs": 7,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -3742,9 +3818,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2331,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2110,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -3752,9 +3828,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1520,
-   "runs": 6,
-   "items_run": 40
+   "elapsed_ms": 1530,
+   "runs": 7,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3763,8 +3839,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 6965,
-   "runs": 6,
-   "items_run": 50
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3772,9 +3848,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1078,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1069,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -3782,9 +3858,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1743,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1691,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "retaildive",
@@ -3792,9 +3868,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1076,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1085,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -3802,30 +3878,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1055,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 126,
+  "items": 128,
   "by_topic": {
-   "tooling": 21,
-   "fashion": 19,
+   "tooling": 22,
+   "fashion": 20,
    "research": 14,
    "retail": 11,
    "ai-video": 8,
    "beauty": 3
   },
   "by_kind": {
-   "news": 81,
+   "news": 82,
    "paper": 25,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-27T05:07:09+00:00",
+ "updated_at": "2026-12-27T06:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
