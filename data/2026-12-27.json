@@ -3,6 +3,81 @@
  "date": "2026-12-27",
  "items": [
   {
+   "id": "e455a011d5e1e913",
+   "title": "Sophie, Duchess of Edinburgh Sports Playful Suzannah London Separates in Forest Green for Christmas Celebration",
+   "url": "https://wwd.com/pop-culture/celebrity-news/sophie-duchess-of-edinburgh-suzannah-london-christmas-1239512503",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-27T02:51:46+00:00",
+   "summary": "The Duchess attended alongside her immediate family.",
+   "topics": [],
+   "retrieved_at": "2026-12-27T03:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T03:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b88bd686c9c61633",
+   "title": "Everything Coming To HBO Max in January 2027",
+   "url": "https://hypebeast.com/2026/12/new-hbo-max-movies-films-tv-shows-january-2027",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-27T02:30:52+00:00",
+   "summary": "Summary 'The Pitt' returns for a 15-episode third season on January 7, with Noah Wyle leading the ensemble and new episodes arriving weekly on Thursdays'Real Time with Bill Maher' reaches its 25th season on January 15, one day after the six-part documentary series 'The Palladino…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-27T03:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T03:07:09+00:00"
+    }
+   ],
+   "title_zh": "2027年1月HBO Max即将上线的全部内容"
+  },
+  {
+   "id": "34d017f5661a7686",
+   "title": "‘Harry Potter’ Draws HBO’s Biggest UK Audience Since the ‘Game of Thrones’ Finale",
+   "url": "https://hypebeast.com/2026/12/harry-potter-hbo-uk-christmas-day-ratings-game-of-thrones",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-27T01:57:21+00:00",
+   "summary": "Summary HBO’s Harry Potter and the Philosopher’s Stone reached 2.7 million UK viewers overnightThe Game of Thrones finale drew 3.2 million UK viewers in 2019The eight-episode season resumes January 3 in the US HBO drew 2.7 million viewers in the UK on Christmas Day with the…",
+   "topics": [],
+   "retrieved_at": "2026-12-27T03:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T03:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "1b487dd3b60dcbdd",
    "title": "Kate Middleton Re-Wears Signature Gianvito Rossi Brown Suede Boots for Christmas Day Celebration",
    "url": "https://wwd.com/footwear-news/shoe-trends/kate-middleton-gianvito-rossi-suede-boots-christmas-day-1239512482",
@@ -3544,9 +3619,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2124,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2647,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3554,9 +3629,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3465,
-   "runs": 3,
-   "items_run": 45
+   "elapsed_ms": 3398,
+   "runs": 4,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3564,9 +3639,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2727,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2618,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3574,9 +3649,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1489,
-   "runs": 3,
-   "items_run": 10
+   "elapsed_ms": 1854,
+   "runs": 4,
+   "items_run": 20
   },
   {
    "id": "github_video",
@@ -3584,9 +3659,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7030,
-   "runs": 3,
-   "items_run": 20
+   "elapsed_ms": 6750,
+   "runs": 4,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3594,9 +3669,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1082,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1064,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3604,9 +3679,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1425,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1956,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "retaildive",
@@ -3614,9 +3689,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1079,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1085,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3624,15 +3699,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1061,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1048,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 119,
+  "items": 122,
   "by_topic": {
-   "tooling": 20,
+   "tooling": 21,
    "fashion": 18,
    "research": 14,
    "retail": 10,
@@ -3640,14 +3715,14 @@
    "beauty": 3
   },
   "by_kind": {
-   "news": 74,
+   "news": 77,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 99,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-27T02:07:09+00:00",
+ "updated_at": "2026-12-27T03:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
