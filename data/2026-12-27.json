@@ -3,6 +3,57 @@
  "date": "2026-12-27",
  "items": [
   {
+   "id": "223956580996548e",
+   "title": "Everybody Wants a Bite of the Big Apple",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/everybody-wants-a-bite-of-the-big-apple-in-fashion-2026-1239510806",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-27T05:01:00+00:00",
+   "summary": "According to Lyst, New York City has reclaimed its fashion-capital crown amid a year of celebration.",
+   "topics": [],
+   "retrieved_at": "2026-12-27T05:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T05:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4ee2bfd58324b378",
+   "title": "Eiichiro Oda Sends the Straw Hats to Kumamoto for New 'ONE PIECE' x UNIQLO T-Shirts",
+   "url": "https://hypebeast.com/2026/12/one-piece-uniqlo-collaboration-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-27T04:30:34+00:00",
+   "summary": "Summary UNIQLO and the 'ONE PIECE' Kumamoto Recovery Project are releasing two T-shirt designs through the UTme! custom serviceBoth feature a new Eiichiro Oda illustration that imagines the Straw Hat crew on an adventure in Kumamoto with KumamonSales will help support…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-27T05:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T05:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "662cd63fd7ffc6c5",
    "title": "The Nike Dunk Low Retro \"Deep Royal Blue/Ceramic\" Was Made To Be Worn Out",
    "url": "https://hypebeast.com/2026/12/nike-dunk-low-deep-royal-blue-ceramic-ir3564-400-official-images",
@@ -3668,22 +3719,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_429",
-   "elapsed_ms": 2291,
-   "runs": 5,
-   "items_run": 40
+   "error": "",
+   "elapsed_ms": 2467,
+   "runs": 6,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 3450,
-   "runs": 5,
-   "items_run": 60
+   "error": "",
+   "elapsed_ms": 3527,
+   "runs": 6,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3691,9 +3742,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2265,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2331,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3701,9 +3752,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1502,
-   "runs": 5,
-   "items_run": 30
+   "elapsed_ms": 1520,
+   "runs": 6,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3711,9 +3762,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6958,
-   "runs": 5,
-   "items_run": 40
+   "elapsed_ms": 6965,
+   "runs": 6,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3721,9 +3772,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1074,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1078,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3731,9 +3782,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1319,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1743,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "retaildive",
@@ -3741,9 +3792,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1076,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3751,30 +3802,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1070,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1049,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 124,
+  "items": 126,
   "by_topic": {
    "tooling": 21,
    "fashion": 19,
    "research": 14,
-   "retail": 10,
+   "retail": 11,
    "ai-video": 8,
    "beauty": 3
   },
   "by_kind": {
-   "news": 79,
+   "news": 81,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 88,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-27T04:07:11+00:00",
+ "updated_at": "2026-12-27T05:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
