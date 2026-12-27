@@ -3,6 +3,29 @@
  "date": "2026-12-27",
  "items": [
   {
+   "id": "c09af50b2f67b737",
+   "title": "'One-Punch Man' Season 3 Part 2 Lands on Netflix, Hulu, Disney+ and Crunchyroll the Same Day as Japan",
+   "url": "https://hypebeast.com/2026/12/one-punch-man-season-3-part-2-global-streaming-crunchyroll-disney-plus-hulu-netflix-date-announcement",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-27T09:00:11+00:00",
+   "summary": "Summary 'One-Punch Man' Season 3 Part 2 premieres January 9, 2027, in Japan and on international streaming platformsYoko Hikasa and Mitsuo Iwata join the Japanese voice cast as Psychos and President UglyJ.C. Staff produces the animation, with Shinpei Nagai directing and JAM…",
+   "topics": [],
+   "retrieved_at": "2026-12-27T10:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T10:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "397cbaa41e60e3e2",
    "title": "Doctor Doom Is Now an Alexa Speaker Stand, and His Mask Lights Up on Command",
    "url": "https://hypebeast.com/2026/12/amazon-releases-limited-edition-echo-dot-marvel-doctor-doom-bundle",
@@ -3923,9 +3946,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2598,
-   "runs": 10,
-   "items_run": 90
+   "elapsed_ms": 2127,
+   "runs": 11,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -3933,9 +3956,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3441,
-   "runs": 10,
-   "items_run": 135
+   "elapsed_ms": 3478,
+   "runs": 11,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -3943,9 +3966,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2133,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2270,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
@@ -3953,9 +3976,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 1523,
-   "runs": 10,
-   "items_run": 80
+   "elapsed_ms": 1516,
+   "runs": 11,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -3963,9 +3986,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6992,
-   "runs": 10,
-   "items_run": 90
+   "elapsed_ms": 6967,
+   "runs": 11,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -3973,9 +3996,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1084,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1081,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -3983,9 +4006,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1287,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 2035,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "retaildive",
@@ -3993,9 +4016,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1117,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1072,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -4003,13 +4026,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1059,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 133,
+  "items": 134,
   "by_topic": {
    "tooling": 23,
    "fashion": 20,
@@ -4019,7 +4042,7 @@
    "beauty": 3
   },
   "by_kind": {
-   "news": 86,
+   "news": 87,
    "paper": 25,
    "repo": 22
   },
@@ -4027,6 +4050,6 @@
   "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-27T09:07:11+00:00",
+ "updated_at": "2026-12-27T10:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
