@@ -3,6 +3,34 @@
  "date": "2026-12-27",
  "items": [
   {
+   "id": "760c0eec3ceb0593",
+   "title": "Nine Holiday Fragrance Gift Sets to Take the Edge Off Winter",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/nine-holiday-fragrance-gift-sets-take-edge-off-winter-1239509653",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-27T19:24:11+00:00",
+   "summary": "Attention shoppers: From Givenchy to Jo Malone, these British fragrance sets promise a winter full of scented warmth.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-27T20:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-27T20:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "35b05c43f1d403ed",
    "title": "Explora Journeys Makes Debut on ‘Emily in Paris’ Final Season",
    "url": "https://wwd.com/eye/lifestyle/explora-journeys-emily-in-paris-final-season-1239511946",
@@ -4191,9 +4219,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2539,
-   "runs": 20,
-   "items_run": 170
+   "elapsed_ms": 2120,
+   "runs": 21,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -4201,9 +4229,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3409,
-   "runs": 20,
-   "items_run": 255
+   "elapsed_ms": 3483,
+   "runs": 21,
+   "items_run": 270
   },
   {
    "id": "footwearnews",
@@ -4211,18 +4239,18 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2114,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2775,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 0,
-   "error": "",
-   "elapsed_ms": 1602,
-   "runs": 20,
+   "error": "http_403",
+   "elapsed_ms": 1039,
+   "runs": 21,
    "items_run": 180
   },
   {
@@ -4231,9 +4259,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6932,
-   "runs": 20,
-   "items_run": 180
+   "elapsed_ms": 7526,
+   "runs": 21,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -4241,9 +4269,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1092,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1070,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -4251,9 +4279,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1300,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1421,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "retaildive",
@@ -4261,9 +4289,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1087,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1080,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -4271,30 +4299,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1052,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1049,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 143,
+  "items": 144,
   "by_topic": {
    "tooling": 25,
    "fashion": 22,
    "research": 14,
    "retail": 11,
    "ai-video": 8,
-   "beauty": 3
+   "beauty": 4
   },
   "by_kind": {
-   "news": 94,
+   "news": 95,
    "paper": 25,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 103,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-27T19:07:09+00:00",
+ "updated_at": "2026-12-27T20:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
