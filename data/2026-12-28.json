@@ -3,6 +3,81 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "5cd32861110c1464",
+   "title": "ADAM ET ROPÉ To Release an Exclusive Muted Yellow Salomon XT-6 GTX",
+   "url": "https://hypebeast.com/2026/12/salomon-for-adam-et-rope-xt-6-gore-tex-thyme-weathered-pine-arctic-gka17460-water-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T09:29:55+00:00",
+   "summary": "Name: Salomon for ADAM ET ROPÉ XT-6 GTXColorway: Thyme/Weathered Pine/Arctic WaterSKU: GKA17460MSRP: ¥31,900 JPY (approx. $ USD)Release Date: February 2027Where to Buy: ADAM ET ROPÉSalomon and Japanese retailer ADAM ET ROPÉ have teamed up on an exclusive take on the XT-6 GTX…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-28T10:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T10:07:10+00:00"
+    }
+   ],
+   "title_zh": "ADAM ET ROPÉ 将发布独家暗黄色 Salomon XT-6 GTX"
+  },
+  {
+   "id": "b007d126c5130cb2",
+   "title": "TOGA and Tabio Step Into 2027 With Studded Statements and Western Knits",
+   "url": "https://hypebeast.com/2026/12/toga-x-tabio-socks-vol-7-collab-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T08:52:52+00:00",
+   "summary": "Summary TOGA and Tabio reunite for their seventh collaborative sock capsule.The lineup features three unisex styles and a women's-exclusive studded pair.Priced at approx. $15-$53 USD, it drops January 1 via TOGA and later at Tabio. TOGA and Tabio are continuing their partnership…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T10:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T10:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "92a587a527c3d779",
+   "title": "Pelle Pelle Drops the Ultimate Leather Trophy for New York’s 2026 NBA Title",
+   "url": "https://hypebeast.com/2026/12/pelle-pelle-finals-champs-jacket-knicks-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T08:48:54+00:00",
+   "summary": "Summary Pelle Pelle honors the Knicks' 2026 NBA title with a leather jacket.Rhinestone trophy art, a pieced NYC skyline, and sleeve tributes headline four colorways.Sizes XS–4XL are available online for $2,500 USD. New York Knicks waited 53 years for another NBA title, and Pelle…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T10:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T10:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "7ff1db86a73d126d",
    "title": "The Air Jordan 1 Low OG \"Chinese New Year\" Wraps Its Swoosh in Leather Clouds",
    "url": "https://hypebeast.com/2026/12/air-jordan-1-low-og-chinese-new-year-tar-palomino-metallic-gold-tar-palomino-metallic-gold-jf1951-020-official-images-release-info",
@@ -4027,9 +4102,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2051,
-   "runs": 9,
-   "items_run": 70
+   "elapsed_ms": 4425,
+   "runs": 10,
+   "items_run": 80
   },
   {
    "id": "arxiv_video",
@@ -4037,9 +4112,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3484,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 3358,
+   "runs": 10,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -4047,9 +4122,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2051,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2041,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
@@ -4057,9 +4132,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1454,
-   "runs": 9,
-   "items_run": 80
+   "elapsed_ms": 1453,
+   "runs": 10,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -4067,9 +4142,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7035,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 7052,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -4077,9 +4152,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1020,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1027,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -4087,9 +4162,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1218,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1548,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "retaildive",
@@ -4097,9 +4172,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1035,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -4107,31 +4182,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1020,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1019,
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 138,
+  "items": 141,
   "by_topic": {
    "tooling": 23,
    "fashion": 20,
    "research": 14,
-   "retail": 9,
+   "retail": 10,
    "ai-video": 8,
    "beauty": 5,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 92,
+   "news": 95,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T09:07:09+00:00",
+ "updated_at": "2026-12-28T10:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
