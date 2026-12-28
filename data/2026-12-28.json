@@ -685,6 +685,29 @@
    ]
   },
   {
+   "id": "1f54bdd6195a43b2",
+   "title": "Lunar New Year Brings Clouds of Fortune to this Air Jordan 1 Low",
+   "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-1-low-lunar-new-year-release-date-jf1951-020-1239513532",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-28T16:24:12+00:00",
+   "summary": "The premium sneaker also features studs, metal badges and more.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T23:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T23:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "ed5d2f95169bbb6c",
    "title": "NBA Player Wears Converse Chuck Taylor All-Stars for Entire Game",
    "url": "https://wwd.com/footwear-news/sneaker-news/jarrett-allen-converse-chuck-taylor-all-star-nba-game-1239513111",
@@ -5254,9 +5277,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2384,
-   "runs": 22,
-   "items_run": 190
+   "elapsed_ms": 2763,
+   "runs": 23,
+   "items_run": 200
   },
   {
    "id": "arxiv_video",
@@ -5264,9 +5287,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3574,
-   "runs": 22,
-   "items_run": 270
+   "elapsed_ms": 2765,
+   "runs": 23,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -5274,9 +5297,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2049,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 2030,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_tryon",
@@ -5284,9 +5307,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1464,
-   "runs": 22,
-   "items_run": 210
+   "elapsed_ms": 1502,
+   "runs": 23,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -5294,9 +5317,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6999,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 6981,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "glossy",
@@ -5304,9 +5327,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1016,
-   "runs": 22,
-   "items_run": 440
+   "elapsed_ms": 1024,
+   "runs": 23,
+   "items_run": 460
   },
   {
    "id": "hypebeast",
@@ -5314,9 +5337,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1238,
-   "runs": 22,
-   "items_run": 440
+   "elapsed_ms": 1643,
+   "runs": 23,
+   "items_run": 460
   },
   {
    "id": "retaildive",
@@ -5324,9 +5347,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1043,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "wwd",
@@ -5334,13 +5357,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1015,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1014,
+   "runs": 23,
+   "items_run": 230
   }
  ],
  "stats": {
-  "items": 184,
+  "items": 185,
   "by_topic": {
    "tooling": 28,
    "fashion": 25,
@@ -5351,14 +5374,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 134,
+   "news": 135,
    "paper": 25,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T22:07:16+00:00",
+ "updated_at": "2026-12-28T23:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
