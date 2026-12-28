@@ -3,6 +3,112 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "c631b6f88568d612",
+   "title": "Mike George Returns to QVC Group, What’s His Mission?",
+   "url": "https://wwd.com/business-news/retail/mike-george-qvc-group-turnaround-strategy-1239510142",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T19:36:31+00:00",
+   "summary": "He's leading a turnaround that is concentrating on streaming, social commerce and proprietary brands to offset losses in sales tied to linear television.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T20:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dbb6c1f01f495443",
+   "title": "Shoe Firms Get China Tariff Reprieve Following Truce Extension",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/us-china-trade-truce-extension-shoe-brands-duties-tariffs-1239512974",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-28T19:33:11+00:00",
+   "summary": "The U.S., China extend a trade truce by six months through July 10, 2027, giving shoe brands another respite from the threat of higher duties on China footwear imports.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T20:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T20:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2f497422efca839f",
+   "title": "Brooks Nader Gets Cozy in Classic Uggs While Stepping Out in Aspen, Colorado with Sisters",
+   "url": "https://wwd.com/footwear-news/shoe-trends/brooks-nader-uggs-aspen-colorado-1239513845",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-28T19:15:23+00:00",
+   "summary": "Brooks, Sarah Jane, and Mary Holland all sported oversized coats in neutral shades while taking a stroll in Aspen over the holiday weekend.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T20:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T20:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d009e8a0b5f38a8e",
+   "title": "What Goes Around Comes Around Faces Government Lawsuit for Customs Fraud, Violations of Exotic Skins Trade Rules",
+   "url": "https://wwd.com/sourcing-journal/industry-news/what-goes-around-comes-around-lawsuit-customs-fraud-exotic-skins-trade-duties-1239513805",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T19:13:14+00:00",
+   "summary": "The complaint said the company dodged upward of $30 million in customs duties and inspection fees as it brought more than 1,000 items made with exotic skins into the country illegally.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T20:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "bde6df5d3c8cc92a",
    "title": "Shuffle Board: Arvind Taps Demin Veteran Henry Wong, Spinnova Names New CFO",
    "url": "https://wwd.com/sourcing-journal/industry-news/shuffle-board-arvind-henry-wong-spinnova-wolverine-genesco-1239511028",
@@ -4915,9 +5021,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2066,
-   "runs": 19,
-   "items_run": 160
+   "elapsed_ms": 2432,
+   "runs": 20,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -4925,9 +5031,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3872,
-   "runs": 19,
-   "items_run": 225
+   "elapsed_ms": 3817,
+   "runs": 20,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -4935,9 +5041,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2034,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2119,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -4945,9 +5051,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1445,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 1442,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "github_video",
@@ -4955,9 +5061,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6991,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 7044,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -4965,9 +5071,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1027,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1019,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -4975,9 +5081,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1511,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1364,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "retaildive",
@@ -4985,9 +5091,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1043,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -4995,13 +5101,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1017,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1015,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 172,
+  "items": 176,
   "by_topic": {
    "tooling": 26,
    "fashion": 24,
@@ -5012,7 +5118,7 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 124,
+   "news": 128,
    "paper": 25,
    "repo": 23
   },
@@ -5020,6 +5126,6 @@
   "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T19:07:08+00:00",
+ "updated_at": "2026-12-28T20:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
