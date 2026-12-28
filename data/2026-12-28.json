@@ -3,6 +3,75 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "96397f9399e5def3",
+   "title": "H&M Supplier in Myanmar to Shutter Under Weight of Falling Orders",
+   "url": "https://wwd.com/sourcing-journal/industry-news/hm-suppliers-myanmar-garment-workers-orders-factory-closure-1239511554",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T14:00:00+00:00",
+   "summary": "A Myanmar-based supplier that primarily produced clothing for H&M is closing its doors for good, imperiling the livelihoods of almost 500 workers.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T14:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T14:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9eb60193931d6634",
+   "title": "NEEDLES and BEAMS Rework the Tracksuit in orSlow Selvedge Denim",
+   "url": "https://hypebeast.com/2026/12/needles-orslow-beams-japan-denim-track-jacket-pant-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T12:51:49+00:00",
+   "summary": "Summary NEEDLES and BEAMS swap the usual tricot for 10 oz. selvedge denim from orSlowBoth washes arrive January 2 at BEAMS JAPAN stores in Shinjuku, Shibuya and Kyoto The purple stripes give it away. NEEDLES and BEAMS have traded the familiar tricot of the Track Jacket and Track…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T14:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T14:07:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7642b6dd9c243277",
+   "title": "Daidoh Plans to Buy the Group Behind #FR2 for ¥7.61 Billion JPY",
+   "url": "https://hypebeast.com/2026/12/daidoh-fr2-ceno-acquisition-japan-ryo-ishikawa",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T12:51:49+00:00",
+   "summary": "Summary Daidoh has signed agreements to acquire 98.89% of the company behind #FR2The Japanese apparel group is negotiating for the remaining shares ahead of a planned January 29 closing Daidoh Limited, the company that runs Brooks Brothers in Japan, is buying into Japanese…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T14:07:14+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T14:07:14+00:00"
+    }
+   ]
+  },
+  {
    "id": "7e0a1277ac146a9d",
    "title": "Year in Review: AI, Drones and Circular Tech Fuel Supply Chain Funding Boom",
    "url": "https://wwd.com/sourcing-journal/industry-news/ai-drones-and-circular-tech-fuel-supply-chain-funding-boom-1239500052",
@@ -4261,21 +4330,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 0,
-   "error": "",
-   "elapsed_ms": 2044,
-   "runs": 13,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17072,
+   "runs": 14,
    "items_run": 110
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 0,
-   "error": "",
-   "elapsed_ms": 3489,
-   "runs": 13,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17043,
+   "runs": 14,
    "items_run": 150
   },
   {
@@ -4284,9 +4353,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2042,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2039,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -4294,9 +4363,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1540,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 1496,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -4304,9 +4373,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6979,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 6961,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -4314,9 +4383,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1019,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1016,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -4324,9 +4393,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1374,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1238,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "retaildive",
@@ -4334,9 +4403,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1050,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -4344,13 +4413,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1015,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1016,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 147,
+  "items": 150,
   "by_topic": {
    "tooling": 23,
    "fashion": 20,
@@ -4361,14 +4430,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 101,
+   "news": 104,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 115,
+  "duplicates_in_run": 87,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T13:07:10+00:00",
+ "updated_at": "2026-12-28T14:07:14+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
