@@ -3,6 +3,58 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "5cf103e2b1d7f361",
+   "title": "Mattias Gollin Gives the Vans Authentic a Star-Studded Luxury Makeover",
+   "url": "https://hypebeast.com/2026/12/vans-autentiche-by-mattiasgollin-collab-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T07:28:48+00:00",
+   "summary": "Name: Vans “AUTENTICHE” by MATTIASGOLLIN PackMSRP: €620 - €1,000 EUR (approx. $664 - $1070 USD)Release Date: Available nowWhere to Buy: Mattias GollinVisionary designer Mattias Gollin is closing out the Fall/Winter 2026 season with a striking Vans collaboration. Putting an…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-28T08:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T08:07:09+00:00"
+    }
+   ],
+   "title_zh": "马蒂亚斯·戈林为 Vans Authentic 打造星光熠熠的奢华新造型"
+  },
+  {
+   "id": "f93ae685d1dbbd43",
+   "title": "Nike Turns Up the Contrast on the Mind 001 \"Racer Blue/Volt\"",
+   "url": "https://hypebeast.com/2026/12/nike-mind-001-racer-blue-volt-ja7753-489-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T06:45:35+00:00",
+   "summary": "Name: Nike Mind 001 “Racer Blue/Volt”Colorway: Racer Blue/Volt-Glacier BlueSKU: JA7753-489MSRP: $95 USDRelease Date: Spring 2027Where to Buy: NikeNike is energizing its recovery lineup with the Nike Mind 001 \"Racer Blue/Volt.\" Built as a sculpted slip-on mule, the upcoming…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T08:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T08:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "01a31f35812abd9a",
    "title": "Viktor&Rolf Bring 30 Years of Surrealist Haute Couture to Paris",
    "url": "https://hypebeast.com/2026/12/the-world-of-viktor-and-rolf-30-years-of-haute-couture-paris-exhibition-info",
@@ -3883,9 +3935,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2043,
-   "runs": 7,
-   "items_run": 50
+   "elapsed_ms": 5180,
+   "runs": 8,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -3893,9 +3945,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3487,
-   "runs": 7,
-   "items_run": 60
+   "elapsed_ms": 2647,
+   "runs": 8,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3903,9 +3955,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2029,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2039,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -3913,9 +3965,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1657,
-   "runs": 7,
-   "items_run": 60
+   "elapsed_ms": 1489,
+   "runs": 8,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -3923,9 +3975,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6820,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 6929,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -3933,9 +3985,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1021,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -3943,9 +3995,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1937,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1249,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "retaildive",
@@ -3953,9 +4005,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1040,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -3963,16 +4015,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1013,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1015,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 132,
+  "items": 134,
   "by_topic": {
    "tooling": 23,
-   "fashion": 19,
+   "fashion": 20,
    "research": 14,
    "retail": 9,
    "ai-video": 8,
@@ -3980,14 +4032,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 86,
+   "news": 88,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T07:07:09+00:00",
+ "updated_at": "2026-12-28T08:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
