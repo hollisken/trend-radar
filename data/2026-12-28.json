@@ -3,6 +3,57 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "a202fbf74a285b48",
+   "title": "BEAUTY&YOUTH x PUMA Turn Back the Clock With the \"SUEDE CLASSIC\"",
+   "url": "https://hypebeast.com/2026/12/beauty-and-youth-puma-with-suede-classic-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T09:58:48+00:00",
+   "summary": "Name: BEAUTY&YOUTH x PUMA “SUEDE CLASSIC”MSRP: ¥17,600 JPY (approx. $108 USD)Release Date: January 1, 2027Where to Buy: UNITED ARROWSBEAUTY&YOUTH and PUMA are kicking off 2027 with a bespoke take on the PUMA SUEDE CLASSIC. Blending archival construction with a refined material…",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-28T11:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T11:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "494a6db2863c8b84",
+   "title": "Liberty Walk, atmos and adidas Originals Build a Show-Ready Superstar 82",
+   "url": "https://hypebeast.com/2026/12/adidas-originals-liberty-walk-atmos-superstar-82-collaboration-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T09:51:35+00:00",
+   "summary": "Name: adidas Originals x Liberty Walk x atmos Superstar 82Colorway: Metallic Silver/Blue/BlackSKU: TBCMSRP: TBCRelease Date: January 15, 2027Where to Buy: Tokyo Auto Salon 2027, Liberty Walk, atmosJapanese tuning powerhouse Liberty Walk is teaming up with adidas Originals and…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T11:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T11:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "5cd32861110c1464",
    "title": "ADAM ET ROPÉ To Release an Exclusive Muted Yellow Salomon XT-6 GTX",
    "url": "https://hypebeast.com/2026/12/salomon-for-adam-et-rope-xt-6-gore-tex-thyme-weathered-pine-arctic-gka17460-water-release-info",
@@ -4102,9 +4153,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 4425,
-   "runs": 10,
-   "items_run": 80
+   "elapsed_ms": 2047,
+   "runs": 11,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -4112,9 +4163,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3358,
-   "runs": 10,
-   "items_run": 105
+   "elapsed_ms": 3586,
+   "runs": 11,
+   "items_run": 120
   },
   {
    "id": "footwearnews",
@@ -4122,9 +4173,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2041,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2036,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
@@ -4132,9 +4183,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1453,
-   "runs": 10,
-   "items_run": 90
+   "elapsed_ms": 1479,
+   "runs": 11,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -4142,9 +4193,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7052,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 6965,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -4152,9 +4203,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1027,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1018,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -4162,9 +4213,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1548,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1373,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "retaildive",
@@ -4172,9 +4223,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1035,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1045,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -4182,31 +4233,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1019,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1018,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 141,
+  "items": 143,
   "by_topic": {
    "tooling": 23,
    "fashion": 20,
    "research": 14,
    "retail": 10,
    "ai-video": 8,
-   "beauty": 5,
+   "beauty": 6,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 95,
+   "news": 97,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T10:07:10+00:00",
+ "updated_at": "2026-12-28T11:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
