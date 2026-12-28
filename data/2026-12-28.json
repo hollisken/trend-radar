@@ -3,6 +3,35 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "01a31f35812abd9a",
+   "title": "Viktor&Rolf Bring 30 Years of Surrealist Haute Couture to Paris",
+   "url": "https://hypebeast.com/2026/12/the-world-of-viktor-and-rolf-30-years-of-haute-couture-paris-exhibition-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T06:00:00+00:00",
+   "summary": "Summary The Musée des Arts Décoratifs in Paris presents a major retrospective celebrating over 30 years of Viktor&Rolf.Curated by Thierry-Maxime Loriot, the exhibition gathers couture silhouettes, miniature dolls, sketches, photography, and video archives.Tracing the Dutch duo…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-28T07:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T07:07:09+00:00"
+    }
+   ],
+   "title_zh": "Viktor&Rolf 将30年超现实主义高级定制时装带至巴黎"
+  },
+  {
    "id": "0a27bf1bef2e54bc",
    "title": "Winnie Harlow Has Fun With Fringe in Western-Inspired Dsquared2 Booties at Los Angeles Lakers Game",
    "url": "https://wwd.com/footwear-news/shoe-trends/winnie-harlow-dsquared2-booties-los-angeles-lakers-game-1239513021",
@@ -3854,9 +3883,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 4984,
-   "runs": 6,
-   "items_run": 40
+   "elapsed_ms": 2043,
+   "runs": 7,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
@@ -3864,9 +3893,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3045,
-   "runs": 6,
-   "items_run": 45
+   "elapsed_ms": 3487,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3874,9 +3903,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2170,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2029,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -3884,9 +3913,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1441,
-   "runs": 6,
-   "items_run": 50
+   "elapsed_ms": 1657,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3894,9 +3923,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6947,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 6820,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -3904,9 +3933,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1022,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1014,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -3914,9 +3943,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1239,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1937,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "retaildive",
@@ -3925,8 +3954,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1037,
-   "runs": 6,
-   "items_run": 60
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -3934,16 +3963,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1013,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 131,
+  "items": 132,
   "by_topic": {
    "tooling": 23,
-   "fashion": 18,
+   "fashion": 19,
    "research": 14,
    "retail": 9,
    "ai-video": 8,
@@ -3951,14 +3980,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 85,
+   "news": 86,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T06:07:11+00:00",
+ "updated_at": "2026-12-28T07:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
