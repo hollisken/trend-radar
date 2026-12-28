@@ -3,6 +3,138 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "bde6df5d3c8cc92a",
+   "title": "Shuffle Board: Arvind Taps Demin Veteran Henry Wong, Spinnova Names New CFO",
+   "url": "https://wwd.com/sourcing-journal/industry-news/shuffle-board-arvind-henry-wong-spinnova-wolverine-genesco-1239511028",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T19:00:00+00:00",
+   "summary": "Former Macy’s and Crocs executives land board seats at Wolverine Worldwide and Genesco, respectively.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1659ab74b78e67fe",
+   "title": "Allumeuse, the Italy-Based Agency That Created Community Across Hospitality, Fashion and Food, Eyes Growth",
+   "url": "https://wwd.com/business-news/business-features/allumeuse-luxury-pr-fashion-hospitality-growth-1239513074",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T18:59:42+00:00",
+   "summary": "Alessandra Montana, who founded the public relations firm in 2016, talks to WWD about the importance of bringing industries together.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-28T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7a91480efd2ce8a8",
+   "title": "How the Golden Globe Awards Red Carpet Charted Anne Hathaway’s Full-Circle Fashion Moments",
+   "url": "https://wwd.com/pop-culture/celebrity-news/anne-hathaway-golden-globe-awards-fashion-evolution-1239513695",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T18:12:16+00:00",
+   "summary": "The actress is nominated for her supporting performance in \"The Odyssey.\"",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-28T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "de9dd04398792624",
+   "title": "Michael Jordan’s Original Air Jordan Is Getting a New ’70s-Inspired Update You Probably Didn’t See Coming",
+   "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-72-sp-release-date-ix1587-001-1239513743",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-28T18:12:08+00:00",
+   "summary": "Nike turns back the clock on the Air Jordan 1.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T19:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T19:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "14ef6e475c2e672a",
+   "title": "From the Archive: A Brief History of Men’s Grooming on the Red Carpet",
+   "url": "https://wwd.com/fashion-news/fashion-features/archive-a-brief-history-of-mens-grooming-on-the-red-carpet-1239512975",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T18:00:00+00:00",
+   "summary": "From Sinatra and Bowie to today's celebrity, a decade-by-decade look at how men's grooming became more than a statement of red carpet style.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T19:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "b502e21d0bd5d717",
    "title": "CEO Talks: Aetrex",
    "url": "https://wwd.com/video/ceo-talks-aetrex",
@@ -4783,9 +4915,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2520,
-   "runs": 18,
-   "items_run": 150
+   "elapsed_ms": 2066,
+   "runs": 19,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -4793,9 +4925,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3019,
-   "runs": 18,
-   "items_run": 210
+   "elapsed_ms": 3872,
+   "runs": 19,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -4803,9 +4935,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2031,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2034,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -4813,9 +4945,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1507,
-   "runs": 18,
-   "items_run": 170
+   "elapsed_ms": 1445,
+   "runs": 19,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -4823,9 +4955,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7213,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 6991,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -4833,9 +4965,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1017,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1027,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -4843,9 +4975,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1217,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1511,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "retaildive",
@@ -4853,9 +4985,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1043,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1042,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -4863,16 +4995,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1017,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 167,
+  "items": 172,
   "by_topic": {
    "tooling": 26,
-   "fashion": 22,
+   "fashion": 24,
    "retail": 15,
    "research": 14,
    "ai-video": 8,
@@ -4880,7 +5012,7 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 119,
+   "news": 124,
    "paper": 25,
    "repo": 23
   },
@@ -4888,6 +5020,6 @@
   "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T18:07:08+00:00",
+ "updated_at": "2026-12-28T19:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
