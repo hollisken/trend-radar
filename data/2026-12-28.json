@@ -3,6 +3,324 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "d24d46f9f521b499",
+   "title": "Holiday Wrap: Retailers Praise Consumers and Overcome Macro Headwinds and the Weather",
+   "url": "https://wwd.com/business-news/retail/2026-holiday-results-positive-macro-eco-headwinds-weather-1239511214",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T05:01:00+00:00",
+   "summary": "Shopping centers were busier than expected and consumers demonstrated \"resilience\" in their shopping behavior.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-28T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T05:07:08+00:00"
+    }
+   ],
+   "title_zh": "假日综述：零售商赞扬消费者，并克服宏观经济逆风和天气影响"
+  },
+  {
+   "id": "a6acb682e4376d1a",
+   "title": "Dr. Idriss Skincare Is Entering the Retinol Game at Sephora",
+   "url": "https://wwd.com/beauty-industry-news/skin-care/dr-idriss-skincare-retinol-cream-launch-sephora-1239508669",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T05:01:00+00:00",
+   "summary": "As retinol booms for its antiaging properties, Dr. Idriss Skincare will unveil two inaugural offerings in the category.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-28T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8c8df20f79193b13",
+   "title": "Forget the Backpack, the Boys Want Their Bags",
+   "url": "https://wwd.com/fashion-news/fashion-scoops/forget-the-backpack-the-boys-want-their-bags-2026-1239510814",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T05:01:00+00:00",
+   "summary": "In 2026, handbags and holdalls became menswear’s latest \"It\" pieces.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dbfe3095366d6cb4",
+   "title": "2026 was the year fashion brands went after tweens",
+   "url": "https://www.glossy.co/fashion/2026-was-the-year-fashion-brands-went-after-tweens",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-28T05:00:00+00:00",
+   "summary": "Tweens don't always make all their own purchasing decisions, so brands have to appeal to both the kids who will wear the clothes and the parents who will pay for them.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-28T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T05:07:08+00:00"
+    }
+   ],
+   "title_zh": "2026年，时尚品牌纷纷瞄准10至12岁的儿童"
+  },
+  {
+   "id": "5c4a1d3494ad1c15",
+   "title": "In 2026, Walmart became a destination for beauty shoppers",
+   "url": "https://www.glossy.co/beauty/in-2026-walmart-became-a-destination-for-beauty-shoppers",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-28T05:00:00+00:00",
+   "summary": "In the past year, Walmart has launched over 100 new beauty brands in its stores. That expanded assortment has included premium hair-care brand Odele, vegan skin-care and fragrance line Pacifica Beauty, and the on-trend K-beauty giant Medicube. Adding those brands is part of…",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.83
+    },
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2026-12-28T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T05:07:08+00:00"
+    }
+   ],
+   "title_zh": "2026年，沃尔玛成为美妆消费者的购物目的地"
+  },
+  {
+   "id": "1c0107ee70147dd0",
+   "title": "How fashion retailers are breaking their discounting habit",
+   "url": "https://www.glossy.co/fashion/fashion-retailers-discounting-full-price-sales-2026",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-28T05:00:00+00:00",
+   "summary": "Fashion retailers including Aritzia, Asos and Ssense reduced discounting in 2026, as more disciplined buying strategies helped them limit their exposure to markdowns despite continued consumer price sensitivity.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    },
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-28T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T05:07:08+00:00"
+    }
+   ],
+   "title_zh": "时尚零售商如何摆脱折扣促销的习惯"
+  },
+  {
+   "id": "8656f691d10c7ec3",
+   "title": "New ‘Gundam RG XARX-ZERO’ Trailer Offers a Closer Look at the Gundam Peacemaker and Zaku Zenith",
+   "url": "https://hypebeast.com/2026/12/gundam-rg-xarx-zero-anime-teaser-video-cast-mobile-suits-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T04:38:15+00:00",
+   "summary": "Summary Bandai Namco Filmworks' second Gundam RG XARX-ZERO trailer previews the series' cast, premise, characters and upcoming mechs.The video specifically spotlights the Gundam Peacemaker and Zaku Zenith, offering a closer look at the two key mobile suits. Bandai Namco…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9bec345fdb1a95de",
+   "title": "ASICS Strips Back the GEL-KAYANO 14 in \"Linen/Stone\"",
+   "url": "https://hypebeast.com/2026/12/asics-gel-kayano-14-linen-stone-1203b248-020-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T04:31:42+00:00",
+   "summary": "Name: ASICS GEL-KAYANO 14 \"Linen/Stone\"Colorway: Linen/StoneSKU: 1203B248-020MSRP: $165 USDRelease Date: January 1, 2027Where to Buy: ASICSASICS kicks off 2027 with the GEL-KAYANO 14 \"Linen/Stone,\" a tonal update to the brand's late-2000s runner. Dressed in understated neutral…",
+   "topics": [
+    {
+     "name": "sustainability",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-28T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "08804f7c0119a02d",
+   "title": "BEAMS F and Hunting World Debut New All-Black Bespoke Bags",
+   "url": "https://hypebeast.com/2026/12/beams-f-hunting-world-exclusive-black-bag-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T03:48:21+00:00",
+   "summary": "BEAMS F, which opened in 1978 as a men's dress flagship store, has released the new bespoke \"All Black Edition\" bags in collaboration with Hunting World, a heritage brand founded in New York in 1965 that has garnered immense support from outdoorsmen worldwide. Following the…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a7d9719687e95201",
+   "title": "Mizuno and BEAMS Unveil the Collaborative MORELIA LS BEAMS",
+   "url": "https://hypebeast.com/2026/12/mizuno-x-beams-morelia-ls-beams",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T03:47:54+00:00",
+   "summary": "Mizuno and BEAMS, celebrating its 50th anniversary in 2026, are teaming up to release a new collaborative model: the MORELIA LS BEAMS.The release reimagines Mizuno’s classic MORELIA LS. Drawing inspiration from the futsal shoes of the 2010s, the silhouette has been thoughtfully…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "619f375721c57860",
+   "title": "nonnative, Artist Proof, fragment and Ramidus Update the (Not Mirage) Tote Bag ver.2",
+   "url": "https://hypebeast.com/2026/12/nonnative-ramidus-artist-proof-frgmt-collabo-bag-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T03:47:23+00:00",
+   "summary": "nonnative is set to release the RAMIDUS (NOT MIRAGE) TOTE BAG (L) ver.2 on Saturday, January 2. This tote bag is a collaborative effort with ARTIST PROOF, Hiroshi Fujiwara's fragment, and RAMIDUS.This item is an update based on the popular 2025 collaboration model between…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8bf46dc5db482c39",
+   "title": "EXCLUSIVE: Ferragamo Gets Musical for Chinese New Year 2027",
+   "url": "https://wwd.com/fashion-news/designer-luxury/ferragamo-chinese-new-year-of-the-goat-1239511901",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T03:40:27+00:00",
+   "summary": "The Italian fashion house skips traditional the Year of the Sheep motifs for a one-take airport singalong led by Mao Amin, the legendary Chinese songstress.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T05:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "96c3634f389fe5c8",
    "title": "EXCLUSIVE: Burberry Names Buzzy Chinese Actress Sun Qian Global Brand Ambassador",
    "url": "https://wwd.com/fashion-news/fashion-scoops/burberry-chinese-actress-sun-qian-brand-ambassador-1239512134",
@@ -3487,21 +3805,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 0,
-   "error": "",
-   "elapsed_ms": 13611,
-   "runs": 4,
+   "error": "http_429",
+   "elapsed_ms": 2196,
+   "runs": 5,
    "items_run": 30
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 0,
-   "error": "",
-   "elapsed_ms": 3163,
-   "runs": 4,
+   "error": "http_429",
+   "elapsed_ms": 3518,
+   "runs": 5,
    "items_run": 30
   },
   {
@@ -3510,9 +3828,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2573,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2064,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3520,9 +3838,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1466,
-   "runs": 4,
-   "items_run": 30
+   "elapsed_ms": 1514,
+   "runs": 5,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3530,9 +3848,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7029,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 7070,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3540,9 +3858,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1081,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1044,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3550,9 +3868,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1430,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1385,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "retaildive",
@@ -3560,9 +3878,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1060,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1037,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3570,30 +3888,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1015,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 117,
+  "items": 129,
   "by_topic": {
    "tooling": 23,
-   "fashion": 17,
+   "fashion": 18,
    "research": 14,
+   "retail": 9,
    "ai-video": 8,
-   "retail": 7,
-   "beauty": 3
+   "beauty": 5,
+   "sustainability": 1
   },
   "by_kind": {
-   "news": 71,
+   "news": 83,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 78,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T03:07:20+00:00",
+ "updated_at": "2026-12-28T05:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
