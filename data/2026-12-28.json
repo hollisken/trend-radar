@@ -3,6 +3,136 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "239e56ab518a1ab3",
+   "title": "Princess Charlotte’s Christmas 2026 Coat Was a Subtle Nod to Kate Middleton’s Style Influence",
+   "url": "https://wwd.com/pop-culture/celebrity-news/princess-charlotte-chaterine-walker-coat-christmas-2026-1239513141",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T15:49:10+00:00",
+   "summary": "The 11-year-old wore a coat designed by one of the Princess of Wales' favorite labels.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T16:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T16:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0d183bb1d6cb173d",
+   "title": "Gucci Responds to Codacons Antitrust Complaint",
+   "url": "https://wwd.com/business-news/business-features/gucci-responds-antitrust-complaint-bellettini-video-1239513140",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T15:27:29+00:00",
+   "summary": "The Italian brand said that \"taken in isolation,\" comments made by president and CEO Francesca Bellettini on the price and leather costs of the GG Marmont bag \"do not reflect the substance or spirit of the discussion.\"",
+   "topics": [],
+   "retrieved_at": "2026-12-28T16:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T16:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "744eec462c670633",
+   "title": "harshkamble21/SmartWear_VirtualTryOn",
+   "url": "https://github.com/harshkamble21/SmartWear_VirtualTryOn",
+   "publisher": "harshkamble21",
+   "kind": "repo",
+   "published_at": "2026-12-28T15:15:39+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-28T16:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-28T16:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Dart",
+    "topics": []
+   }
+  },
+  {
+   "id": "f4abe42b8300bcbc",
+   "title": "Seven Skiwear Brands That Are Taking Fashion to the Slopes",
+   "url": "https://wwd.com/fashion-news/fashion-features/seven-skiwear-brands-taking-fashion-slopes-winter-luxury-1239509619",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T15:14:00+00:00",
+   "summary": "From Moncler’s technical Grenoble line to Bogner’s expressive designs, these seven brands offer distinct approaches to alpine dressing.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-28T16:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T16:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "891d9257e8b6bd97",
+   "title": "Maserati’s Trio of Liveries Put 100-Year Racing Heritage in the Spotlight",
+   "url": "https://hypebeast.com/2026/12/maserati-commemorative-anniversary-liveries-2026-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T15:00:21+00:00",
+   "summary": "To mark 100 years since its racing debut, when the Trident badge first appeared on a racing car at the 1926 Targa Florio, Maserati has been looking back at its most iconic automotive achievements with special releases and archive showcases. Its latest launch turns the focus to…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T16:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T16:07:13+00:00"
+    }
+   ]
+  },
+  {
    "id": "d911a5be72d009da",
    "title": "Denim’s Highs and Lows: The Biggest Industry Stories of 2026",
    "url": "https://wwd.com/sourcing-journal/sj-denim/denim-highs-and-lows-the-biggest-industry-stories-of-2026-1239511206",
@@ -24,6 +154,39 @@
      "retrieved_at": "2026-12-28T15:07:11+00:00"
     }
    ]
+  },
+  {
+   "id": "099fe0d51baef5ab",
+   "title": "SandAI-org/MAGI-2",
+   "url": "https://github.com/SandAI-org/MAGI-2",
+   "publisher": "SandAI-org",
+   "kind": "repo",
+   "published_at": "2026-12-28T14:07:39+00:00",
+   "summary": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-28T16:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-28T16:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 3,
+    "language": "Python",
+    "topics": []
+   }
   },
   {
    "id": "96397f9399e5def3",
@@ -4356,9 +4519,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2418,
-   "runs": 15,
-   "items_run": 120
+   "elapsed_ms": 2398,
+   "runs": 16,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
@@ -4366,9 +4529,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 5519,
-   "runs": 15,
-   "items_run": 165
+   "elapsed_ms": 3148,
+   "runs": 16,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -4376,9 +4539,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2032,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2041,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -4386,9 +4549,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1537,
-   "runs": 15,
-   "items_run": 140
+   "elapsed_ms": 1499,
+   "runs": 16,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -4396,9 +4559,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6953,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 6931,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -4406,9 +4569,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1017,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1022,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -4416,9 +4579,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1375,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1364,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "retaildive",
@@ -4426,9 +4589,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1038,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1037,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -4436,16 +4599,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1017,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 151,
+  "items": 157,
   "by_topic": {
-   "tooling": 23,
-   "fashion": 20,
+   "tooling": 25,
+   "fashion": 21,
    "research": 14,
    "retail": 13,
    "ai-video": 8,
@@ -4453,14 +4616,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 105,
+   "news": 109,
    "paper": 25,
-   "repo": 21
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T15:07:11+00:00",
+ "updated_at": "2026-12-28T16:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
