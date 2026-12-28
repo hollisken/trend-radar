@@ -3,6 +3,29 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "d911a5be72d009da",
+   "title": "Denim’s Highs and Lows: The Biggest Industry Stories of 2026",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/denim-highs-and-lows-the-biggest-industry-stories-of-2026-1239511206",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T15:00:00+00:00",
+   "summary": "2026 was a year of navigating shifting trade policies, evolving sustainability regulations and consumers’ growing appetite for comfort.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T15:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T15:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "96397f9399e5def3",
    "title": "H&M Supplier in Myanmar to Shutter Under Weight of Falling Orders",
    "url": "https://wwd.com/sourcing-journal/industry-news/hm-suppliers-myanmar-garment-workers-orders-factory-closure-1239511554",
@@ -4330,22 +4353,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 0,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17072,
-   "runs": 14,
-   "items_run": 110
+   "error": "",
+   "elapsed_ms": 2418,
+   "runs": 15,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 0,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17043,
-   "runs": 14,
-   "items_run": 150
+   "error": "",
+   "elapsed_ms": 5519,
+   "runs": 15,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -4353,9 +4376,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2039,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2032,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -4363,9 +4386,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1496,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 1537,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -4373,9 +4396,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6961,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 6953,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -4383,9 +4406,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1016,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1017,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -4393,9 +4416,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1238,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1375,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "retaildive",
@@ -4403,9 +4426,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1050,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1038,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -4413,13 +4436,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1016,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1014,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 150,
+  "items": 151,
   "by_topic": {
    "tooling": 23,
    "fashion": 20,
@@ -4430,14 +4453,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 104,
+   "news": 105,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 87,
+  "duplicates_in_run": 114,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T14:07:14+00:00",
+ "updated_at": "2026-12-28T15:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
