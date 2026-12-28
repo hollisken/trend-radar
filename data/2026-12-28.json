@@ -3,6 +3,52 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "b502e21d0bd5d717",
+   "title": "CEO Talks: Aetrex",
+   "url": "https://wwd.com/video/ceo-talks-aetrex",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T17:32:10+00:00",
+   "summary": "WWD Talks to Larry Schwartz of Aetrex",
+   "topics": [],
+   "retrieved_at": "2026-12-28T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "25c816616f3fde11",
+   "title": "Bibhu Mohapatra Finds a ‘More Permanent’ Paris Address at The Ritz",
+   "url": "https://wwd.com/fashion-news/designer-luxury/bibhu-mohapatra-the-ritz-paris-1239512476",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T17:11:04+00:00",
+   "summary": "The Indian-born, New York-based eveningwear designer has inked a long-term deal with the famed Parisian hotel to begin offering private appointments year-round.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T18:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "d6643d275a60373e",
    "title": "Year In Review: The New Materials That Reached Shoppers in 2026",
    "url": "https://wwd.com/sourcing-journal/sustainability/year-in-review-next-gen-materials-retail-launches-2026-1239511437",
@@ -57,6 +103,57 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-28T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "daa7042ebdda625a",
+   "title": "The Air Jordan ’72 SP Looks Like Two Different Sneakers From Each Side",
+   "url": "https://hypebeast.com/2026/12/air-jordan-72-sp-legion-green-gum-yellow-black-ix1587-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T16:46:37+00:00",
+   "summary": "Summary The Air Jordan ’72 SP pairs a slim upper with a center seam and contrasting side panels“Legion Green,” “Gum Yellow” and “Black” are reportedly due January 15 at $145 USD each Name: Air Jordan ’72 SPColorways: Legion Green, Gum Yellow and BlackSKUs: IX1587-300, IX1587-900…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T18:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7fb232ac0ce567c4",
+   "title": "‘Alien: Isolation’ Is Free To Keep on PC for 24 Hours",
+   "url": "https://hypebeast.com/2026/12/alien-isolation-free-epic-games-store-pc-december-2026",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T16:46:37+00:00",
+   "summary": "Summary PC players can claim Alien: Isolation for free on the Epic Games Store until December 29 at 11 a.m. ETThe game stays in your library even if you install it later The Epic Games Store is giving PC players 24 hours to pick up Alien: Isolation for free. Sign in to your Epic…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-28T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T18:07:08+00:00"
     }
    ]
   },
@@ -143,6 +240,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-28T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "307efe17398dde2d",
+   "title": "Chrissy Teigen Pulls on Slouchy Leather Thigh-highs for Stylish Family Outing at a New York Knicks Game",
+   "url": "https://wwd.com/footwear-news/shoe-trends/chrissy-teigen-thigh-highs-family-new-york-knicks-game-1239513370",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T15:54:54+00:00",
+   "summary": "The family coordinated in black, gray, and white looks.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T18:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T18:07:08+00:00"
     }
    ]
   },
@@ -4663,9 +4783,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2069,
-   "runs": 17,
-   "items_run": 140
+   "elapsed_ms": 2520,
+   "runs": 18,
+   "items_run": 150
   },
   {
    "id": "arxiv_video",
@@ -4673,9 +4793,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 7202,
-   "runs": 17,
-   "items_run": 195
+   "elapsed_ms": 3019,
+   "runs": 18,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -4683,9 +4803,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2049,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2031,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -4693,9 +4813,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1452,
-   "runs": 17,
-   "items_run": 160
+   "elapsed_ms": 1507,
+   "runs": 18,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -4703,9 +4823,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7042,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 7213,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -4713,9 +4833,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1016,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1017,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -4723,9 +4843,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 3628,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1217,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "retaildive",
@@ -4733,9 +4853,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1073,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1043,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -4743,15 +4863,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1016,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1014,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 162,
+  "items": 167,
   "by_topic": {
-   "tooling": 25,
+   "tooling": 26,
    "fashion": 22,
    "retail": 15,
    "research": 14,
@@ -4760,7 +4880,7 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 114,
+   "news": 119,
    "paper": 25,
    "repo": 23
   },
@@ -4768,6 +4888,6 @@
   "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T17:07:08+00:00",
+ "updated_at": "2026-12-28T18:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
