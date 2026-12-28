@@ -3,6 +3,103 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "5179d04879df2d88",
+   "title": "A Look Back at Penélope Cruz’s Golden Globe Awards Red Carpet Style",
+   "url": "https://wwd.com/pop-culture/celebrity-news/penelope-cruz-golden-globe-awards-fashion-evolution-1239513812",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T20:44:42+00:00",
+   "summary": "The actress in nominated for her supporting performance in \"The Invite\" at the 2027 edition of the awards show.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T21:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7e3127220eee06d3",
+   "title": "How One Firm Is Using AI to Help Retailers Source Shoe Inventory",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/ai-platform-diva-wholesale-volume-inventory-brett-rose-1239466613",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-28T20:34:12+00:00",
+   "summary": "A proprietary AI platform was built to change the thinking behind wholesale volumes.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-28T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T21:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T21:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "33dfe73ad8d55252",
+   "title": "tryonvirtual/virtual-try-on-js",
+   "url": "https://github.com/tryonvirtual/virtual-try-on-js",
+   "publisher": "tryonvirtual",
+   "kind": "repo",
+   "published_at": "2026-12-28T20:32:37+00:00",
+   "summary": "Add virtual try-on to any online store: TypeScript client for the TryOn Virtual API, with an AGENTS.md guide for coding agents",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-28T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-28T21:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "TypeScript",
+    "topics": [
+     "ar",
+     "ecommerce",
+     "headless-commerce",
+     "sdk",
+     "typescript"
+    ]
+   }
+  },
+  {
    "id": "c631b6f88568d612",
    "title": "Mike George Returns to QVC Group, What’s His Mission?",
    "url": "https://wwd.com/business-news/retail/mike-george-qvc-group-turnaround-strategy-1239510142",
@@ -5021,9 +5118,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2432,
-   "runs": 20,
-   "items_run": 170
+   "elapsed_ms": 2057,
+   "runs": 21,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -5031,9 +5128,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3817,
-   "runs": 20,
-   "items_run": 240
+   "elapsed_ms": 3475,
+   "runs": 21,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -5041,9 +5138,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2119,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2155,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -5051,9 +5148,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1442,
-   "runs": 20,
-   "items_run": 190
+   "elapsed_ms": 1453,
+   "runs": 21,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -5061,9 +5158,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7044,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 6971,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "glossy",
@@ -5071,9 +5168,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1019,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1018,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -5081,9 +5178,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1364,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1235,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "retaildive",
@@ -5091,9 +5188,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1043,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1045,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -5101,31 +5198,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1015,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1014,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 176,
+  "items": 179,
   "by_topic": {
-   "tooling": 26,
+   "tooling": 27,
    "fashion": 24,
-   "retail": 15,
+   "retail": 16,
    "research": 14,
    "ai-video": 8,
    "beauty": 6,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 128,
+   "news": 130,
    "paper": 25,
-   "repo": 23
+   "repo": 24
   },
   "rules_version": "1",
   "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T20:07:09+00:00",
+ "updated_at": "2026-12-28T21:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
