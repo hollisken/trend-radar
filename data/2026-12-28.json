@@ -3,6 +3,150 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "d6643d275a60373e",
+   "title": "Year In Review: The New Materials That Reached Shoppers in 2026",
+   "url": "https://wwd.com/sourcing-journal/sustainability/year-in-review-next-gen-materials-retail-launches-2026-1239511437",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T17:00:00+00:00",
+   "summary": "From mass-market T-shirts to luxury knitwear, these material innovations found their way into commercially available products.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-28T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c9c8e2224bdf7d35",
+   "title": "First Look: One of Nike’s Most Futuristic Foamposite Sneakers Is Coming Back for the First Time Ever",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-flightposite-3-black-royal-blue-release-date-io9202-001-1239513569",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-28T16:57:28+00:00",
+   "summary": "The return of the Nike Air Flightposite 3 is just around the corner.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T17:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "36af9ff0dc400c91",
+   "title": "Holiday Sales Rose on Paper, but Inflation and Returns Loom Large",
+   "url": "https://wwd.com/sourcing-journal/industry-news/holiday-sales-rose-on-paper-but-inflation-and-returns-loom-1239513471",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T16:37:11+00:00",
+   "summary": "Online spending and electronics lifted results, yet apparel brands face steeper return rates, logistics costs and fraud.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-28T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "65ed0941c9c2d403",
+   "title": "Getting a Handle on Luxury’s Intangibles",
+   "url": "https://wwd.com/fashion-news/designer-luxury/luxury-fashion-intangible-brand-assets-governance-1239491295",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T16:30:51+00:00",
+   "summary": "\"Full brand responsibility has too often been handed to product designers without first determining whether they are brand builders,\" argues Floriane de Saint Pierre, a headhunter and governance specialist.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-28T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T17:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ed5d2f95169bbb6c",
+   "title": "NBA Player Wears Converse Chuck Taylor All-Stars for Entire Game",
+   "url": "https://wwd.com/footwear-news/sneaker-news/jarrett-allen-converse-chuck-taylor-all-star-nba-game-1239513111",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-28T16:09:40+00:00",
+   "summary": "Cleveland Cavaliers center Jarrett Allen was already known for his devotion to a 10-year-old sneaker and dialed back the clock even further.",
+   "topics": [],
+   "retrieved_at": "2026-12-28T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T17:07:08+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T17:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "239e56ab518a1ab3",
    "title": "Princess Charlotte’s Christmas 2026 Coat Was a Subtle Nod to Kate Middleton’s Style Influence",
    "url": "https://wwd.com/pop-culture/celebrity-news/princess-charlotte-chaterine-walker-coat-christmas-2026-1239513141",
@@ -4519,9 +4663,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2398,
-   "runs": 16,
-   "items_run": 130
+   "elapsed_ms": 2069,
+   "runs": 17,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -4529,9 +4673,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3148,
-   "runs": 16,
-   "items_run": 180
+   "elapsed_ms": 7202,
+   "runs": 17,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -4539,9 +4683,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2041,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2049,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -4549,9 +4693,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1499,
-   "runs": 16,
-   "items_run": 150
+   "elapsed_ms": 1452,
+   "runs": 17,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -4559,9 +4703,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6931,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 7042,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -4569,9 +4713,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1022,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1016,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -4579,9 +4723,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1364,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 3628,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "retaildive",
@@ -4589,9 +4733,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1073,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -4599,31 +4743,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1017,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1016,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 157,
+  "items": 162,
   "by_topic": {
    "tooling": 25,
-   "fashion": 21,
+   "fashion": 22,
+   "retail": 15,
    "research": 14,
-   "retail": 13,
    "ai-video": 8,
    "beauty": 6,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 109,
+   "news": 114,
    "paper": 25,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T16:07:13+00:00",
+ "updated_at": "2026-12-28T17:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
