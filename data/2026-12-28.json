@@ -3,6 +3,117 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "7e0a1277ac146a9d",
+   "title": "Year in Review: AI, Drones and Circular Tech Fuel Supply Chain Funding Boom",
+   "url": "https://wwd.com/sourcing-journal/industry-news/ai-drones-and-circular-tech-fuel-supply-chain-funding-boom-1239500052",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-28T12:00:00+00:00",
+   "summary": "Investors are backing supply chain technologies that cuts risk and drives profit.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    },
+    {
+     "name": "sustainability",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-28T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T12:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cddda702c57be462",
+   "title": "Jarrett Allen Put Up a Double-Double in Converse Chuck Taylors",
+   "url": "https://hypebeast.com/2026/12/jarrett-allen-converse-chuck-taylor-all-star-cavaliers-wizards",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T11:30:22+00:00",
+   "summary": "Summary Jarrett Allen wore black Converse Chuck Taylor All Stars against WashingtonThe Cavaliers center finished with 16 points and 10 rebounds in a 123-104 win Donovan Mitchell was waiting for Jarrett Allen to change his shoes. The Cleveland Cavaliers center had warmed up in…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T12:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "babf072f8b031005",
+   "title": "Apple Japan Is Putting a Rare Gold Daruma in Its AirTag Case Blind Boxes",
+   "url": "https://hypebeast.com/2026/12/apple-japan-native-union-daruma-airtag-case-blind-box-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T11:28:14+00:00",
+   "summary": "Summary Native Union designed six Daruma AirTag cases for Apple Japan, including a rare gold versionThe cases go on sale January 2 for ¥3,800 JPY each while supplies last At eight Apple Stores in Japan, buying an AirTag case will involve a little luck. Starting January 2…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-28T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T12:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f514e2f3ec8e34b8",
+   "title": "Nike Goes Full Safari on the Dunk Low \"Animal Print\"",
+   "url": "https://hypebeast.com/2026/12/nike-dunk-low-animal-print-ja5721-001-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T10:58:29+00:00",
+   "summary": "Name: Nike Dunk Low “Animal Print”Colorway: Black/Fir-Deep Royal Blue-SesameSKU: JA5721-001MSRP: TBCRelease Date: Spring 2027Where to Buy: NikeNike is turning up the volume on its court classic with the upcoming Nike Dunk Low \"Animal Print.\" Set to arrive in Spring 2027, the…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-28T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T12:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "a202fbf74a285b48",
    "title": "BEAUTY&YOUTH x PUMA Turn Back the Clock With the \"SUEDE CLASSIC\"",
    "url": "https://hypebeast.com/2026/12/beauty-and-youth-puma-with-suede-classic-release-info",
@@ -4153,9 +4264,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2047,
-   "runs": 11,
-   "items_run": 90
+   "elapsed_ms": 7228,
+   "runs": 12,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -4163,9 +4274,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3586,
-   "runs": 11,
-   "items_run": 120
+   "elapsed_ms": 14413,
+   "runs": 12,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -4173,9 +4284,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2036,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2056,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -4183,9 +4294,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1479,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 1411,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -4193,9 +4304,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6965,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 7047,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -4203,9 +4314,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1018,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1021,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -4213,9 +4324,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1373,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1227,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "retaildive",
@@ -4223,9 +4334,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1045,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1043,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -4233,31 +4344,31 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1018,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1021,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 143,
+  "items": 147,
   "by_topic": {
    "tooling": 23,
    "fashion": 20,
    "research": 14,
-   "retail": 10,
+   "retail": 13,
    "ai-video": 8,
    "beauty": 6,
    "sustainability": 1
   },
   "by_kind": {
-   "news": 97,
+   "news": 101,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T11:07:10+00:00",
+ "updated_at": "2026-12-28T12:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
