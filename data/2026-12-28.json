@@ -3,6 +3,98 @@
  "date": "2026-12-28",
  "items": [
   {
+   "id": "7ff1db86a73d126d",
+   "title": "The Air Jordan 1 Low OG \"Chinese New Year\" Wraps Its Swoosh in Leather Clouds",
+   "url": "https://hypebeast.com/2026/12/air-jordan-1-low-og-chinese-new-year-tar-palomino-metallic-gold-tar-palomino-metallic-gold-jf1951-020-official-images-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T08:14:34+00:00",
+   "summary": "Name: Air Jordan 1 Low OG “Chinese New Year”Colorway: Tar/Palomino-Metallic Gold Tar/Palomino-Metallic GoldSKU: JF1951-020MSRP: $175 USDRelease Date: February 6Where to Buy: NikeJordan Brand is continuing its annual Lunar New Year series with the Air Jordan 1 Low OG \"Chinese New…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T09:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T09:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a133b1a691cc630b",
+   "title": "The Nike Zoom Vomero 5 \"Pink Spell\" Doesn't Even Spare the Midsole",
+   "url": "https://hypebeast.com/2026/12/nike-zoom-vomero-5-pink-spell-ir4327-600-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T08:05:18+00:00",
+   "summary": "Name: Nike Zoom Vomero 5 “Pink Spell”Colorway: Pink Spell/Black-White-ChromeSKU: IR4327-600MSRP: $170 USDRelease Date: Spring 2027Where to Buy: NikeThe Nike Zoom Vomero 5 \"Pink Spell\" commits to a single color from the laces down to the midsole. Expected in Spring 2027 in…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T09:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T09:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2af8697c61a2cd68",
+   "title": "‘Avengers: Doomsday’ Makes Disney the First Studio To Hit $6 Billion USD at the 2026 Global Box Office",
+   "url": "https://hypebeast.com/2026/12/avengers-doomsday-makes-disney-the-first-studio-to-hit-6-billion-usd-at-the-2026-global-box-office",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T08:05:13+00:00",
+   "summary": "Summary Disney is the first studio to earn more than $6 billion USD at the global box office in 2026'Avengers: Doomsday' pushed the total over the line after a record $365.3 million USD domestic opening weekend'Toy Story 5,' 'The Devil Wears Prada 2' and 'Hoppers' also delivered…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T09:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T09:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3b05e2f113bca773",
+   "title": "‘Black Clove’ Final Season Is Officially in Production",
+   "url": "https://hypebeast.com/2026/12/black-clover-final-season-anime-in-production-studio-pierrot-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-28T07:58:36+00:00",
+   "summary": "Summary Black Clover 's Final Season anime officially enters production following Season 2’s finale.Studio Pierrot will continue to helm animation for the upcoming installment.A fresh teaser visual depicts Asta in hakama beneath falling maple leaves in Hinokuni. Black Clover is…",
+   "topics": [],
+   "retrieved_at": "2026-12-28T09:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-28T09:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "5cf103e2b1d7f361",
    "title": "Mattias Gollin Gives the Vans Authentic a Star-Studded Luxury Makeover",
    "url": "https://hypebeast.com/2026/12/vans-autentiche-by-mattiasgollin-collab-release-info",
@@ -3935,9 +4027,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 5180,
-   "runs": 8,
-   "items_run": 60
+   "elapsed_ms": 2051,
+   "runs": 9,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -3945,9 +4037,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2647,
-   "runs": 8,
-   "items_run": 75
+   "elapsed_ms": 3484,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -3955,9 +4047,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2039,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2051,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -3965,9 +4057,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1489,
-   "runs": 8,
-   "items_run": 70
+   "elapsed_ms": 1454,
+   "runs": 9,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -3975,9 +4067,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6929,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 7035,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -3985,9 +4077,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1021,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1020,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -3995,9 +4087,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1249,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1218,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "retaildive",
@@ -4005,9 +4097,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1039,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -4015,13 +4107,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1015,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1020,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 134,
+  "items": 138,
   "by_topic": {
    "tooling": 23,
    "fashion": 20,
@@ -4032,14 +4124,14 @@
    "sustainability": 1
   },
   "by_kind": {
-   "news": 88,
+   "news": 92,
    "paper": 25,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T08:07:09+00:00",
+ "updated_at": "2026-12-28T09:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
