@@ -342,6 +342,39 @@
    }
   },
   {
+   "id": "68edec1bc93d7594",
+   "title": "bhowmay-tech/virtual-try-on-system",
+   "url": "https://github.com/bhowmay-tech/virtual-try-on-system",
+   "publisher": "bhowmay-tech",
+   "kind": "repo",
+   "published_at": "2026-12-27T14:48:22+00:00",
+   "summary": "Interactive canvas try-on studio with garment color-tinting, fit sizing math, transform controls, and PNG export.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-28T03:07:20+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-28T03:07:20+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "JavaScript",
+    "topics": []
+   }
+  },
+  {
    "id": "f26b3cec369c930e",
    "title": "Frank Ocean Woke Up the Internet With a New Christmas Song",
    "url": "https://hypebeast.com/2026/12/frank-ocean-debuts-new-song-instagram-taylor-russell",
@@ -3457,9 +3490,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2119,
-   "runs": 3,
-   "items_run": 20
+   "elapsed_ms": 13611,
+   "runs": 4,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3467,9 +3500,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 17229,
-   "runs": 3,
-   "items_run": 15
+   "elapsed_ms": 3163,
+   "runs": 4,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3477,19 +3510,19 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2276,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2573,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 1054,
-   "runs": 3,
-   "items_run": 20
+   "error": "",
+   "elapsed_ms": 1466,
+   "runs": 4,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3497,9 +3530,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7523,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 7029,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3507,9 +3540,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1085,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1081,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3517,9 +3550,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1708,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1430,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "retaildive",
@@ -3527,9 +3560,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1140,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1060,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3537,15 +3570,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1064,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1042,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 116,
+  "items": 117,
   "by_topic": {
-   "tooling": 22,
+   "tooling": 23,
    "fashion": 17,
    "research": 14,
    "ai-video": 8,
@@ -3555,12 +3588,12 @@
   "by_kind": {
    "news": 71,
    "paper": 25,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 88,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-28T02:07:13+00:00",
+ "updated_at": "2026-12-28T03:07:20+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
