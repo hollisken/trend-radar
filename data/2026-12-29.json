@@ -3,6 +3,82 @@
  "date": "2026-12-29",
  "items": [
   {
+   "id": "8f2f477bdffa35e7",
+   "title": "Tech Tuesday: Nedap Goes Big at NRF Big Show",
+   "url": "https://wwd.com/sourcing-journal/industry-news/nedap-goes-big-at-nrf-big-show-1239514879",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T18:01:03+00:00",
+   "summary": "Rezolve Ai said it is expanding its commercial strategy as part of a longer-term strategic plan.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "53f1a90b4134b409",
+   "title": "Kering Facing Another Controversial Online Video",
+   "url": "https://wwd.com/business-news/business-features/kering-luca-de-meo-controversial-online-video-vics-1239514815",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T17:56:27+00:00",
+   "summary": "The video shows CEO Luca de Meo making comments about the group's VICs that are sparking backlash.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "afef507ae875359a",
+   "title": "Six of the Biggest Footwear Legal Dramas in 2026",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/biggest-legal-dramas-footwear-2026-end-of-the-year-review-1239514727",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-29T17:54:56+00:00",
+   "summary": "While trademark complaints made up the bulk of the legal dramas this year, other disputes made headlines as well.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T18:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T18:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "56bbdbb10455a0c9",
    "title": "First Look: Michael Jordan’s Most Popular Air Jordan Is Getting a New 2000s-Inspired Style Soon",
    "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-4-retro-og-musik-ja8136-200-1239514794",
@@ -5503,9 +5579,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2081,
-   "runs": 18,
-   "items_run": 160
+   "elapsed_ms": 2428,
+   "runs": 19,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -5513,9 +5589,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3461,
-   "runs": 18,
-   "items_run": 240
+   "elapsed_ms": 3517,
+   "runs": 19,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -5524,8 +5600,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 2031,
-   "runs": 18,
-   "items_run": 180
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -5533,9 +5609,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1529,
-   "runs": 18,
-   "items_run": 160
+   "elapsed_ms": 1483,
+   "runs": 19,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -5543,9 +5619,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6968,
-   "runs": 18,
-   "items_run": 160
+   "elapsed_ms": 6998,
+   "runs": 19,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -5553,9 +5629,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1021,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1044,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -5563,9 +5639,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1393,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1363,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "retaildive",
@@ -5573,9 +5649,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1051,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1039,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -5583,13 +5659,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1018,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 183,
+  "items": 186,
   "by_topic": {
    "tooling": 29,
    "fashion": 25,
@@ -5599,14 +5675,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 113,
+   "news": 116,
    "paper": 42,
    "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 105,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-29T17:07:09+00:00",
+ "updated_at": "2026-12-29T18:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
