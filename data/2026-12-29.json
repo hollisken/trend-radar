@@ -3,6 +3,80 @@
  "date": "2026-12-29",
  "items": [
   {
+   "id": "8cc37ab50371a999",
+   "title": "Global Textile Market Projected to Reach $1.61 Trillion by 2033",
+   "url": "https://wwd.com/sourcing-journal/industry-news/global-textile-market-projected-1-61-trillion-2033-1239513841",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T13:00:00+00:00",
+   "summary": "Rising demand for apparel, home goods and technical fabrics drives steady growth as manufacturers embrace AI, automation and sustainable reprocessing.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-29T13:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T13:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5b3e56573af0a374",
+   "title": "Sports, Celebrities and the U.S. Semiquincentennial Drove Denim Collaborations in 2026",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/sports-celebrities-us-semiquincentennial-denim-collaborations-1239513818",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T13:00:00+00:00",
+   "summary": "Unexpected partnerships and dual-brand collections pushed heritage denim brands beyond their traditional audiences.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T13:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T13:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b56d4db716611b22",
+   "title": "Mark Lee: What’s your dream?",
+   "url": "https://hypebeast.com/2026/12/mark-lee-whats-your-dream",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-29T12:30:54+00:00",
+   "summary": "Mark Lee:What’s your dream?Words byJisoo YoonPhotos bySungjae OhThe wind, the wish,and a windmill that turns.You can't see it, but it moves things. Mark Lee's studio album WINDMILL starts with the wind. A windmill turns without ever seeing the wind, and we only know the wind has…",
+   "topics": [],
+   "retrieved_at": "2026-12-29T13:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T13:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "084d4761846b7e5f",
    "title": "Isabel Marant Parts Ways With Artistic Director Kim Bekker",
    "url": "https://wwd.com/fashion-news/designer-luxury/isabel-marant-designer-change-kim-bekker-leaves-1239514433",
@@ -4882,9 +4956,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2042,
-   "runs": 13,
-   "items_run": 110
+   "elapsed_ms": 2479,
+   "runs": 14,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
@@ -4892,9 +4966,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3483,
-   "runs": 13,
-   "items_run": 165
+   "elapsed_ms": 3525,
+   "runs": 14,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -4902,9 +4976,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2029,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2033,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -4912,9 +4986,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1479,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 1537,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -4922,9 +4996,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7020,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 6956,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -4932,9 +5006,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1018,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1023,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -4942,9 +5016,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1951,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1212,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "retaildive",
@@ -4952,9 +5026,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1036,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -4962,30 +5036,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1013,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1012,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 161,
+  "items": 164,
   "by_topic": {
    "tooling": 26,
    "research": 23,
-   "fashion": 19,
+   "fashion": 20,
    "ai-video": 16,
    "retail": 12,
    "beauty": 8
   },
   "by_kind": {
-   "news": 94,
+   "news": 97,
    "paper": 42,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-29T12:07:10+00:00",
+ "updated_at": "2026-12-29T13:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
