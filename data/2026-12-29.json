@@ -3,6 +3,52 @@
  "date": "2026-12-29",
  "items": [
   {
+   "id": "fd0e3b5db7c374fa",
+   "title": "LEGO Adds Lamine Yamal to Its Football Lineup With a 430-Piece Build",
+   "url": "https://hypebeast.com/2026/12/lego-editions-lamine-yamal-football-highlights-set-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-29T07:29:34+00:00",
+   "summary": "Summary LEGO unveils the 430-piece Editions \"Lamine Yamal – Football Highlights\" set featuring hidden references to his football journey.The release lifts the hood on Lamine Yamal as the mystery blue-hooded player from the \"Everyone Wants a Piece\" campaign film.Personal Easter…",
+   "topics": [],
+   "retrieved_at": "2026-12-29T08:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T08:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3fc81aff28f1ee21",
+   "title": "Tsuburaya Productions Announces a New ‘Gridman’ Anime",
+   "url": "https://hypebeast.com/2026/12/tsuburaya-productions-announces-a-new-gridman-anime",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-29T07:22:06+00:00",
+   "summary": "Summary Tsuburaya Productions announces NEXT GRIDMAN PROJECT , a brand-new original Gridman anime. TriF Studio replaces Studio Trigger, with Mecha-Ude director Okamoto leading production.A concept visual shows a schoolgirl beside Gridman's giant foot. Tsuburaya Productions…",
+   "topics": [],
+   "retrieved_at": "2026-12-29T08:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T08:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "0f4a49e2de11a1cd",
    "title": "Why Luxury Fashion Is Bringing Back Its Most Coveted 2000s-era Shoes, From Louboutin to Miu Miu",
    "url": "https://wwd.com/footwear-news/shoe-trends/luxury-fashion-2000s-shoes-comeback-trend-1239502901",
@@ -4392,11 +4438,11 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2058,
-   "runs": 8,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17057,
+   "runs": 9,
    "items_run": 70
   },
   {
@@ -4405,9 +4451,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 16043,
-   "runs": 8,
-   "items_run": 90
+   "elapsed_ms": 2030,
+   "runs": 9,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -4415,9 +4461,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2033,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2034,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -4425,9 +4471,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1874,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1520,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -4435,9 +4481,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6598,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 6960,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -4446,8 +4492,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1017,
-   "runs": 8,
-   "items_run": 160
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -4455,9 +4501,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1389,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1701,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "retaildive",
@@ -4465,9 +4511,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1033,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -4475,13 +4521,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1017,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 143,
+  "items": 145,
   "by_topic": {
    "tooling": 25,
    "research": 22,
@@ -4491,14 +4537,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 80,
+   "news": 82,
    "paper": 39,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 103,
+  "duplicates_in_run": 102,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-29T07:07:12+00:00",
+ "updated_at": "2026-12-29T08:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
