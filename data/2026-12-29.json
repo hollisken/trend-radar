@@ -3,6 +3,68 @@
  "date": "2026-12-29",
  "items": [
   {
+   "id": "614825486e2e6045",
+   "title": "How AI Can Help Fashion Connect with Cotton-Seeking Consumers",
+   "url": "https://wwd.com/sourcing-journal/lifestyle-monitor/how-ai-can-help-fashion-connect-with-consumers-cotton-rich-activewear-1239497936",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T16:00:00+00:00",
+   "summary": "In the apparel industry, makers are using AI and predictive analytics to understand consumer preferences for cotton-rich activewear and athleisure.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-29T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T16:07:09+00:00"
+    }
+   ],
+   "title_zh": "AI 如何帮助时尚品牌与寻求棉质产品的消费者建立联系"
+  },
+  {
+   "id": "b8cf88ecda98a207",
+   "title": "Year in Review: Five Logistics M&As Shaking Up Apparel Supply Chains",
+   "url": "https://wwd.com/sourcing-journal/logistics/year-in-review-five-logistics-deals-apparel-supply-chain-2026-mergers-acquisitions-1239514231",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T15:30:00+00:00",
+   "summary": "Major deals highlighted throughout 2026 promise apparel brands fewer handoffs, but four transactions still await regulatory or shareholder approval.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-29T16:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T16:07:09+00:00"
+    }
+   ],
+   "title_zh": "年度回顾：五起物流并购重塑服装供应链"
+  },
+  {
    "id": "6c8aa7dc7e0d854b",
    "title": "A Look at Burberry’s 2026 Textbook Turnaround Plan",
    "url": "https://wwd.com/business-news/marketing-promotion/burberry-2026-170th-anniversary-turnaround-game-plan-1239514428",
@@ -51,7 +113,8 @@
      "engine": "",
      "retrieved_at": "2026-12-29T15:07:10+00:00"
     }
-   ]
+   ],
+   "title_zh": "忘掉设计师时尚吧。2026 年最火的趋势是世界杯球衣"
   },
   {
    "id": "337f0a67ceba8b45",
@@ -102,7 +165,8 @@
      "engine": "",
      "retrieved_at": "2026-12-29T15:07:10+00:00"
     }
-   ]
+   ],
+   "title_zh": "从Hermès到Chopova Lowena：伦敦2026年备受瞩目的零售开业"
   },
   {
    "id": "3228c55c754b8861",
@@ -160,7 +224,8 @@
      "engine": "",
      "retrieved_at": "2026-12-29T15:07:10+00:00"
     }
-   ]
+   ],
+   "title_zh": "美国童工与强迫劳动清单将供应链风险转化为贸易预警"
   },
   {
    "id": "9b261bc591697fc1",
@@ -241,7 +306,8 @@
      "engine": "",
      "retrieved_at": "2026-12-29T13:07:11+00:00"
     }
-   ]
+   ],
+   "title_zh": "全球纺织市场预计到 2033 年将达到 1.61 万亿美元"
   },
   {
    "id": "5b3e56573af0a374",
@@ -338,7 +404,8 @@
      "engine": "",
      "retrieved_at": "2026-12-29T11:07:12+00:00"
     }
-   ]
+   ],
+   "title_zh": "DSQUARED2 与 AS Roma 首次推出胶囊系列"
   },
   {
    "id": "3036683a50f56413",
@@ -527,7 +594,8 @@
      "engine": "",
      "retrieved_at": "2026-12-29T10:07:09+00:00"
     }
-   ]
+   ],
+   "title_zh": "这两款Seiko Astron GPS Solar限量版腕表灵感源自一颗新生恒星"
   },
   {
    "id": "cd9b28074a01e85e",
@@ -555,7 +623,8 @@
      "engine": "",
      "retrieved_at": "2026-12-29T10:07:09+00:00"
     }
-   ]
+   ],
+   "title_zh": "Havaianas x P. Andrade 的“Top Cut”为经典人字拖增添分趾设计"
   },
   {
    "id": "b02aea604ecae5f7",
@@ -692,7 +761,8 @@
      "engine": "",
      "retrieved_at": "2026-12-29T07:07:12+00:00"
     }
-   ]
+   ],
+   "title_zh": "奢侈时尚为何重拾最受追捧的 2000 年代鞋款，从 Louboutin 到 Miu Miu"
   },
   {
    "id": "fc63788968e0aa93",
@@ -743,7 +813,8 @@
      "engine": "",
      "retrieved_at": "2026-12-29T07:07:12+00:00"
     }
-   ]
+   ],
+   "title_zh": "New Balance 提前庆祝羊年，推出 10 款运动鞋胶囊系列"
   },
   {
    "id": "bcc2874ac37c1424",
@@ -5235,9 +5306,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2087,
-   "runs": 16,
-   "items_run": 140
+   "elapsed_ms": 2384,
+   "runs": 17,
+   "items_run": 150
   },
   {
    "id": "arxiv_video",
@@ -5245,9 +5316,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3457,
-   "runs": 16,
-   "items_run": 210
+   "elapsed_ms": 3552,
+   "runs": 17,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -5255,28 +5326,28 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2209,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2036,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 1437,
-   "runs": 16,
+   "error": "http_403",
+   "elapsed_ms": 1014,
+   "runs": 17,
    "items_run": 150
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 7104,
-   "runs": 16,
+   "error": "http_403",
+   "elapsed_ms": 7002,
+   "runs": 17,
    "items_run": 150
   },
   {
@@ -5285,9 +5356,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1024,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1018,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -5295,9 +5366,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1240,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1374,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "retaildive",
@@ -5305,9 +5376,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1044,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1039,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -5315,30 +5386,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1021,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1012,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 174,
+  "items": 176,
   "by_topic": {
    "tooling": 28,
+   "fashion": 23,
    "research": 23,
-   "fashion": 21,
    "ai-video": 16,
    "retail": 14,
    "beauty": 8
   },
   "by_kind": {
-   "news": 105,
+   "news": 107,
    "paper": 42,
    "repo": 27
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 91,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-29T15:07:10+00:00",
+ "updated_at": "2026-12-29T16:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
