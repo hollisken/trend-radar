@@ -3,6 +3,59 @@
  "date": "2026-12-29",
  "items": [
   {
+   "id": "9b261bc591697fc1",
+   "title": "Year in Review: More Than 200 Trucking Companies Filed for Bankruptcy in 2026",
+   "url": "https://wwd.com/sourcing-journal/logistics/more-than-200-trucking-companies-filed-for-bankruptcy-2026-1239513727",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T14:00:00+00:00",
+   "summary": "Weak freight demand and excess capacity squeezed carriers for years before a nationwide compliance crackdown removed drivers and diesel prices surged.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T14:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T14:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0b2d96924decb0f1",
+   "title": "Steve Madden, Amer Sports, VF Corp. Are 2027 Shoe Stock Picks",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/steven-madden-amer-sports-wall-streets-stock-picks-vf-corp-1239476065",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-29T13:55:38+00:00",
+   "summary": "Steven Madden and Amer Sports were also on the list of Wall Street's stock picks for 2026.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T14:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T14:07:11+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T14:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "8cc37ab50371a999",
    "title": "Global Textile Market Projected to Reach $1.61 Trillion by 2033",
    "url": "https://wwd.com/sourcing-journal/industry-news/global-textile-market-projected-1-61-trillion-2033-1239513841",
@@ -343,6 +396,39 @@
      "retrieved_at": "2026-12-29T10:07:09+00:00"
     }
    ]
+  },
+  {
+   "id": "b02aea604ecae5f7",
+   "title": "phamdat721101/tet-virtual-tryon",
+   "url": "https://github.com/phamdat721101/tet-virtual-tryon",
+   "publisher": "phamdat721101",
+   "kind": "repo",
+   "published_at": "2026-12-29T08:16:07+00:00",
+   "summary": "Real-time & photo virtual clothes try-on studio for Tet (MediaPipe PoseLandmarker + ImageSegmenter + mesh warp)",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-29T14:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T14:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "TypeScript",
+    "topics": []
+   }
   },
   {
    "id": "aba587b2e17fc6e2",
@@ -3594,6 +3680,39 @@
    }
   },
   {
+   "id": "4bf6835735926cf0",
+   "title": "alaminsframe/mehndi-ar",
+   "url": "https://github.com/alaminsframe/mehndi-ar",
+   "publisher": "alaminsframe",
+   "kind": "repo",
+   "published_at": "2026-12-23T17:33:21+00:00",
+   "summary": "Lightweight 3D Hand Mehndi Virtual Try-On Mobile App (Flutter + Android CameraX/MediaPipe/OpenGL ES 3.0 & iOS Vision/Metal)",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-29T14:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T14:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "Dart",
+    "topics": []
+   }
+  },
+  {
    "id": "1114ee600f425f63",
    "title": "J.C. Penney falls further behind as Q3 sales plummet",
    "url": "https://www.retaildive.com/news/jc-penney-falls-further-behind-q3-sales-plummet/886692",
@@ -4956,9 +5075,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2479,
-   "runs": 14,
-   "items_run": 120
+   "elapsed_ms": 5579,
+   "runs": 15,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
@@ -4966,9 +5085,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3525,
-   "runs": 14,
-   "items_run": 180
+   "elapsed_ms": 2455,
+   "runs": 15,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -4976,9 +5095,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2033,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2034,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -4986,9 +5105,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1537,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 1512,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -4996,9 +5115,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6956,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 7058,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -5006,9 +5125,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1023,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1031,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -5016,9 +5135,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1212,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1240,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "retaildive",
@@ -5026,9 +5145,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1036,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1047,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -5036,15 +5155,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1012,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1015,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 164,
+  "items": 168,
   "by_topic": {
-   "tooling": 26,
+   "tooling": 28,
    "research": 23,
    "fashion": 20,
    "ai-video": 16,
@@ -5052,14 +5171,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 97,
+   "news": 99,
    "paper": 42,
-   "repo": 25
+   "repo": 27
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-29T13:07:11+00:00",
+ "updated_at": "2026-12-29T14:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
