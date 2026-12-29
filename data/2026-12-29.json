@@ -3,6 +3,103 @@
  "date": "2026-12-29",
  "items": [
   {
+   "id": "084d4761846b7e5f",
+   "title": "Isabel Marant Parts Ways With Artistic Director Kim Bekker",
+   "url": "https://wwd.com/fashion-news/designer-luxury/isabel-marant-designer-change-kim-bekker-leaves-1239514433",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T10:19:15+00:00",
+   "summary": "Bekker's departure comes amid speculation she is poised to succeed Chemena Kamali as creative director of Chloé, amid a new round of creative director musical chairs in Paris.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T11:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T11:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "934502d3bc211ae0",
+   "title": "DSQUARED2 and AS Roma Debut Their First Capsule Collection",
+   "url": "https://hypebeast.com/2026/12/dsquared2-as-roma-debut-exclusive-capsule-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-29T10:17:28+00:00",
+   "summary": "Summary DSQUARED2 and AS Roma unveil the first drop of an exclusive capsule collection ahead of the club's 2027 centenary.The lineup translates the team's on-pitch identity into everyday off-duty apparel and cold-weather accessories.Raised \"ROMA 1927\" prints and co-branded…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-29T11:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T11:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3036683a50f56413",
+   "title": "Onitsuka Tiger Gives the MEXICO 66 a Woolly Makeover for Year of the Goat",
+   "url": "https://hypebeast.com/2026/12/onitsuka-tiger-mexico-66-new-year-2027-special-edition-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-29T10:03:27+00:00",
+   "summary": "Name: Onitsuka Tiger MEXICO 66 New Year 2027 Special EditionColorway: White/RedSKU: TBCMSRP: $1,420 HKD (approx. $181 USD)Release Date: Available NowWhere to Buy: Onitsuka TigerOnitsuka Tiger celebrates New Year 2027 with a tactile reinterpretation of its flagship MEXICO 66…",
+   "topics": [],
+   "retrieved_at": "2026-12-29T11:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T11:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "53545c0e34583baa",
+   "title": "The Air Jordan OG “Valentine’s Day” Blooms in “University Red”",
+   "url": "https://hypebeast.com/2026/12/air-jordan-og-valentines-day-university-red-black-ja6745-600-official-images-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-29T09:46:26+00:00",
+   "summary": "Name: Air Jordan OG “Valentine’s Day”Colorway: University Red/BlackSKU: JA6745-600MSRP: $165 USDRelease Date: 2027Where to Buy: NikeJordan Brand is celebrating Valentine's Day 2027 with a romantic take on one of its most historically significant women's models: the Air Jordan…",
+   "topics": [],
+   "retrieved_at": "2026-12-29T11:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T11:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "11bb001c8ab8d184",
    "title": "JAH JAH Takes On the adidas Harden Vol. 11",
    "url": "https://hypebeast.com/2026/12/jah-jah-studio-adidas-harden-vol-11-lb9018-collaboration-release-info",
@@ -4785,9 +4882,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2395,
-   "runs": 11,
-   "items_run": 90
+   "elapsed_ms": 2421,
+   "runs": 12,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -4795,9 +4892,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3146,
-   "runs": 11,
-   "items_run": 135
+   "elapsed_ms": 3413,
+   "runs": 12,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -4805,28 +4902,28 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2051,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2170,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 1507,
-   "runs": 11,
+   "error": "http_403",
+   "elapsed_ms": 1014,
+   "runs": 12,
    "items_run": 110
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 6956,
-   "runs": 11,
+   "error": "http_403",
+   "elapsed_ms": 7000,
+   "runs": 12,
    "items_run": 110
   },
   {
@@ -4835,9 +4932,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1023,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1017,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -4845,9 +4942,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1370,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1227,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "retaildive",
@@ -4855,9 +4952,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1034,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1042,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -4865,30 +4962,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1018,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1014,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 157,
+  "items": 161,
   "by_topic": {
    "tooling": 26,
    "research": 23,
-   "fashion": 18,
+   "fashion": 19,
    "ai-video": 16,
    "retail": 12,
    "beauty": 8
   },
   "by_kind": {
-   "news": 90,
+   "news": 94,
    "paper": 42,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 90,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-29T10:07:09+00:00",
+ "updated_at": "2026-12-29T11:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
