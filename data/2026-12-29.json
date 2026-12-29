@@ -3,6 +3,29 @@
  "date": "2026-12-29",
  "items": [
   {
+   "id": "aba587b2e17fc6e2",
+   "title": "HIDIVE Secures International Streaming Rights for ‘TSUGUMI PROJECT’ Anime",
+   "url": "https://hypebeast.com/2026/12/ippatu-toratsugumi-tsugumi-project-akatsuki-anime-global-stream-hidive-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-29T07:45:25+00:00",
+   "summary": "Summary HIDIVE adds TSUGUMI PROJECT as its final Winter 2027 exclusive simulcast.The story follows the wrongly convicted Leone, who braves monster-filled \"Old Japan\" on a top-secret mission.The anime will premiere on January 7, 2027 and will stream in select English-speaking…",
+   "topics": [],
+   "retrieved_at": "2026-12-29T09:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T09:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "fd0e3b5db7c374fa",
    "title": "LEGO Adds Lamine Yamal to Its Football Lineup With a 430-Piece Build",
    "url": "https://hypebeast.com/2026/12/lego-editions-lamine-yamal-football-highlights-set-release-info",
@@ -862,6 +885,45 @@
    ]
   },
   {
+   "id": "859284ca429bc333",
+   "title": "Evo4D: Agentic Evolution of Seen & Unseen 4D Worlds for Video Generation",
+   "url": "http://arxiv.org/abs/2612.45392v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-28T18:59:52+00:00",
+   "summary": "Camera-controlled video generators simulate only what a camera sees. Once objects or ongoing actions leave the view, off-screen dynamics stall, breaking consistency across time and cameras. We trace this failure to state representation: these models passively cache past…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-29T09:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T09:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Shangzhe Di",
+     "Zeren Jiang",
+     "Junyu Xie"
+    ]
+   }
+  },
+  {
    "id": "de9dd04398792624",
    "title": "Michael Jordan’s Original Air Jordan Is Getting a New ’70s-Inspired Update You Probably Didn’t See Coming",
    "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-72-sp-release-date-ix1587-001-1239513743",
@@ -1071,6 +1133,45 @@
    }
   },
   {
+   "id": "4f56a26747ca3e41",
+   "title": "CodeVFX: Programmable Proxies for Controllable and Editable Visual Effects",
+   "url": "http://arxiv.org/abs/2612.44984v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-28T15:05:35+00:00",
+   "summary": "Visual effects (VFX) integrate synthetic events into filmed or generated scenes. However, existing video generation methods lack fine-grained controllability and editability, often requiring repeated sampling without guaranteeing satisfactory results. We introduce CodeVFX, a…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-29T09:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T09:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yuxuan Zhang",
+     "Dongxia Liu",
+     "Jiaming Liu"
+    ]
+   }
+  },
+  {
    "id": "891d9257e8b6bd97",
    "title": "Maserati’s Trio of Liveries Put 100-Year Racing Heritage in the Spotlight",
    "url": "https://hypebeast.com/2026/12/maserati-commemorative-anniversary-liveries-2026-info",
@@ -1171,6 +1272,45 @@
      "retrieved_at": "2026-12-29T00:07:09+00:00"
     }
    ]
+  },
+  {
+   "id": "b2affeba088294d8",
+   "title": "WanDrive: Factorized Conditioning for Multi-View Driving Video Generation",
+   "url": "http://arxiv.org/abs/2612.44723v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-28T12:03:37+00:00",
+   "summary": "Controllable multi-view driving video generation requires integrating textual semantics, camera geometry, object motion, and road topology, which differ in how they are represented and where they guide generation. Existing methods often process these heterogeneous conditions…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-29T09:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T09:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zihang Li",
+     "Qian Ye",
+     "Zhen Wang"
+    ]
+   }
   },
   {
    "id": "cddda702c57be462",
@@ -3005,6 +3145,39 @@
    }
   },
   {
+   "id": "08a94aa1286024b4",
+   "title": "Sphere-AI-Lab/PixelWorld",
+   "url": "https://github.com/Sphere-AI-Lab/PixelWorld",
+   "publisher": "Sphere-AI-Lab",
+   "kind": "repo",
+   "published_at": "2026-12-23T18:29:43+00:00",
+   "summary": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-29T09:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T09:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 3,
+    "language": null,
+    "topics": []
+   }
+  },
+  {
    "id": "405844ea77e18445",
    "title": "awarenesspilotkiln/Uncensored-AI-Porn-Generation",
    "url": "https://github.com/awarenesspilotkiln/Uncensored-AI-Porn-Generation",
@@ -4438,12 +4611,12 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17057,
-   "runs": 9,
-   "items_run": 70
+   "error": "",
+   "elapsed_ms": 2073,
+   "runs": 10,
+   "items_run": 80
   },
   {
    "id": "arxiv_video",
@@ -4451,9 +4624,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 2030,
-   "runs": 9,
-   "items_run": 105
+   "elapsed_ms": 3770,
+   "runs": 10,
+   "items_run": 120
   },
   {
    "id": "footwearnews",
@@ -4461,9 +4634,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2034,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2040,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
@@ -4471,9 +4644,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1520,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1576,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -4481,9 +4654,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6960,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 6931,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -4491,9 +4664,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1017,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1019,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -4501,9 +4674,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1701,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1394,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "retaildive",
@@ -4511,9 +4684,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1033,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1038,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -4521,30 +4694,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1017,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1015,
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 145,
+  "items": 150,
   "by_topic": {
-   "tooling": 25,
-   "research": 22,
+   "tooling": 26,
+   "research": 23,
    "fashion": 17,
-   "ai-video": 14,
+   "ai-video": 16,
    "retail": 11,
    "beauty": 8
   },
   "by_kind": {
-   "news": 82,
-   "paper": 39,
-   "repo": 24
+   "news": 83,
+   "paper": 42,
+   "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 102,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-29T08:07:10+00:00",
+ "updated_at": "2026-12-29T09:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
