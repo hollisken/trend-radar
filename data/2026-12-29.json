@@ -3,6 +3,88 @@
  "date": "2026-12-29",
  "items": [
   {
+   "id": "9efabd93b698382a",
+   "title": "One of Michael Jordan’s Most Important Sneakers Is Getting a Major Update With Snakeskin",
+   "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-12-retro-heritage-reimagined-release-date-ja7878-001-1239515185",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-29T19:02:16+00:00",
+   "summary": "Western-style stitching is also featured on the upcoming Heritage Reimagined style.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T19:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "06df02c7536ce9f7",
+   "title": "Five London Hotels Worth a Visit When They Open in 2027",
+   "url": "https://wwd.com/eye/lifestyle/five-london-hotels-definitely-worth-visit-when-open-2027-1239514450",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T19:00:00+00:00",
+   "summary": "With jazz speakeasies, penthouse observatories and icy martinis on offer, there’s something for every type of visitor at these new hotels set to open in the first half of 2027.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "195a0e456e74bf85",
+   "title": "Shockwaves in the Caribbean: How the US Airstrike on Cuba Impacts Apparel Sourcing",
+   "url": "https://wwd.com/sourcing-journal/trade/how-the-u-s-airstrike-on-cuba-impacts-apparel-sourcing-1239514674",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T18:25:11+00:00",
+   "summary": "Could geopolitical risk increase for apparel manufacturers in the Caribbean Basin?",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-29T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T19:07:09+00:00"
+    }
+   ],
+   "title_zh": "加勒比海掀起震荡：美国空袭古巴如何影响服装采购"
+  },
+  {
    "id": "8f2f477bdffa35e7",
    "title": "Tech Tuesday: Nedap Goes Big at NRF Big Show",
    "url": "https://wwd.com/sourcing-journal/industry-news/nedap-goes-big-at-nrf-big-show-1239514879",
@@ -5579,9 +5661,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2428,
-   "runs": 19,
-   "items_run": 170
+   "elapsed_ms": 2052,
+   "runs": 20,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -5589,9 +5671,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3517,
-   "runs": 19,
-   "items_run": 255
+   "elapsed_ms": 3481,
+   "runs": 20,
+   "items_run": 270
   },
   {
    "id": "footwearnews",
@@ -5599,18 +5681,18 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2031,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2034,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 1483,
-   "runs": 19,
+   "error": "http_403",
+   "elapsed_ms": 1015,
+   "runs": 20,
    "items_run": 170
   },
   {
@@ -5619,9 +5701,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6998,
-   "runs": 19,
-   "items_run": 170
+   "elapsed_ms": 7452,
+   "runs": 20,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -5629,9 +5711,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1044,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1017,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -5639,9 +5721,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1363,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1372,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "retaildive",
@@ -5649,9 +5731,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1048,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -5659,30 +5741,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1018,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1013,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 186,
+  "items": 189,
   "by_topic": {
    "tooling": 29,
-   "fashion": 25,
+   "fashion": 26,
    "research": 23,
    "ai-video": 16,
    "retail": 14,
    "beauty": 8
   },
   "by_kind": {
-   "news": 116,
+   "news": 119,
    "paper": 42,
    "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 99,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-29T18:07:09+00:00",
+ "updated_at": "2026-12-29T19:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
