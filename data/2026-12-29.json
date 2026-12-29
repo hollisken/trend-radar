@@ -3,6 +3,59 @@
  "date": "2026-12-29",
  "items": [
   {
+   "id": "56bbdbb10455a0c9",
+   "title": "First Look: Michael Jordan’s Most Popular Air Jordan Is Getting a New 2000s-Inspired Style Soon",
+   "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-4-retro-og-musik-ja8136-200-1239514794",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-29T17:05:06+00:00",
+   "summary": "The Air Jordan 4 Retro OG Musik will be released at retail in January.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T17:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T17:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c5d544d58bab1021",
+   "title": "How Meghan Markle’s Return to the United Kingdom Sparked a Style Update",
+   "url": "https://wwd.com/pop-culture/celebrity-news/meghan-markle-united-kingdom-return-style-1239514580",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T16:29:17+00:00",
+   "summary": "The As Ever founder and her husband Prince Harry returned to the U.K. in August.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T17:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "614825486e2e6045",
    "title": "How AI Can Help Fashion Connect with Cotton-Seeking Consumers",
    "url": "https://wwd.com/sourcing-journal/lifestyle-monitor/how-ai-can-help-fashion-connect-with-consumers-cotton-rich-activewear-1239497936",
@@ -30,6 +83,117 @@
     }
    ],
    "title_zh": "AI 如何帮助时尚品牌与寻求棉质产品的消费者建立联系"
+  },
+  {
+   "id": "ac4ed32fcc52ee22",
+   "title": "Lauren Sanchez Sticks to Sky-high Louboutins During Stylish Outing With Jeff Bezos in Aspen",
+   "url": "https://wwd.com/footwear-news/shoe-trends/lauren-sanchez-louboutin-booties-jeff-bezos-aspen-1239514677",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T15:58:32+00:00",
+   "summary": "She opted for a tall ankle boot.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T17:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a11da4058ace19f8",
+   "title": "BAPE and mastermind JAPAN Tease an Eyewear Collection",
+   "url": "https://hypebeast.com/2026/12/bape-mastermind-japan-eyewear-collection-teaser",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-29T15:47:30+00:00",
+   "summary": "Summary BAPE and mastermind JAPAN have teased a new eyewear collectionThe first image shows a two-tone emblem on the arm of a glossy black frame The first look at BAPE and mastermind JAPAN’s new eyewear stops just short of the lenses. Instead, the two Japanese labels have turned…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-29T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T17:07:09+00:00"
+    }
+   ],
+   "title_zh": "BAPE与mastermind JAPAN预告推出眼镜系列"
+  },
+  {
+   "id": "4a2ae9747ef04f1b",
+   "title": "Isabel Marant Takes Back Creative Direction as Kim Bekker Exits",
+   "url": "https://hypebeast.com/2026/12/isabel-marant-kim-bekker-artistic-director-exit",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-29T15:47:30+00:00",
+   "summary": "Summary Kim Bekker is stepping down as artistic director of Isabel MarantMarant will oversee the design of the collections and the creative direction of her namesake house Isabel Marant is taking the creative lead at her namesake label again. The Paris house announced on…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-29T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T17:07:09+00:00"
+    }
+   ],
+   "title_zh": "Isabel Marant重新掌管创意方向，Kim Bekker离职"
+  },
+  {
+   "id": "041202184acf15ff",
+   "title": "Undefeated Has a Second Air Jordan 5 Coming in ‘Chocolate’ Brown for 2027",
+   "url": "https://wwd.com/footwear-news/sneaker-news/undefeated-air-jordan-5-chocolate-release-date-jf3394-200-1239514667",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-29T15:46:33+00:00",
+   "summary": "An early pair has surfaced through comprehensive imagery.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T17:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T17:07:09+00:00"
+    }
+   ]
   },
   {
    "id": "b8cf88ecda98a207",
@@ -727,6 +891,39 @@
      "retrieved_at": "2026-12-29T08:07:10+00:00"
     }
    ]
+  },
+  {
+   "id": "b53f00b0113099bb",
+   "title": "jayvinambaliya7001/AI-Virtual-Try-On-backend",
+   "url": "https://github.com/jayvinambaliya7001/AI-Virtual-Try-On-backend",
+   "publisher": "jayvinambaliya7001",
+   "kind": "repo",
+   "published_at": "2026-12-29T07:10:12+00:00",
+   "summary": "A photo editing application designed to change background lighting while preserving the original subject. It supports customizable lighting effects, colors, and studio-style illumination, with a focus on fast processing and low resource usage.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-29T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T17:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "Python",
+    "topics": []
+   }
   },
   {
    "id": "0f4a49e2de11a1cd",
@@ -5306,9 +5503,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2384,
-   "runs": 17,
-   "items_run": 150
+   "elapsed_ms": 2081,
+   "runs": 18,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -5316,9 +5513,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3552,
-   "runs": 17,
-   "items_run": 225
+   "elapsed_ms": 3461,
+   "runs": 18,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -5326,29 +5523,29 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2036,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2031,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 1014,
-   "runs": 17,
-   "items_run": 150
+   "error": "",
+   "elapsed_ms": 1529,
+   "runs": 18,
+   "items_run": 160
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 7002,
-   "runs": 17,
-   "items_run": 150
+   "error": "",
+   "elapsed_ms": 6968,
+   "runs": 18,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -5356,9 +5553,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1018,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1021,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -5366,9 +5563,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1374,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1393,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "retaildive",
@@ -5376,9 +5573,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1051,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -5386,30 +5583,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1012,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1014,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 176,
+  "items": 183,
   "by_topic": {
-   "tooling": 28,
-   "fashion": 23,
+   "tooling": 29,
+   "fashion": 25,
    "research": 23,
    "ai-video": 16,
    "retail": 14,
    "beauty": 8
   },
   "by_kind": {
-   "news": 107,
+   "news": 113,
    "paper": 42,
-   "repo": 27
+   "repo": 28
   },
   "rules_version": "1",
-  "duplicates_in_run": 91,
+  "duplicates_in_run": 105,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-29T16:07:09+00:00",
+ "updated_at": "2026-12-29T17:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
