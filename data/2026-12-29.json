@@ -3,6 +3,35 @@
  "date": "2026-12-29",
  "items": [
   {
+   "id": "cea1168561cc106a",
+   "title": "The Keith Haring Pop Shop x Albino & Preto Capsule Puts Pop Art in a Chokehold",
+   "url": "https://hypebeast.com/2026/12/keith-haring-pop-shop-albino-preto-collaboration-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-29T03:41:57+00:00",
+   "summary": "Summary Albino & Preto and Keith Haring Pop Shop have joined forces on a capsule built around jiu-jitsu training gear and everyday staplesHaring's graphics appear across a gi, rash guards, shorts, T-shirts and Rollout MatsA 4x4 rug made by hand in Nepal extends the project…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-29T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T04:07:10+00:00"
+    }
+   ],
+   "title_zh": "The Keith Haring Pop Shop x Albino & Preto 联名胶囊系列将流行艺术扼住咽喉"
+  },
+  {
    "id": "df0908f51ea8810b",
    "title": "‘Gran Turismo 4’ Fans Build a 32-Seat Grandstand for Online Races",
    "url": "https://hypebeast.com/2026/12/gran-turismo-4-r-spec-online-spectator-mode-replays",
@@ -501,6 +530,39 @@
      "retrieved_at": "2026-12-29T00:07:09+00:00"
     }
    ]
+  },
+  {
+   "id": "d12ce1410ab7e065",
+   "title": "higgsfield-ai/MAGI-2",
+   "url": "https://github.com/higgsfield-ai/MAGI-2",
+   "publisher": "higgsfield-ai",
+   "kind": "repo",
+   "published_at": "2026-12-28T16:53:33+00:00",
+   "summary": "Inference code for MAGI-2, an open-weight audio-video generation model (T2V, I2V, R2V)",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-29T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T04:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "Python",
+    "topics": []
+   }
   },
   {
    "id": "daa7042ebdda625a",
@@ -1477,6 +1539,45 @@
    }
   },
   {
+   "id": "d3c921d2b238644b",
+   "title": "Beyond Code or Pixels: Spatiotemporal Orchestration for Controllable Long-Form Video Generation",
+   "url": "http://arxiv.org/abs/2612.42579v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-26T06:53:02+00:00",
+   "summary": "Long-form video production is inherently iterative. As creators develop, revise and extend a video, they need to control individual scene elements precisely, maintain consistency across distant moments and preserve visual fidelity throughout successive revisions. A central…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-29T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T04:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yihui Qu",
+     "Liming Tan",
+     "Ye Chen"
+    ]
+   }
+  },
+  {
    "id": "b2a8239698ac63d7",
    "title": "Shai Gilgeous-Alexander’s First Nike Sneaker Is Inspired by Steel Toe Boots and Soccer Cleats",
    "url": "https://wwd.com/footwear-news/sneaker-news/nike-shai-002-release-date-1239511697",
@@ -1498,6 +1599,114 @@
      "retrieved_at": "2026-12-29T00:07:09+00:00"
     }
    ]
+  },
+  {
+   "id": "7a423fa50e183f85",
+   "title": "LiveHuman-Omni: Towards Unified Control of Human Appearance, Motion and Voice in Audiovisual Generation",
+   "url": "http://arxiv.org/abs/2612.42025v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-25T10:36:43+00:00",
+   "summary": "Human video generation often requires combining appearance, motion and voice from different sources. Yet a single reference can convey several attributes that require independent control. For example, a model may copy the performer's face from a video meant to guide motion…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-29T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T04:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Tengjie Li",
+     "Tao Liu",
+     "Xiyang Li"
+    ]
+   }
+  },
+  {
+   "id": "004115c4c3cf2a93",
+   "title": "SpectralMemory: Frequency-Aware Cache Control for Interactive Autoregressive Video Generation",
+   "url": "http://arxiv.org/abs/2612.42023v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-25T10:27:52+00:00",
+   "summary": "Interactive autoregressive video generation requires balancing prompt responsiveness with temporal consistency. Retaining the key-value (KV) cache can hinder adaptation to a new prompt, whereas clearing it can disrupt visual continuity. Existing cache management strategies…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-29T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T04:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jia Li",
+     "Xiaomeng Fu"
+    ]
+   }
+  },
+  {
+   "id": "86a51b7629776e3f",
+   "title": "FoMo: Generative 4D Morphing for Motion Tracking",
+   "url": "http://arxiv.org/abs/2612.42019v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-25T10:19:39+00:00",
+   "summary": "We present FoMo, a generative model for 4D motion tracking of a known mesh from monocular video. We formulate the problem as generative 4D morphing natively in 4D vertex trajectory space with flow matching, with FoMo most notably resolving the resulting noise-to-vertex transport…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-29T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T04:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yuzhuo Ao",
+     "Minyue Dai",
+     "Yumeng Li"
+    ]
+   }
   },
   {
    "id": "a1732e424536ab47",
@@ -1530,6 +1739,41 @@
     "stars": 10,
     "language": "Python",
     "topics": []
+   }
+  },
+  {
+   "id": "cdc551dc201073b0",
+   "title": "ProxyAnything: Scalable Video-to-Proxy Synthesis for Code World Models",
+   "url": "http://arxiv.org/abs/2612.42000v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-25T09:42:03+00:00",
+   "summary": "Code World Models use executable 3D programs to control video generation, but training their neural renderers requires large collections of videos paired with simplified renderings of the same scenes. For real footage, obtaining these proxies through 3D reconstruction is costly…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-29T04:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T04:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Puyi Wang",
+     "Jihai Zhang",
+     "Guanjie Chen"
+    ]
    }
   },
   {
@@ -3524,9 +3768,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2443,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2418,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
@@ -3534,9 +3778,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3085,
-   "runs": 4,
-   "items_run": 45
+   "elapsed_ms": 3439,
+   "runs": 5,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3544,9 +3788,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2033,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2038,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3554,9 +3798,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1568,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1858,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3564,9 +3808,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6892,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 6553,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3574,9 +3818,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1020,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1019,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3584,9 +3828,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1360,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1375,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "retaildive",
@@ -3594,9 +3838,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1033,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3604,30 +3848,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1015,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1014,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 116,
+  "items": 123,
   "by_topic": {
-   "tooling": 24,
-   "research": 15,
-   "fashion": 12,
+   "tooling": 25,
+   "research": 18,
+   "fashion": 13,
    "retail": 11,
-   "ai-video": 8,
+   "ai-video": 10,
    "beauty": 4
   },
   "by_kind": {
-   "news": 67,
-   "paper": 26,
-   "repo": 23
+   "news": 68,
+   "paper": 31,
+   "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 105,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-29T03:07:09+00:00",
+ "updated_at": "2026-12-29T04:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
