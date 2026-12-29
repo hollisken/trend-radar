@@ -2116,6 +2116,39 @@
    ]
   },
   {
+   "id": "db7c7ca0e6e51b52",
+   "title": "yebo0216best/DySink",
+   "url": "https://github.com/yebo0216best/DySink",
+   "publisher": "yebo0216best",
+   "kind": "repo",
+   "published_at": "2026-12-23T16:34:51+00:00",
+   "summary": "Implementation of DySink: Dynamic Frame Sinks for Autoregressive Long Video Generation",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-29T01:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T01:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "4a015eadabbd997e",
    "title": "Bed Bath & Beyond parent company names CFO",
    "url": "https://www.retaildive.com/news/bed-bath-beyond-neighborhood-intelligence-names-cfo/886713",
@@ -2293,6 +2326,39 @@
      "Mingxin Yang",
      "Zebin He"
     ]
+   }
+  },
+  {
+   "id": "e2a0d5ed45772ece",
+   "title": "sam-live29/CineGen-Pro-Studio",
+   "url": "https://github.com/sam-live29/CineGen-Pro-Studio",
+   "publisher": "sam-live29",
+   "kind": "repo",
+   "published_at": "2026-12-23T11:59:40+00:00",
+   "summary": "A clean, unbranded, zero-setup video generation ground built for prompt-driven video production inside Google AI Studio. Shipped empty—with no sample videos, no bloated UI, and a full library of built-in skills, styles, transitions, color grades, audio beds, SFX presets, and MP4…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-29T01:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T01:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 3,
+    "language": "TypeScript",
+    "topics": []
    }
   },
   {
@@ -3384,18 +3450,18 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2068,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 16808,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3761,
-   "runs": 1,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17040,
+   "runs": 2,
    "items_run": 15
   },
   {
@@ -3404,9 +3470,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2057,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2039,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_tryon",
@@ -3414,9 +3480,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1464,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1479,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_video",
@@ -3424,9 +3490,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7072,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 6957,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "glossy",
@@ -3434,9 +3500,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1019,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1022,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "hypebeast",
@@ -3444,9 +3510,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1382,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1933,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "retaildive",
@@ -3454,9 +3520,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1044,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1042,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "wwd",
@@ -3464,15 +3530,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1013,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1014,
+   "runs": 2,
+   "items_run": 20
   }
  ],
  "stats": {
-  "items": 112,
+  "items": 114,
   "by_topic": {
-   "tooling": 21,
+   "tooling": 23,
    "research": 14,
    "fashion": 12,
    "retail": 11,
@@ -3482,12 +3548,12 @@
   "by_kind": {
    "news": 67,
    "paper": 25,
-   "repo": 20
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 0,
+  "duplicates_in_run": 95,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-29T00:07:09+00:00",
+ "updated_at": "2026-12-29T01:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
