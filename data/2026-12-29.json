@@ -3,6 +3,29 @@
  "date": "2026-12-29",
  "items": [
   {
+   "id": "2ee4f595d3f1427d",
+   "title": "SZA Takes “Low” to the Drag Strip Four Years After ‘SOS’",
+   "url": "https://hypebeast.com/2026/12/sza-low-travis-scott-sos-gibson-hazard-music-video",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-29T22:12:51+00:00",
+   "summary": "Summary SZA has released a video for “Low,” her 2022 track featuring Travis ScottDirector Gibson Hazard puts the singer behind the wheel of a sports car with an SOS license plate Four years after SZA released SOS, the album title has found its way onto a license plate. It…",
+   "topics": [],
+   "retrieved_at": "2026-12-29T23:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T23:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "5d5d0b8630e96eaa",
    "title": "Pharrell Williams’ Billionaire Boys Club to Close Its Two U.S. Standalone Flagships in January",
    "url": "https://wwd.com/footwear-news/shoe-industry-news/pharrell-williams-billionaire-boys-club-store-closures-1239514726",
@@ -5851,9 +5874,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2043,
-   "runs": 23,
-   "items_run": 210
+   "elapsed_ms": 2369,
+   "runs": 24,
+   "items_run": 220
   },
   {
    "id": "arxiv_video",
@@ -5861,9 +5884,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3485,
-   "runs": 23,
-   "items_run": 315
+   "elapsed_ms": 3588,
+   "runs": 24,
+   "items_run": 330
   },
   {
    "id": "footwearnews",
@@ -5871,29 +5894,29 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2034,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 2029,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 1010,
-   "runs": 23,
-   "items_run": 190
+   "error": "",
+   "elapsed_ms": 1493,
+   "runs": 24,
+   "items_run": 200
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 7002,
-   "runs": 23,
-   "items_run": 190
+   "error": "",
+   "elapsed_ms": 6970,
+   "runs": 24,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -5901,9 +5924,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1019,
-   "runs": 23,
-   "items_run": 460
+   "elapsed_ms": 1017,
+   "runs": 24,
+   "items_run": 480
   },
   {
    "id": "hypebeast",
@@ -5911,9 +5934,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1412,
-   "runs": 23,
-   "items_run": 460
+   "elapsed_ms": 1376,
+   "runs": 24,
+   "items_run": 480
   },
   {
    "id": "retaildive",
@@ -5921,9 +5944,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1032,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 1037,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "wwd",
@@ -5932,12 +5955,12 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1013,
-   "runs": 23,
-   "items_run": 230
+   "runs": 24,
+   "items_run": 240
   }
  ],
  "stats": {
-  "items": 196,
+  "items": 197,
   "by_topic": {
    "tooling": 30,
    "fashion": 26,
@@ -5947,14 +5970,14 @@
    "beauty": 9
   },
   "by_kind": {
-   "news": 125,
+   "news": 126,
    "paper": 42,
    "repo": 29
   },
   "rules_version": "1",
-  "duplicates_in_run": 92,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-29T22:07:09+00:00",
+ "updated_at": "2026-12-29T23:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
