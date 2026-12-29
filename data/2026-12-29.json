@@ -3,6 +3,29 @@
  "date": "2026-12-29",
  "items": [
   {
+   "id": "4e0362845db7d977",
+   "title": "Golden State Warriors Land Anthony Davis in Blockbuster Trade Sending Draymond Green to Washington Wizards",
+   "url": "https://hypebeast.com/2026/12/nba-golden-state-warriors-land-anthony-davis-blockbuster-trade-sending-draymond-green-to-washington-wizards",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-29T19:07:14+00:00",
+   "summary": "Summary The Washington Wizards are trading 10-time NBA All-Star Anthony Davis to the Golden State Warriors for Draymond Green, Kristaps Porzingis, Moses Moody, and an unprotected 2032 first-round pickAggregating Green's $27.6 million USD expiring contract with Porzingis' $20…",
+   "topics": [],
+   "retrieved_at": "2026-12-29T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T20:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "9efabd93b698382a",
    "title": "One of Michael Jordan’s Most Important Sneakers Is Getting a Major Update With Snakeskin",
    "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-12-retro-heritage-reimagined-release-date-ja7878-001-1239515185",
@@ -1767,6 +1790,39 @@
      "sdk",
      "typescript"
     ]
+   }
+  },
+  {
+   "id": "5c717073018a950e",
+   "title": "zerise-in/zerise-website",
+   "url": "https://github.com/zerise-in/zerise-website",
+   "publisher": "zerise-in",
+   "kind": "repo",
+   "published_at": "2026-12-28T19:57:30+00:00",
+   "summary": "ZÉRISE (zerise.in) — Editorial Fashion Curation, Direct Reselling & AI Virtual Try-On",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-29T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T20:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "TypeScript",
+    "topics": []
    }
   },
   {
@@ -5661,9 +5717,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2052,
-   "runs": 20,
-   "items_run": 180
+   "elapsed_ms": 2520,
+   "runs": 21,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -5671,9 +5727,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3481,
-   "runs": 20,
-   "items_run": 270
+   "elapsed_ms": 3387,
+   "runs": 21,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -5681,28 +5737,28 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2034,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 2037,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 1015,
-   "runs": 20,
-   "items_run": 170
+   "error": "",
+   "elapsed_ms": 1482,
+   "runs": 21,
+   "items_run": 180
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 7452,
-   "runs": 20,
+   "error": "http_403",
+   "elapsed_ms": 6538,
+   "runs": 21,
    "items_run": 180
   },
   {
@@ -5711,9 +5767,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1017,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1028,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -5721,9 +5777,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1372,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1388,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "retaildive",
@@ -5732,8 +5788,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1048,
-   "runs": 20,
-   "items_run": 200
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -5741,15 +5797,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1013,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1027,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 189,
+  "items": 191,
   "by_topic": {
-   "tooling": 29,
+   "tooling": 30,
    "fashion": 26,
    "research": 23,
    "ai-video": 16,
@@ -5757,14 +5813,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 119,
+   "news": 120,
    "paper": 42,
-   "repo": 28
+   "repo": 29
   },
   "rules_version": "1",
-  "duplicates_in_run": 99,
+  "duplicates_in_run": 100,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-29T19:07:09+00:00",
+ "updated_at": "2026-12-29T20:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
