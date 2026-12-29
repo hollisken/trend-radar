@@ -1222,6 +1222,45 @@
    }
   },
   {
+   "id": "d6e4d076d9928592",
+   "title": "blank-generation/AIFilterCam",
+   "url": "https://github.com/blank-generation/AIFilterCam",
+   "publisher": "blank-generation",
+   "kind": "repo",
+   "published_at": "2026-12-27T03:45:46+00:00",
+   "summary": "A live, prompt-driven AI video filter for VJs, combining local SD-Turbo inference, optical flow and real-time video processing. Built with C++, openFrameworks, Core ML and Syphon for Apple Silicon Macs.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-29T02:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T02:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "C++",
+    "topics": [
+     "apple-silicon",
+     "coreml",
+     "creative-coding",
+     "live-visuals",
+     "macos"
+    ]
+   }
+  },
+  {
    "id": "ce3b70c0328ae79d",
    "title": "sdil87/ally-fg",
    "url": "https://github.com/sdil87/ally-fg",
@@ -1533,6 +1572,41 @@
      "diffusion",
      "gpu",
      "inference"
+    ]
+   }
+  },
+  {
+   "id": "b18ad6f1b17dc69f",
+   "title": "StyleSlot: Temporal Slot Separation and Scheduled Anti-CFG Distillation for Style Transfer",
+   "url": "http://arxiv.org/abs/2612.41771v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-25T05:03:22+00:00",
+   "summary": "Minimax H3 is a 33B-parameter video generation model that can also synthesize still images through lightweight, training-free modifications, distinct from the dedicated Minimax H3-Image release. However, unmodified H3 video models fail to conduct content-preserving style…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-29T02:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-29T02:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Enzo Vega",
+     "Rafael Carlos",
+     "Diego Espadero"
     ]
    }
   },
@@ -3450,19 +3524,19 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 16808,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2044,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17040,
-   "runs": 2,
-   "items_run": 15
+   "error": "",
+   "elapsed_ms": 3839,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3470,9 +3544,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2039,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2034,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3480,9 +3554,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1479,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1562,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3490,9 +3564,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6957,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6812,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3500,9 +3574,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1022,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1021,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3510,9 +3584,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1933,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1889,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "retaildive",
@@ -3520,9 +3594,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1039,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3530,16 +3604,16 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1016,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 114,
+  "items": 116,
   "by_topic": {
-   "tooling": 23,
-   "research": 14,
+   "tooling": 24,
+   "research": 15,
    "fashion": 12,
    "retail": 11,
    "ai-video": 8,
@@ -3547,13 +3621,13 @@
   },
   "by_kind": {
    "news": 67,
-   "paper": 25,
-   "repo": 22
+   "paper": 26,
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 95,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-29T01:07:09+00:00",
+ "updated_at": "2026-12-29T02:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
