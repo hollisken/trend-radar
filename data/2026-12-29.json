@@ -3,6 +3,105 @@
  "date": "2026-12-29",
  "items": [
   {
+   "id": "5d5d0b8630e96eaa",
+   "title": "Pharrell Williams’ Billionaire Boys Club to Close Its Two U.S. Standalone Flagships in January",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/pharrell-williams-billionaire-boys-club-store-closures-1239514726",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-29T20:48:28+00:00",
+   "summary": "The streetwear brand will close its Miami store on Jan. 3 and its NYC door on Jan. 10.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T21:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T21:07:10+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T21:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4f48344525298758",
+   "title": "Rita Ora Gleams in Glossy Winter Ensemble at Dick Clark’s New Year’s Rockin’ Eve Press Conference",
+   "url": "https://wwd.com/pop-culture/celebrity-news/rita-ora-glossy-winter-ensemble-times-square-nye-press-1239515408",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T20:35:03+00:00",
+   "summary": "Ora appeared in a vibrant red Kulakovsky coat and sleek black boots.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T21:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T21:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "157ca41fb4e638cc",
+   "title": "The 11 Best Activewear Brands of 2026",
+   "url": "https://wwd.com/shop/shop-fashion/best-activewear-brands-to-shop-online-this-year-1238989501",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T20:27:31+00:00",
+   "summary": "These sartorial winners have mastered the balance between performance and lifestyle. Here's what to snag from their online shelves.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T21:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T21:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3f74e62c02b793f4",
+   "title": "The Shoe Styles Inde Navarrette Wore As She Became an Overnight Sensation After ‘Obsession’",
+   "url": "https://wwd.com/footwear-news/shoe-trends/inde-navarrette-obsession-golden-globes-shoe-styles-1239515270",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T19:30:44+00:00",
+   "summary": "See the first-ever Golden Globe nominee's shoe evolution.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T21:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T21:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "4e0362845db7d977",
    "title": "Golden State Warriors Land Anthony Davis in Blockbuster Trade Sending Draymond Green to Washington Wizards",
    "url": "https://hypebeast.com/2026/12/nba-golden-state-warriors-land-anthony-davis-blockbuster-trade-sending-draymond-green-to-washington-wizards",
@@ -127,6 +226,41 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-29T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bfb9016a60ffa2be",
+   "title": "James Harden’s Adidas Sneaker Gets a Pan-African Makeup Through a Paris Creative Studio Collab",
+   "url": "https://wwd.com/footwear-news/sneaker-news/jah-jah-adidas-harden-vol-11-release-date-lb9018-1239514896",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-29T17:57:04+00:00",
+   "summary": "Jah Jah is collaborating with Adidas for the third time in less than a year.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-29T21:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T21:07:10+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T21:07:10+00:00"
     }
    ]
   },
@@ -5717,9 +5851,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2520,
-   "runs": 21,
-   "items_run": 190
+   "elapsed_ms": 2609,
+   "runs": 22,
+   "items_run": 200
   },
   {
    "id": "arxiv_video",
@@ -5727,9 +5861,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3387,
-   "runs": 21,
-   "items_run": 285
+   "elapsed_ms": 3299,
+   "runs": 22,
+   "items_run": 300
   },
   {
    "id": "footwearnews",
@@ -5737,9 +5871,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2037,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2032,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -5747,19 +5881,19 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1482,
-   "runs": 21,
-   "items_run": 180
+   "elapsed_ms": 1589,
+   "runs": 22,
+   "items_run": 190
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 6538,
-   "runs": 21,
-   "items_run": 180
+   "error": "",
+   "elapsed_ms": 6860,
+   "runs": 22,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -5767,9 +5901,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1028,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1029,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -5777,9 +5911,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1388,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1364,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "retaildive",
@@ -5787,9 +5921,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1048,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1047,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -5797,30 +5931,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1027,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1020,
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 191,
+  "items": 196,
   "by_topic": {
    "tooling": 30,
    "fashion": 26,
    "research": 23,
    "ai-video": 16,
    "retail": 14,
-   "beauty": 8
+   "beauty": 9
   },
   "by_kind": {
-   "news": 120,
+   "news": 125,
    "paper": 42,
    "repo": 29
   },
   "rules_version": "1",
-  "duplicates_in_run": 100,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-29T20:07:09+00:00",
+ "updated_at": "2026-12-29T21:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
