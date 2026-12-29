@@ -3,6 +3,250 @@
  "date": "2026-12-29",
  "items": [
   {
+   "id": "bcc2874ac37c1424",
+   "title": "Beauty Blitz Parent, GBI Holdings, Raises $15 Million as Live-Selling Business Soars on WhatNot",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/beauty-blitz-live-sales-investment-tiktok-whatnot-gbi-1239509225",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T05:01:00+00:00",
+   "summary": "The growth investment was made by KarpReilly, the Connecticut-based private equity firm that was previously an early investor in BoxyCharm.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-29T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6dfcebc081b3dfa0",
+   "title": "Louis Vuitton Goes Deep With Epi Collection",
+   "url": "https://wwd.com/accessories-news/leather-goods/louis-vuitton-epi-collection-leather-2027-1239503240",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T05:01:00+00:00",
+   "summary": "The French luxury giant will dedicate windows worldwide to a new, more supple iteration of the grained leather — along with a series of pop-up animations.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-29T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T05:07:10+00:00"
+    }
+   ],
+   "title_zh": "路易威登深耕 Epi 系列"
+  },
+  {
+   "id": "19726444331aa8f4",
+   "title": "Meet the Super-Sellers Driving TikTok Shop’s Creator Economy",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/top-tiktok-shop-affiliate-creators-beauty-fashion-1239511046",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T05:01:00+00:00",
+   "summary": "As social commerce continues to grow Stateside, an increasingly powerful cohort of TikTok Shop affiliates has one objective: sell.",
+   "topics": [],
+   "retrieved_at": "2026-12-29T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f0df723090d177fe",
+   "title": "EXCLUSIVE: Drake’s Better World Fragrance House Partners with Candlelight Concerts",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/drake-better-world-fragrance-partnership-1239508971",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T05:00:00+00:00",
+   "summary": "Launched in 2021, the scent label will come to life in a limited concert series run, reimainging a slate of the artist's hit songs.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-29T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eab84a410fa3e990",
+   "title": "How mini beauty became big business",
+   "url": "https://www.glossy.co/beauty/how-mini-beauty-became-big-business",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-29T05:00:00+00:00",
+   "summary": "Sample sizes and gifts with purchase have been a mainstay in beauty for decades, with complimentary blister packs of eye creams or tester vials of fragrances tossed into shopping bags as a customer acquisition tool. But with consumers increasingly taking a collector mindset to…",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.83
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-29T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T05:07:10+00:00"
+    }
+   ],
+   "title_zh": "迷你美妆如何成为大生意"
+  },
+  {
+   "id": "b7138a8804aa5d5a",
+   "title": "The 6 biggest fashion and luxury controversies of 2026",
+   "url": "https://www.glossy.co/fashion/biggest-fashion-luxury-controversies-2026",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-29T05:00:00+00:00",
+   "summary": "From Shein’s acquisition of Everlane and a $300 million fashion-tech fraud to renewed scrutiny of luxury craftsmanship, the fashion industry faced questions over its business practices in 2026.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-29T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T05:07:10+00:00"
+    }
+   ],
+   "title_zh": "2026年6大时尚与奢侈品界最大争议事件"
+  },
+  {
+   "id": "4d1c232f9ab749ea",
+   "title": "Beauty’s Got Milk: The Most Recent Lactose-Inspired Launches by Haus Labs, E.l.f. Skin and More",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/most-recent-milky-beauty-launches-1239500773",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-29T05:00:00+00:00",
+   "summary": "After the “OG” milky boom of 2025, brands are back on the beverage, incorporating its texture and tone into their latest launches.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-29T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "312f05c7b34013e2",
+   "title": "How Uniqlo grew its North American business by 35% in 2026",
+   "url": "https://www.glossy.co/fashion/how-uniqlo-grew-its-north-american-business-by-35-in-2026",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-29T05:00:00+00:00",
+   "summary": "Uniqlo, the Japanese purveyor of affordable, high-quality apparel, has become a household name for many in the U.S. Budget-conscious millennials have found its price-to-value ratio appealing, and for many consumers, its Heattech clothing in winter and classic T-shirts in summer…",
+   "topics": [],
+   "retrieved_at": "2026-12-29T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T05:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d4e87d0805ac4be4",
+   "title": "Michael Schumacher’s One-of-One 1994 Bugatti EB110 Super Sport Is Headed to Auction in Paris",
+   "url": "https://hypebeast.com/2026/12/michael-schumacher-bugatti-eb110-super-sport-auction-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-29T04:33:16+00:00",
+   "summary": "Summary Michael Schumacher’s 1994 Bugatti EB110 Super Sport heads to RM Sotheby’s on February 3, 2027.One-of-one yellow quad-turbo V12 build mixes 602-hp Super Sport power with luxury GT seats.Restored after 2021 flood damage, the odometer shows only 6,047 km. Before modern…",
+   "topics": [],
+   "retrieved_at": "2026-12-29T05:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-29T05:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "cea1168561cc106a",
    "title": "The Keith Haring Pop Shop x Albino & Preto Capsule Puts Pop Art in a Chokehold",
    "url": "https://hypebeast.com/2026/12/keith-haring-pop-shop-albino-preto-collaboration-collection-release-info",
@@ -3768,9 +4012,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2418,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2043,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -3778,9 +4022,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3439,
-   "runs": 5,
-   "items_run": 60
+   "elapsed_ms": 3488,
+   "runs": 6,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3788,9 +4032,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2038,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2036,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3798,9 +4042,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1858,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1476,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3808,9 +4052,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6553,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 7044,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3819,8 +4063,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1019,
-   "runs": 5,
-   "items_run": 100
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3828,9 +4072,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1375,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1370,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "retaildive",
@@ -3838,9 +4082,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1033,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1032,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3849,22 +4093,22 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1014,
-   "runs": 5,
-   "items_run": 50
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 123,
+  "items": 132,
   "by_topic": {
    "tooling": 25,
    "research": 18,
-   "fashion": 13,
+   "fashion": 15,
    "retail": 11,
    "ai-video": 10,
-   "beauty": 4
+   "beauty": 8
   },
   "by_kind": {
-   "news": 68,
+   "news": 77,
    "paper": 31,
    "repo": 24
   },
@@ -3872,6 +4116,6 @@
   "duplicates_in_run": 105,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-29T04:07:10+00:00",
+ "updated_at": "2026-12-29T05:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
