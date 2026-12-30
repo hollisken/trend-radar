@@ -3,6 +3,43 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "540c742d3bd4767a",
+   "title": "DXL calls off merger with plus-apparel conglomerate FullBeauty",
+   "url": "https://www.retaildive.com/news/dxl-calls-off-merger-with-plus-apparel-conglomerate-fullbeauty/886809",
+   "publisher": "Retail Dive",
+   "kind": "news",
+   "published_at": "2026-12-30T22:14:00+00:00",
+   "summary": "A year ago, the retailers hoped their combination would be a boon as GLP-1 drugs disrupted the market, but by mid-2026 DXL had second thoughts.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    },
+    {
+     "name": "fashion",
+     "score": 0.5
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-30T23:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "retaildive",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T23:07:09+00:00"
+    }
+   ],
+   "title_zh": "DXL取消与大码服装集团FullBeauty的合并计划"
+  },
+  {
    "id": "9ed2a3cf2596d489",
    "title": "Carbitex Forms Customization Division",
    "url": "https://wwd.com/footwear-news/shoe-industry-news/flexible-carbon-fiber-insole-customization-division-1239516443",
@@ -5599,9 +5636,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2755,
-   "runs": 23,
-   "items_run": 180
+   "elapsed_ms": 2053,
+   "runs": 24,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -5609,9 +5646,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3074,
-   "runs": 23,
-   "items_run": 270
+   "elapsed_ms": 3475,
+   "runs": 24,
+   "items_run": 285
   },
   {
    "id": "footwearnews",
@@ -5619,9 +5656,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2043,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 2042,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "github_tryon",
@@ -5629,9 +5666,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1493,
-   "runs": 23,
-   "items_run": 210
+   "elapsed_ms": 1457,
+   "runs": 24,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -5639,9 +5676,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6955,
-   "runs": 23,
-   "items_run": 210
+   "elapsed_ms": 6968,
+   "runs": 24,
+   "items_run": 220
   },
   {
    "id": "glossy",
@@ -5649,9 +5686,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1020,
-   "runs": 23,
-   "items_run": 460
+   "elapsed_ms": 1019,
+   "runs": 24,
+   "items_run": 480
   },
   {
    "id": "hypebeast",
@@ -5659,9 +5696,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1520,
-   "runs": 23,
-   "items_run": 456
+   "elapsed_ms": 1940,
+   "runs": 24,
+   "items_run": 475
   },
   {
    "id": "retaildive",
@@ -5669,9 +5706,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 1033,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "wwd",
@@ -5679,23 +5716,23 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1015,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 1014,
+   "runs": 24,
+   "items_run": 240
   }
  ],
  "stats": {
-  "items": 188,
+  "items": 189,
   "by_topic": {
    "fashion": 27,
    "tooling": 26,
    "research": 21,
    "retail": 19,
    "ai-video": 16,
-   "beauty": 7
+   "beauty": 8
   },
   "by_kind": {
-   "news": 123,
+   "news": 124,
    "paper": 40,
    "repo": 25
   },
@@ -5703,6 +5740,6 @@
   "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-30T22:07:10+00:00",
+ "updated_at": "2026-12-30T23:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
