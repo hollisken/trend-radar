@@ -3,6 +3,62 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "6613536e0b5a7257",
+   "title": "Frankyht06/retinex-cloth-redye",
+   "url": "https://github.com/Frankyht06/retinex-cloth-redye",
+   "publisher": "Frankyht06",
+   "kind": "repo",
+   "published_at": "2026-12-30T03:39:48+00:00",
+   "summary": "Open-source 2.5D virtual try-on & multi-piece outfit color studio. Test eyewear, earrings & exact #HEX fabric dyes on your real unaltered face (ΔE = 0.00) at 60fps in browser Canvas 2D, export 3:4 editorial lookbook cards, or render 3D lighting via BYOK.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-30T04:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-30T04:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "JavaScript",
+    "topics": []
+   }
+  },
+  {
+   "id": "3c79abed759f0b42",
+   "title": "OLDPARK Turns Kith Deadstock Into One-of-One Flight Jackets",
+   "url": "https://hypebeast.com/2026/12/kith-oldpark-patchwork-flight-jacket-japan-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-30T03:09:59+00:00",
+   "summary": "Kith Japan has enlisted OLDPARK to turn deadstock from its archive into patchwork flight jackets for the new year. No two are alike.On one olive jacket, a cropped globe graphic sits beside the zipper and a Kith logo wraps around the sleeve. Another pairs cream and yellow panels…",
+   "topics": [],
+   "retrieved_at": "2026-12-30T04:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T04:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "c4beac1a7a9d75be",
    "title": "Kering CEO’s “Milk Like Cows” Remark Puts Luxury’s VIP Strategy Under Scrutiny",
    "url": "https://hypebeast.com/2026/12/kering-ceo-luca-de-meo-gucci-vip-clients-milk-like-cows-video",
@@ -3722,9 +3778,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2393,
-   "runs": 4,
-   "items_run": 20
+   "elapsed_ms": 2065,
+   "runs": 5,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3732,9 +3788,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3531,
-   "runs": 4,
-   "items_run": 30
+   "elapsed_ms": 3468,
+   "runs": 5,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3742,9 +3798,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2034,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2038,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3752,9 +3808,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1412,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1440,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3762,9 +3818,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7027,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 6980,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3773,8 +3829,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1018,
-   "runs": 4,
-   "items_run": 80
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3782,9 +3838,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1212,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1225,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "retaildive",
@@ -3792,9 +3848,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1036,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3803,14 +3859,14 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1013,
-   "runs": 4,
-   "items_run": 40
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 121,
+  "items": 123,
   "by_topic": {
-   "tooling": 21,
+   "tooling": 22,
    "research": 17,
    "fashion": 16,
    "ai-video": 14,
@@ -3818,14 +3874,14 @@
    "beauty": 5
   },
   "by_kind": {
-   "news": 67,
+   "news": 68,
    "paper": 34,
-   "repo": 20
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 103,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-30T03:07:09+00:00",
+ "updated_at": "2026-12-30T04:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
