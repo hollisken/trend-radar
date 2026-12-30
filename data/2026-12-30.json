@@ -3,6 +3,89 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "2639232c077397f7",
+   "title": "Rita Ora Does Dalmatian Print in New York City Ahead of ‘Dick Clark’s New Year’s Rockin’ Eve’ Hosting Stint",
+   "url": "https://wwd.com/pop-culture/celebrity-news/rita-ora-tom-ford-coat-new-years-eve-prep-new-york-city-1239516220",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T18:44:09+00:00",
+   "summary": "The singer and actress bundled up in a look from Tom Ford's fall 2026 ready-to-wear collection.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9dd6498c5ce7bcf5",
+   "title": "Will Outdoor Consolidation Continue in 2027?",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/peter-mcgoldrick-consolidation-outdoor-retail-footwear-1239514718",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-30T18:39:59+00:00",
+   "summary": "Stifel's Peter McGoldrick said further activity in outdoor retail is likely, and that could be a benefit to footwear brands.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T19:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T19:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e9664fe1fc3cb33f",
+   "title": "Michael Jordan’s Air Jordan 5 Is Starting Off the New Year With a New Paris Saint-Germain Collaboration",
+   "url": "https://wwd.com/footwear-news/sneaker-news/paris-saint-germain-air-jordan-5-retro-off-white-release-date-ju4907-100-1239516274",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-30T18:16:57+00:00",
+   "summary": "The partnership's staple sneaker gets a new look for 2027.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T19:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T19:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T19:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "843f4ebf77752c8a",
    "title": "From Crystal-Encrusted Heels to Metallic Pumps, These Are the Shoes to Wear to Ring in 2027",
    "url": "https://wwd.com/shop/shop-shoes/new-years-eve-party-shoe-trends-heels-buy-online-1239502121",
@@ -5322,9 +5405,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2403,
-   "runs": 19,
-   "items_run": 140
+   "elapsed_ms": 2077,
+   "runs": 20,
+   "items_run": 150
   },
   {
    "id": "arxiv_video",
@@ -5332,9 +5415,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3466,
-   "runs": 19,
-   "items_run": 210
+   "elapsed_ms": 3470,
+   "runs": 20,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -5342,9 +5425,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2036,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2035,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -5352,9 +5435,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1457,
-   "runs": 19,
-   "items_run": 170
+   "elapsed_ms": 1545,
+   "runs": 20,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -5362,9 +5445,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7011,
-   "runs": 19,
-   "items_run": 170
+   "elapsed_ms": 6942,
+   "runs": 20,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -5372,9 +5455,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1020,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1031,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -5382,9 +5465,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1531,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1382,
+   "runs": 20,
+   "items_run": 399
   },
   {
    "id": "retaildive",
@@ -5392,9 +5475,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1046,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -5403,12 +5486,12 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1014,
-   "runs": 19,
-   "items_run": 190
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 178,
+  "items": 181,
   "by_topic": {
    "fashion": 27,
    "tooling": 24,
@@ -5418,14 +5501,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 115,
+   "news": 118,
    "paper": 40,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-30T18:07:09+00:00",
+ "updated_at": "2026-12-30T19:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
