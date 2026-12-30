@@ -3,6 +3,85 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "29a6da33fbf3558d",
+   "title": "Nine Fashion Coffee Table Books to Delve Into During the Holiday Break",
+   "url": "https://wwd.com/fashion-news/fashion-features/nine-fashion-coffee-table-books-delve-holiday-break-2026-1239509820",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T16:00:51+00:00",
+   "summary": "From Miuccia Prada’s subversive chic to Petra Collins’ fictional pop stars, here are nine fashion books to devour this holiday season.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-30T16:07:19+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T16:07:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c59bab00ad013a1d",
+   "title": "Year In Review: What Changed in Fashion’s Sustainability Rules in 2026",
+   "url": "https://wwd.com/sourcing-journal/industry-news/fashion-sustainability-regulations-2026-year-in-review-1239510653",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T16:00:00+00:00",
+   "summary": "The EU narrowed corporate reporting requirements and restricted inventory destruction as California advanced its textile recovery law.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-30T16:07:19+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T16:07:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "13f4330a3298f811",
+   "title": "US Airstrike on Cuba Leaves Container Shipping Unmoved, for Now",
+   "url": "https://wwd.com/sourcing-journal/logistics/us-airstrike-cuba-strike-container-shipping-lng-tankers-red-sea-hormuz-1239515653",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T16:00:00+00:00",
+   "summary": "The strike has not closed a trade lane, but it has given ocean carriers, LNG tankers and shippers a new reason to price security into Caribbean rotations.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T16:07:19+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T16:07:19+00:00"
+    }
+   ]
+  },
+  {
    "id": "af286c9f0d12f43f",
    "title": "Gene Yoon, Founder and Honorary Chairman of Misto Holdings Corp., Dies at 81",
    "url": "https://wwd.com/business-news/business-features/gene-yoon-founder-honorary-chairman-of-misto-holdings-corp-dies-82-1239515692",
@@ -4978,9 +5057,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2068,
-   "runs": 16,
-   "items_run": 110
+   "elapsed_ms": 2449,
+   "runs": 17,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
@@ -4988,9 +5067,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3778,
-   "runs": 16,
-   "items_run": 165
+   "elapsed_ms": 3726,
+   "runs": 17,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -4998,9 +5077,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2030,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2224,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -5008,9 +5087,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1453,
-   "runs": 16,
-   "items_run": 140
+   "elapsed_ms": 1462,
+   "runs": 17,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -5018,9 +5097,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6989,
-   "runs": 16,
-   "items_run": 140
+   "elapsed_ms": 7102,
+   "runs": 17,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -5028,9 +5107,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1022,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1018,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -5038,9 +5117,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1403,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1238,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "retaildive",
@@ -5048,9 +5127,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1031,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1039,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -5058,15 +5137,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1015,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1019,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 165,
+  "items": 168,
   "by_topic": {
-   "fashion": 24,
+   "fashion": 26,
    "tooling": 24,
    "research": 21,
    "retail": 18,
@@ -5074,14 +5153,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 102,
+   "news": 105,
    "paper": 40,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-30T15:07:09+00:00",
+ "updated_at": "2026-12-30T16:07:19+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
