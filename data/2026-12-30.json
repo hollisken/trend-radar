@@ -3,6 +3,94 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "fa7ec2180e27d4bc",
+   "title": "Home Design Embraces Warmth, Hobbies and Maximalism in 2027",
+   "url": "https://wwd.com/sourcing-journal/industry-news/trendalytics-home-2027-trends-animal-prints-maximalism-1239514504",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T14:00:00+00:00",
+   "summary": "Consumers are shifting away from sterile, showroom-ready minimalism.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T14:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T14:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "09394816414f0d40",
+   "title": "How Top Shoe Brands Were Impacted by Bankrupt Retailers in 2026",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/retail-unsecured-creditors-bankruptcies-saks-harvey-nichols-1239511764",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-30T14:00:00+00:00",
+   "summary": "The bankruptcies of Saks Global and Harvey Nichols made big waves in the luxury industry.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-30T14:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T14:07:11+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T14:07:11+00:00"
+    }
+   ],
+   "title_zh": "2026年，破产零售商如何影响头部鞋品牌"
+  },
+  {
+   "id": "eb0556b34d635074",
+   "title": "8 Drops You Don't Want to Miss This Week",
+   "url": "https://hypebeast.com/2026/12/best-drops-december-week-5-neighborhood-carhartt-wip-nonnative",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-30T13:30:53+00:00",
+   "summary": "With another week upon us, we have yet another installment of our product drops series.This week’s lineup is all about Japan’s New Year first-sale rush, with every release below landing on January 2. NEIGHBORHOOD kicks things off with NANGA and SUBU on a spiderweb-quilted down…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-30T14:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T14:07:11+00:00"
+    }
+   ],
+   "title_zh": "本周不容错过的8款新品发布"
+  },
+  {
    "id": "6df54a4a63fd302f",
    "title": "Drop in India’s Effective Tariff Rate Could Provide a Boost to Textiles and Apparel",
    "url": "https://wwd.com/sourcing-journal/trade/india-effective-tariff-rate-textiles-apparel-trade-agreement-exports-1239515609",
@@ -4750,21 +4838,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2419,
-   "runs": 14,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17076,
+   "runs": 15,
    "items_run": 100
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3373,
-   "runs": 14,
+   "error": "http_429",
+   "elapsed_ms": 2194,
+   "runs": 15,
    "items_run": 150
   },
   {
@@ -4773,9 +4861,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2035,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2045,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -4784,8 +4872,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1536,
-   "runs": 14,
-   "items_run": 120
+   "runs": 15,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -4793,9 +4881,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6902,
-   "runs": 14,
-   "items_run": 120
+   "elapsed_ms": 6949,
+   "runs": 15,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -4803,9 +4891,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1027,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1057,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -4813,9 +4901,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1379,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1382,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "retaildive",
@@ -4823,9 +4911,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1033,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1072,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -4833,30 +4921,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1013,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1022,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 157,
+  "items": 160,
   "by_topic": {
    "tooling": 24,
-   "fashion": 22,
+   "fashion": 23,
    "research": 21,
    "ai-video": 16,
-   "retail": 15,
+   "retail": 16,
    "beauty": 7
   },
   "by_kind": {
-   "news": 94,
+   "news": 97,
    "paper": 40,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 85,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-30T13:07:09+00:00",
+ "updated_at": "2026-12-30T14:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
