@@ -3,6 +3,52 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "9af2bef1e48ecdd8",
+   "title": "Sidney Kimmel, Founder, Chairman and CEO of Jones New York, Dies at 98",
+   "url": "https://wwd.com/business-news/markets/sidney-kimmel-founder-chairman-ceo-of-jones-new-york-dies-98-1236242300",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T20:12:00+00:00",
+   "summary": "Kimmel went on to have a second career in film production, founding and chairing Sidney Kimmel Entertainment",
+   "topics": [],
+   "retrieved_at": "2026-12-30T21:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T21:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6b0ee4c87ca1f7e9",
+   "title": "Ronda Rousey Looks Cozy in Ribbed Mauve Sweater Dress at Ironcrew Season 3 Premiere in Los Angeles",
+   "url": "https://wwd.com/pop-culture/celebrity-news/ronda-rousey-ribbed-sweater-dress-ironcrew-los-angeles-1239516509",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T20:11:39+00:00",
+   "summary": "The Olympic athlete wore a knit ribbed sweater with a comfy pair of sneaker boots.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T21:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T21:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "0c080fee6978b073",
    "title": "Kelly Rowland Showcases the Snakeskin Shoe Trend at Lakers Game With Prada Platforms",
    "url": "https://wwd.com/footwear-news/shoe-trends/kelly-rowland-snakeskin-prada-heels-lakers-game-1239516209",
@@ -4454,6 +4500,45 @@
    }
   },
   {
+   "id": "fdc2a0e22884757f",
+   "title": "delyan-boychev/framaleon",
+   "url": "https://github.com/delyan-boychev/framaleon",
+   "publisher": "delyan-boychev",
+   "kind": "repo",
+   "published_at": "2026-12-24T10:35:31+00:00",
+   "summary": "Real-time frame generation for consoles and gameplay videos",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-30T21:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-30T21:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "C++",
+    "topics": [
+     "capture-card",
+     "frame-generation",
+     "frame-interpolation",
+     "linux",
+     "macos"
+    ]
+   }
+  },
+  {
    "id": "f3022a4a3f82430a",
    "title": "hidirbek/virtual-try-on",
    "url": "https://github.com/hidirbek/virtual-try-on",
@@ -5484,9 +5569,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2811,
-   "runs": 21,
-   "items_run": 160
+   "elapsed_ms": 2068,
+   "runs": 22,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -5494,9 +5579,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3153,
-   "runs": 21,
-   "items_run": 240
+   "elapsed_ms": 3469,
+   "runs": 22,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -5504,9 +5589,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2035,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2037,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -5514,9 +5599,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1484,
-   "runs": 21,
-   "items_run": 190
+   "elapsed_ms": 1510,
+   "runs": 22,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -5524,9 +5609,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7063,
-   "runs": 21,
-   "items_run": 190
+   "elapsed_ms": 7003,
+   "runs": 22,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -5534,9 +5619,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1020,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1023,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -5544,9 +5629,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1543,
-   "runs": 21,
-   "items_run": 418
+   "elapsed_ms": 1368,
+   "runs": 22,
+   "items_run": 437
   },
   {
    "id": "retaildive",
@@ -5554,9 +5639,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1041,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1039,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -5564,30 +5649,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1019,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2672,
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 184,
+  "items": 187,
   "by_topic": {
    "fashion": 27,
-   "tooling": 25,
+   "tooling": 26,
    "research": 21,
    "retail": 19,
    "ai-video": 16,
    "beauty": 7
   },
   "by_kind": {
-   "news": 120,
+   "news": 122,
    "paper": 40,
-   "repo": 24
+   "repo": 25
   },
   "rules_version": "1",
   "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-30T20:07:09+00:00",
+ "updated_at": "2026-12-30T21:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
