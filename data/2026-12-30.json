@@ -3,6 +3,170 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "3fc2cbedb5864019",
+   "title": "UniUni Receiver Winds Down Carrier as 160,000 UPS Mailers Remain Stuck",
+   "url": "https://wwd.com/sourcing-journal/logistics/uniuni-receiver-winds-down-carrier-160000-ups-mailers-gofo-delivery-1239516111",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T17:02:47+00:00",
+   "summary": "After shuttering its U.S. operations, the last-mile courier is winding down deliveries in Canada, according to UniUni partners.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T17:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T17:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e7921b43b4570670",
+   "title": "Year in Review: How the Strait of Hormuz Became Shipping’s Defining Crisis of 2026",
+   "url": "https://wwd.com/sourcing-journal/logistics/year-in-review-strait-of-hormuz-2026-iran-war-disruptions-cargo-1239515186",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T17:00:00+00:00",
+   "summary": "Since the start of the Iran war, repeated pledges of a reopening have failed to restore normal service as shipping companies avoid the conflict-ridden conduit.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T17:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T17:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "86644599861ecb04",
+   "title": "From On to JD Sports, These Were the 10 Biggest Footwear CEO Changes of 2026",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/biggest-footwear-ceo-changes-2026-end-of-the-year-review-1239515198",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-30T16:48:30+00:00",
+   "summary": "On, Mephisto USA, Hoff and more footwear companies hired new chief executive officers this year.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T17:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T17:07:11+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T17:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ef2caae6ad3b6de9",
+   "title": "Kering Chief Apologizes for Gucci Town Hall Comments: ‘I Went Too Far’",
+   "url": "https://wwd.com/fashion-news/designer-luxury/kering-chief-apology-gucci-town-hall-lvmh-reaction-1239516036",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T16:44:12+00:00",
+   "summary": "Luca de Meo's apology dropped during a meeting of Christian Dior shareholders, at which Antoine Arnault appeared to address the controversy by underscoring LVMH's \"respect and admiration\" for its customers.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T17:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T17:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "058e3ce548a77806",
+   "title": "Nike’s Classic Air Max Got a Limited-edition Patchwork Leather Update — but It’s Only Available From Select Stores",
+   "url": "https://wwd.com/footwear-news/sneaker-news/nike-air-max-90-qs-patchwork-release-date-iu4569-900-1239516117",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-30T16:38:21+00:00",
+   "summary": "Here's where to find the new Air Max 90 QS release.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-30T17:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T17:07:11+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T17:07:11+00:00"
+    }
+   ],
+   "title_zh": "耐克经典 Air Max 迎来限量版拼接皮革更新——但仅在部分门店发售"
+  },
+  {
+   "id": "d9476dec8e1f8db9",
+   "title": "Five Designers to Watch Ahead of London’s Upcoming Fashion Week",
+   "url": "https://wwd.com/fashion-news/designer-luxury/five-designer-to-watch-londons-fashion-week-feb-2027-1239515797",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T16:28:15+00:00",
+   "summary": "From Petra Fagerström’s pleated illusions to Charlie Constantinou’s experimental outerwear, these emerging designers are establishing a footprint in British fashion one stitch at a time.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-30T17:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T17:07:11+00:00"
+    }
+   ],
+   "title_zh": "伦敦时装周即将开幕，五位设计师值得关注"
+  },
+  {
    "id": "29a6da33fbf3558d",
    "title": "Nine Fashion Coffee Table Books to Delve Into During the Holiday Break",
    "url": "https://wwd.com/fashion-news/fashion-features/nine-fashion-coffee-table-books-delve-holiday-break-2026-1239509820",
@@ -28,7 +192,8 @@
      "engine": "",
      "retrieved_at": "2026-12-30T16:07:19+00:00"
     }
-   ]
+   ],
+   "title_zh": "假期休假期间，九本值得深入阅读的时尚咖啡桌书"
   },
   {
    "id": "c59bab00ad013a1d",
@@ -56,7 +221,8 @@
      "engine": "",
      "retrieved_at": "2026-12-30T16:07:19+00:00"
     }
-   ]
+   ],
+   "title_zh": "年度回顾：2026年时尚可持续发展规则有何变化"
   },
   {
    "id": "13f4330a3298f811",
@@ -5057,9 +5223,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2449,
-   "runs": 17,
-   "items_run": 120
+   "elapsed_ms": 2188,
+   "runs": 18,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
@@ -5067,9 +5233,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3726,
-   "runs": 17,
-   "items_run": 180
+   "elapsed_ms": 3351,
+   "runs": 18,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -5077,9 +5243,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2224,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2354,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -5087,9 +5253,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1462,
-   "runs": 17,
-   "items_run": 150
+   "elapsed_ms": 1517,
+   "runs": 18,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -5097,9 +5263,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7102,
-   "runs": 17,
-   "items_run": 150
+   "elapsed_ms": 6999,
+   "runs": 18,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -5107,9 +5273,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1018,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1027,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -5117,9 +5283,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1238,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1261,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "retaildive",
@@ -5127,9 +5293,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1035,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -5137,30 +5303,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1019,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1015,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 168,
+  "items": 174,
   "by_topic": {
-   "fashion": 26,
+   "fashion": 27,
    "tooling": 24,
    "research": 21,
-   "retail": 18,
+   "retail": 19,
    "ai-video": 16,
    "beauty": 7
   },
   "by_kind": {
-   "news": 105,
+   "news": 111,
    "paper": 40,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-30T16:07:19+00:00",
+ "updated_at": "2026-12-30T17:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
