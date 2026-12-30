@@ -3,6 +3,105 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "843f4ebf77752c8a",
+   "title": "From Crystal-Encrusted Heels to Metallic Pumps, These Are the Shoes to Wear to Ring in 2027",
+   "url": "https://wwd.com/shop/shop-shoes/new-years-eve-party-shoe-trends-heels-buy-online-1239502121",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T17:32:57+00:00",
+   "summary": "A well-dressed countdown starts from the ground up, courtesy of the season’s most festive footwear finds.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7356c5ab7a6bedc7",
+   "title": "Vans’ Hottest Collaborator Is Going Tropical for Its Next Sneaker",
+   "url": "https://wwd.com/footwear-news/sneaker-news/satoshi-nakamoto-vans-era-round-jewel-release-date-1239516099",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-30T17:24:20+00:00",
+   "summary": "Satoshi Nakamoto brings palm trees and new midsole branding to the Era.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T18:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "22b19f8932b6fc8e",
+   "title": "Breaking Down Queen Camilla’s Best Brooch Moments of 2026",
+   "url": "https://wwd.com/pop-culture/celebrity-news/queen-camilla-brooches-2026-van-cleef-arpels-more-jewelry-1239515997",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T17:13:41+00:00",
+   "summary": "The United Kingdom's queen wore pieces by Van Cleef & Arpels, historic jewels and more.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T18:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "459e3b65b85634d0",
+   "title": "Rita Ora Takes a Spin in Platform Louboutins and Croc-Embossed Tom Ford Boots in New York City",
+   "url": "https://wwd.com/footwear-news/shoe-trends/rita-ora-tom-ford-boots-christian-louboutin-platforms-1239515878",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T17:10:16+00:00",
+   "summary": "Ora is set to cohost \"Dick Clark's New Year's Rockin Eve\" on Thursday.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T18:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "3fc2cbedb5864019",
    "title": "UniUni Receiver Winds Down Carrier as 160,000 UPS Mailers Remain Stuck",
    "url": "https://wwd.com/sourcing-journal/logistics/uniuni-receiver-winds-down-carrier-160000-ups-mailers-gofo-delivery-1239516111",
@@ -5223,9 +5322,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2188,
-   "runs": 18,
-   "items_run": 130
+   "elapsed_ms": 2403,
+   "runs": 19,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -5233,9 +5332,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3351,
-   "runs": 18,
-   "items_run": 195
+   "elapsed_ms": 3466,
+   "runs": 19,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -5243,9 +5342,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2354,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2036,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -5253,9 +5352,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1517,
-   "runs": 18,
-   "items_run": 160
+   "elapsed_ms": 1457,
+   "runs": 19,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -5263,9 +5362,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6999,
-   "runs": 18,
-   "items_run": 160
+   "elapsed_ms": 7011,
+   "runs": 19,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -5273,9 +5372,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1027,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1020,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -5283,9 +5382,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1261,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1531,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "retaildive",
@@ -5293,9 +5392,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1035,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1037,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -5303,13 +5402,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1015,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1014,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 174,
+  "items": 178,
   "by_topic": {
    "fashion": 27,
    "tooling": 24,
@@ -5319,14 +5418,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 111,
+   "news": 115,
    "paper": 40,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-30T17:07:11+00:00",
+ "updated_at": "2026-12-30T18:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
