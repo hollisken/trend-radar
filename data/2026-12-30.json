@@ -3,6 +3,75 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "39e3852218fe4fac",
+   "title": "OTW by Vans x Satoshi Nakamoto Cover the Era 95 \"Tropical Orange\" in Palm Trees",
+   "url": "https://hypebeast.com/2026/12/otw-by-vans-x-satoshi-nakamoto-era-95-tropical-orange-collaboration-official-images-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-30T08:39:51+00:00",
+   "summary": "Name: OTW by VANS x SATOSHI NAKAMOTO ERA 95 “Tropical Orange”Colorway: “Tropical Orange”SKU: TBCMSRP: $195 USDRelease Date: 2027Where to Buy: VansBuilding on its blacked-out “Lucky Charm” Era 95 release and the tearaway navy Era 95 Gems, OTW by Vans and Satoshi Nakamoto reunite…",
+   "topics": [],
+   "retrieved_at": "2026-12-30T09:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T09:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "db68ee936ecbc2bd",
+   "title": "EVISU Brings Maximalist Osaka Craftsmanship to the Year of the Goat",
+   "url": "https://hypebeast.com/2026/12/evisu-year-of-the-goat-collection-lunar-new-year-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-30T08:39:49+00:00",
+   "summary": "Summary EVISU celebrates Lunar New Year 2027 with a limited \"Year of the Goat\" collection.Features embroidered souvenir jackets and sweatshirt with gold and kamon details.Slated for early 2027 via flagships and online. EVISU is starting 2027 with a \"Year of the Goat\" capsule…",
+   "topics": [],
+   "retrieved_at": "2026-12-30T09:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T09:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ce839354c5159c5c",
+   "title": "Porsche Sets a February 2027 Unveil for the All-Electric 718 Boxster",
+   "url": "https://hypebeast.com/2026/12/porsche-all-electric-718-boxster-unveil-date-set",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-30T08:36:02+00:00",
+   "summary": "Summary Porsche will officially unveil the all-electric Porsche 718 Boxster and its first variant, the Porsche 718 GTS, on February 23The electric vehicle utilizes a specialized E-Core central battery layout to replicate the 40:60 weight distribution of a mid-engined sports…",
+   "topics": [],
+   "retrieved_at": "2026-12-30T09:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T09:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "ac3b005270cf99fe",
    "title": "ASICS GEL-DS Trainer SP Returns for a Monochromatic Encore",
    "url": "https://hypebeast.com/2026/12/asics-gel-ds-trainer-sp-1203b482-100-release-info",
@@ -3291,6 +3360,39 @@
    }
   },
   {
+   "id": "6e4169a102119fe3",
+   "title": "solgridai/solgrid-canvas",
+   "url": "https://github.com/solgridai/solgrid-canvas",
+   "publisher": "solgridai",
+   "kind": "repo",
+   "published_at": "2026-12-25T09:04:57+00:00",
+   "summary": "A local-first, agent-native AI video canvas with multi-model generation, MCP/ACP agents, and self-contained project assets.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-30T09:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-30T09:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 21,
+    "language": "TypeScript",
+    "topics": []
+   }
+  },
+  {
    "id": "5ae9a8b189516501",
    "title": "KaneQuah/gpu-inference-tuning",
    "url": "https://github.com/KaneQuah/gpu-inference-tuning",
@@ -4403,9 +4505,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2876,
-   "runs": 9,
-   "items_run": 50
+   "elapsed_ms": 2043,
+   "runs": 10,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -4413,9 +4515,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3171,
-   "runs": 9,
-   "items_run": 75
+   "elapsed_ms": 3493,
+   "runs": 10,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -4423,29 +4525,29 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2175,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2055,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 1012,
-   "runs": 9,
-   "items_run": 70
+   "error": "",
+   "elapsed_ms": 1530,
+   "runs": 10,
+   "items_run": 80
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_403",
-   "elapsed_ms": 6999,
-   "runs": 9,
-   "items_run": 70
+   "error": "",
+   "elapsed_ms": 6920,
+   "runs": 10,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -4453,9 +4555,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1023,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1021,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -4463,9 +4565,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1373,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1512,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "retaildive",
@@ -4473,9 +4575,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1036,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1041,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -4483,15 +4585,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1016,
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 144,
+  "items": 148,
   "by_topic": {
-   "tooling": 22,
+   "tooling": 23,
    "research": 21,
    "fashion": 20,
    "ai-video": 16,
@@ -4499,14 +4601,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 83,
+   "news": 86,
    "paper": 40,
-   "repo": 21
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 90,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-30T08:07:10+00:00",
+ "updated_at": "2026-12-30T09:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
