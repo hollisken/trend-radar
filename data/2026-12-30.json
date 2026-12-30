@@ -3,6 +3,228 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "8a53e65ca82fb9d0",
+   "title": "From the ‘Dune’ Cast to a CNN Anchor, These Are the Best-Dressed People of 2026",
+   "url": "https://wwd.com/pop-culture/celebrity-news/best-dressed-people-of-2026-1239513908",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T05:01:00+00:00",
+   "summary": "According to WWD's style director Alex Badia, what resonated most was their authenticity.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T05:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T05:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d8de583fe23552a8",
+   "title": "Step Into Perfumer Henry Jacques’ New Store in Milan",
+   "url": "https://wwd.com/beauty-industry-news/fragrance/henry-jacques-artisanal-perfumer-fragrance-milan-store-ceo-1239514453",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T05:00:00+00:00",
+   "summary": "The opening is part of a bigger retail rollout that will see the fragrance house unveil a seven-story unit in New York next year.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-30T05:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T05:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ac58e2fcd493bf26",
+   "title": "How Urban Outfitters is transforming its beauty floor",
+   "url": "https://www.glossy.co/beauty/how-urban-outfitters-is-transforming-its-beauty-floor",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-30T05:00:00+00:00",
+   "summary": "The beauty section at Urban Outfitters has to do a lot to stand out — not only is the section sharing space with the youth-oriented retailer’s ample selection of apparel, music and home goods, but it also has to compete with the many other beauty retailers eyeing the Gen Z…",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-30T05:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T05:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "aa941ddd31b6b5a9",
+   "title": "Glossy+ Research: How content formats shape creator campaign performance",
+   "url": "https://www.glossy.co/research/glossy-research-how-content-formats-shape-creator-campaign-performance",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-30T05:00:00+00:00",
+   "summary": "Creator-brand partnerships have expanded over the past year as brands continue to build out their creator marketing strategies. The most common ways brands work with creators are through sponsored posts and gifted products.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T05:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T05:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "669284a9298083fc",
+   "title": "From the Archive: Framing Fashion in Protests Past and Present",
+   "url": "https://wwd.com/fashion-news/fashion-features/framing-fashion-in-protests-past-and-present-archive-1239514559",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T05:00:00+00:00",
+   "summary": "Protests have marked decades of historic turning points, shaping the zeitgeist and intersecting with fashion directly or less visibly.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-30T05:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T05:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1732fcaa7c067252",
+   "title": "Why fashion and beauty executives jumped to other categories in 2026",
+   "url": "https://www.glossy.co/fashion/why-fashion-and-beauty-executives-jumped-to-other-categories-in-2026",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2026-12-30T05:00:00+00:00",
+   "summary": "In 2025, fashion brands notably shuffled around their creative directors, hoping new creative leadership would help energize their brands. In 2026, the same happened with executive leadership.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    },
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-30T05:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T05:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "20079304c564548b",
+   "title": "BTS, Stray Kids and aespa Turn Their Paintings Into Tamagotchis and BE@RBRICKs",
+   "url": "https://hypebeast.com/2026/12/dfesta-tokyo-bts-stray-kids-aespa-tamagotchi-bearbrick-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-30T03:50:32+00:00",
+   "summary": "Paintings by 47 K-pop artists are making the jump from gallery walls to the shells of Bandai’s Original Tamagotchi and Medicom Toy’s BE@RBRICK. Both collections debut at D’FESTA THE ORIGIN in Tokyo’s Harajuku district on January 8, 2027.For the exhibition’s “THE SQUEEZE” series…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-30T05:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T05:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7df035db35059b77",
+   "title": "OHTNYC’s T1 Windbreaker Reveals Flames Under a Camera Flash",
+   "url": "https://hypebeast.com/2026/12/t1-ohtnyc-starbound-triples-overdrive-windbreaker-seoul-pop-up",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-30T03:50:26+00:00",
+   "summary": "A camera flash reveals T1’s flame graphic on the black Overdrive Windbreaker. For the Thermal Red version, OHTNYC swapped light for heat, bringing out the esports team’s signature red as the fabric warms up.The two jackets anchor “STARBOUND,” the first collaboration between…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-30T05:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T05:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "6613536e0b5a7257",
    "title": "Frankyht06/retinex-cloth-redye",
    "url": "https://github.com/Frankyht06/retinex-cloth-redye",
@@ -3775,21 +3997,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2065,
-   "runs": 5,
+   "error": "http_429",
+   "elapsed_ms": 2215,
+   "runs": 6,
    "items_run": 30
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3468,
-   "runs": 5,
+   "error": "http_429",
+   "elapsed_ms": 3471,
+   "runs": 6,
    "items_run": 45
   },
   {
@@ -3799,8 +4021,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 2038,
-   "runs": 5,
-   "items_run": 50
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3808,9 +4030,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1440,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1566,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3818,9 +4040,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6980,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 6885,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3828,9 +4050,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1018,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1017,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3838,9 +4060,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1225,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1657,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "retaildive",
@@ -3848,9 +4070,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1036,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1046,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3858,30 +4080,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1013,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1019,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 123,
+  "items": 131,
   "by_topic": {
    "tooling": 22,
+   "fashion": 19,
    "research": 17,
-   "fashion": 16,
    "ai-video": 14,
-   "retail": 10,
-   "beauty": 5
+   "retail": 12,
+   "beauty": 6
   },
   "by_kind": {
-   "news": 68,
+   "news": 76,
    "paper": 34,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 80,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-30T04:07:09+00:00",
+ "updated_at": "2026-12-30T05:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
