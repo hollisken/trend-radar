@@ -3,6 +3,85 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "ac3b005270cf99fe",
+   "title": "ASICS GEL-DS Trainer SP Returns for a Monochromatic Encore",
+   "url": "https://hypebeast.com/2026/12/asics-gel-ds-trainer-sp-1203b482-100-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-30T07:33:47+00:00",
+   "summary": "Name: ASICS GEL-DS TRAINER SPColorway: White, OliveSKU: 1203B482-100, 1203B482-020MSRP: $130 USDRelease Date: January 1, 2027Where to Buy: ASICSASICS is expanding its women-focused footwear lineup once again, returning to the ballet-inspired GEL-DS Trainer SP to start off 2027…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-30T08:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T08:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ad5e0580832fef2f",
+   "title": "New Balance Dresses the Made in UK Allerdale in Triple \"Black Leather\"",
+   "url": "https://hypebeast.com/2026/12/new-balance-made-in-uk-allerdale-black-leather-uadwbbk-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-30T07:29:23+00:00",
+   "summary": "Name: New Balance Made in UK Allerdale \"Black Leather\"Colorway: BlackSKU: UADWBBKMSRP: $250 USD (est.)Release Date: January 1, 2027Where to Buy: New BalanceThe New Balance Allerdale \"Black Leather\" is gearing up for a stealthy monochrome release. Stepping away from the…",
+   "topics": [],
+   "retrieved_at": "2026-12-30T08:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T08:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "96badf4bda9bc2e0",
+   "title": "BAPE® Closes Out 2026 With an Ode to Hip-Hop Culture",
+   "url": "https://hypebeast.com/2026/12/bape-closes-out-2026-with-an-ode-to-hip-hop-culture",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-30T07:00:17+00:00",
+   "summary": "BAPE® is officially closing out its Fall/Winter 2026 season with the December capsule, \"HIP-HOP ROOTS REIMAGINED.\" The release channels the bold energy of hip-hop culture into a winter lineup built around texture, volume, and layered dressing.Blending military cues with rugged…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-30T08:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T08:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "b328446debb85bfb",
    "title": "Billionaire Boys Club Is Shutting Down Its New York City and Miami Flagships",
    "url": "https://hypebeast.com/2026/12/billionaire-boys-club-shutting-down-new-york-city-and-miami-flagships-stores",
@@ -4321,22 +4400,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_429",
-   "elapsed_ms": 2203,
-   "runs": 8,
-   "items_run": 40
+   "error": "",
+   "elapsed_ms": 2876,
+   "runs": 9,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 3488,
-   "runs": 8,
-   "items_run": 60
+   "error": "",
+   "elapsed_ms": 3171,
+   "runs": 9,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -4344,9 +4423,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2037,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2175,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -4354,8 +4433,8 @@
    "status": "error",
    "items": 10,
    "error": "http_403",
-   "elapsed_ms": 1018,
-   "runs": 8,
+   "elapsed_ms": 1012,
+   "runs": 9,
    "items_run": 70
   },
   {
@@ -4364,8 +4443,8 @@
    "status": "error",
    "items": 10,
    "error": "http_403",
-   "elapsed_ms": 6995,
-   "runs": 8,
+   "elapsed_ms": 6999,
+   "runs": 9,
    "items_run": 70
   },
   {
@@ -4374,9 +4453,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1021,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1023,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -4384,9 +4463,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1642,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1373,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "retaildive",
@@ -4394,9 +4473,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1036,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -4404,30 +4483,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1016,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1014,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 141,
+  "items": 144,
   "by_topic": {
    "tooling": 22,
    "research": 21,
-   "fashion": 19,
+   "fashion": 20,
    "ai-video": 16,
-   "retail": 13,
+   "retail": 14,
    "beauty": 7
   },
   "by_kind": {
-   "news": 80,
+   "news": 83,
    "paper": 40,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 66,
+  "duplicates_in_run": 90,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-30T07:07:10+00:00",
+ "updated_at": "2026-12-30T08:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
