@@ -3,6 +3,52 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "0c080fee6978b073",
+   "title": "Kelly Rowland Showcases the Snakeskin Shoe Trend at Lakers Game With Prada Platforms",
+   "url": "https://wwd.com/footwear-news/shoe-trends/kelly-rowland-snakeskin-prada-heels-lakers-game-1239516209",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T19:54:36+00:00",
+   "summary": "Rowland's platform sandals added a splash of color and pattern to an all-black look.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T20:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "571c09443bcc9c06",
+   "title": "LVMH and Hermès Heir Nicolas Puech Settle Dispute Over Missing Billions",
+   "url": "https://wwd.com/business-news/legal/lvmh-hermes-heir-nicolas-puech-end-legal-battle-missing-billions-1239516365",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T19:27:50+00:00",
+   "summary": "Following mediation, both parties have agreed to \"settle any and all disputes between them on mutually acceptable, fair and equitable terms,\" the French group said.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T20:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "2639232c077397f7",
    "title": "Rita Ora Does Dalmatian Print in New York City Ahead of ‘Dick Clark’s New Year’s Rockin’ Eve’ Hosting Stint",
    "url": "https://wwd.com/pop-culture/celebrity-news/rita-ora-tom-ford-coat-new-years-eve-prep-new-york-city-1239516220",
@@ -715,6 +761,39 @@
     }
    ],
    "title_zh": "AI 如何重塑企业技术，并改变奢侈品零售的未来"
+  },
+  {
+   "id": "7e1cf0ddaa5a2105",
+   "title": "jayvinambaliya7001/AI-Virtual-Try-On",
+   "url": "https://github.com/jayvinambaliya7001/AI-Virtual-Try-On",
+   "publisher": "jayvinambaliya7001",
+   "kind": "repo",
+   "published_at": "2026-12-30T12:43:03+00:00",
+   "summary": "A photo editing application designed to change background lighting while preserving the original subject. It supports customizable lighting effects, colors, and studio-style illumination, with a focus on fast processing and low resource usage.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-30T20:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-30T20:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Python",
+    "topics": []
+   }
   },
   {
    "id": "7ef4ff271a4ecd5e",
@@ -5405,9 +5484,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2077,
-   "runs": 20,
-   "items_run": 150
+   "elapsed_ms": 2811,
+   "runs": 21,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -5415,9 +5494,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3470,
-   "runs": 20,
-   "items_run": 225
+   "elapsed_ms": 3153,
+   "runs": 21,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -5426,8 +5505,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 2035,
-   "runs": 20,
-   "items_run": 200
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "github_tryon",
@@ -5435,9 +5514,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1545,
-   "runs": 20,
-   "items_run": 180
+   "elapsed_ms": 1484,
+   "runs": 21,
+   "items_run": 190
   },
   {
    "id": "github_video",
@@ -5445,9 +5524,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6942,
-   "runs": 20,
-   "items_run": 180
+   "elapsed_ms": 7063,
+   "runs": 21,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -5455,9 +5534,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1031,
-   "runs": 20,
-   "items_run": 400
+   "elapsed_ms": 1020,
+   "runs": 21,
+   "items_run": 420
   },
   {
    "id": "hypebeast",
@@ -5465,9 +5544,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1382,
-   "runs": 20,
-   "items_run": 399
+   "elapsed_ms": 1543,
+   "runs": 21,
+   "items_run": 418
   },
   {
    "id": "retaildive",
@@ -5475,9 +5554,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1041,
+   "runs": 21,
+   "items_run": 210
   },
   {
    "id": "wwd",
@@ -5485,30 +5564,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 20,
-   "items_run": 200
+   "elapsed_ms": 1019,
+   "runs": 21,
+   "items_run": 210
   }
  ],
  "stats": {
-  "items": 181,
+  "items": 184,
   "by_topic": {
    "fashion": 27,
-   "tooling": 24,
+   "tooling": 25,
    "research": 21,
    "retail": 19,
    "ai-video": 16,
    "beauty": 7
   },
   "by_kind": {
-   "news": 118,
+   "news": 120,
    "paper": 40,
-   "repo": 23
+   "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-30T19:07:09+00:00",
+ "updated_at": "2026-12-30T20:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
