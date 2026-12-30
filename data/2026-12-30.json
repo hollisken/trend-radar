@@ -3,6 +3,120 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "af286c9f0d12f43f",
+   "title": "Gene Yoon, Founder and Honorary Chairman of Misto Holdings Corp., Dies at 81",
+   "url": "https://wwd.com/business-news/business-features/gene-yoon-founder-honorary-chairman-of-misto-holdings-corp-dies-82-1239515692",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T15:01:20+00:00",
+   "summary": "The South Korean businessman transformed Misto Holdings, formerly Fila Holdings, into a global sports and lifestyle enterprise through acquisitions.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T15:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T15:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dfc864e86ef30e8e",
+   "title": "Denim by the Numbers: Ranking Top Brands and Mills by Annual Sales",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/ranking-top-denim-brands-mills-by-annual-sales-1239513131",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T15:00:00+00:00",
+   "summary": "SJ Denim spotlights the top, publicly traded denim brands and mills.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-30T15:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T15:07:09+00:00"
+    }
+   ],
+   "title_zh": "牛仔布数据解读：按年销售额排名头部品牌与布厂"
+  },
+  {
+   "id": "bfbdd02e865929e7",
+   "title": "What California’s New Packaging Rules Mean for Fashion",
+   "url": "https://wwd.com/sourcing-journal/sustainability/california-sb-54-packaging-polybags-fashion-1239515607",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T15:00:00+00:00",
+   "summary": "SB 54's conditionally approved plan makes brands and retailers pay for the waste their packaging creates, even as lawsuits from industry and environmental groups continue.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-30T15:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T15:07:09+00:00"
+    }
+   ],
+   "title_zh": "加州新包装法规对时尚业意味着什么"
+  },
+  {
+   "id": "93d85aebe123ac8f",
+   "title": "Destination XL Shareholders Reject Merger Deal",
+   "url": "https://wwd.com/menswear-news/mens-retail-business/destination-xl-shareholders-reject-merger-deal-fullbeauty-1239515850",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T14:43:32+00:00",
+   "summary": "The men’s big and tall retailer had considered combining with FullBeauty.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-30T15:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T15:07:09+00:00"
+    }
+   ],
+   "title_zh": "Destination XL股东否决合并协议"
+  },
+  {
    "id": "fa7ec2180e27d4bc",
    "title": "Home Design Embraces Warmth, Hobbies and Maximalism in 2027",
    "url": "https://wwd.com/sourcing-journal/industry-news/trendalytics-home-2027-trends-animal-prints-maximalism-1239514504",
@@ -993,6 +1107,29 @@
      "via": "RSS",
      "engine": "",
      "retrieved_at": "2026-12-30T00:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f3681bf1ba5dca1c",
+   "title": "A Darth Vader Adidas Superstar With Lightsaber Stripes Is Coming for ‘Star Wars’ 50th Anniversary",
+   "url": "https://wwd.com/footwear-news/sneaker-news/star-wars-adidas-superstar-darth-vader-release-date-1239515488",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-29T21:06:30+00:00",
+   "summary": "Expect many more sneakers to come from the franchise's longtime licensee.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T15:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T15:07:09+00:00"
     }
    ]
   },
@@ -4838,22 +4975,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17076,
-   "runs": 15,
-   "items_run": 100
+   "error": "",
+   "elapsed_ms": 2068,
+   "runs": 16,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 2194,
-   "runs": 15,
-   "items_run": 150
+   "error": "",
+   "elapsed_ms": 3778,
+   "runs": 16,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -4861,9 +4998,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2045,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2030,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -4871,9 +5008,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1536,
-   "runs": 15,
-   "items_run": 130
+   "elapsed_ms": 1453,
+   "runs": 16,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -4881,9 +5018,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6949,
-   "runs": 15,
-   "items_run": 130
+   "elapsed_ms": 6989,
+   "runs": 16,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -4891,9 +5028,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1057,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1022,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -4901,9 +5038,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1382,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1403,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "retaildive",
@@ -4911,9 +5048,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1072,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1031,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -4921,30 +5058,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1022,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1015,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 160,
+  "items": 165,
   "by_topic": {
+   "fashion": 24,
    "tooling": 24,
-   "fashion": 23,
    "research": 21,
+   "retail": 18,
    "ai-video": 16,
-   "retail": 16,
    "beauty": 7
   },
   "by_kind": {
-   "news": 97,
+   "news": 102,
    "paper": 40,
    "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 85,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-30T14:07:11+00:00",
+ "updated_at": "2026-12-30T15:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
