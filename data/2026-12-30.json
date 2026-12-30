@@ -3,6 +3,124 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "6df54a4a63fd302f",
+   "title": "Drop in India’s Effective Tariff Rate Could Provide a Boost to Textiles and Apparel",
+   "url": "https://wwd.com/sourcing-journal/trade/india-effective-tariff-rate-textiles-apparel-trade-agreement-exports-1239515609",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T13:00:00+00:00",
+   "summary": "The effective tariff rate on imports from India including textiles, apparel and leather goods could see a meaningful decline following the implementation of the bilateral trade agreement signed this month.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-30T13:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T13:07:09+00:00"
+    }
+   ],
+   "title_zh": "印度有效关税税率下降或将提振纺织和服装业"
+  },
+  {
+   "id": "0cbee7c7e36e49f3",
+   "title": "Year In Review: How Next-Gen Materials Companies Changed Course in 2026",
+   "url": "https://wwd.com/sourcing-journal/sustainability/year-in-review-next-gen-materials-business-models-2026-1239511659",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T13:00:00+00:00",
+   "summary": "Keel Labs, Natural Fiber Welding and Spiber took different paths toward commercializing their material technologies.",
+   "topics": [],
+   "retrieved_at": "2026-12-30T13:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T13:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "083216cd8802af8d",
+   "title": "How AI Is Rewriting Enterprise Tech—and the Future of Luxury Retail",
+   "url": "https://wwd.com/sourcing-journal/industry-news/the-ai-disruption-transforming-enterprise-transformation-1239515323",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T13:00:00+00:00",
+   "summary": "Valtech's Shannon Ryan sees fundamental changes occurring across the entire value chain.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    },
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-30T13:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T13:07:09+00:00"
+    }
+   ],
+   "title_zh": "AI 如何重塑企业技术，并改变奢侈品零售的未来"
+  },
+  {
+   "id": "7ef4ff271a4ecd5e",
+   "title": "abhinavbadge-ship-it/Virtual-Try-On",
+   "url": "https://github.com/abhinavbadge-ship-it/Virtual-Try-On",
+   "publisher": "abhinavbadge-ship-it",
+   "kind": "repo",
+   "published_at": "2026-12-30T11:50:29+00:00",
+   "summary": "AI Generated Clothes Virtual Try On",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-30T13:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-30T13:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "HTML",
+    "topics": []
+   }
+  },
+  {
    "id": "40f4e618cf7ab795",
    "title": "A Lando Calrissian 'Star Wars' Movie Is Reportedly Moving Forward at Lucasfilm",
    "url": "https://hypebeast.com/2026/12/lucasfilm-revives-donald-glover-lando-star-wars-film",
@@ -4635,9 +4753,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2061,
-   "runs": 13,
-   "items_run": 90
+   "elapsed_ms": 2419,
+   "runs": 14,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -4645,9 +4763,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3477,
-   "runs": 13,
-   "items_run": 135
+   "elapsed_ms": 3373,
+   "runs": 14,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -4655,9 +4773,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2154,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2035,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -4665,9 +4783,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1457,
-   "runs": 13,
-   "items_run": 110
+   "elapsed_ms": 1536,
+   "runs": 14,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -4675,9 +4793,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6975,
-   "runs": 13,
-   "items_run": 110
+   "elapsed_ms": 6902,
+   "runs": 14,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -4685,9 +4803,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1018,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1027,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -4695,9 +4813,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1397,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1379,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "retaildive",
@@ -4705,9 +4823,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1033,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -4715,30 +4833,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1019,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1013,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 153,
+  "items": 157,
   "by_topic": {
-   "tooling": 23,
+   "tooling": 24,
+   "fashion": 22,
    "research": 21,
-   "fashion": 20,
    "ai-video": 16,
    "retail": 15,
    "beauty": 7
   },
   "by_kind": {
-   "news": 91,
+   "news": 94,
    "paper": 40,
-   "repo": 22
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-30T12:07:09+00:00",
+ "updated_at": "2026-12-30T13:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
