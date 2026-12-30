@@ -3,6 +3,57 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "b328446debb85bfb",
+   "title": "Billionaire Boys Club Is Shutting Down Its New York City and Miami Flagships",
+   "url": "https://hypebeast.com/2026/12/billionaire-boys-club-shutting-down-new-york-city-and-miami-flagships-stores",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-30T06:43:41+00:00",
+   "summary": "Summary Billionaire Boys Club is closing its flagship stores in New York City and Miami in January 2027.Both brick-and-mortar spaces have served as key pillars of the brand's U.S. retail footprint for years.The label has teased new retail plans for 2027 though specific details…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-30T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T07:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b8198ebfef453706",
+   "title": "Mansory Cranks the Lamborghini Temerario up to 1,100 HP",
+   "url": "https://hypebeast.com/2026/12/mansory-custom-lamborghini-temerario-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-30T06:21:45+00:00",
+   "summary": "Summary Mansory boosts the Lamborghini Temerario Coupé and Spider to 1,100 hp and 930 Nm.A full-carbon overhaul adds a rear wing, diffuser, and VF.10 wheels.Its tailored cabin features a black finish with blue details. Subtlety has never been part of Mansory’s playbook, and its…",
+   "topics": [],
+   "retrieved_at": "2026-12-30T07:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T07:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "daecfc93815bafa1",
    "title": "Y2K Golden Globes Beauty Looks Worth Revisiting: Frosted Eyeshadow, Glossy Lips and More",
    "url": "https://wwd.com/beauty-industry-news/beauty-features/y2k-golden-globes-beauty-looks-1239504129",
@@ -4270,21 +4321,21 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 2363,
-   "runs": 7,
+   "error": "http_429",
+   "elapsed_ms": 2203,
+   "runs": 8,
    "items_run": 40
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3596,
-   "runs": 7,
+   "error": "http_429",
+   "elapsed_ms": 3488,
+   "runs": 8,
    "items_run": 60
   },
   {
@@ -4293,28 +4344,28 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2036,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2037,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 1496,
-   "runs": 7,
+   "error": "http_403",
+   "elapsed_ms": 1018,
+   "runs": 8,
    "items_run": 70
   },
   {
    "id": "github_video",
    "kind": "github",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 7017,
-   "runs": 7,
+   "error": "http_403",
+   "elapsed_ms": 6995,
+   "runs": 8,
    "items_run": 70
   },
   {
@@ -4323,9 +4374,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1024,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1021,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -4333,9 +4384,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1654,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1642,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "retaildive",
@@ -4343,9 +4394,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1036,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1039,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -4353,30 +4404,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1018,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1016,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 139,
+  "items": 141,
   "by_topic": {
    "tooling": 22,
    "research": 21,
    "fashion": 19,
    "ai-video": 16,
-   "retail": 12,
+   "retail": 13,
    "beauty": 7
   },
   "by_kind": {
-   "news": 78,
+   "news": 80,
    "paper": 40,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 105,
+  "duplicates_in_run": 66,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-30T06:07:08+00:00",
+ "updated_at": "2026-12-30T07:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
