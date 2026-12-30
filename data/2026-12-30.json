@@ -3,6 +3,57 @@
  "date": "2026-12-30",
  "items": [
   {
+   "id": "daecfc93815bafa1",
+   "title": "Y2K Golden Globes Beauty Looks Worth Revisiting: Frosted Eyeshadow, Glossy Lips and More",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/y2k-golden-globes-beauty-looks-1239504129",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-30T06:00:00+00:00",
+   "summary": "A look back at the Golden Globes red carpet beauty moments that defined 2000 to 2009.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-30T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T06:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d8a74f071ab5316c",
+   "title": "Futura, Stüssy, Maharishi, and Carhartt Unite Again on a 20-Year-Old Classic",
+   "url": "https://hypebeast.com/2026/12/futura-stussy-mhi-by-maharishi-carhartt-fukuoka-chapter-exclusive-hoodie-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-30T05:05:47+00:00",
+   "summary": "Summary Four streetwear icons unite on a black zip-up hoodie stamped with co-branded logos throughout.Originally released in 2006 for Stüssy Fukuoka Chapter, the archival piece resurfaces for 2027.Tokyo's blue room brings the rare collector's staple back for a New Year's drop…",
+   "topics": [],
+   "retrieved_at": "2026-12-30T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-30T06:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "8a53e65ca82fb9d0",
    "title": "From the ‘Dune’ Cast to a CNN Anchor, These Are the Best-Dressed People of 2026",
    "url": "https://wwd.com/pop-culture/celebrity-news/best-dressed-people-of-2026-1239513908",
@@ -586,6 +637,80 @@
    ]
   },
   {
+   "id": "294d55631f78af26",
+   "title": "PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+   "url": "http://arxiv.org/abs/2612.47147v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-29T18:44:12+00:00",
+   "summary": "Video generators produce visually realistic videos, yet still struggle with physical consistency. To better model physics, recent hybrid approaches decouple 3D simulation from diffusion rendering, but 3D scene construction can distort geometry or materials and downstream…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-30T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-30T06:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Siyuan Ma",
+     "Ruotian Peng",
+     "Yuntian Wang"
+    ]
+   }
+  },
+  {
+   "id": "052721d56e83b52c",
+   "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+   "url": "http://arxiv.org/abs/2612.47118v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-29T18:26:53+00:00",
+   "summary": "Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-30T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-30T06:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Haowen Sun",
+     "Yiwei Zhang",
+     "Ruian Zeng"
+    ]
+   }
+  },
+  {
    "id": "195a0e456e74bf85",
    "title": "Shockwaves in the Caribbean: How the U.S. Airstrike on Cuba Impacts Apparel Sourcing",
    "url": "https://wwd.com/sourcing-journal/trade/how-the-u-s-airstrike-on-cuba-impacts-apparel-sourcing-1239514674",
@@ -718,6 +843,80 @@
    ]
   },
   {
+   "id": "64360597796e2a11",
+   "title": "PwP: Panoramas without Panoramas: Camera-Controlled 360$^\\circ$ Video from Any View via Perspective-Only Adaptation",
+   "url": "http://arxiv.org/abs/2612.46997v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-29T17:28:34+00:00",
+   "summary": "Though diffusion models can generate 360$^\\circ$ equirectangular projection (ERP) videos, adapting them to specific target domains, such as driving scenes, remains challenging due to the scarcity of 360$^\\circ$ ERP videos in such domains, whereas calibrated perspective…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-30T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-30T06:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Louison Lu",
+     "Qi Pan",
+     "Ting-Hsuan Chen"
+    ]
+   }
+  },
+  {
+   "id": "91ab53c323f24183",
+   "title": "Mackey-SE(3)-RoPE: A Unitary Geometric Encoding for 3D Attention",
+   "url": "http://arxiv.org/abs/2612.46967v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-29T17:09:36+00:00",
+   "summary": "Encoding relative 3D camera motion in pose-separable bilinear attention faces a fundamental trilemma among (i) exact left-SE(3) invariance, (ii) write-once reusable key-value (KV) caches, and (iii) uniformly bounded pose-encoding operators. We prove an asymmetric impossibility…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-30T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-30T06:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Heyun Zhang",
+     "Yabo Chen",
+     "Haibin Huang"
+    ]
+   }
+  },
+  {
    "id": "56bbdbb10455a0c9",
    "title": "First Look: Michael Jordan’s Most Popular Air Jordan Is Getting a New 2000s-Inspired Style Soon",
    "url": "https://wwd.com/footwear-news/sneaker-news/air-jordan-4-retro-og-musik-ja8136-200-1239514794",
@@ -739,6 +938,80 @@
      "retrieved_at": "2026-12-30T00:07:09+00:00"
     }
    ]
+  },
+  {
+   "id": "dd1b46ee78ef34c9",
+   "title": "CompWorld: Compositional Action Control for Video World Models",
+   "url": "http://arxiv.org/abs/2612.46951v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-29T17:01:57+00:00",
+   "summary": "Interactive video world models increasingly serve as controllable simulators for gaming, camera-controlled navigation, and robot manipulation, where generators must support heterogeneous actions such as keyboard commands, mouse motion, camera poses, and robot-arm trajectories…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-30T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-30T06:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Xuyuan Xiong",
+     "Jiwen Yu",
+     "Yao Lai"
+    ]
+   }
+  },
+  {
+   "id": "19162b2a57ea6187",
+   "title": "StreamingR2V: Towards Long and Interactive Reference-to-Video Generation",
+   "url": "http://arxiv.org/abs/2612.46912v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-29T16:39:24+00:00",
+   "summary": "Reference-to-video (R2V) generation renders user-specified subjects faithfully, but only within a short clip whose reference set is fixed before generation begins. In practice, however, subjects often enter or leave partway through a shot, and users need interactive control over…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-30T06:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-30T06:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yiyang Cai",
+     "Nan Chen",
+     "Rongchang Xie"
+    ]
+   }
   },
   {
    "id": "a11da4058ace19f8",
@@ -3997,22 +4270,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_429",
-   "elapsed_ms": 2215,
-   "runs": 6,
-   "items_run": 30
+   "error": "",
+   "elapsed_ms": 2363,
+   "runs": 7,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 3471,
-   "runs": 6,
-   "items_run": 45
+   "error": "",
+   "elapsed_ms": 3596,
+   "runs": 7,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -4020,9 +4293,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2038,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2036,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -4030,9 +4303,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1566,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1496,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -4040,9 +4313,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6885,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 7017,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -4050,9 +4323,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1017,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1024,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -4060,9 +4333,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1657,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1654,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "retaildive",
@@ -4070,9 +4343,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1046,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1036,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -4080,30 +4353,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1019,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1018,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 131,
+  "items": 139,
   "by_topic": {
    "tooling": 22,
+   "research": 21,
    "fashion": 19,
-   "research": 17,
-   "ai-video": 14,
+   "ai-video": 16,
    "retail": 12,
-   "beauty": 6
+   "beauty": 7
   },
   "by_kind": {
-   "news": 76,
-   "paper": 34,
+   "news": 78,
+   "paper": 40,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 80,
+  "duplicates_in_run": 105,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-30T05:07:09+00:00",
+ "updated_at": "2026-12-30T06:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
