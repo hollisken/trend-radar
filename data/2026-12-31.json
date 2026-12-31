@@ -3,6 +3,87 @@
  "date": "2026-12-31",
  "items": [
   {
+   "id": "d344961fcb0fc592",
+   "title": "Year in Review: The Tech Architects Rewiring Retail, Fulfillment and Supply Chains in 2026",
+   "url": "https://wwd.com/sourcing-journal/fashion-features/tech-architects-rewiring-retail-fulfillment-1239496985",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-31T14:00:00+00:00",
+   "summary": "New tech is changing everything from how products are made to reconfiguring supply chain workflows.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2026-12-31T14:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T14:07:11+00:00"
+    }
+   ],
+   "title_zh": "年度回顾：2026年，技术架构师们如何重构零售、履约与供应链"
+  },
+  {
+   "id": "5f3f225489ae00e7",
+   "title": "Sourcing Journal’s Most-Read Stories of 2026",
+   "url": "https://wwd.com/sourcing-journal/industry-news/sourcing-journal-most-read-stories-of-2026-1239516959",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-31T13:46:53+00:00",
+   "summary": "The stories only scratched the surface of the challenges the textile and apparel industry faced this year.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-31T14:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T14:07:11+00:00"
+    }
+   ],
+   "title_zh": "《Sourcing Journal》2026年阅读量最高的文章"
+  },
+  {
+   "id": "8c1289d10b654f6a",
+   "title": "Japan’s Biggest R&D Funder Petitions Court to Restructure Algae-Based Bio-PET Maker",
+   "url": "https://wwd.com/sourcing-journal/sustainability/nedo-chitose-japan-microalgae-textiles-1239516505",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-31T13:30:00+00:00",
+   "summary": "NEDO says Chitose Laboratory billed roughly $55 million for a microalgae production and carbon recycling facility that was never finished.",
+   "topics": [],
+   "retrieved_at": "2026-12-31T14:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T14:07:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "f57feeea211a9ed4",
    "title": "Costco to Pay $15M in Class Action Labor Settlement",
    "url": "https://wwd.com/sourcing-journal/industry-news/costco-15m-class-action-labor-settlement-lawsuit-1239516587",
@@ -4529,9 +4610,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2067,
-   "runs": 14,
-   "items_run": 110
+   "elapsed_ms": 14194,
+   "runs": 15,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
@@ -4539,9 +4620,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3470,
-   "runs": 14,
-   "items_run": 180
+   "elapsed_ms": 3958,
+   "runs": 15,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -4549,9 +4630,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2038,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2550,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -4559,9 +4640,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1427,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1515,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -4569,9 +4650,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7031,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 6928,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -4579,9 +4660,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1509,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1021,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -4589,9 +4670,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1560,
-   "runs": 14,
-   "items_run": 266
+   "elapsed_ms": 2144,
+   "runs": 15,
+   "items_run": 285
   },
   {
    "id": "retaildive",
@@ -4599,9 +4680,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1075,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1031,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -4609,23 +4690,23 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1018,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2807,
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 151,
+  "items": 154,
   "by_topic": {
    "tooling": 27,
-   "fashion": 16,
+   "fashion": 17,
    "research": 15,
+   "retail": 15,
    "ai-video": 14,
-   "retail": 14,
    "beauty": 7
   },
   "by_kind": {
-   "news": 93,
+   "news": 96,
    "paper": 32,
    "repo": 26
   },
@@ -4633,6 +4714,6 @@
   "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-31T13:07:12+00:00",
+ "updated_at": "2026-12-31T14:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
