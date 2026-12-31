@@ -3,6 +3,39 @@
  "date": "2026-12-31",
  "items": [
   {
+   "id": "bfc431d994d5426a",
+   "title": "chathellisaipriya/virtual-try-on",
+   "url": "https://github.com/chathellisaipriya/virtual-try-on",
+   "publisher": "chathellisaipriya",
+   "kind": "repo",
+   "published_at": "2026-12-31T09:07:19+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-31T10:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-31T10:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": null,
+    "topics": []
+   }
+  },
+  {
    "id": "7036f6298bb0da87",
    "title": "shraddha1727/try-on",
    "url": "https://github.com/shraddha1727/try-on",
@@ -171,6 +204,39 @@
      "retrieved_at": "2026-12-31T09:07:10+00:00"
     }
    ]
+  },
+  {
+   "id": "2931e862fbc09795",
+   "title": "Galuoro/AI-Filmmaking-Notes",
+   "url": "https://github.com/Galuoro/AI-Filmmaking-Notes",
+   "publisher": "Galuoro",
+   "kind": "repo",
+   "published_at": "2026-12-31T07:42:01+00:00",
+   "summary": "Practical notes on AI filmmaking, local ComfyUI workflows, video generation, cinematography and troubleshooting, based on real-world independent film production.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-31T10:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-31T10:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 3,
+    "language": null,
+    "topics": []
+   }
   },
   {
    "id": "d83f5f2f533e0072",
@@ -4303,9 +4369,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2499,
-   "runs": 10,
-   "items_run": 70
+   "elapsed_ms": 2051,
+   "runs": 11,
+   "items_run": 80
   },
   {
    "id": "arxiv_video",
@@ -4313,9 +4379,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3323,
-   "runs": 10,
-   "items_run": 120
+   "elapsed_ms": 3488,
+   "runs": 11,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -4323,9 +4389,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2041,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2036,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
@@ -4333,9 +4399,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1494,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1451,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -4343,9 +4409,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6946,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 7082,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -4353,9 +4419,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1020,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1019,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -4363,9 +4429,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1446,
-   "runs": 10,
-   "items_run": 190
+   "elapsed_ms": 1455,
+   "runs": 11,
+   "items_run": 209
   },
   {
    "id": "retaildive",
@@ -4373,9 +4439,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1040,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1044,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -4383,15 +4449,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1016,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1019,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 143,
+  "items": 145,
   "by_topic": {
-   "tooling": 24,
+   "tooling": 26,
    "fashion": 15,
    "research": 15,
    "ai-video": 14,
@@ -4401,12 +4467,12 @@
   "by_kind": {
    "news": 88,
    "paper": 32,
-   "repo": 23
+   "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-31T09:07:10+00:00",
+ "updated_at": "2026-12-31T10:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
