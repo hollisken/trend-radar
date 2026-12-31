@@ -3,6 +3,35 @@
  "date": "2026-12-31",
  "items": [
   {
+   "id": "0cad90a15151d34d",
+   "title": "Hunter Schafer’s Style Through the Years: Fashion Futurism, Classic Red Carpet Looks and More",
+   "url": "https://wwd.com/pop-culture/celebrity-news/hunter-schafer-red-carpet-style-through-the-years-1239517128",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-31T18:24:54+00:00",
+   "summary": "See how the actress and model's style has evolved over the last few years.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-31T19:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T19:07:08+00:00"
+    }
+   ],
+   "title_zh": "亨特·谢弗的风格演变：时尚未来主义、经典红毯造型等"
+  },
+  {
    "id": "8eb1a344a30f231f",
    "title": "Unifi Secures $80M Credit Facility to Refinance Debt and Advance Turnaround",
    "url": "https://wwd.com/sourcing-journal/industry-news/unifi-secures-80-million-credit-facility-to-refinance-debt-1239517127",
@@ -4873,9 +4902,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2445,
-   "runs": 19,
-   "items_run": 160
+   "elapsed_ms": 2048,
+   "runs": 20,
+   "items_run": 170
   },
   {
    "id": "arxiv_video",
@@ -4883,9 +4912,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3518,
-   "runs": 19,
-   "items_run": 255
+   "elapsed_ms": 3480,
+   "runs": 20,
+   "items_run": 270
   },
   {
    "id": "footwearnews",
@@ -4894,8 +4923,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 2031,
-   "runs": 19,
-   "items_run": 190
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -4903,9 +4932,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1482,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1410,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -4913,9 +4942,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7007,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 7011,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -4923,9 +4952,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1028,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1019,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -4933,9 +4962,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1545,
-   "runs": 19,
-   "items_run": 361
+   "elapsed_ms": 2120,
+   "runs": 20,
+   "items_run": 380
   },
   {
    "id": "retaildive",
@@ -4943,9 +4972,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1063,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1039,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -4954,29 +4983,29 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1013,
-   "runs": 19,
-   "items_run": 190
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 164,
+  "items": 165,
   "by_topic": {
    "tooling": 27,
-   "fashion": 17,
+   "fashion": 18,
    "retail": 17,
    "research": 15,
    "ai-video": 14,
    "beauty": 7
   },
   "by_kind": {
-   "news": 106,
+   "news": 107,
    "paper": 32,
    "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-31T18:07:08+00:00",
+ "updated_at": "2026-12-31T19:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
