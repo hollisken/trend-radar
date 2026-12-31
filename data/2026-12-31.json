@@ -636,6 +636,45 @@
    ]
   },
   {
+   "id": "88092eefee2ed368",
+   "title": "DriveROM: Controllable Autoregressive Driving Video Generation with Read-Only Memory",
+   "url": "http://arxiv.org/abs/2612.48156v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-30T10:10:43+00:00",
+   "summary": "Closed-loop simulation requires timely visual feedback for planned maneuvers, whereas a recorded driving log can only provide a specific viewpoint. Therefore, we study log-conditioned driving video generation as a rendering component. Given an initial frame, a posed log video…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-31T03:07:25+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-31T03:07:25+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Jiaxin Wei",
+     "Jiancheng Wang",
+     "Xiong Wei"
+    ]
+   }
+  },
+  {
    "id": "5a5c579d3699ba23",
    "title": "10 Anime Releases To Look Out for in Winter 2027",
    "url": "https://hypebeast.com/2026/12/10-anime-releases-to-look-out-for-in-winter-2027",
@@ -3566,9 +3605,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 7807,
-   "runs": 3,
-   "items_run": 10
+   "elapsed_ms": 5957,
+   "runs": 4,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
@@ -3576,9 +3615,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 8989,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 6153,
+   "runs": 4,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3586,9 +3625,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2038,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 2042,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_tryon",
@@ -3596,9 +3635,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1466,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1455,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "github_video",
@@ -3606,9 +3645,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6994,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 6997,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "glossy",
@@ -3616,9 +3655,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1017,
-   "runs": 3,
-   "items_run": 60
+   "elapsed_ms": 1021,
+   "runs": 4,
+   "items_run": 80
   },
   {
    "id": "hypebeast",
@@ -3626,9 +3665,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1290,
-   "runs": 3,
-   "items_run": 57
+   "elapsed_ms": 1391,
+   "runs": 4,
+   "items_run": 76
   },
   {
    "id": "retaildive",
@@ -3636,9 +3675,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1049,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1038,
+   "runs": 4,
+   "items_run": 40
   },
   {
    "id": "wwd",
@@ -3646,30 +3685,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1022,
-   "runs": 3,
-   "items_run": 30
+   "elapsed_ms": 1015,
+   "runs": 4,
+   "items_run": 40
   }
  ],
  "stats": {
-  "items": 117,
+  "items": 118,
   "by_topic": {
    "tooling": 21,
    "research": 14,
+   "ai-video": 12,
    "fashion": 12,
-   "ai-video": 11,
    "retail": 11,
    "beauty": 6
   },
   "by_kind": {
    "news": 68,
-   "paper": 28,
+   "paper": 29,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 97,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-31T02:07:11+00:00",
+ "updated_at": "2026-12-31T03:07:25+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
