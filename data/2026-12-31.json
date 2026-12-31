@@ -3,6 +3,120 @@
  "date": "2026-12-31",
  "items": [
   {
+   "id": "be90478a3a5e9a07",
+   "title": "shitalk2416-sketch/Virtual-try-on",
+   "url": "https://github.com/shitalk2416-sketch/Virtual-try-on",
+   "publisher": "shitalk2416-sketch",
+   "kind": "repo",
+   "published_at": "2026-12-31T12:02:29+00:00",
+   "summary": "It is an AI generated clothing try on website",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-31T12:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-31T12:07:13+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": null,
+    "topics": []
+   }
+  },
+  {
+   "id": "88223ca7d5fc093f",
+   "title": "HUMAN MADE Puts Its New Year Sheep on a Stadium Jacket and a Handmade Toy",
+   "url": "https://hypebeast.com/2026/12/human-made-year-of-the-sheep-2027-stadium-jacket-hariko-release",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-31T11:20:50+00:00",
+   "summary": "Summary HUMAN MADE’s Year of the Sheep collection includes a wool stadium jacket, a check shirt and a keyringThe handmade sheep figure is exclusive to the online storeSales begin January 2 at 11 a.m. JST After turning its heart logo into a wooden New Year offering, HUMAN MADE…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-31T12:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T12:07:13+00:00"
+    }
+   ],
+   "title_zh": "HUMAN MADE将新年羊图案用于体育场夹克和手工玩具"
+  },
+  {
+   "id": "019841d25d67324e",
+   "title": "India Blocks the January 1 Release of Robert Eggers’ ‘Werwulf’",
+   "url": "https://hypebeast.com/2026/12/robert-eggers-werwulf-india-release-denied-certification-cbfc",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-31T11:20:45+00:00",
+   "summary": "Summary India’s film board declined to certify Werwulf for its January 1 theatrical releaseThe board cited multiple guideline violations but did not identify specific scenes Robert Eggers’ Werwulf won’t open in Indian theaters on January 1 as planned. India’s Central Board of…",
+   "topics": [],
+   "retrieved_at": "2026-12-31T12:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T12:07:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ed4fda2bf61d91ec",
+   "title": "LVMH and Hermès Heir Nicolas Puech Settle Dispute Over Missing Shares",
+   "url": "https://hypebeast.com/2026/12/lvmh-hermes-heir-nicolas-puech-missing-shares-settlement",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-31T11:20:41+00:00",
+   "summary": "Summary LVMH and Nicolas Puech reached an agreement through mediationThe parties did not disclose financial termsPuech says his former stake represented 5.8% of Hermès LVMH and Nicolas Puech, a fifth-generation Hermès heir, have settled their dispute over what happened to his…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-31T12:07:13+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T12:07:13+00:00"
+    }
+   ],
+   "title_zh": "LVMH与爱马仕继承人尼古拉·皮埃什就股份失踪纠纷达成和解"
+  },
+  {
    "id": "bfc431d994d5426a",
    "title": "chathellisaipriya/virtual-try-on",
    "url": "https://github.com/chathellisaipriya/virtual-try-on",
@@ -4369,9 +4483,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2372,
-   "runs": 12,
-   "items_run": 90
+   "elapsed_ms": 2427,
+   "runs": 13,
+   "items_run": 100
   },
   {
    "id": "arxiv_video",
@@ -4379,9 +4493,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3510,
-   "runs": 12,
-   "items_run": 150
+   "elapsed_ms": 3498,
+   "runs": 13,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -4390,8 +4504,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 2046,
-   "runs": 12,
-   "items_run": 120
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_tryon",
@@ -4399,9 +4513,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1465,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1462,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -4409,9 +4523,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7111,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 7004,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -4420,8 +4534,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1019,
-   "runs": 12,
-   "items_run": 240
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "hypebeast",
@@ -4429,9 +4543,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1268,
-   "runs": 12,
-   "items_run": 228
+   "elapsed_ms": 1559,
+   "runs": 13,
+   "items_run": 247
   },
   {
    "id": "retaildive",
@@ -4439,9 +4553,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1039,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "wwd",
@@ -4449,30 +4563,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1015,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1021,
+   "runs": 13,
+   "items_run": 130
   }
  ],
  "stats": {
-  "items": 145,
+  "items": 149,
   "by_topic": {
-   "tooling": 26,
-   "fashion": 15,
+   "tooling": 27,
+   "fashion": 16,
    "research": 15,
    "ai-video": 14,
-   "retail": 13,
+   "retail": 14,
    "beauty": 7
   },
   "by_kind": {
-   "news": 88,
+   "news": 91,
    "paper": 32,
-   "repo": 25
+   "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-31T11:07:09+00:00",
+ "updated_at": "2026-12-31T12:07:13+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
