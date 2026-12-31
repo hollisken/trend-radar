@@ -3,6 +3,29 @@
  "date": "2026-12-31",
  "items": [
   {
+   "id": "d83f5f2f533e0072",
+   "title": "'The Smashing Machine' Is One of the Most Quietly Devastating Sports Films in Years",
+   "url": "https://hypebeast.com/2026/12/the-smashing-machine-is-one-of-the-most-quietly-devastating-sports-films-in-years",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-31T06:17:41+00:00",
+   "summary": "Sports biopics tend to follow a very familiar template that a viewer can pretty much work out from the opening credits: the rise, the fall, the comeback and the final fight to the very end with the appropriate score swelling underneath. Benny Safdie's The Smashing Machine takes…",
+   "topics": [],
+   "retrieved_at": "2026-12-31T07:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T07:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "c8909b6c63a54c31",
    "title": "The Most Memorable ’90s Golden Globes Beauty: Drew Barrymore, Angelina Jolie and More",
    "url": "https://wwd.com/beauty-industry-news/beauty-features/golden-globes-90s-best-beauty-hair-makeup-looks-1239503151",
@@ -2034,6 +2057,39 @@
      "Nan Chen",
      "Rongchang Xie"
     ]
+   }
+  },
+  {
+   "id": "ea5fb6b88bc38d7e",
+   "title": "Mubuky/Video-Verifier",
+   "url": "https://github.com/Mubuky/Video-Verifier",
+   "publisher": "Mubuky",
+   "kind": "repo",
+   "published_at": "2026-12-29T15:39:20+00:00",
+   "summary": "Video-Verifier: Agentic visual verification for video generation reasoning",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-31T07:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-31T07:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "Python",
+    "topics": []
    }
   },
   {
@@ -4077,9 +4133,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2456,
-   "runs": 7,
-   "items_run": 40
+   "elapsed_ms": 2052,
+   "runs": 8,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
@@ -4087,9 +4143,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3424,
-   "runs": 7,
-   "items_run": 75
+   "elapsed_ms": 3478,
+   "runs": 8,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -4097,9 +4153,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2032,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2045,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -4107,9 +4163,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1703,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1423,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -4117,9 +4173,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6745,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 7041,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -4127,9 +4183,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1022,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1029,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -4137,9 +4193,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1370,
-   "runs": 7,
-   "items_run": 133
+   "elapsed_ms": 1373,
+   "runs": 8,
+   "items_run": 152
   },
   {
    "id": "retaildive",
@@ -4147,9 +4203,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1033,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1043,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -4157,15 +4213,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1016,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1020,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 135,
+  "items": 137,
   "by_topic": {
-   "tooling": 21,
+   "tooling": 22,
    "research": 15,
    "ai-video": 14,
    "fashion": 14,
@@ -4173,14 +4229,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 82,
+   "news": 83,
    "paper": 32,
-   "repo": 21
+   "repo": 22
   },
   "rules_version": "1",
-  "duplicates_in_run": 106,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-31T06:07:10+00:00",
+ "updated_at": "2026-12-31T07:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
