@@ -3,6 +3,29 @@
  "date": "2026-12-31",
  "items": [
   {
+   "id": "3c460a84d52aa52b",
+   "title": "‘Dick Clark’s New Year’s Rockin’ Eve’ 2027 Livestream: How to Watch the Ball Drop and Countdown Online for Free",
+   "url": "https://wwd.com/shop/shop-fashion/dick-clarks-new-years-rockin-eve-2027-livestream-ball-drop-online-free-1239515453",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-31T21:26:00+00:00",
+   "summary": "Ryan Seacrest and Rita Ora co-host the celebrations live from Times Square and you can tune in online for free.",
+   "topics": [],
+   "retrieved_at": "2026-12-31T22:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T22:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "0b93df9cff29cf9a",
    "title": "Gen Z’s Changing the Meaning of Active Culture",
    "url": "https://wwd.com/footwear-news/shoe-industry-news/gen-z-movement-shoes-asics-adidas-adizero-hoka-active-1239516997",
@@ -5047,9 +5070,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2347,
-   "runs": 22,
-   "items_run": 190
+   "elapsed_ms": 2054,
+   "runs": 23,
+   "items_run": 200
   },
   {
    "id": "arxiv_video",
@@ -5057,9 +5080,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3511,
-   "runs": 22,
-   "items_run": 300
+   "elapsed_ms": 3475,
+   "runs": 23,
+   "items_run": 315
   },
   {
    "id": "footwearnews",
@@ -5067,9 +5090,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2031,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 2037,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_tryon",
@@ -5077,9 +5100,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1502,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1452,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "github_video",
@@ -5087,9 +5110,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6934,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 6982,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "glossy",
@@ -5097,9 +5120,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1018,
-   "runs": 22,
-   "items_run": 440
+   "elapsed_ms": 1016,
+   "runs": 23,
+   "items_run": 460
   },
   {
    "id": "hypebeast",
@@ -5107,9 +5130,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1406,
-   "runs": 22,
-   "items_run": 419
+   "elapsed_ms": 2091,
+   "runs": 23,
+   "items_run": 439
   },
   {
    "id": "retaildive",
@@ -5117,9 +5140,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 22,
-   "items_run": 220
+   "elapsed_ms": 1067,
+   "runs": 23,
+   "items_run": 230
   },
   {
    "id": "wwd",
@@ -5128,12 +5151,12 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1013,
-   "runs": 22,
-   "items_run": 220
+   "runs": 23,
+   "items_run": 230
   }
  ],
  "stats": {
-  "items": 171,
+  "items": 172,
   "by_topic": {
    "tooling": 27,
    "fashion": 18,
@@ -5143,14 +5166,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 113,
+   "news": 114,
    "paper": 32,
    "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 108,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-31T21:07:09+00:00",
+ "updated_at": "2026-12-31T22:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }

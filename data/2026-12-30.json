@@ -5741,5 +5741,129 @@
   "title_duplicates": 0
  },
  "updated_at": "2026-12-30T23:07:09+00:00",
- "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
+ "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md.",
+ "verification": {
+  "generated_at": "2026-12-31T21:48:56+00:00",
+  "summary": {
+   "events": 4,
+   "corroborated": 4,
+   "conflicting": 0,
+   "unconfirmed": 0,
+   "unreadable": 1
+  },
+  "events": [
+   {
+    "subject": "Billionaire Boys Club Is Shutting Down Its New York City and Miami Flagships",
+    "publishers": [
+     "Footwear News",
+     "Hypebeast"
+    ],
+    "publisher_count": 2,
+    "readable_articles": 2,
+    "evidence_strength": "corroborated",
+    "same_event_confirmations": 1,
+    "sources": [
+     {
+      "publisher": "Footwear News",
+      "url": "https://wwd.com/footwear-news/shoe-industry-news/pharrell-williams-billionaire-boys-club-store-closures-1239514726",
+      "title": "Pharrell Williams’ Billionaire Boys Club to Close Its Two U.S. Standalone Flagships in January",
+      "readable": true,
+      "note": "ok"
+     },
+     {
+      "publisher": "Hypebeast",
+      "url": "https://hypebeast.com/2026/12/billionaire-boys-club-shutting-down-new-york-city-and-miami-flagships-stores",
+      "title": "Billionaire Boys Club Is Shutting Down Its New York City and Miami Flagships",
+      "readable": true,
+      "note": "ok"
+     }
+    ],
+    "checks": []
+   },
+   {
+    "subject": "'Star Wars' x adidas Give the Superstar a \"Darth Vader\" Armor Overhaul",
+    "publishers": [
+     "Footwear News",
+     "Hypebeast"
+    ],
+    "publisher_count": 2,
+    "readable_articles": 2,
+    "evidence_strength": "corroborated",
+    "same_event_confirmations": 1,
+    "sources": [
+     {
+      "publisher": "Footwear News",
+      "url": "https://wwd.com/footwear-news/sneaker-news/star-wars-adidas-superstar-darth-vader-release-date-1239515488",
+      "title": "A Darth Vader Adidas Superstar With Lightsaber Stripes Is Coming for ‘Star Wars’ 50th Anniversary",
+      "readable": true,
+      "note": "ok"
+     },
+     {
+      "publisher": "Hypebeast",
+      "url": "https://hypebeast.com/2026/12/star-wars-adidas-superstar-darth-vader-collab-release-info",
+      "title": "'Star Wars' x adidas Give the Superstar a \"Darth Vader\" Armor Overhaul",
+      "readable": true,
+      "note": "ok"
+     }
+    ],
+    "checks": []
+   },
+   {
+    "subject": "Vans’ Hottest Collaborator Is Going Tropical for Its Next Sneaker",
+    "publishers": [
+     "Footwear News",
+     "Hypebeast"
+    ],
+    "publisher_count": 2,
+    "readable_articles": 2,
+    "evidence_strength": "corroborated",
+    "same_event_confirmations": 1,
+    "sources": [
+     {
+      "publisher": "Footwear News",
+      "url": "https://wwd.com/footwear-news/sneaker-news/satoshi-nakamoto-vans-era-round-jewel-release-date-1239516099",
+      "title": "Vans’ Hottest Collaborator Is Going Tropical for Its Next Sneaker",
+      "readable": true,
+      "note": "ok"
+     },
+     {
+      "publisher": "Hypebeast",
+      "url": "https://hypebeast.com/2026/12/otw-by-vans-x-satoshi-nakamoto-era-95-tropical-orange-collaboration-official-images-release-info",
+      "title": "OTW by Vans x Satoshi Nakamoto Cover the Era 95 \"Tropical Orange\" in Palm Trees",
+      "readable": true,
+      "note": "ok"
+     }
+    ],
+    "checks": []
+   },
+   {
+    "subject": "Kering Chief Apologizes for Gucci Town Hall Comments: ‘I Went Too Far’",
+    "publishers": [
+     "Hypebeast",
+     "WWD"
+    ],
+    "publisher_count": 2,
+    "readable_articles": 2,
+    "evidence_strength": "corroborated",
+    "same_event_confirmations": 1,
+    "sources": [
+     {
+      "publisher": "Hypebeast",
+      "url": "https://hypebeast.com/2026/12/kering-ceo-luca-de-meo-gucci-vip-clients-milk-like-cows-video",
+      "title": "Kering CEO’s “Milk Like Cows” Remark Puts Luxury’s VIP Strategy Under Scrutiny",
+      "readable": true,
+      "note": "ok"
+     },
+     {
+      "publisher": "WWD",
+      "url": "https://wwd.com/fashion-news/designer-luxury/kering-chief-apology-gucci-town-hall-lvmh-reaction-1239516036",
+      "title": "Kering Chief Apologizes for Gucci Town Hall Comments: ‘I Went Too Far’",
+      "readable": true,
+      "note": "ok"
+     }
+    ],
+    "checks": []
+   }
+  ]
+ }
 }
