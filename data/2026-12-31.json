@@ -3,6 +3,105 @@
  "date": "2026-12-31",
  "items": [
   {
+   "id": "0b93df9cff29cf9a",
+   "title": "Gen Z’s Changing the Meaning of Active Culture",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/gen-z-movement-shoes-asics-adidas-adizero-hoka-active-1239516997",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-31T20:18:46+00:00",
+   "summary": "Gen Z's focus is on consistency in movement; their top three running shoes in 2026 were the Asics Novablast, Adidas Adizero Evo SL and Hoka Clifton.",
+   "topics": [],
+   "retrieved_at": "2026-12-31T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T21:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T21:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a4edea2c80fa216b",
+   "title": "SZA Leads an Alien Aerobics Class in “Scorsese Baby Daddy”",
+   "url": "https://hypebeast.com/2026/12/sza-scorsese-baby-daddy-music-video-bradley-calder-lana",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-31T20:03:58+00:00",
+   "summary": "Summary SZA brings back the alien from the ‘LANA’ cover for “Scorsese Baby Daddy”Bradley J. Calder directed and edited the video, with choreography by Fullout Cortland Two days after taking “Low” to the drag strip, SZA has traded her racing leathers for a red leotard and blue…",
+   "topics": [],
+   "retrieved_at": "2026-12-31T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T21:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "91b97c845b7a9133",
+   "title": "A24 Buys the Historic Los Feliz Theatre in Los Angeles",
+   "url": "https://hypebeast.com/2026/12/a24-buys-los-feliz-theatre-los-angeles-american-cinematheque",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-31T20:03:58+00:00",
+   "summary": "Summary A24 has bought the three-screen Los Feliz Theatre from Vintage CinemasThe American Cinematheque will keep programming the main screen until renovations beginA24 plans to add live music and comedy alongside film screenings A24 has bought the Los Feliz Theatre on Vermont…",
+   "topics": [],
+   "retrieved_at": "2026-12-31T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T21:07:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "04adef97cd12b6ff",
+   "title": "Lana Del Rey Is Releasing Two Albums on the Same Day",
+   "url": "https://hypebeast.com/2026/12/lana-del-rey-stove-youve-got-a-friend-albums-release-date-tracklists",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-31T20:03:58+00:00",
+   "summary": "Summary Lana Del Rey has shared the tracklists for two albums due April 16The Secret Sisters and Laci Kaye Booth appear on ‘Stove’Preorder details are coming January 14 “Lasso” was once the name of Lana Del Rey’s next album. Now it’s track four on Stove, one of two records the…",
+   "topics": [],
+   "retrieved_at": "2026-12-31T21:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T21:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "3181a1f40782a9a2",
    "title": "IShowSpeed Joins LNGSHOT for “Moonwalkin’” at MBC Gayo Daejejeon",
    "url": "https://hypebeast.com/2026/12/ishowspeed-lngshot-moonwalkin-mbc-gayo-daejejeon-2026-performance",
@@ -4948,9 +5047,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2404,
-   "runs": 21,
-   "items_run": 180
+   "elapsed_ms": 2347,
+   "runs": 22,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -4958,9 +5057,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3485,
-   "runs": 21,
-   "items_run": 285
+   "elapsed_ms": 3511,
+   "runs": 22,
+   "items_run": 300
   },
   {
    "id": "footwearnews",
@@ -4968,9 +5067,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2038,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 2031,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_tryon",
@@ -4978,9 +5077,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1472,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1502,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "github_video",
@@ -4988,9 +5087,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7010,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 6934,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "glossy",
@@ -4998,9 +5097,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1024,
-   "runs": 21,
-   "items_run": 420
+   "elapsed_ms": 1018,
+   "runs": 22,
+   "items_run": 440
   },
   {
    "id": "hypebeast",
@@ -5008,9 +5107,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1546,
-   "runs": 21,
-   "items_run": 399
+   "elapsed_ms": 1406,
+   "runs": 22,
+   "items_run": 419
   },
   {
    "id": "retaildive",
@@ -5018,9 +5117,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1031,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1042,
+   "runs": 22,
+   "items_run": 220
   },
   {
    "id": "wwd",
@@ -5028,13 +5127,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 21,
-   "items_run": 210
+   "elapsed_ms": 1013,
+   "runs": 22,
+   "items_run": 220
   }
  ],
  "stats": {
-  "items": 167,
+  "items": 171,
   "by_topic": {
    "tooling": 27,
    "fashion": 18,
@@ -5044,14 +5143,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 109,
+   "news": 113,
    "paper": 32,
    "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-31T20:07:08+00:00",
+ "updated_at": "2026-12-31T21:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
