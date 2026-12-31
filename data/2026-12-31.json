@@ -3,6 +3,176 @@
  "date": "2026-12-31",
  "items": [
   {
+   "id": "7036f6298bb0da87",
+   "title": "shraddha1727/try-on",
+   "url": "https://github.com/shraddha1727/try-on",
+   "publisher": "shraddha1727",
+   "kind": "repo",
+   "published_at": "2026-12-31T08:19:32+00:00",
+   "summary": "FitCheck: AI virtual try-on and wardrobe in Next.js with pluggable Leffa/Gemini engines and SSRF-safe product import.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2026-12-31T09:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2026-12-31T09:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "TypeScript",
+    "topics": [
+     "computer-vision",
+     "gemini",
+     "huggingface",
+     "nextjs",
+     "postgresql"
+    ]
+   }
+  },
+  {
+   "id": "5884289fde7e427d",
+   "title": "'Avengers: Doomsday's' New \"4DX Doom Mode\" Adds Fog, Heat, Rain and Scent to the Menace",
+   "url": "https://hypebeast.com/2026/12/avengers-doomsday-announces-4dx-doom-mode-release",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-31T08:14:24+00:00",
+   "summary": "Summary Marvel Studios' hit film Avengers: Doomsday is receiving a special \"4DX Doom Mode\" theatrical experience in select theaters worldwide beginning January 1, 2027Developed by CJ 4DPLEX, the specialized presentation reimagines the film's standard 4DX format to physically…",
+   "topics": [],
+   "retrieved_at": "2026-12-31T09:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T09:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9c8df0dbf4a9181b",
+   "title": "BAPE 2026: A Year of Cultural Domination, Iconic Collaborations and Global Expansion",
+   "url": "https://hypebeast.com/2026/12/bape-2026-a-year-of-cultural-domination-iconic-collaborations-and-global-expansion",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-31T08:12:55+00:00",
+   "summary": "Since its 1993 inception in the heart of Harajuku, BAPE® has operated under a single ethos: challenge expectations, champion outliers, and elevate fearless expression. Throughout 2026, the Japanese streetwear titan has channeled that philosophy into a wave of global cultural…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    },
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-31T09:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T09:07:10+00:00"
+    }
+   ],
+   "title_zh": "BAPE 2026：文化主导、经典联名与全球扩张的一年"
+  },
+  {
+   "id": "d6eca8ea3979180c",
+   "title": "Jacques Marie Mage's \"Moloko Velocet\" Is Made for ‘A Clockwork Orange’ Obsessives",
+   "url": "https://hypebeast.com/2026/12/stanley-kubrick-by-jacques-marie-mage-a-clockwork-orange-sunglasses-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-31T07:59:06+00:00",
+   "summary": "Summary Jacques Marie Mage's \"Moloko Velocet\" sunglasses take their cues from Stanley Kubrick's 1971 film 'A Clockwork Orange' and its antihero, Alex DeLargeThe solid 10mm acetate front has a narrow oblong lens opening, with engraved wirecores and spur-shaped rivets finished in…",
+   "topics": [],
+   "retrieved_at": "2026-12-31T09:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T09:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9e653585efa3a174",
+   "title": "Everything Coming To and Leaving Netflix in January 2027",
+   "url": "https://hypebeast.com/2026/12/new-netflix-tv-shows-films-movies-january-2027",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-31T07:59:04+00:00",
+   "summary": "Summary Netflix's January 2027 slate is led by the second seasons of '3 Body Problem' on January 14, 'Sakamoto Days' on January 18 and 'Blue Eye Samurai' on January 19New arrivals also include 'Culinary Class Wars' Season 3, 'Squid Game: The VIP Challenge,' 'Blade Runner 2049'…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-31T09:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T09:07:10+00:00"
+    }
+   ],
+   "title_zh": "2027年1月Netflix即将上线和下线的全部内容"
+  },
+  {
+   "id": "c0f9c129f2e625af",
+   "title": "MF DOOM and Madlib Finally Crack the Hot R&B/Hip-Hop Songs Chart With \"ALL CAPS\"",
+   "url": "https://hypebeast.com/2026/12/mf-doom-madlib-madvillain-all-caps-billboard-hot-r-b-hip-hop-songs-chart-debut",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-31T07:59:02+00:00",
+   "summary": "Summary Madvillain's \"ALL CAPS\" is set to debut at No. 18 on Billboard's Hot R&B/Hip-Hop Songs chart dated January 2, 2027, 22 years after its releaseThe entry is a first on the ranking for the duo, as well as for MF DOOM and Madlib individuallyMarvel used the track in a…",
+   "topics": [],
+   "retrieved_at": "2026-12-31T09:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T09:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "d83f5f2f533e0072",
    "title": "'The Smashing Machine' Is One of the Most Quietly Devastating Sports Films in Years",
    "url": "https://hypebeast.com/2026/12/the-smashing-machine-is-one-of-the-most-quietly-devastating-sports-films-in-years",
@@ -4133,9 +4303,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2427,
-   "runs": 9,
-   "items_run": 60
+   "elapsed_ms": 2499,
+   "runs": 10,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -4143,9 +4313,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3408,
-   "runs": 9,
-   "items_run": 105
+   "elapsed_ms": 3323,
+   "runs": 10,
+   "items_run": 120
   },
   {
    "id": "footwearnews",
@@ -4153,9 +4323,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2033,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2041,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
@@ -4163,9 +4333,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1475,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1494,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -4173,9 +4343,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7049,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 6946,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -4184,8 +4354,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1020,
-   "runs": 9,
-   "items_run": 180
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -4193,9 +4363,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1225,
-   "runs": 9,
-   "items_run": 171
+   "elapsed_ms": 1446,
+   "runs": 10,
+   "items_run": 190
   },
   {
    "id": "retaildive",
@@ -4203,9 +4373,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1058,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1040,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -4214,29 +4384,29 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1016,
-   "runs": 9,
-   "items_run": 90
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 137,
+  "items": 143,
   "by_topic": {
-   "tooling": 22,
+   "tooling": 24,
+   "fashion": 15,
    "research": 15,
    "ai-video": 14,
-   "fashion": 14,
    "retail": 13,
    "beauty": 7
   },
   "by_kind": {
-   "news": 83,
+   "news": 88,
    "paper": 32,
-   "repo": 22
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-31T08:07:08+00:00",
+ "updated_at": "2026-12-31T09:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
