@@ -3,6 +3,29 @@
  "date": "2026-12-31",
  "items": [
   {
+   "id": "850a50df1eb60967",
+   "title": "Kylie Jenner and Alix Earle Bring Two Takes on Winter Shade to the Slopes in Aspen",
+   "url": "https://wwd.com/pop-culture/celebrity-news/kylie-jenner-alix-earle-aspen-sunglasses-winter-style-1239517483",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-31T22:35:00+00:00",
+   "summary": "Both paired their black sunglasses with fur-trimmed skiwear, Jenner in baby pink Arc-teryx and Earle in black.",
+   "topics": [],
+   "retrieved_at": "2026-12-31T23:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T23:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "3c460a84d52aa52b",
    "title": "‘Dick Clark’s New Year’s Rockin’ Eve’ 2027 Livestream: How to Watch the Ball Drop and Countdown Online for Free",
    "url": "https://wwd.com/shop/shop-fashion/dick-clarks-new-years-rockin-eve-2027-livestream-ball-drop-online-free-1239515453",
@@ -5070,9 +5093,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2054,
-   "runs": 23,
-   "items_run": 200
+   "elapsed_ms": 2659,
+   "runs": 24,
+   "items_run": 210
   },
   {
    "id": "arxiv_video",
@@ -5080,9 +5103,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3475,
-   "runs": 23,
-   "items_run": 315
+   "elapsed_ms": 3155,
+   "runs": 24,
+   "items_run": 330
   },
   {
    "id": "footwearnews",
@@ -5090,9 +5113,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2037,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 2028,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "github_tryon",
@@ -5100,9 +5123,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1452,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 1460,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "github_video",
@@ -5110,9 +5133,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6982,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 7028,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "glossy",
@@ -5120,9 +5143,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1016,
-   "runs": 23,
-   "items_run": 460
+   "elapsed_ms": 1015,
+   "runs": 24,
+   "items_run": 480
   },
   {
    "id": "hypebeast",
@@ -5130,9 +5153,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 2091,
-   "runs": 23,
-   "items_run": 439
+   "elapsed_ms": 1523,
+   "runs": 24,
+   "items_run": 459
   },
   {
    "id": "retaildive",
@@ -5140,9 +5163,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1067,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 1031,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "wwd",
@@ -5150,13 +5173,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1013,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 1012,
+   "runs": 24,
+   "items_run": 240
   }
  ],
  "stats": {
-  "items": 172,
+  "items": 173,
   "by_topic": {
    "tooling": 27,
    "fashion": 18,
@@ -5166,14 +5189,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 114,
+   "news": 115,
    "paper": 32,
    "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-31T22:07:08+00:00",
+ "updated_at": "2026-12-31T23:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
