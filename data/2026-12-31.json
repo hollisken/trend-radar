@@ -3,6 +3,115 @@
  "date": "2026-12-31",
  "items": [
   {
+   "id": "c8909b6c63a54c31",
+   "title": "The Most Memorable ’90s Golden Globes Beauty: Drew Barrymore, Angelina Jolie and More",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/golden-globes-90s-best-beauty-hair-makeup-looks-1239503151",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-31T06:00:00+00:00",
+   "summary": "A look back at the beauty trends that defined a decade of red carpet glamour, including skinny brows, brown lip liner and intricate updos.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-31T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T06:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eca2c7fdf4ba4640",
+   "title": "Vans Updates the Skate Loafer in a Bold \"2-Tone Pink/Black\" Colorway",
+   "url": "https://hypebeast.com/2026/12/vans-skate-loafer-2-tone-pink-black-vn000va6pib-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-31T05:36:46+00:00",
+   "summary": "Name: Vans Skate Loafer \"2-Tone Pink/Black\"Colorway: 2-Tone Pink/BlackSKU: VN000VA6PIBMSRP: $90 USDRelease Date: Available nowWhere to Buy: VansThe Vans Skate Loafer \"2-Tone Pink/Black\" fuses the rugged demands of skateboarding with the refined poise of a classic dress shoe…",
+   "topics": [],
+   "retrieved_at": "2026-12-31T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T06:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5a491cf8c1dccc5a",
+   "title": "Xbox Closes Out Its Breaker Series With a Gilded Lunar New Year Controller",
+   "url": "https://hypebeast.com/2026/12/xbox-controller-lunar-new-year-edition-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-31T05:10:50+00:00",
+   "summary": "Xbox is stepping into the Lunar New Year with a festive release that brings its Breaker Series to a close. Following the previous Heart Breaker, Ice Breaker, and Storm Breaker editions, this Breaker controller arrives as the fourth and final entry in the lineup. Designed to…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-31T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T06:07:10+00:00"
+    }
+   ],
+   "title_zh": "Xbox 以镀金农历新年手柄为其 Breaker 系列画上句号"
+  },
+  {
+   "id": "475c04f330367a93",
+   "title": "GREGORY x BEAMS Reissue the Quilted \"DAY PACK 1977\" for Their 50th Anniversaries",
+   "url": "https://hypebeast.com/2026/12/gregory-x-beams-reissue-day-pack-1977-collab-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2026-12-31T05:02:32+00:00",
+   "summary": "Summary GREGORY and BEAMS celebrate their 50th anniversaries with a special archival collection led by the \"DAY PACK 1977\".The reissue spotlights a quilted back panel, leather-like reinforcements, and historical logo tags spanning the First Tag through the Purple and Silver…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-31T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T06:07:10+00:00"
+    }
+   ],
+   "title_zh": "GREGORY x BEAMS 为两品牌各自的 50 周年纪念重新发行绗缝款 \"DAY PACK 1977\""
+  },
+  {
    "id": "6c8aa7dc7e0d854b",
    "title": "A Look at Burberry’s 2026 Textbook Turnaround Plan",
    "url": "https://wwd.com/business-news/marketing-promotion/burberry-2026-170th-anniversary-turnaround-game-plan-1239514428",
@@ -559,6 +668,49 @@
    ]
   },
   {
+   "id": "dad37fa3f6893483",
+   "title": "ResAR: Efficient Residual-Centric Inference for Spacetime Autoregressive Video Generation",
+   "url": "http://arxiv.org/abs/2612.48955v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-30T17:42:32+00:00",
+   "summary": "Spacetime autoregressive video models combine multiscale spatial generation within each clip with temporal autoregression across clips, avoiding repeated full-resolution denoising while enabling previously generated visual states to be reused as context. This design, however…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "tooling",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-31T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-31T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Minghe Li",
+     "Yang Sui",
+     "Xiao Jin"
+    ]
+   }
+  },
+  {
    "id": "843f4ebf77752c8a",
    "title": "From Crystal-Encrusted Heels to Metallic Pumps, These Are the Shoes to Wear to Ring in 2027",
    "url": "https://wwd.com/shop/shop-shoes/new-years-eve-party-shoe-trends-heels-buy-online-1239502121",
@@ -663,6 +815,41 @@
    ]
   },
   {
+   "id": "990cdbea80e593b0",
+   "title": "Towards Consistent Joint Visual-Trajectory Prediction for Surgical World Modeling",
+   "url": "http://arxiv.org/abs/2612.48805v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-30T16:36:20+00:00",
+   "summary": "Effective surgical motion planning requires jointly anticipating future visual states and instrument trajectories, together with an explicit causal relationship between the predicted motion plan and the generated visual future. Existing surgical world models typically treat…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-31T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-31T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Weiliang Huang",
+     "Huanrong Liu",
+     "Chengqin Wu"
+    ]
+   }
+  },
+  {
    "id": "09394816414f0d40",
    "title": "How Top Shoe Brands Were Impacted by Bankrupt Retailers in 2026",
    "url": "https://wwd.com/footwear-news/shoe-industry-news/retail-unsecured-creditors-bankruptcies-saks-harvey-nichols-1239511764",
@@ -689,6 +876,45 @@
      "retrieved_at": "2026-12-31T00:07:09+00:00"
     }
    ]
+  },
+  {
+   "id": "e10ac143685cf3b5",
+   "title": "CamDoctor: Benchmarking, Diagnosing, and Correcting Failures in Camera-Controlled Video Generation",
+   "url": "http://arxiv.org/abs/2612.48447v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-30T13:34:20+00:00",
+   "summary": "Camera-controlled video generation enables viewpoint control through prescribed camera trajectories, yet existing models remain susceptible to three typical failure modes: camera under-following (UF), background geometry drift (BG), and subject collapse (SC). Despite advances in…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2026-12-31T06:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2026-12-31T06:07:10+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Haoyu Tang",
+     "Lisheng Wen",
+     "Lei Zhang"
+    ]
+   }
   },
   {
    "id": "eb0556b34d635074",
@@ -3848,22 +4074,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 0,
-   "error": "http_429",
-   "elapsed_ms": 2182,
-   "runs": 6,
-   "items_run": 30
+   "error": "",
+   "elapsed_ms": 2456,
+   "runs": 7,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 0,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 18358,
-   "runs": 6,
-   "items_run": 60
+   "error": "",
+   "elapsed_ms": 3424,
+   "runs": 7,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3871,9 +4097,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2040,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2032,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -3881,9 +4107,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1451,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1703,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -3891,9 +4117,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7023,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 6745,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -3901,9 +4127,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1017,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1022,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -3911,9 +4137,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 5061,
-   "runs": 6,
-   "items_run": 114
+   "elapsed_ms": 1370,
+   "runs": 7,
+   "items_run": 133
   },
   {
    "id": "retaildive",
@@ -3921,9 +4147,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1035,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1033,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -3931,30 +4157,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1013,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1016,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 128,
+  "items": 135,
   "by_topic": {
    "tooling": 21,
+   "research": 15,
+   "ai-video": 14,
    "fashion": 14,
-   "research": 14,
-   "ai-video": 12,
-   "retail": 11,
-   "beauty": 6
+   "retail": 13,
+   "beauty": 7
   },
   "by_kind": {
-   "news": 78,
-   "paper": 29,
+   "news": 82,
+   "paper": 32,
    "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 78,
+  "duplicates_in_run": 106,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-31T05:07:09+00:00",
+ "updated_at": "2026-12-31T06:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
