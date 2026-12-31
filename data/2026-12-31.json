@@ -3,6 +3,29 @@
  "date": "2026-12-31",
  "items": [
   {
+   "id": "8eb1a344a30f231f",
+   "title": "Unifi Secures $80M Credit Facility to Refinance Debt and Advance Turnaround",
+   "url": "https://wwd.com/sourcing-journal/industry-news/unifi-secures-80-million-credit-facility-to-refinance-debt-1239517127",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-31T16:28:29+00:00",
+   "summary": "The five-year agreement with The Huntington National Bank simplifies the Repreve maker’s capital structure and lowers interest costs.",
+   "topics": [],
+   "retrieved_at": "2026-12-31T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T17:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "29f0e87ceedd6ee1",
    "title": "EXCLUSIVE: Chaumet Celebrates Chinese New Year in Joséphine’s Garden",
    "url": "https://wwd.com/accessories-news/jewelry/chaumet-chinese-new-year-josephines-garden-1239514405",
@@ -211,6 +234,36 @@
     }
    ],
    "title_zh": "洛杉矶和长滩港口的闸门费用面临联邦审查"
+  },
+  {
+   "id": "9100edc20ab89b5c",
+   "title": "Puma, Allbirds and More Brand Deals That Made Headlines in 2026",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/mergers-acquisitions-2026-footwear-puma-allbirds-1239512018",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-31T14:30:00+00:00",
+   "summary": "Several sizable transactions in 2026 occurred in the footwear space, including Anta Sports' 29 percent stake in Puma, valued at $1.8 billion.",
+   "topics": [],
+   "retrieved_at": "2026-12-31T17:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T17:07:09+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T17:07:09+00:00"
+    }
+   ]
   },
   {
    "id": "d344961fcb0fc592",
@@ -4820,9 +4873,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3384,
-   "runs": 17,
-   "items_run": 140
+   "elapsed_ms": 2062,
+   "runs": 18,
+   "items_run": 150
   },
   {
    "id": "arxiv_video",
@@ -4830,9 +4883,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3560,
-   "runs": 17,
-   "items_run": 225
+   "elapsed_ms": 3473,
+   "runs": 18,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -4840,9 +4893,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2038,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2379,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -4850,9 +4903,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1516,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1480,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -4860,9 +4913,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6929,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 7001,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -4870,9 +4923,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1026,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1023,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -4880,9 +4933,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1852,
-   "runs": 17,
-   "items_run": 323
+   "elapsed_ms": 2110,
+   "runs": 18,
+   "items_run": 342
   },
   {
    "id": "retaildive",
@@ -4890,9 +4943,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1044,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1057,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -4900,13 +4953,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1016,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1015,
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 162,
+  "items": 164,
   "by_topic": {
    "tooling": 27,
    "fashion": 17,
@@ -4916,14 +4969,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 104,
+   "news": 106,
    "paper": 32,
    "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 107,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-31T16:07:10+00:00",
+ "updated_at": "2026-12-31T17:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
