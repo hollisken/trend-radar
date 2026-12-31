@@ -3,6 +3,81 @@
  "date": "2026-12-31",
  "items": [
   {
+   "id": "7eb4248db477e5cd",
+   "title": "China Concludes Investigations Into US Trade Practices",
+   "url": "https://wwd.com/sourcing-journal/trade/china-investigations-us-trade-practices-section-301-1239516769",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-31T15:00:57+00:00",
+   "summary": "China’s Commerce Ministry said this week that it concluded two investigations into United States trade barriers that were launched in late March to counter Washington’s Section 301 probes.",
+   "topics": [],
+   "retrieved_at": "2026-12-31T15:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T15:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "99448418fdd38a88",
+   "title": "The 10 Most-Read Denim Stories of 2026",
+   "url": "https://wwd.com/sourcing-journal/sj-denim/10-most-read-denim-stories-of-2026-1239514646",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-31T15:00:00+00:00",
+   "summary": "The headlines highlight why denim continues to capture consumers’ interest.",
+   "topics": [],
+   "retrieved_at": "2026-12-31T15:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T15:07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a3016852860cdc66",
+   "title": "LA, Long Beach Port Gate Fees Face Federal Scrutiny",
+   "url": "https://wwd.com/sourcing-journal/logistics/fmc-probe-los-angeles-long-beach-port-gate-fees-trucking-pierpass-nrf-1239516752",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-31T14:30:00+00:00",
+   "summary": "Retailers have said the PierPass fee keeps rising without transparency or proof it still cuts trucking congestion at the ports, a complaint the FMC is now testing.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2026-12-31T15:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T15:07:12+00:00"
+    }
+   ],
+   "title_zh": "洛杉矶和长滩港口的闸门费用面临联邦审查"
+  },
+  {
    "id": "d344961fcb0fc592",
    "title": "Year in Review: The Tech Architects Rewiring Retail, Fulfillment and Supply Chains in 2026",
    "url": "https://wwd.com/sourcing-journal/fashion-features/tech-architects-rewiring-retail-fulfillment-1239496985",
@@ -4610,9 +4685,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 14194,
-   "runs": 15,
-   "items_run": 120
+   "elapsed_ms": 2042,
+   "runs": 16,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
@@ -4620,9 +4695,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3958,
-   "runs": 15,
-   "items_run": 195
+   "elapsed_ms": 3522,
+   "runs": 16,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -4630,9 +4705,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2550,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2040,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -4640,9 +4715,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1515,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1494,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -4650,9 +4725,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6928,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 7099,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -4660,9 +4735,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1021,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1018,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -4670,9 +4745,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 2144,
-   "runs": 15,
-   "items_run": 285
+   "elapsed_ms": 1399,
+   "runs": 16,
+   "items_run": 304
   },
   {
    "id": "retaildive",
@@ -4680,9 +4755,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1031,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1043,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -4690,23 +4765,23 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2807,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1014,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 154,
+  "items": 157,
   "by_topic": {
    "tooling": 27,
    "fashion": 17,
+   "retail": 16,
    "research": 15,
-   "retail": 15,
    "ai-video": 14,
    "beauty": 7
   },
   "by_kind": {
-   "news": 96,
+   "news": 99,
    "paper": 32,
    "repo": 26
   },
@@ -4714,6 +4789,6 @@
   "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-31T14:07:11+00:00",
+ "updated_at": "2026-12-31T15:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
