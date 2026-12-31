@@ -3,6 +3,141 @@
  "date": "2026-12-31",
  "items": [
   {
+   "id": "29f0e87ceedd6ee1",
+   "title": "EXCLUSIVE: Chaumet Celebrates Chinese New Year in Joséphine’s Garden",
+   "url": "https://wwd.com/accessories-news/jewelry/chaumet-chinese-new-year-josephines-garden-1239514405",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-31T16:01:00+00:00",
+   "summary": "Brand spokesperson Yosh Yu and French artist Jeanne Detallante joined forces in the LVMH-owned jeweler's latest animated short film ahead of Chinese New Year.",
+   "topics": [],
+   "retrieved_at": "2026-12-31T16:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T16:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "242ddeee3da928b7",
+   "title": "Mary J. Blige Closes Out 2026 in Textured Winter Whites and Bottega Veneta Thigh-High Boots",
+   "url": "https://wwd.com/footwear-news/shoe-trends/mary-j-blige-bottega-veneta-boots-winter-fest-2026-1239517073",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-31T16:00:38+00:00",
+   "summary": "The singer wore the Italian label’s Canalazzo Intrecciato boots for Hot 97 Winter Fest in Brooklyn, where she shared the stage with Jadakiss and A Boogie wit da Hoodie.",
+   "topics": [],
+   "retrieved_at": "2026-12-31T16:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T16:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "268b3ef4a31c55cc",
+   "title": "The 11 Best Air Jordans of 2026",
+   "url": "https://wwd.com/footwear-news/sneaker-news/2026-best-air-jordan-sneaker-releases-1239516675",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-31T16:00:00+00:00",
+   "summary": "Including key historic releases and a healthy mix of collaborations.",
+   "topics": [],
+   "retrieved_at": "2026-12-31T16:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T16:07:10+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T16:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a9cdadbbb2e51fcc",
+   "title": "Julianne Moore’s Golden Globe Awards Style Through the Years: Red Bottega Veneta, Pops of Pink in Lanvin and More",
+   "url": "https://wwd.com/pop-culture/celebrity-news/feature/julianne-moore-golden-globe-red-carpet-style-1236089708",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2026-12-31T15:38:26+00:00",
+   "summary": "The actress is nominated at the 2027 Golden Globes for her performance in \"The Debut.\"",
+   "topics": [],
+   "retrieved_at": "2026-12-31T16:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T16:07:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c2e36adc47a316da",
+   "title": "Nike, Birkenstock, On, Kith and More Footwear Companies Opening New Stores in 2027",
+   "url": "https://wwd.com/footwear-news/shoe-industry-news/shoe-store-openings-2027-1239516696",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2026-12-31T15:30:00+00:00",
+   "summary": "Other openings are slated to come from Boot Barn, Salomon and Timberland.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2026-12-31T16:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T16:07:10+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2026-12-31T16:07:10+00:00"
+    }
+   ],
+   "title_zh": "Nike、Birkenstock、On、Kith 等更多鞋企将于 2027 年开设新店"
+  },
+  {
    "id": "7eb4248db477e5cd",
    "title": "China Concludes Investigations Into US Trade Practices",
    "url": "https://wwd.com/sourcing-journal/trade/china-investigations-us-trade-practices-section-301-1239516769",
@@ -4685,9 +4820,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 2042,
-   "runs": 16,
-   "items_run": 130
+   "elapsed_ms": 3384,
+   "runs": 17,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -4695,9 +4830,9 @@
    "status": "ok",
    "items": 0,
    "error": "",
-   "elapsed_ms": 3522,
-   "runs": 16,
-   "items_run": 210
+   "elapsed_ms": 3560,
+   "runs": 17,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -4705,9 +4840,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2040,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2038,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -4715,9 +4850,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1494,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1516,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -4725,9 +4860,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7099,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 6929,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -4735,9 +4870,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1018,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1026,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -4745,9 +4880,9 @@
    "status": "ok",
    "items": 19,
    "error": "",
-   "elapsed_ms": 1399,
-   "runs": 16,
-   "items_run": 304
+   "elapsed_ms": 1852,
+   "runs": 17,
+   "items_run": 323
   },
   {
    "id": "retaildive",
@@ -4755,9 +4890,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1043,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1044,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -4765,30 +4900,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1016,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 157,
+  "items": 162,
   "by_topic": {
    "tooling": 27,
    "fashion": 17,
-   "retail": 16,
+   "retail": 17,
    "research": 15,
    "ai-video": 14,
    "beauty": 7
   },
   "by_kind": {
-   "news": 99,
+   "news": 104,
    "paper": 32,
    "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 107,
   "title_duplicates": 0
  },
- "updated_at": "2026-12-31T15:07:12+00:00",
+ "updated_at": "2026-12-31T16:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
