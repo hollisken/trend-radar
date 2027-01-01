@@ -3,6 +3,35 @@
  "date": "2027-01-01",
  "items": [
   {
+   "id": "092bcccfa29bdd45",
+   "title": "House of Errors Celebrates Seven Years With a Whimsical Ode to Nature and Craft",
+   "url": "https://hypebeast.com/2027/1/house-of-errors-7th-anniversary-collection-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-01T17:00:21+00:00",
+   "summary": "Since launching House of Errors in 2020, London designer Fully has carved out a space for playful luxury outside the seasonal calendar. Now entering its seventh year, the label marks the milestone with an anniversary collection rooted in tactile craftsmanship and Mother Nature's…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2027-01-01T18:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-01T18:07:09+00:00"
+    }
+   ],
+   "title_zh": "House of Errors庆祝成立七周年，以奇趣之作致敬自然与工艺"
+  },
+  {
    "id": "ab2e7dda5c290e52",
    "title": "Personal Style Beats Trends in Shein Survey",
    "url": "https://wwd.com/sourcing-journal/industry-news/personal-style-beats-fashion-trends-in-shein-survey-1239516996",
@@ -4276,9 +4305,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2375,
-   "runs": 18,
-   "items_run": 170
+   "elapsed_ms": 2053,
+   "runs": 19,
+   "items_run": 180
   },
   {
    "id": "arxiv_video",
@@ -4286,9 +4315,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3582,
-   "runs": 18,
-   "items_run": 225
+   "elapsed_ms": 3481,
+   "runs": 19,
+   "items_run": 240
   },
   {
    "id": "footwearnews",
@@ -4296,9 +4325,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2042,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 2052,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_tryon",
@@ -4306,9 +4335,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1473,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1483,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "github_video",
@@ -4316,9 +4345,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6985,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 6929,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "glossy",
@@ -4326,9 +4355,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1020,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1018,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "hypebeast",
@@ -4336,9 +4365,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1378,
-   "runs": 18,
-   "items_run": 360
+   "elapsed_ms": 1808,
+   "runs": 19,
+   "items_run": 380
   },
   {
    "id": "retaildive",
@@ -4346,9 +4375,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1034,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1039,
+   "runs": 19,
+   "items_run": 190
   },
   {
    "id": "wwd",
@@ -4356,30 +4385,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 18,
-   "items_run": 180
+   "elapsed_ms": 1020,
+   "runs": 19,
+   "items_run": 190
   }
  ],
  "stats": {
-  "items": 139,
+  "items": 140,
   "by_topic": {
    "tooling": 26,
    "research": 17,
+   "fashion": 15,
    "ai-video": 14,
-   "fashion": 14,
    "retail": 12,
    "beauty": 8
   },
   "by_kind": {
-   "news": 80,
+   "news": 81,
    "paper": 33,
    "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-01T17:07:09+00:00",
+ "updated_at": "2027-01-01T18:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
