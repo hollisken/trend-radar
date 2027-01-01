@@ -3,6 +3,29 @@
  "date": "2027-01-01",
  "items": [
   {
+   "id": "50dd420a9191f3f3",
+   "title": "The Air Jordan 6 Returns to Black and Gold for the \"Year of the Goat\"",
+   "url": "https://hypebeast.com/2027/1/air-jordan-6-year-of-the-goat-jf1952-060-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-01T06:00:31+00:00",
+   "summary": "Name: Air Jordan 6 “Year of the Goat”Colorway: Black/ Metallic Gold/ Dark Team RedSKU: JF1952-060MSRP: $235 USDRelease Date: Spring 2027Where to Buy: NikeJordan Brand is ringing in Lunar New Year 2027 with the Air Jordan 6 \"Year of the Goat.\" The festive release ties the Chinese…",
+   "topics": [],
+   "retrieved_at": "2027-01-01T07:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-01T07:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "0ecf35ed0d8de937",
    "title": "GloRilla’s Plan to Make GloVerse the ‘DoorDash’ of Beauty Service Bookings",
    "url": "https://wwd.com/beauty-industry-news/beauty-features/glorilla-beauty-brand-launch-gloverse-bookings-1239517147",
@@ -56,7 +79,8 @@
      "engine": "",
      "retrieved_at": "2027-01-01T05:07:08+00:00"
     }
-   ]
+   ],
+   "title_zh": "Glossy 播客：从 AI 智能体到直播购物，时尚购物在 2027 年将如何变化"
   },
   {
    "id": "f7618b4107648076",
@@ -107,7 +131,8 @@
      "engine": "",
      "retrieved_at": "2027-01-01T05:07:08+00:00"
     }
-   ]
+   ],
+   "title_zh": "ANCELLM 和 WISM 的复古飞行夹克提供褪色黑和米色两种颜色"
   },
   {
    "id": "2589f47c4fe60456",
@@ -484,6 +509,49 @@
      "ai-video-gen-kit",
      "animatediff-pipelines",
      "claude-code"
+    ]
+   }
+  },
+  {
+   "id": "c626516cb2e282ef",
+   "title": "Clio: Long Video Generation with Memory Caching",
+   "url": "http://arxiv.org/abs/2612.51179v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-31T18:56:41+00:00",
+   "summary": "Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long durations remains difficult because full attention over the…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "tooling",
+     "score": 0.83
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2027-01-01T07:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2027-01-01T07:07:09+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Arshia Izadyari",
+     "Alireza Mirrokni",
+     "Sadegh Mohammadian"
     ]
    }
   },
@@ -3975,19 +4043,19 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2043,
-   "runs": 7,
-   "items_run": 60
+   "elapsed_ms": 2404,
+   "runs": 8,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 3641,
-   "runs": 7,
-   "items_run": 60
+   "error": "",
+   "elapsed_ms": 3553,
+   "runs": 8,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3995,9 +4063,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2036,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2030,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -4005,9 +4073,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1446,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1449,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -4015,9 +4083,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7315,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 7007,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -4025,9 +4093,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1022,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1033,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -4035,9 +4103,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1456,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 4165,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "retaildive",
@@ -4045,9 +4113,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1026,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1033,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -4055,30 +4123,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1017,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1013,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 129,
+  "items": 131,
   "by_topic": {
    "tooling": 24,
    "research": 17,
-   "ai-video": 13,
+   "ai-video": 14,
    "fashion": 13,
    "retail": 10,
    "beauty": 7
   },
   "by_kind": {
-   "news": 73,
-   "paper": 32,
+   "news": 74,
+   "paper": 33,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 98,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-01T06:07:09+00:00",
+ "updated_at": "2027-01-01T07:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
