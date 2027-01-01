@@ -3,6 +3,67 @@
  "date": "2027-01-01",
  "items": [
   {
+   "id": "cea044562e458f7d",
+   "title": "Exclusive: Sephora reveals its 2027 birthday rewards. See which products made the cut",
+   "url": "https://www.glossy.co/beauty/exclusive-sephora-reveals-its-2027-birthday-rewards-see-which-products-made-the-cut",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2027-01-01T12:00:00+00:00",
+   "summary": "With 2027 marking 20 years of the Beauty Insider program, Sephora has curated a mix of birthday gifts that speaks to current trends like fragrance layering and K-beauty skin-care routines. In addition to gifts from popular brands like Glow Recipe, Caudalie and Ilia, Sephora will…",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2027-01-01T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-01T12:07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3b72b9773fffb63a",
+   "title": "pardhu01010/AI-Powered-Clothing-Analysis-Virtual-TryOn",
+   "url": "https://github.com/pardhu01010/AI-Powered-Clothing-Analysis-Virtual-TryOn",
+   "publisher": "pardhu01010",
+   "kind": "repo",
+   "published_at": "2027-01-01T11:25:42+00:00",
+   "summary": "",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2027-01-01T12:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2027-01-01T12:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 0,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "665f46ab39aa16b0",
    "title": "Two Looks in One: The PUMA Speedcat \"Year of the Goat\" Goes Detachable",
    "url": "https://hypebeast.com/2027/1/puma-speedcat-year-of-the-goat-410366-01-release-info",
@@ -4095,9 +4156,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2323,
-   "runs": 12,
-   "items_run": 110
+   "elapsed_ms": 2534,
+   "runs": 13,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
@@ -4105,9 +4166,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3654,
-   "runs": 12,
-   "items_run": 135
+   "elapsed_ms": 3369,
+   "runs": 13,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -4115,9 +4176,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2033,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 2028,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_tryon",
@@ -4125,9 +4186,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1440,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 1519,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "github_video",
@@ -4135,9 +4196,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7010,
-   "runs": 12,
-   "items_run": 120
+   "elapsed_ms": 6910,
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "glossy",
@@ -4145,9 +4206,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1019,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "hypebeast",
@@ -4155,9 +4216,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1550,
-   "runs": 12,
-   "items_run": 240
+   "elapsed_ms": 1710,
+   "runs": 13,
+   "items_run": 260
   },
   {
    "id": "retaildive",
@@ -4166,8 +4227,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1037,
-   "runs": 12,
-   "items_run": 120
+   "runs": 13,
+   "items_run": 130
   },
   {
    "id": "wwd",
@@ -4176,29 +4237,29 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1014,
-   "runs": 12,
-   "items_run": 120
+   "runs": 13,
+   "items_run": 130
   }
  ],
  "stats": {
-  "items": 133,
+  "items": 135,
   "by_topic": {
-   "tooling": 24,
+   "tooling": 25,
    "research": 17,
    "ai-video": 14,
    "fashion": 14,
    "retail": 10,
-   "beauty": 7
+   "beauty": 8
   },
   "by_kind": {
-   "news": 76,
+   "news": 77,
    "paper": 33,
-   "repo": 24
+   "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-01T11:07:10+00:00",
+ "updated_at": "2027-01-01T12:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
