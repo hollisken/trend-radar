@@ -3,6 +3,113 @@
  "date": "2027-01-01",
  "items": [
   {
+   "id": "0ecf35ed0d8de937",
+   "title": "GloRilla’s Plan to Make GloVerse the ‘DoorDash’ of Beauty Service Bookings",
+   "url": "https://wwd.com/beauty-industry-news/beauty-features/glorilla-beauty-brand-launch-gloverse-bookings-1239517147",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2027-01-01T05:01:00+00:00",
+   "summary": "The Tennessee-born rapper's new platform officially launches Friday with an aim to streamline how clients find and book beauty providers.",
+   "topics": [
+    {
+     "name": "beauty",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2027-01-01T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-01T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a0ccde13bf457684",
+   "title": "Glossy Podcast: From AI agents to live shopping, here’s how fashion shopping is set to change in 2027",
+   "url": "https://www.glossy.co/podcasts/glossy-podcast-from-ai-agents-to-live-shopping-heres-how-fashion-shopping-is-set-to-change-in-2027",
+   "publisher": "Glossy",
+   "kind": "news",
+   "published_at": "2027-01-01T05:00:00+00:00",
+   "summary": "2026 saw several disruptions to how people shopped. Live shopping broke records, new consumer-facing AI tools launched, and resale hit a tipping point, becoming a fully mainstream channel for apparel. On the Glossy Podcast, the hosts look ahead to how the shopping landscape will…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2027-01-01T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "glossy",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-01T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f7618b4107648076",
+   "title": "Anakin and Young Ahsoka Reunite in the Final ‘Ahsoka’ Season 2 Trailer",
+   "url": "https://hypebeast.com/2026/12/star-wars-ahsoka-season-2-final-trailer-hayden-christensen-anakin-disney-plus",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-01T04:12:08+00:00",
+   "summary": "Summary Hayden Christensen and Ariana Greenblatt return as Anakin and young Ahsoka in a snowy Clone Wars battleDisney+ will release the first two episodes on January 20, 2027 Anakin Skywalker and his Padawan are back in the thick of the Clone Wars. In the final trailer for…",
+   "topics": [],
+   "retrieved_at": "2027-01-01T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-01T05:07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "24e97019e744f492",
+   "title": "ANCELLM and WISM's Aging Flight Jacket Comes in Faded Black and Beige",
+   "url": "https://hypebeast.com/2026/12/ancellm-wism-aging-flight-jacket-collaboration-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-01T04:00:24+00:00",
+   "summary": "Summary ANCELLM and WISM reunite for the collaborative AGING FLIGHT JACKET.Arriving in Beige and Black with signature artisanal distressing and washed patinas.Dropping on January 2, 2027, priced at ¥63,800 JPY (approx. $405 USD). Japanese menswear label ANCELLM and Tokyo-based…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2027-01-01T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-01T05:07:08+00:00"
+    }
+   ]
+  },
+  {
    "id": "2589f47c4fe60456",
    "title": "Ja Morant Welcomes the New Year With a Nike Ja 4 \"Triple White\" Release",
    "url": "https://hypebeast.com/2026/12/nike-ja-4-triple-white-im4135-101-release-info",
@@ -254,6 +361,131 @@
      "retrieved_at": "2027-01-01T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "eb742e0a3cc584c4",
+   "title": "JusticeTrack/animatediff-controlnet-rig",
+   "url": "https://github.com/JusticeTrack/animatediff-controlnet-rig",
+   "publisher": "JusticeTrack",
+   "kind": "repo",
+   "published_at": "2026-12-31T19:04:35+00:00",
+   "summary": "Temporal Consistency & Pose-Guided Video with AnimateDiff and ControlNet — production Agent Skills (animatediff-pipelines, controlnet-pose-video, cinematic-camera-prompts, flux-image-generation, image) with zero-dependency Node.js workspace baseline diagnostics.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2027-01-01T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2027-01-01T05:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 6,
+    "language": "JavaScript",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "animatediff-pipelines",
+     "animation",
+     "cinematic-camera-prompts"
+    ]
+   }
+  },
+  {
+   "id": "229bef3f389cbaed",
+   "title": "Polygonouresurrect/flux-comfyui-video-prompts",
+   "url": "https://github.com/Polygonouresurrect/flux-comfyui-video-prompts",
+   "publisher": "Polygonouresurrect",
+   "kind": "repo",
+   "published_at": "2026-12-31T19:01:13+00:00",
+   "summary": "Deterministic Diffusion Workflows across FLUX, ComfyUI & Cinematic Prompts — production Agent Skills (flux-image-generation, comfyui-video-workflow, cinematic-camera-prompts, ai-video-gen-kit, image) with zero-dependency Node.js workspace baseline diagnostics.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2027-01-01T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2027-01-01T05:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 5,
+    "language": "JavaScript",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "ai-video-gen-kit",
+     "cinematic-camera-prompts",
+     "claude-code"
+    ]
+   }
+  },
+  {
+   "id": "74b557add81867a5",
+   "title": "Majestygridolmen/comfyui-diffusion-nodes",
+   "url": "https://github.com/Majestygridolmen/comfyui-diffusion-nodes",
+   "publisher": "Majestygridolmen",
+   "kind": "repo",
+   "published_at": "2026-12-31T18:59:25+00:00",
+   "summary": "Diffusion Video Generation, ComfyUI Graphs, Wan 2.1 & CogVideoX Guides — curated by Majesty Grid Olmen (@Majestygridolmen) covering comfyui-video-workflow, wan-2-1-video-gen, cogvideox-inference, animatediff-pipelines.",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2027-01-01T05:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2027-01-01T05:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 4,
+    "language": "JavaScript",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "ai-video-gen-kit",
+     "animatediff-pipelines",
+     "claude-code"
+    ]
+   }
   },
   {
    "id": "0cad90a15151d34d",
@@ -3743,18 +3975,18 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2442,
-   "runs": 5,
-   "items_run": 40
+   "elapsed_ms": 15824,
+   "runs": 6,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3386,
-   "runs": 5,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17046,
+   "runs": 6,
    "items_run": 60
   },
   {
@@ -3763,9 +3995,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2030,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2153,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3773,9 +4005,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1455,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1402,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3783,9 +4015,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6997,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 6998,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3793,9 +4025,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1028,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1017,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3803,9 +4035,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1833,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1390,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "retaildive",
@@ -3813,9 +4045,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1026,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1040,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3823,30 +4055,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1015,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1027,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 122,
+  "items": 129,
   "by_topic": {
-   "tooling": 22,
+   "tooling": 24,
    "research": 17,
-   "ai-video": 12,
-   "fashion": 12,
-   "retail": 9,
-   "beauty": 6
+   "ai-video": 13,
+   "fashion": 13,
+   "retail": 10,
+   "beauty": 7
   },
   "by_kind": {
-   "news": 69,
+   "news": 73,
    "paper": 32,
-   "repo": 21
+   "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 110,
-  "title_duplicates": 1
+  "duplicates_in_run": 91,
+  "title_duplicates": 0
  },
- "updated_at": "2027-01-01T04:07:08+00:00",
+ "updated_at": "2027-01-01T05:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }

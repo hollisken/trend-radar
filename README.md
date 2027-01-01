@@ -135,7 +135,7 @@ strongest claim the data can honestly support without article bodies.
 <!-- BEGIN LATEST -->
 | Date / 日期 | Items / 条目 | Top topics / 主要主题 | Sources / 来源 | Digest / 日报 |
 |---|---|---|---|---|
-| 2027-01-01 | 122 | Tooling 22, Research 17, AI video 12 | 9/9 | [EN · 中文](digest/2027-01-01.md) |
+| 2027-01-01 | 129 | Tooling 24, Research 17, AI video 13 | 8/9 | [EN · 中文](digest/2027-01-01.md) |
 | 2026-12-31 | 173 | Tooling 27, Fashion 18, Retail 17 | 9/9 | [EN · 中文](digest/2026-12-31.md) |
 | 2026-12-30 | 189 | Fashion 27, Tooling 26, Research 21 | 9/9 | [EN · 中文](digest/2026-12-30.md) |
 | 2026-12-29 | 197 | Tooling 30, Fashion 26, Research 23 | 9/9 | [EN · 中文](digest/2026-12-29.md) |
