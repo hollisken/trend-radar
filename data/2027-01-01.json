@@ -3,6 +3,35 @@
  "date": "2027-01-01",
  "items": [
   {
+   "id": "e101235b6d71d970",
+   "title": "The Barbican's 'Characters of Fashion' Exhibition Explores How Literature Shapes Style",
+   "url": "https://hypebeast.com/2027/1/barbican-art-gallery-characters-of-fashion-exhibition-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-01T08:00:27+00:00",
+   "summary": "Summary Opening at the Barbican Art Gallery in London, Characters of Fashion explores the relationship between literature and contemporary fashion.The exhibition moves from intimate upstairs vignettes of author archives to a maze-like garden party of fictional icons…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2027-01-01T09:07:16+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-01T09:07:16+00:00"
+    }
+   ],
+   "title_zh": "巴比肯艺术中心“时尚人物”展探讨文学如何塑造时尚风格"
+  },
+  {
    "id": "50dd420a9191f3f3",
    "title": "The Air Jordan 6 Returns to Black and Gold for the \"Year of the Goat\"",
    "url": "https://hypebeast.com/2027/1/air-jordan-6-year-of-the-goat-jf1952-060-release-info",
@@ -4043,9 +4072,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2459,
-   "runs": 9,
-   "items_run": 80
+   "elapsed_ms": 2308,
+   "runs": 10,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -4053,9 +4082,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3397,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 3528,
+   "runs": 10,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -4063,9 +4092,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2037,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 2041,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_tryon",
@@ -4073,9 +4102,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1461,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1471,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "github_video",
@@ -4083,9 +4112,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6909,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 6930,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "glossy",
@@ -4093,9 +4122,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1020,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1037,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "hypebeast",
@@ -4103,9 +4132,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1263,
-   "runs": 9,
-   "items_run": 180
+   "elapsed_ms": 1813,
+   "runs": 10,
+   "items_run": 200
   },
   {
    "id": "retaildive",
@@ -4113,9 +4142,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1034,
-   "runs": 9,
-   "items_run": 90
+   "elapsed_ms": 1061,
+   "runs": 10,
+   "items_run": 100
   },
   {
    "id": "wwd",
@@ -4124,29 +4153,29 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1018,
-   "runs": 9,
-   "items_run": 90
+   "runs": 10,
+   "items_run": 100
   }
  ],
  "stats": {
-  "items": 131,
+  "items": 132,
   "by_topic": {
    "tooling": 24,
    "research": 17,
    "ai-video": 14,
-   "fashion": 13,
+   "fashion": 14,
    "retail": 10,
    "beauty": 7
   },
   "by_kind": {
-   "news": 74,
+   "news": 75,
    "paper": 33,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-01T08:07:12+00:00",
+ "updated_at": "2027-01-01T09:07:16+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
