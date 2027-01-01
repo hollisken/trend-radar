@@ -3,6 +3,35 @@
  "date": "2027-01-01",
  "items": [
   {
+   "id": "41dd7b5bc4814f10",
+   "title": "Rebounders vs. Reinventors: Fashion’s 2026 Stock Market Winners and Losers",
+   "url": "https://wwd.com/business-news/financial/fashion-stocks-performance-2026-winners-losers-1239510460",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2027-01-01T18:05:17+00:00",
+   "summary": "Many of the companies that came out on top last year were bouncing back.",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2027-01-01T19:07:07+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-01T19:07:07+00:00"
+    }
+   ],
+   "title_zh": "复苏者与重塑者：时尚业2026年股市赢家与输家"
+  },
+  {
    "id": "092bcccfa29bdd45",
    "title": "House of Errors Celebrates Seven Years With a Whimsical Ode to Nature and Craft",
    "url": "https://hypebeast.com/2027/1/house-of-errors-7th-anniversary-collection-release-info",
@@ -4305,9 +4334,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2053,
-   "runs": 19,
-   "items_run": 180
+   "elapsed_ms": 2496,
+   "runs": 20,
+   "items_run": 190
   },
   {
    "id": "arxiv_video",
@@ -4315,9 +4344,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3481,
-   "runs": 19,
-   "items_run": 240
+   "elapsed_ms": 3341,
+   "runs": 20,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -4325,9 +4354,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2052,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 2029,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_tryon",
@@ -4335,9 +4364,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1483,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1447,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "github_video",
@@ -4345,9 +4374,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6929,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 7027,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "glossy",
@@ -4355,9 +4384,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1018,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1031,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "hypebeast",
@@ -4365,9 +4394,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1808,
-   "runs": 19,
-   "items_run": 380
+   "elapsed_ms": 1404,
+   "runs": 20,
+   "items_run": 400
   },
   {
    "id": "retaildive",
@@ -4375,9 +4404,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1046,
+   "runs": 20,
+   "items_run": 200
   },
   {
    "id": "wwd",
@@ -4385,23 +4414,23 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1020,
-   "runs": 19,
-   "items_run": 190
+   "elapsed_ms": 1014,
+   "runs": 20,
+   "items_run": 200
   }
  ],
  "stats": {
-  "items": 140,
+  "items": 141,
   "by_topic": {
    "tooling": 26,
    "research": 17,
-   "fashion": 15,
+   "fashion": 16,
    "ai-video": 14,
    "retail": 12,
    "beauty": 8
   },
   "by_kind": {
-   "news": 81,
+   "news": 82,
    "paper": 33,
    "repo": 26
   },
@@ -4409,6 +4438,6 @@
   "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-01T18:07:09+00:00",
+ "updated_at": "2027-01-01T19:07:07+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
