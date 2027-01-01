@@ -3,6 +3,29 @@
  "date": "2027-01-01",
  "items": [
   {
+   "id": "9cd066aad87d2f41",
+   "title": "From Hilary Duff & Rita Ora to Chaka Khan – The Best of New Year’s Eve Footwear",
+   "url": "https://wwd.com/footwear-news/shoe-trends/best-of-new-years-eve-footwear-dick-clark-1239517683",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2027-01-01T22:50:40+00:00",
+   "summary": "Ringing in 2027, celebrities brought their footwear A-game as fireworks flashed overhead.",
+   "topics": [],
+   "retrieved_at": "2027-01-01T23:07:09+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-01T23:07:09+00:00"
+    }
+   ]
+  },
+  {
    "id": "41dd7b5bc4814f10",
    "title": "Rebounders vs. Reinventors: Fashion’s 2026 Stock Market Winners and Losers",
    "url": "https://wwd.com/business-news/financial/fashion-stocks-performance-2026-winners-losers-1239510460",
@@ -4334,9 +4357,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2045,
-   "runs": 23,
-   "items_run": 220
+   "elapsed_ms": 2468,
+   "runs": 24,
+   "items_run": 230
   },
   {
    "id": "arxiv_video",
@@ -4344,9 +4367,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3480,
-   "runs": 23,
-   "items_run": 300
+   "elapsed_ms": 3411,
+   "runs": 24,
+   "items_run": 315
   },
   {
    "id": "footwearnews",
@@ -4354,9 +4377,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2032,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 2029,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "github_tryon",
@@ -4364,9 +4387,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1489,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 1417,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "github_video",
@@ -4374,9 +4397,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6969,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 6997,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "glossy",
@@ -4384,9 +4407,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1016,
-   "runs": 23,
-   "items_run": 460
+   "elapsed_ms": 1014,
+   "runs": 24,
+   "items_run": 480
   },
   {
    "id": "hypebeast",
@@ -4394,9 +4417,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1425,
-   "runs": 23,
-   "items_run": 460
+   "elapsed_ms": 1522,
+   "runs": 24,
+   "items_run": 480
   },
   {
    "id": "retaildive",
@@ -4404,9 +4427,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 23,
-   "items_run": 230
+   "elapsed_ms": 1071,
+   "runs": 24,
+   "items_run": 240
   },
   {
    "id": "wwd",
@@ -4415,12 +4438,12 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1013,
-   "runs": 23,
-   "items_run": 230
+   "runs": 24,
+   "items_run": 240
   }
  ],
  "stats": {
-  "items": 141,
+  "items": 142,
   "by_topic": {
    "tooling": 26,
    "research": 17,
@@ -4430,14 +4453,14 @@
    "beauty": 8
   },
   "by_kind": {
-   "news": 82,
+   "news": 83,
    "paper": 33,
    "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-01T22:07:09+00:00",
+ "updated_at": "2027-01-01T23:07:09+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
