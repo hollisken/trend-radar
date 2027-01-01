@@ -61,6 +61,45 @@
    "title_zh": "新一项假日民调显示，购物者比零售商更信任 AI 智能体"
   },
   {
+   "id": "b23cc7a62b7a2d5a",
+   "title": "slmonker/AIwood-tela-magi2-studio",
+   "url": "https://github.com/slmonker/AIwood-tela-magi2-studio",
+   "publisher": "slmonker",
+   "kind": "repo",
+   "published_at": "2027-01-01T12:59:11+00:00",
+   "summary": "MAGI-2 video generation on Windows with Tela by Sfumato AI. Bilingual UI, long videos and dual-drive caching. | 本地视频生成工作台 · 中英双语 · 长视频 · 双盘加速",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2027-01-01T16:07:11+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2027-01-01T16:07:11+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 5,
+    "language": "JavaScript",
+    "topics": [
+     "ai-video",
+     "cuda",
+     "image-to-video",
+     "magi2",
+     "tela"
+    ]
+   }
+  },
+  {
    "id": "189baaac514f5202",
    "title": "GALLERY DEPT. Goes Solo With the Thomas Sneaker “Black Flames”",
    "url": "https://hypebeast.com/2027/1/gallery-dept-thomas-sneaker-black-flames-release-info",
@@ -4237,9 +4276,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2476,
-   "runs": 16,
-   "items_run": 150
+   "elapsed_ms": 2075,
+   "runs": 17,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -4247,9 +4286,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3404,
-   "runs": 16,
-   "items_run": 195
+   "elapsed_ms": 3490,
+   "runs": 17,
+   "items_run": 210
   },
   {
    "id": "footwearnews",
@@ -4257,9 +4296,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2034,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 2032,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_tryon",
@@ -4267,9 +4306,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1451,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1534,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "github_video",
@@ -4277,9 +4316,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7055,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 6927,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "glossy",
@@ -4287,9 +4326,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1016,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1022,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "hypebeast",
@@ -4297,9 +4336,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1558,
-   "runs": 16,
-   "items_run": 320
+   "elapsed_ms": 1460,
+   "runs": 17,
+   "items_run": 340
   },
   {
    "id": "retaildive",
@@ -4307,9 +4346,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1043,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1053,
+   "runs": 17,
+   "items_run": 170
   },
   {
    "id": "wwd",
@@ -4317,15 +4356,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1015,
-   "runs": 16,
-   "items_run": 160
+   "elapsed_ms": 1013,
+   "runs": 17,
+   "items_run": 170
   }
  ],
  "stats": {
-  "items": 138,
+  "items": 139,
   "by_topic": {
-   "tooling": 25,
+   "tooling": 26,
    "research": 17,
    "ai-video": 14,
    "fashion": 14,
@@ -4335,12 +4374,12 @@
   "by_kind": {
    "news": 80,
    "paper": 33,
-   "repo": 25
+   "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-01T15:07:13+00:00",
+ "updated_at": "2027-01-01T16:07:11+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
