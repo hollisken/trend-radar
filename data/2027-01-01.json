@@ -3,6 +3,35 @@
  "date": "2027-01-01",
  "items": [
   {
+   "id": "ab2e7dda5c290e52",
+   "title": "Personal Style Beats Trends in Shein Survey",
+   "url": "https://wwd.com/sourcing-journal/industry-news/personal-style-beats-fashion-trends-in-shein-survey-1239516996",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2027-01-01T14:00:00+00:00",
+   "summary": "New consumer data from the fashion retailer reveals shoppers are ditching fleeting fads in favor of affordable basics.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2027-01-01T14:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-01T14:07:10+00:00"
+    }
+   ],
+   "title_zh": "Shein调查显示：个人风格胜过流行趋势"
+  },
+  {
    "id": "e87d7ea112b8d8c3",
    "title": "Shoppers Trust AI Agents More Than Retailers, New Holiday Poll Finds",
    "url": "https://wwd.com/sourcing-journal/industry-news/shoppers-trust-ai-agents-more-than-retailers-1239516202",
@@ -4208,9 +4237,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 12593,
-   "runs": 14,
-   "items_run": 130
+   "elapsed_ms": 2197,
+   "runs": 15,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -4218,9 +4247,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 4540,
-   "runs": 14,
-   "items_run": 165
+   "elapsed_ms": 3372,
+   "runs": 15,
+   "items_run": 180
   },
   {
    "id": "footwearnews",
@@ -4228,9 +4257,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2028,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 2048,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_tryon",
@@ -4238,9 +4267,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1483,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1496,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "github_video",
@@ -4248,9 +4277,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6962,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 6963,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "glossy",
@@ -4258,9 +4287,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1015,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1032,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "hypebeast",
@@ -4268,9 +4297,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1258,
-   "runs": 14,
-   "items_run": 280
+   "elapsed_ms": 1850,
+   "runs": 15,
+   "items_run": 300
   },
   {
    "id": "retaildive",
@@ -4278,9 +4307,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1044,
-   "runs": 14,
-   "items_run": 140
+   "elapsed_ms": 1092,
+   "runs": 15,
+   "items_run": 150
   },
   {
    "id": "wwd",
@@ -4289,29 +4318,29 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1014,
-   "runs": 14,
-   "items_run": 140
+   "runs": 15,
+   "items_run": 150
   }
  ],
  "stats": {
-  "items": 137,
+  "items": 138,
   "by_topic": {
    "tooling": 25,
    "research": 17,
    "ai-video": 14,
    "fashion": 14,
-   "retail": 11,
+   "retail": 12,
    "beauty": 8
   },
   "by_kind": {
-   "news": 79,
+   "news": 80,
    "paper": 33,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-01T13:07:12+00:00",
+ "updated_at": "2027-01-01T14:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
