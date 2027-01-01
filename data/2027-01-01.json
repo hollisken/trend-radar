@@ -3,6 +3,58 @@
  "date": "2027-01-01",
  "items": [
   {
+   "id": "e87d7ea112b8d8c3",
+   "title": "Shoppers Trust AI Agents More Than Retailers, New Holiday Poll Finds",
+   "url": "https://wwd.com/sourcing-journal/industry-news/shoppers-trust-ai-agents-more-than-retailers-1239516202",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2027-01-01T13:00:00+00:00",
+   "summary": "A Parloa and Dynata survey shows Gen Z and Millennials led a surge in AI-assisted holiday shopping.",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 1.0
+    }
+   ],
+   "retrieved_at": "2027-01-01T13:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-01T13:07:12+00:00"
+    }
+   ],
+   "title_zh": "新一项假日民调显示，购物者比零售商更信任 AI 智能体"
+  },
+  {
+   "id": "189baaac514f5202",
+   "title": "GALLERY DEPT. Goes Solo With the Thomas Sneaker “Black Flames”",
+   "url": "https://hypebeast.com/2027/1/gallery-dept-thomas-sneaker-black-flames-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-01T12:09:20+00:00",
+   "summary": "Name: GALLERY DEPT. Thomas Sneaker “Black Flames”Style Code: SNK006-BLCKPrice: $350 USDWhere to Pre-Order: GALLERY DEPT.Turn the Thomas Sneaker over and you’ll see where GALLERY DEPT. strayed from the Vans playbook. In place of the waffle tread on December’s Checkerboard…",
+   "topics": [],
+   "retrieved_at": "2027-01-01T13:07:12+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-01T13:07:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "cea044562e458f7d",
    "title": "Exclusive: Sephora reveals its 2027 birthday rewards. See which products made the cut",
    "url": "https://www.glossy.co/beauty/exclusive-sephora-reveals-its-2027-birthday-rewards-see-which-products-made-the-cut",
@@ -4156,9 +4208,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2534,
-   "runs": 13,
-   "items_run": 120
+   "elapsed_ms": 12593,
+   "runs": 14,
+   "items_run": 130
   },
   {
    "id": "arxiv_video",
@@ -4166,9 +4218,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3369,
-   "runs": 13,
-   "items_run": 150
+   "elapsed_ms": 4540,
+   "runs": 14,
+   "items_run": 165
   },
   {
    "id": "footwearnews",
@@ -4177,8 +4229,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 2028,
-   "runs": 13,
-   "items_run": 130
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -4186,9 +4238,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1519,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1483,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -4196,9 +4248,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6910,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 6962,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -4206,9 +4258,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1019,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1015,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -4216,9 +4268,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1710,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1258,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "retaildive",
@@ -4226,9 +4278,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1044,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -4237,29 +4289,29 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1014,
-   "runs": 13,
-   "items_run": 130
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 135,
+  "items": 137,
   "by_topic": {
    "tooling": 25,
    "research": 17,
    "ai-video": 14,
    "fashion": 14,
-   "retail": 10,
+   "retail": 11,
    "beauty": 8
   },
   "by_kind": {
-   "news": 77,
+   "news": 79,
    "paper": 33,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-01T12:07:11+00:00",
+ "updated_at": "2027-01-01T13:07:12+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
