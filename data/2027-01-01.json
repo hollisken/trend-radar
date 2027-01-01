@@ -1062,6 +1062,49 @@
    ]
   },
   {
+   "id": "f4b34135dcf79a91",
+   "title": "StageDraft: A Stage-Wise Planning-Guided 2D Drafting Framework for Physical Video Generation",
+   "url": "http://arxiv.org/abs/2612.49567v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-31T01:53:32+00:00",
+   "summary": "Physical video generation aims to depict how objects interact and how those interactions change their motion or state. Even when motion looks plausible, poor framing or brief occlusion can hide the onset of contact or deformation. We propose StageDraft, a 2D draft-guided…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "tooling",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2027-01-01T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2027-01-01T02:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Shuhuai Wang",
+     "Jingtong Zhao",
+     "Jiang Liu"
+    ]
+   }
+  },
+  {
    "id": "b237a0bbdb7a4cd2",
    "title": "Lorenzo Musetti Stuns Novak Djokovic To Claim $6 Million USD",
    "url": "https://hypebeast.com/2026/12/lorenzo-musetti-novak-djokovic-six-kings-slam-2026-final-6-million-prize",
@@ -1083,6 +1126,80 @@
      "retrieved_at": "2027-01-01T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "8d271b5e7ab8277b",
+   "title": "Physics Shaped by Loss: Learning and Using Physical Representations under Flow Matching and Noise Prediction",
+   "url": "http://arxiv.org/abs/2612.49493v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-30T23:45:23+00:00",
+   "summary": "Video generators learn internal representations of the physical world without explicit supervision on physical quantities, yet how training signals influence the acquisition and downstream use of this physical knowledge remains poorly understood. We present, to our knowledge…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2027-01-01T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2027-01-01T02:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Aaron Shah",
+     "Asad Khan",
+     "Rohan Kanti"
+    ]
+   }
+  },
+  {
+   "id": "b0db4683e0329dfc",
+   "title": "How Little Does a Frozen Video Generator Need to Reconstruct a Real Video? An Agentic Method for Video Inversion",
+   "url": "http://arxiv.org/abs/2612.49467v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-30T23:11:35+00:00",
+   "summary": "We propose a simple agentic method for reconstructing real videos with a frozen video generation model. Given an input video, the agent proposes conditioning signals (a text prompt, a video frame, a sketch) for the video model, and then iteratively revises them by comparing the…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2027-01-01T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2027-01-01T02:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Anne Harrington",
+     "A. Sophia Koepke",
+     "Alexei A. Efros"
+    ]
+   }
   },
   {
    "id": "540c742d3bd4767a",
@@ -1142,6 +1259,84 @@
      "retrieved_at": "2027-01-01T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "b0033c9372988a13",
+   "title": "Dropout Forcing: Unbiased Historical Regularization for Minute-Scale Video Generation",
+   "url": "http://arxiv.org/abs/2612.49296v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-30T20:06:40+00:00",
+   "summary": "Autoregressive video generators rely on previously generated frames to maintain temporal continuity, yet this cached history also propagates generation errors into future predictions. To prevent models from over-relying on imperfect history, we introduce \\textbf{\\ours{}}, a…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2027-01-01T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2027-01-01T02:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Zanwei Zhou",
+     "Yizhen Zhang",
+     "Xijun Wang"
+    ]
+   }
+  },
+  {
+   "id": "2559a86e35dbf874",
+   "title": "MatDuet: Agentic Procedural Material Extraction from Generative Video Models",
+   "url": "http://arxiv.org/abs/2612.49288v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-30T19:58:55+00:00",
+   "summary": "Procedural materials are editable programs that generate surface appearance at arbitrary resolution, but authoring them requires substantial expertise. Generating them automatically is a challenging problem that involves both discrete program design and continuous parameter…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.5
+    },
+    {
+     "name": "research",
+     "score": 0.5
+    }
+   ],
+   "retrieved_at": "2027-01-01T02:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2027-01-01T02:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Chong Zeng",
+     "Xuanda Yang",
+     "Lvmin Zhang"
+    ]
+   }
   },
   {
    "id": "9dd6498c5ce7bcf5",
@@ -3402,22 +3597,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "http_429",
-   "elapsed_ms": 2186,
-   "runs": 2,
-   "items_run": 10
+   "error": "",
+   "elapsed_ms": 2395,
+   "runs": 3,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "http_429",
-   "elapsed_ms": 13679,
-   "runs": 2,
-   "items_run": 15
+   "error": "",
+   "elapsed_ms": 3484,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3425,9 +3620,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2032,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2033,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3435,9 +3630,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1470,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1439,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3445,9 +3640,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6963,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 7044,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3455,9 +3650,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1016,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1018,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3465,9 +3660,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 3574,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1389,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "retaildive",
@@ -3475,9 +3670,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1039,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1045,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3485,30 +3680,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1019,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 113,
+  "items": 118,
   "by_topic": {
    "tooling": 21,
-   "research": 14,
+   "research": 16,
    "fashion": 12,
+   "ai-video": 11,
    "retail": 9,
-   "ai-video": 8,
    "beauty": 6
   },
   "by_kind": {
    "news": 68,
-   "paper": 25,
+   "paper": 30,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 88,
+  "duplicates_in_run": 108,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-01T01:07:08+00:00",
+ "updated_at": "2027-01-01T02:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
