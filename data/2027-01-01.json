@@ -3,6 +3,29 @@
  "date": "2027-01-01",
  "items": [
   {
+   "id": "665f46ab39aa16b0",
+   "title": "Two Looks in One: The PUMA Speedcat \"Year of the Goat\" Goes Detachable",
+   "url": "https://hypebeast.com/2027/1/puma-speedcat-year-of-the-goat-410366-01-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-01T10:00:40+00:00",
+   "summary": "Name: PUMA Speedcat “Year of the Goat”Colorway: Aubergine/Alpine SnowSKU: 410366-01MSRP: $110 USDRelease Date: January 1, 2027Where to Buy: PUMAThe PUMA Speedcat \"Year of the Goat\" officially kicks off Lunar New Year 2027 with a festive overhaul of the brand's motorsport…",
+   "topics": [],
+   "retrieved_at": "2027-01-01T11:07:10+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-01T11:07:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "e101235b6d71d970",
    "title": "The Barbican's 'Characters of Fashion' Exhibition Explores How Literature Shapes Style",
    "url": "https://hypebeast.com/2027/1/barbican-art-gallery-characters-of-fashion-exhibition-info",
@@ -4072,9 +4095,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2042,
-   "runs": 11,
-   "items_run": 100
+   "elapsed_ms": 2323,
+   "runs": 12,
+   "items_run": 110
   },
   {
    "id": "arxiv_video",
@@ -4082,9 +4105,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3483,
-   "runs": 11,
-   "items_run": 120
+   "elapsed_ms": 3654,
+   "runs": 12,
+   "items_run": 135
   },
   {
    "id": "footwearnews",
@@ -4092,9 +4115,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2157,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 2033,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_tryon",
@@ -4102,9 +4125,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1436,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1440,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "github_video",
@@ -4112,9 +4135,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6999,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 7010,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "glossy",
@@ -4122,9 +4145,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1023,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1014,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "hypebeast",
@@ -4132,9 +4155,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1727,
-   "runs": 11,
-   "items_run": 220
+   "elapsed_ms": 1550,
+   "runs": 12,
+   "items_run": 240
   },
   {
    "id": "retaildive",
@@ -4142,9 +4165,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1045,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1037,
+   "runs": 12,
+   "items_run": 120
   },
   {
    "id": "wwd",
@@ -4152,13 +4175,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1021,
-   "runs": 11,
-   "items_run": 110
+   "elapsed_ms": 1014,
+   "runs": 12,
+   "items_run": 120
   }
  ],
  "stats": {
-  "items": 132,
+  "items": 133,
   "by_topic": {
    "tooling": 24,
    "research": 17,
@@ -4168,14 +4191,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 75,
+   "news": 76,
    "paper": 33,
    "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-01T10:07:09+00:00",
+ "updated_at": "2027-01-01T11:07:10+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
