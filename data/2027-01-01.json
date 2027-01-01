@@ -490,6 +490,45 @@
    }
   },
   {
+   "id": "c618ba0bf62d768d",
+   "title": "ShadowFiend: HDR Lighting Tokens for Shadow-Consistent Vehicle Insertion in Driving Videos",
+   "url": "http://arxiv.org/abs/2612.50313v1",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-31T11:56:09+00:00",
+   "summary": "Inserting vehicles into real driving videos offers a controllable way to create test scenarios, yet an inserted vehicle looks real only if it is lit like its surroundings and casts a shadow that agrees with the scene. A cast shadow is determined by three factors: the light, the…",
+   "topics": [
+    {
+     "name": "research",
+     "score": 0.5
+    },
+    {
+     "name": "ai-video",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2027-01-01T04:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2027-01-01T04:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Yuhan Ai",
+     "Rui Huang",
+     "Yaqi Chen"
+    ]
+   }
+  },
+  {
    "id": "88223ca7d5fc093f",
    "title": "HUMAN MADE Puts Its New Year Sheep on a Stadium Jacket and a Handmade Toy",
    "url": "https://hypebeast.com/2026/12/human-made-year-of-the-sheep-2027-stadium-jacket-hariko-release",
@@ -1599,6 +1638,48 @@
    }
   },
   {
+   "id": "82196f2bdeeeb3ce",
+   "title": "CamDoctor: Benchmarking, Diagnosing, and Correcting Failures in Camera-Controlled Video Generation",
+   "url": "http://arxiv.org/abs/2612.48447v2",
+   "publisher": "arXiv",
+   "kind": "paper",
+   "published_at": "2026-12-30T13:34:20+00:00",
+   "summary": "Camera-controlled video generation enables viewpoint control through prescribed camera trajectories, yet existing models remain susceptible to three typical failure modes: camera under-following (UF), background geometry drift (BG), and subject collapse (SC). Despite advances in…",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.67
+    },
+    {
+     "name": "research",
+     "score": 0.67
+    }
+   ],
+   "retrieved_at": "2027-01-01T04:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "arXiv API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "arxiv_video",
+     "collector": "us-west-3",
+     "via": "arXiv API",
+     "engine": "",
+     "retrieved_at": "2027-01-01T04:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "authors": [
+     "Haoyu Tang",
+     "Lisheng Wen",
+     "Lei Zhang"
+    ]
+   },
+   "flags": [
+    "duplicate_title"
+   ]
+  },
+  {
    "id": "7ef4ff271a4ecd5e",
    "title": "abhinavbadge-ship-it/Virtual-Try-On",
    "url": "https://github.com/abhinavbadge-ship-it/Virtual-Try-On",
@@ -2588,6 +2669,45 @@
      "retrieved_at": "2027-01-01T00:07:08+00:00"
     }
    ]
+  },
+  {
+   "id": "7f025282f5140640",
+   "title": "T8mars/Comfyui-WorldVerse-T8",
+   "url": "https://github.com/T8mars/Comfyui-WorldVerse-T8",
+   "publisher": "T8mars",
+   "kind": "repo",
+   "published_at": "2026-12-27T17:09:55+00:00",
+   "summary": "WorldVerse-AR T8 | Native ComfyUI nodes and standalone Windows Studio for camera-controlled video generation. GGUF Q4_K, FP4 and FP8.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2027-01-01T04:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2027-01-01T04:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "Python",
+    "topics": [
+     "comfyui",
+     "comfyui-custom-nodes",
+     "gguf",
+     "video-generation",
+     "worldverse"
+    ]
+   }
   },
   {
    "id": "abb34f6e16378a22",
@@ -3623,9 +3743,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2058,
-   "runs": 4,
-   "items_run": 30
+   "elapsed_ms": 2442,
+   "runs": 5,
+   "items_run": 40
   },
   {
    "id": "arxiv_video",
@@ -3633,9 +3753,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3471,
-   "runs": 4,
-   "items_run": 45
+   "elapsed_ms": 3386,
+   "runs": 5,
+   "items_run": 60
   },
   {
    "id": "footwearnews",
@@ -3643,9 +3763,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2036,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2030,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3653,9 +3773,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1412,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1455,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3663,9 +3783,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7054,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 6997,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3673,9 +3793,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1016,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1028,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3683,9 +3803,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1418,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1833,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "retaildive",
@@ -3693,9 +3813,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1035,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1026,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3703,30 +3823,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1016,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1015,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 119,
+  "items": 122,
   "by_topic": {
-   "tooling": 21,
-   "research": 16,
+   "tooling": 22,
+   "research": 17,
+   "ai-video": 12,
    "fashion": 12,
-   "ai-video": 11,
    "retail": 9,
    "beauty": 6
   },
   "by_kind": {
    "news": 69,
-   "paper": 30,
-   "repo": 20
+   "paper": 32,
+   "repo": 21
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
-  "title_duplicates": 0
+  "duplicates_in_run": 110,
+  "title_duplicates": 1
  },
- "updated_at": "2027-01-01T03:07:08+00:00",
+ "updated_at": "2027-01-01T04:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
