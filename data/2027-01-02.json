@@ -3,6 +3,35 @@
  "date": "2027-01-02",
  "items": [
   {
+   "id": "98886255222c82af",
+   "title": "'Final Fantasy' Fuses Classic Japanese Art and Series Lore for Its 40th Anniversary Exhibition Collection",
+   "url": "https://hypebeast.com/2027/1/final-fantasy-40th-anniversary-exhibition-goods-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-02T04:00:17+00:00",
+   "summary": "Summary 'Final Fantasy' marks 40 years with a Japanese heritage capsule priced approx. $2 - $223 USD.Three sukajan jackets headline tapestries, haniwa plushies, apparel, and a 'Black Butler' crossover.The Tokyo National Museum exhibition runs January 8 to April 4, 2027. 40 years…",
+   "topics": [
+    {
+     "name": "fashion",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2027-01-02T05:07:35+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-02T05:07:35+00:00"
+    }
+   ],
+   "title_zh": "《最终幻想》将经典日本艺术与系列故事背景融为一体，为其40周年纪念展览系列而推出"
+  },
+  {
    "id": "267d1713db77d2bf",
    "title": "The Nike Mind 001 \"Bright Crimson\" Makes Waves With Volt Foam Nodes",
    "url": "https://hypebeast.com/2027/1/nike-mind-001-bright-crimson-ja7753-635-release-info",
@@ -3576,11 +3605,11 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 10,
-   "error": "",
-   "elapsed_ms": 5351,
-   "runs": 4,
+   "error": "http_429",
+   "elapsed_ms": 2183,
+   "runs": 5,
    "items_run": 40
   },
   {
@@ -3589,9 +3618,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 11975,
-   "runs": 4,
-   "items_run": 60
+   "elapsed_ms": 3345,
+   "runs": 5,
+   "items_run": 75
   },
   {
    "id": "footwearnews",
@@ -3599,9 +3628,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2035,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 2031,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_tryon",
@@ -3609,9 +3638,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1748,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1443,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "github_video",
@@ -3619,9 +3648,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6628,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 7067,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "glossy",
@@ -3629,9 +3658,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1019,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1023,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "hypebeast",
@@ -3639,9 +3668,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1356,
-   "runs": 4,
-   "items_run": 80
+   "elapsed_ms": 1362,
+   "runs": 5,
+   "items_run": 100
   },
   {
    "id": "retaildive",
@@ -3649,9 +3678,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1027,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1029,
+   "runs": 5,
+   "items_run": 50
   },
   {
    "id": "wwd",
@@ -3659,30 +3688,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 4,
-   "items_run": 40
+   "elapsed_ms": 1016,
+   "runs": 5,
+   "items_run": 50
   }
  ],
  "stats": {
-  "items": 118,
+  "items": 119,
   "by_topic": {
    "tooling": 21,
-   "fashion": 15,
+   "fashion": 16,
    "research": 12,
    "ai-video": 11,
    "retail": 10,
    "beauty": 7
   },
   "by_kind": {
-   "news": 73,
+   "news": 74,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 114,
+  "duplicates_in_run": 103,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-02T04:07:31+00:00",
+ "updated_at": "2027-01-02T05:07:35+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
