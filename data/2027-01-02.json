@@ -3,6 +3,35 @@
  "date": "2027-01-02",
  "items": [
   {
+   "id": "33065970b6ec5fb9",
+   "title": "Arc’teryx’s Year of the Goat Alpha SV Resold for Nearly Twice Retail in China",
+   "url": "https://hypebeast.com/2027/1/arcteryx-year-of-the-goat-alpha-sv-jacket-china-resale-price",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-02T18:14:35+00:00",
+   "summary": "Summary Arc’teryx released the limited-edition Alpha SV in mainland China on January 1 for ¥8,200 RMBResale prices on Dewu peaked at ¥15,999 RMB before falling back to around ¥10,000 RMB, according to Lanjing News Arc’teryx’s Year of the Goat Alpha SV changed hands for as much…",
+   "topics": [
+    {
+     "name": "retail",
+     "score": 0.83
+    }
+   ],
+   "retrieved_at": "2027-01-02T19:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-02T19:07:30+00:00"
+    }
+   ],
+   "title_zh": "Arc’teryx“山羊年”Alpha SV在华转售价接近零售价的两倍"
+  },
+  {
    "id": "9a6bada2e85dfb00",
    "title": "How the Air Jordan 4 Became Michael Jordan’s Most Popular Sneaker — and Which One Could Be Next",
    "url": "https://wwd.com/footwear-news/sneaker-news/how-air-jordan-4-became-michael-jordans-most-popular-sneaker-1239517045",
@@ -4026,9 +4055,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2339,
-   "runs": 17,
-   "items_run": 150
+   "elapsed_ms": 2338,
+   "runs": 18,
+   "items_run": 160
   },
   {
    "id": "arxiv_video",
@@ -4036,9 +4065,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3549,
-   "runs": 17,
-   "items_run": 240
+   "elapsed_ms": 3568,
+   "runs": 18,
+   "items_run": 255
   },
   {
    "id": "footwearnews",
@@ -4046,9 +4075,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2029,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 2037,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_tryon",
@@ -4056,9 +4085,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1464,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1517,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "github_video",
@@ -4066,9 +4095,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6987,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 6935,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "glossy",
@@ -4076,9 +4105,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1022,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1015,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "hypebeast",
@@ -4086,9 +4115,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1351,
-   "runs": 17,
-   "items_run": 340
+   "elapsed_ms": 1247,
+   "runs": 18,
+   "items_run": 360
   },
   {
    "id": "retaildive",
@@ -4096,9 +4125,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1035,
-   "runs": 17,
-   "items_run": 170
+   "elapsed_ms": 1039,
+   "runs": 18,
+   "items_run": 180
   },
   {
    "id": "wwd",
@@ -4107,29 +4136,29 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1013,
-   "runs": 17,
-   "items_run": 170
+   "runs": 18,
+   "items_run": 180
   }
  ],
  "stats": {
-  "items": 133,
+  "items": 134,
   "by_topic": {
    "tooling": 26,
    "fashion": 16,
    "ai-video": 12,
    "research": 12,
-   "retail": 10,
+   "retail": 11,
    "beauty": 7
   },
   "by_kind": {
-   "news": 82,
+   "news": 83,
    "paper": 25,
    "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-02T18:07:08+00:00",
+ "updated_at": "2027-01-02T19:07:30+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
