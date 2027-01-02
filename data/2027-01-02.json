@@ -3,6 +3,52 @@
  "date": "2027-01-02",
  "items": [
   {
+   "id": "7466d3160cb3d230",
+   "title": "LeBron James Becomes the First 42-Year-Old to Record an NBA Triple-Double",
+   "url": "https://hypebeast.com/2027/1/lebron-james-first-nba-triple-double-age-42-76ers-bucks-highlights",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-02T08:34:44+00:00",
+   "summary": "Summary James recorded 17 points, 11 rebounds and 11 assists in Philadelphia’s 113-101 win over MilwaukeeHe broke his own record for the oldest player to log a triple-double just three nights after setting it LeBron James finished his last game at 41 with a triple-double. Two…",
+   "topics": [],
+   "retrieved_at": "2027-01-02T09:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-02T09:07:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "671348aa3946db81",
+   "title": "Bandai and 'Stranger Things' Are Turning Tamagotchi Upside Down",
+   "url": "https://hypebeast.com/2027/1/bandai-netflix-stranger-things-tamagotchi-collab-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-02T08:00:57+00:00",
+   "summary": "Summary Bandai teams up with Netflix for an Original Tamagotchi inspired by the Upside Down in 'Stranger Things'.The handheld device features an inverted LCD screen while running classic GEN1 programming with characters like Mametchi.A collaborative case with a ball chain lets…",
+   "topics": [],
+   "retrieved_at": "2027-01-02T09:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-02T09:07:30+00:00"
+    }
+   ]
+  },
+  {
    "id": "595912f4232a7800",
    "title": "Nike Reworks the Air Force 1 Heel Tab Into a Wax-Sealed Envelope for Valentines Day",
    "url": "https://hypebeast.com/2027/1/nike-air-force-1-low-valentines-day-sail-multi-color-barely-grape-sail-jf1977-119-official-images-release-info",
@@ -330,6 +376,45 @@
      "retrieved_at": "2027-01-02T00:07:09+00:00"
     }
    ]
+  },
+  {
+   "id": "43321b5d409fd5d3",
+   "title": "hokindeng/no-blender-bench",
+   "url": "https://github.com/hokindeng/no-blender-bench",
+   "publisher": "hokindeng",
+   "kind": "repo",
+   "published_at": "2027-01-01T15:32:44+00:00",
+   "summary": "Does code-driven video generation need Blender? Test your own coding agent.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2027-01-02T09:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2027-01-02T09:07:30+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 4,
+    "language": "Python",
+    "topics": [
+     "benchmark",
+     "blender",
+     "code-generation",
+     "coding-agents",
+     "video-generation"
+    ]
+   }
   },
   {
    "id": "ab2e7dda5c290e52",
@@ -3809,9 +3894,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2335,
-   "runs": 8,
-   "items_run": 60
+   "elapsed_ms": 2042,
+   "runs": 9,
+   "items_run": 70
   },
   {
    "id": "arxiv_video",
@@ -3819,9 +3904,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3537,
-   "runs": 8,
-   "items_run": 105
+   "elapsed_ms": 3481,
+   "runs": 9,
+   "items_run": 120
   },
   {
    "id": "footwearnews",
@@ -3829,9 +3914,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2035,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 2032,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_tryon",
@@ -3839,9 +3924,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1421,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1501,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "github_video",
@@ -3849,9 +3934,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7033,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 6957,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "glossy",
@@ -3860,8 +3945,8 @@
    "items": 20,
    "error": "",
    "elapsed_ms": 1019,
-   "runs": 8,
-   "items_run": 160
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "hypebeast",
@@ -3869,9 +3954,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1321,
-   "runs": 8,
-   "items_run": 160
+   "elapsed_ms": 1369,
+   "runs": 9,
+   "items_run": 180
   },
   {
    "id": "retaildive",
@@ -3879,9 +3964,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1037,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1038,
+   "runs": 9,
+   "items_run": 90
   },
   {
    "id": "wwd",
@@ -3889,15 +3974,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1025,
-   "runs": 8,
-   "items_run": 80
+   "elapsed_ms": 1017,
+   "runs": 9,
+   "items_run": 90
   }
  ],
  "stats": {
-  "items": 125,
+  "items": 128,
   "by_topic": {
-   "tooling": 24,
+   "tooling": 25,
    "fashion": 16,
    "ai-video": 12,
    "research": 12,
@@ -3905,14 +3990,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 76,
+   "news": 78,
    "paper": 25,
-   "repo": 24
+   "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 112,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-02T08:07:36+00:00",
+ "updated_at": "2027-01-02T09:07:30+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
