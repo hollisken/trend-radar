@@ -102,6 +102,39 @@
    ]
   },
   {
+   "id": "346e128919a93e92",
+   "title": "thebosu/bevel-video",
+   "url": "https://github.com/thebosu/bevel-video",
+   "publisher": "thebosu",
+   "kind": "repo",
+   "published_at": "2027-01-02T09:38:28+00:00",
+   "summary": "C++/CUDA inference engine for 482B MAGI-2 audio-video generation on Blackwell GPUs (streams directly from sharded .safetensors)",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2027-01-02T17:07:08+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2027-01-02T17:07:08+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 4,
+    "language": "C++",
+    "topics": []
+   }
+  },
+  {
    "id": "7466d3160cb3d230",
    "title": "LeBron James Becomes the First 42-Year-Old to Record an NBA Triple-Double",
    "url": "https://hypebeast.com/2027/1/lebron-james-first-nba-triple-double-age-42-76ers-bucks-highlights",
@@ -3993,9 +4026,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2478,
-   "runs": 15,
-   "items_run": 130
+   "elapsed_ms": 2046,
+   "runs": 16,
+   "items_run": 140
   },
   {
    "id": "arxiv_video",
@@ -4003,9 +4036,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3424,
-   "runs": 15,
-   "items_run": 210
+   "elapsed_ms": 3487,
+   "runs": 16,
+   "items_run": 225
   },
   {
    "id": "footwearnews",
@@ -4013,9 +4046,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2038,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 2036,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_tryon",
@@ -4023,9 +4056,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1462,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1445,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "github_video",
@@ -4033,9 +4066,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6997,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 6978,
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "glossy",
@@ -4043,9 +4076,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1020,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1018,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "hypebeast",
@@ -4053,9 +4086,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1494,
-   "runs": 15,
-   "items_run": 300
+   "elapsed_ms": 1222,
+   "runs": 16,
+   "items_run": 320
   },
   {
    "id": "retaildive",
@@ -4064,8 +4097,8 @@
    "items": 10,
    "error": "",
    "elapsed_ms": 1036,
-   "runs": 15,
-   "items_run": 150
+   "runs": 16,
+   "items_run": 160
   },
   {
    "id": "wwd",
@@ -4073,15 +4106,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1019,
-   "runs": 15,
-   "items_run": 150
+   "elapsed_ms": 1014,
+   "runs": 16,
+   "items_run": 160
   }
  ],
  "stats": {
-  "items": 132,
+  "items": 133,
   "by_topic": {
-   "tooling": 25,
+   "tooling": 26,
    "fashion": 16,
    "ai-video": 12,
    "research": 12,
@@ -4091,12 +4124,12 @@
   "by_kind": {
    "news": 82,
    "paper": 25,
-   "repo": 25
+   "repo": 26
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-02T16:07:30+00:00",
+ "updated_at": "2027-01-02T17:07:08+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
