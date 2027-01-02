@@ -3,6 +3,29 @@
  "date": "2027-01-02",
  "items": [
   {
+   "id": "267d1713db77d2bf",
+   "title": "The Nike Mind 001 \"Bright Crimson\" Makes Waves With Volt Foam Nodes",
+   "url": "https://hypebeast.com/2027/1/nike-mind-001-bright-crimson-ja7753-635-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-02T02:00:51+00:00",
+   "summary": "Name: Nike Mind 001 “Bright Crimson”Colorway: Bright Crimson/Volt-Guava IceSKU: JA7753-635MSRP: $90 USDRelease Date: Spring 2027Where to Buy: NikeThe Nike Mind 001 \"Bright Crimson\" brings a high-contrast graphic treatment to the brand's recovery slip-on. Arriving in Spring 2027…",
+   "topics": [],
+   "retrieved_at": "2027-01-02T03:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-02T03:07:30+00:00"
+    }
+   ]
+  },
+  {
    "id": "fb6c911b03d9cb99",
    "title": "Penélope Cruz Narrates the Trailer for Tainy’s New Album ‘Bestia’",
    "url": "https://hypebeast.com/2027/1/tainy-bestia-album-penelope-cruz-trailer-release-date",
@@ -3556,9 +3579,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 13999,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2053,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "arxiv_video",
@@ -3566,9 +3589,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 16588,
-   "runs": 2,
-   "items_run": 30
+   "elapsed_ms": 3474,
+   "runs": 3,
+   "items_run": 45
   },
   {
    "id": "footwearnews",
@@ -3576,9 +3599,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2029,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 2041,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_tryon",
@@ -3586,9 +3609,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1419,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1448,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "github_video",
@@ -3596,9 +3619,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6935,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 6942,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "glossy",
@@ -3606,9 +3629,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1017,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1021,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "hypebeast",
@@ -3616,9 +3639,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1539,
-   "runs": 2,
-   "items_run": 40
+   "elapsed_ms": 1515,
+   "runs": 3,
+   "items_run": 60
   },
   {
    "id": "retaildive",
@@ -3626,9 +3649,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1030,
+   "runs": 3,
+   "items_run": 30
   },
   {
    "id": "wwd",
@@ -3636,13 +3659,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1015,
-   "runs": 2,
-   "items_run": 20
+   "elapsed_ms": 1017,
+   "runs": 3,
+   "items_run": 30
   }
  ],
  "stats": {
-  "items": 117,
+  "items": 118,
   "by_topic": {
    "tooling": 21,
    "fashion": 15,
@@ -3652,14 +3675,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 72,
+   "news": 73,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 111,
+  "duplicates_in_run": 113,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-02T02:07:30+00:00",
+ "updated_at": "2027-01-02T03:07:30+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
