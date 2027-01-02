@@ -3,6 +3,36 @@
  "date": "2027-01-02",
  "items": [
   {
+   "id": "950508d9d8bd533e",
+   "title": "Metallic Shoes at the Golden Globes, From Christian Louboutin to Aldo",
+   "url": "https://wwd.com/footwear-news/shoe-trends/metallic-shoes-golden-globes-trend-louboutin-aldo-1239504012",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2027-01-02T06:00:00+00:00",
+   "summary": "Amanda Seyfried, Taylor Swift, Lupita Nyong'o and many more stars have embraced the shining shoe trend through the years.",
+   "topics": [],
+   "retrieved_at": "2027-01-02T06:07:32+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-02T06:07:32+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-02T06:07:32+00:00"
+    }
+   ]
+  },
+  {
    "id": "98886255222c82af",
    "title": "'Final Fantasy' Fuses Classic Japanese Art and Series Lore for Its 40th Anniversary Exhibition Collection",
    "url": "https://hypebeast.com/2027/1/final-fantasy-40th-anniversary-exhibition-goods-info",
@@ -3607,19 +3637,19 @@
    "kind": "arxiv",
    "status": "error",
    "items": 10,
-   "error": "http_429",
-   "elapsed_ms": 2183,
-   "runs": 5,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17075,
+   "runs": 6,
    "items_run": 40
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "ok",
+   "status": "error",
    "items": 15,
-   "error": "",
-   "elapsed_ms": 3345,
-   "runs": 5,
+   "error": "transport_TimeoutError",
+   "elapsed_ms": 17043,
+   "runs": 6,
    "items_run": 75
   },
   {
@@ -3628,9 +3658,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2031,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 2037,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_tryon",
@@ -3638,9 +3668,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1443,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1428,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "github_video",
@@ -3648,9 +3678,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7067,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 6989,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "glossy",
@@ -3658,9 +3688,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1023,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1024,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "hypebeast",
@@ -3668,9 +3698,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1362,
-   "runs": 5,
-   "items_run": 100
+   "elapsed_ms": 1359,
+   "runs": 6,
+   "items_run": 120
   },
   {
    "id": "retaildive",
@@ -3678,9 +3708,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1029,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1042,
+   "runs": 6,
+   "items_run": 60
   },
   {
    "id": "wwd",
@@ -3688,13 +3718,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1016,
-   "runs": 5,
-   "items_run": 50
+   "elapsed_ms": 1018,
+   "runs": 6,
+   "items_run": 60
   }
  ],
  "stats": {
-  "items": 119,
+  "items": 120,
   "by_topic": {
    "tooling": 21,
    "fashion": 16,
@@ -3704,14 +3734,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 74,
+   "news": 75,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 103,
+  "duplicates_in_run": 87,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-02T05:07:35+00:00",
+ "updated_at": "2027-01-02T06:07:32+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
