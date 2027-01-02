@@ -3,6 +3,82 @@
  "date": "2027-01-02",
  "items": [
   {
+   "id": "9a6bada2e85dfb00",
+   "title": "How the Air Jordan 4 Became Michael Jordan’s Most Popular Sneaker — and Which One Could Be Next",
+   "url": "https://wwd.com/footwear-news/sneaker-news/how-air-jordan-4-became-michael-jordans-most-popular-sneaker-1239517045",
+   "publisher": "Footwear News",
+   "kind": "news",
+   "published_at": "2027-01-02T14:31:52+00:00",
+   "summary": "A comprehensive look at the rise of the Air Jordan 4.",
+   "topics": [],
+   "retrieved_at": "2027-01-02T15:07:23+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "footwearnews",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-02T15:07:23+00:00"
+    },
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-02T15:07:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ea7189868bb0fdee",
+   "title": "The Future of Watches, as Seen on the 2026 Red Carpet",
+   "url": "https://wwd.com/accessories-news/watches/2027-red-carpet-watch-trends-awards-season-1239515954",
+   "publisher": "WWD",
+   "kind": "news",
+   "published_at": "2027-01-02T14:00:00+00:00",
+   "summary": "From smaller proportions to diamonds and distinctive silhouettes, Hollywood’s watch choices offer a glimpse of what to expect this awards season.",
+   "topics": [],
+   "retrieved_at": "2027-01-02T15:07:23+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "wwd",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-02T15:07:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "03506b7efdf6eb6d",
+   "title": "Ye’s Abu Dhabi Concert Postponed Hours Before Showtime",
+   "url": "https://hypebeast.com/2027/1/ye-kanye-west-abu-dhabi-concert-postponed-zayed-sports-city-stadium-tickets",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-02T13:11:41+00:00",
+   "summary": "Summary Organizers called off Ye’s January 2 show just hours before fans were due to enter Zayed Sports City StadiumThey’re working on a new date and will announce ticket arrangements through their official channels Ye’s return to Abu Dhabi is on hold. Hours before doors were…",
+   "topics": [],
+   "retrieved_at": "2027-01-02T15:07:23+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-02T15:07:23+00:00"
+    }
+   ]
+  },
+  {
    "id": "6890f9f8b41972e3",
    "title": "The Nike Air Max Joga Bonito Goes Full Chameleon",
    "url": "https://hypebeast.com/2027/1/nike-air-max-joga-bonito-iridescent-black-ja7697-920-release-info",
@@ -3917,9 +3993,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2064,
-   "runs": 13,
-   "items_run": 110
+   "elapsed_ms": 2428,
+   "runs": 14,
+   "items_run": 120
   },
   {
    "id": "arxiv_video",
@@ -3927,9 +4003,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3473,
-   "runs": 13,
-   "items_run": 180
+   "elapsed_ms": 3453,
+   "runs": 14,
+   "items_run": 195
   },
   {
    "id": "footwearnews",
@@ -3937,9 +4013,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2053,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 2035,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_tryon",
@@ -3947,9 +4023,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1479,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1501,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "github_video",
@@ -3957,9 +4033,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6927,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 7244,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "glossy",
@@ -3967,9 +4043,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1019,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1015,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "hypebeast",
@@ -3977,9 +4053,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1395,
-   "runs": 13,
-   "items_run": 260
+   "elapsed_ms": 1359,
+   "runs": 14,
+   "items_run": 280
   },
   {
    "id": "retaildive",
@@ -3987,9 +4063,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1033,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1054,
+   "runs": 14,
+   "items_run": 140
   },
   {
    "id": "wwd",
@@ -3997,13 +4073,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 13,
-   "items_run": 130
+   "elapsed_ms": 1013,
+   "runs": 14,
+   "items_run": 140
   }
  ],
  "stats": {
-  "items": 129,
+  "items": 132,
   "by_topic": {
    "tooling": 25,
    "fashion": 16,
@@ -4013,14 +4089,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 79,
+   "news": 82,
    "paper": 25,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 110,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-02T13:07:32+00:00",
+ "updated_at": "2027-01-02T15:07:23+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
