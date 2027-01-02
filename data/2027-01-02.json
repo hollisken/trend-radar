@@ -3,6 +3,85 @@
  "date": "2027-01-02",
  "items": [
   {
+   "id": "fb6c911b03d9cb99",
+   "title": "Penélope Cruz Narrates the Trailer for Tainy’s New Album ‘Bestia’",
+   "url": "https://hypebeast.com/2027/1/tainy-bestia-album-penelope-cruz-trailer-release-date",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-02T00:31:44+00:00",
+   "summary": "Summary Tainy shared a New Year’s Day trailer narrated by Penélope CruzBestia arrives January 7, following his 2023 debut album DATA Tainy opened the year with a greeting, “Feliz año nuevo.” Behind that title was the trailer for Bestia, his first album since 2023’s DATA.The…",
+   "topics": [],
+   "retrieved_at": "2027-01-02T02:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-02T02:07:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bec15948f06c0841",
+   "title": "Kering Sent 157,000 Unsold Products for Recycling in 2025",
+   "url": "https://hypebeast.com/2027/1/kering-gucci-157000-unsold-products-shoes-recycling-disclosure-2025",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-02T00:31:34+00:00",
+   "summary": "Summary Kering reported sending 88.4 metric tons of unsold goods for recycling in 2025The group’s tally included 67,500 shoes and 53,600 leather goods For every five products Kering sent for recycling in 2025, roughly two were shoes. The French luxury group counted 67,500 shoes…",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.67
+    },
+    {
+     "name": "fashion",
+     "score": 0.33
+    }
+   ],
+   "retrieved_at": "2027-01-02T02:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-02T02:07:30+00:00"
+    }
+   ],
+   "title_zh": "开云集团2025年将157,000件未售出产品送去回收"
+  },
+  {
+   "id": "6083b01bf938cb41",
+   "title": "Nike Gives the Kobe 5 Protro a Philly Homecoming",
+   "url": "https://hypebeast.com/2027/1/nike-kobe-5-protro-eagles-pine-green-vast-grey-jf1792-300-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-02T00:30:23+00:00",
+   "summary": "Name: Nike Kobe 5 Protro “Pine Green and Vast Grey”SKU: JF1792-300MSRP: $200 USDRelease Date: January 16, 2027Where to Buy: Nike SNKRSAfter revisiting Kobe Bryant’s high school colors on the “Lower Merion Aces Away,” Nike is trading maroon for the green of his favorite football…",
+   "topics": [],
+   "retrieved_at": "2027-01-02T02:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-02T02:07:30+00:00"
+    }
+   ]
+  },
+  {
    "id": "9cd066aad87d2f41",
    "title": "From Hilary Duff & Rita Ora to Chaka Khan – The Best of New Year’s Eve Footwear",
    "url": "https://wwd.com/footwear-news/shoe-trends/best-of-new-years-eve-footwear-dick-clark-1239517683",
@@ -3477,9 +3556,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2038,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 13999,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "arxiv_video",
@@ -3487,9 +3566,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3486,
-   "runs": 1,
-   "items_run": 15
+   "elapsed_ms": 16588,
+   "runs": 2,
+   "items_run": 30
   },
   {
    "id": "footwearnews",
@@ -3497,9 +3576,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2034,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 2029,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_tryon",
@@ -3507,9 +3586,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1378,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1419,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "github_video",
@@ -3517,9 +3596,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7012,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 6935,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "glossy",
@@ -3527,9 +3606,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1017,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "hypebeast",
@@ -3537,9 +3616,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1397,
-   "runs": 1,
-   "items_run": 20
+   "elapsed_ms": 1539,
+   "runs": 2,
+   "items_run": 40
   },
   {
    "id": "retaildive",
@@ -3547,9 +3626,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1025,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1042,
+   "runs": 2,
+   "items_run": 20
   },
   {
    "id": "wwd",
@@ -3557,15 +3636,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1014,
-   "runs": 1,
-   "items_run": 10
+   "elapsed_ms": 1015,
+   "runs": 2,
+   "items_run": 20
   }
  ],
  "stats": {
-  "items": 114,
+  "items": 117,
   "by_topic": {
-   "tooling": 20,
+   "tooling": 21,
    "fashion": 15,
    "research": 12,
    "ai-video": 11,
@@ -3573,14 +3652,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 69,
+   "news": 72,
    "paper": 25,
    "repo": 20
   },
   "rules_version": "1",
-  "duplicates_in_run": 0,
+  "duplicates_in_run": 111,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-02T00:07:09+00:00",
+ "updated_at": "2027-01-02T02:07:30+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
