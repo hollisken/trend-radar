@@ -3,6 +3,29 @@
  "date": "2027-01-02",
  "items": [
   {
+   "id": "595912f4232a7800",
+   "title": "Nike Reworks the Air Force 1 Heel Tab Into a Wax-Sealed Envelope for Valentines Day",
+   "url": "https://hypebeast.com/2027/1/nike-air-force-1-low-valentines-day-sail-multi-color-barely-grape-sail-jf1977-119-official-images-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-02T06:00:26+00:00",
+   "summary": "Name: Nike Air Force 1 Low “Valentine’s Day”Colorway: Sail/Multi-Color-Barely Grape-SailSKU: JF1977-119MSRP: TBCRelease Date: 2027Where to Buy: NikeFollowing the moody \"Black/Metallic Gold-Challenge Red\" Air Force 1 Low \"Valentine's Day,\" Nike is adding a softer, sweeter option…",
+   "topics": [],
+   "retrieved_at": "2027-01-02T07:07:31+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-02T07:07:31+00:00"
+    }
+   ]
+  },
+  {
    "id": "950508d9d8bd533e",
    "title": "Metallic Shoes at the Golden Globes, From Christian Louboutin to Aldo",
    "url": "https://wwd.com/footwear-news/shoe-trends/metallic-shoes-golden-globes-trend-louboutin-aldo-1239504012",
@@ -213,6 +236,39 @@
      "retrieved_at": "2027-01-02T00:07:09+00:00"
     }
    ]
+  },
+  {
+   "id": "a782885855a2183b",
+   "title": "Jof-ell/glasses-recommendation",
+   "url": "https://github.com/Jof-ell/glasses-recommendation",
+   "publisher": "Jof-ell",
+   "kind": "repo",
+   "published_at": "2027-01-01T17:14:34+00:00",
+   "summary": "ML-powered face shape detector and virtual glasses try-on built with Python, MediaPipe, and Gradio.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2027-01-02T07:07:31+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_tryon",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2027-01-02T07:07:31+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 1,
+    "language": "Jupyter Notebook",
+    "topics": []
+   }
   },
   {
    "id": "092bcccfa29bdd45",
@@ -976,6 +1032,49 @@
      "ai-agents",
      "ai-video-gen-kit",
      "animatediff-pipelines",
+     "claude-code"
+    ]
+   }
+  },
+  {
+   "id": "21603044f33bb107",
+   "title": "WormColander/wan21-cogvideo-diffusion",
+   "url": "https://github.com/WormColander/wan21-cogvideo-diffusion",
+   "publisher": "WormColander",
+   "kind": "repo",
+   "published_at": "2026-12-31T18:58:40+00:00",
+   "summary": "Open-Weights Diffusion Video Generation with Wan 2.1, CogVideoX & ComfyUI — production Agent Skills (wan-2-1-video-gen, cogvideox-inference, comfyui-video-workflow, ai-video-gen-kit, video) with zero-dependency Node.js workspace baseline diagnostics.",
+   "topics": [
+    {
+     "name": "ai-video",
+     "score": 0.83
+    },
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2027-01-02T07:07:31+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2027-01-02T07:07:31+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 29,
+    "language": "JavaScript",
+    "topics": [
+     "agent-skills",
+     "ai-agents",
+     "ai-video-gen-kit",
+     "animation",
      "claude-code"
     ]
    }
@@ -2769,6 +2868,45 @@
    ]
   },
   {
+   "id": "7f025282f5140640",
+   "title": "T8mars/Comfyui-WorldVerse-T8",
+   "url": "https://github.com/T8mars/Comfyui-WorldVerse-T8",
+   "publisher": "T8mars",
+   "kind": "repo",
+   "published_at": "2026-12-27T17:09:55+00:00",
+   "summary": "WorldVerse-AR T8 | Native ComfyUI nodes and standalone Windows Studio for camera-controlled video generation. GGUF Q4_K, FP4 and FP8.",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2027-01-02T07:07:31+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2027-01-02T07:07:31+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "Python",
+    "topics": [
+     "comfyui",
+     "comfyui-custom-nodes",
+     "gguf",
+     "video-generation",
+     "worldverse"
+    ]
+   }
+  },
+  {
    "id": "abb34f6e16378a22",
    "title": "tryiton-now/virtual-try-on-examples",
    "url": "https://github.com/tryiton-now/virtual-try-on-examples",
@@ -3635,22 +3773,22 @@
   {
    "id": "arxiv_tryon",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 10,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17075,
-   "runs": 6,
-   "items_run": 40
+   "error": "",
+   "elapsed_ms": 2482,
+   "runs": 7,
+   "items_run": 50
   },
   {
    "id": "arxiv_video",
    "kind": "arxiv",
-   "status": "error",
+   "status": "ok",
    "items": 15,
-   "error": "transport_TimeoutError",
-   "elapsed_ms": 17043,
-   "runs": 6,
-   "items_run": 75
+   "error": "",
+   "elapsed_ms": 3344,
+   "runs": 7,
+   "items_run": 90
   },
   {
    "id": "footwearnews",
@@ -3658,9 +3796,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2037,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 2175,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_tryon",
@@ -3668,9 +3806,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1428,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1471,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "github_video",
@@ -3678,9 +3816,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6989,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 6976,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "glossy",
@@ -3688,9 +3826,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1024,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1026,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "hypebeast",
@@ -3698,9 +3836,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1359,
-   "runs": 6,
-   "items_run": 120
+   "elapsed_ms": 1785,
+   "runs": 7,
+   "items_run": 140
   },
   {
    "id": "retaildive",
@@ -3708,9 +3846,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1042,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1027,
+   "runs": 7,
+   "items_run": 70
   },
   {
    "id": "wwd",
@@ -3718,30 +3856,30 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1018,
-   "runs": 6,
-   "items_run": 60
+   "elapsed_ms": 1019,
+   "runs": 7,
+   "items_run": 70
   }
  ],
  "stats": {
-  "items": 120,
+  "items": 124,
   "by_topic": {
-   "tooling": 21,
+   "tooling": 23,
    "fashion": 16,
+   "ai-video": 12,
    "research": 12,
-   "ai-video": 11,
    "retail": 10,
    "beauty": 7
   },
   "by_kind": {
-   "news": 75,
+   "news": 76,
    "paper": 25,
-   "repo": 20
+   "repo": 23
   },
   "rules_version": "1",
-  "duplicates_in_run": 87,
+  "duplicates_in_run": 109,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-02T06:07:32+00:00",
+ "updated_at": "2027-01-02T07:07:31+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
