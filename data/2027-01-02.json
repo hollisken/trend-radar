@@ -3,6 +3,29 @@
  "date": "2027-01-02",
  "items": [
   {
+   "id": "6890f9f8b41972e3",
+   "title": "The Nike Air Max Joga Bonito Goes Full Chameleon",
+   "url": "https://hypebeast.com/2027/1/nike-air-max-joga-bonito-iridescent-black-ja7697-920-release-info",
+   "publisher": "Hypebeast",
+   "kind": "news",
+   "published_at": "2027-01-02T10:00:58+00:00",
+   "summary": "Name: Nike Air Max Joga Bonito “Iridescent/Black”Colorway: Multi-ColorSKU: JA7697-920MSRP: $190 USDRelease Date: Spring 2027Where to Buy: NikeNike revisits its golden era of football storytelling with a bold take on the Air Max Joga Bonito. Inspired by the 2000s campaign…",
+   "topics": [],
+   "retrieved_at": "2027-01-02T11:07:30+00:00",
+   "collector": "us-west-3",
+   "via": "RSS",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "hypebeast",
+     "collector": "us-west-3",
+     "via": "RSS",
+     "engine": "",
+     "retrieved_at": "2027-01-02T11:07:30+00:00"
+    }
+   ]
+  },
+  {
    "id": "7466d3160cb3d230",
    "title": "LeBron James Becomes the First 42-Year-Old to Record an NBA Triple-Double",
    "url": "https://hypebeast.com/2027/1/lebron-james-first-nba-triple-double-age-42-76ers-bucks-highlights",
@@ -3894,9 +3917,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2449,
-   "runs": 10,
-   "items_run": 80
+   "elapsed_ms": 2033,
+   "runs": 11,
+   "items_run": 90
   },
   {
    "id": "arxiv_video",
@@ -3904,9 +3927,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3669,
-   "runs": 10,
-   "items_run": 135
+   "elapsed_ms": 3496,
+   "runs": 11,
+   "items_run": 150
   },
   {
    "id": "footwearnews",
@@ -3914,9 +3937,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2042,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 2026,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_tryon",
@@ -3924,9 +3947,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1438,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1398,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "github_video",
@@ -3934,9 +3957,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 7000,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 7022,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "glossy",
@@ -3944,9 +3967,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1020,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1016,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "hypebeast",
@@ -3954,9 +3977,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1803,
-   "runs": 10,
-   "items_run": 200
+   "elapsed_ms": 1365,
+   "runs": 11,
+   "items_run": 220
   },
   {
    "id": "retaildive",
@@ -3964,9 +3987,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1041,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1042,
+   "runs": 11,
+   "items_run": 110
   },
   {
    "id": "wwd",
@@ -3974,13 +3997,13 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1021,
-   "runs": 10,
-   "items_run": 100
+   "elapsed_ms": 1014,
+   "runs": 11,
+   "items_run": 110
   }
  ],
  "stats": {
-  "items": 128,
+  "items": 129,
   "by_topic": {
    "tooling": 25,
    "fashion": 16,
@@ -3990,14 +4013,14 @@
    "beauty": 7
   },
   "by_kind": {
-   "news": 78,
+   "news": 79,
    "paper": 25,
    "repo": 25
   },
   "rules_version": "1",
-  "duplicates_in_run": 113,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-02T10:07:31+00:00",
+ "updated_at": "2027-01-02T11:07:30+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
