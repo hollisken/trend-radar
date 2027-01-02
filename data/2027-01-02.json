@@ -210,6 +210,39 @@
    ]
   },
   {
+   "id": "daed5ad3b936e6be",
+   "title": "jediknight813/ComfyUI-MAGI2-Fast",
+   "url": "https://github.com/jediknight813/ComfyUI-MAGI2-Fast",
+   "publisher": "jediknight813",
+   "kind": "repo",
+   "published_at": "2027-01-01T22:45:20+00:00",
+   "summary": "Fast low-VRAM ComfyUI nodes for MAGI-2 joint video and stereo audio generation (NVIDIA 10-50 series, Linux & Windows)",
+   "topics": [
+    {
+     "name": "tooling",
+     "score": 0.4
+    }
+   ],
+   "retrieved_at": "2027-01-02T08:07:36+00:00",
+   "collector": "us-west-3",
+   "via": "GitHub API",
+   "search_engine": "",
+   "sightings": [
+    {
+     "source_id": "github_video",
+     "collector": "us-west-3",
+     "via": "GitHub API",
+     "engine": "",
+     "retrieved_at": "2027-01-02T08:07:36+00:00"
+    }
+   ],
+   "meta": {
+    "stars": 2,
+    "language": "Python",
+    "topics": []
+   }
+  },
+  {
    "id": "41dd7b5bc4814f10",
    "title": "Rebounders vs. Reinventors: Fashion’s 2026 Stock Market Winners and Losers",
    "url": "https://wwd.com/business-news/financial/fashion-stocks-performance-2026-winners-losers-1239510460",
@@ -3776,9 +3809,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2482,
-   "runs": 7,
-   "items_run": 50
+   "elapsed_ms": 2335,
+   "runs": 8,
+   "items_run": 60
   },
   {
    "id": "arxiv_video",
@@ -3786,9 +3819,9 @@
    "status": "ok",
    "items": 15,
    "error": "",
-   "elapsed_ms": 3344,
-   "runs": 7,
-   "items_run": 90
+   "elapsed_ms": 3537,
+   "runs": 8,
+   "items_run": 105
   },
   {
    "id": "footwearnews",
@@ -3796,9 +3829,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 2175,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 2035,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_tryon",
@@ -3806,9 +3839,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1471,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1421,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "github_video",
@@ -3816,9 +3849,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 6976,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 7033,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "glossy",
@@ -3826,9 +3859,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1026,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1019,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "hypebeast",
@@ -3836,9 +3869,9 @@
    "status": "ok",
    "items": 20,
    "error": "",
-   "elapsed_ms": 1785,
-   "runs": 7,
-   "items_run": 140
+   "elapsed_ms": 1321,
+   "runs": 8,
+   "items_run": 160
   },
   {
    "id": "retaildive",
@@ -3846,9 +3879,9 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1027,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1037,
+   "runs": 8,
+   "items_run": 80
   },
   {
    "id": "wwd",
@@ -3856,15 +3889,15 @@
    "status": "ok",
    "items": 10,
    "error": "",
-   "elapsed_ms": 1019,
-   "runs": 7,
-   "items_run": 70
+   "elapsed_ms": 1025,
+   "runs": 8,
+   "items_run": 80
   }
  ],
  "stats": {
-  "items": 124,
+  "items": 125,
   "by_topic": {
-   "tooling": 23,
+   "tooling": 24,
    "fashion": 16,
    "ai-video": 12,
    "research": 12,
@@ -3874,12 +3907,12 @@
   "by_kind": {
    "news": 76,
    "paper": 25,
-   "repo": 23
+   "repo": 24
   },
   "rules_version": "1",
-  "duplicates_in_run": 109,
+  "duplicates_in_run": 112,
   "title_duplicates": 0
  },
- "updated_at": "2027-01-02T07:07:31+00:00",
+ "updated_at": "2027-01-02T08:07:36+00:00",
  "terms_note": "Metadata only: titles, links, dates, publisher summaries, abstracts and repository descriptions. No article bodies, images or paywalled text. See POLICY.md."
 }
